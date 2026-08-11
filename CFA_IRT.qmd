@@ -1,0 +1,452 @@
+---
+title: CFA and IRT --- Complementary Approaches
+author: 
+  - name: Natasha K. Bowen
+  - name: Jerry Bean
+---
+
+# Introduction 
+
+This vignette describes how item response theory (IRT) modeling can be used in 
+conjunction with confirmatory factor analysis (CFA) to fully evaluate the 
+quality of scales with dichotomous and polytomous (ordinal) items. As we have 
+illustrated in other vignettes, CFA and IRT are sophisticated methods for 
+examining scale quality. Each framework contributes unique information about 
+item and scale quality that can help to build the argument for the validity of 
+scale scores and their use in research and practice. This vignette is based on 
+an article describing how CFA and IRT can be used in a complementary way to 
+assess a scale [@bean_bowen_2021].
+
+Because we have covered the *CFA* and *IRT* modeling frameworks in some detail 
+in prior vignettes, we omit technical details about them here. Further, readers 
+are encourage to look over the @bean_bowen_2021 article to examine specifics 
+about what we found in this analysis.
+
+# The Scale and Data
+
+The Social Isolation Scale on the ESSP for Children has five items: 
+
+1.	Do you ever wish you could run away from home?
+2.	Do you ever feel nobody cares about you?
+3.	Do you ever feel like you don’t know what to do?
+4.	Do you ever feel all alone?
+5.	Do you ever feel no one listens to you? 
+
+Response options for the items are *No, never* (1), *Yes, sometimes* (2), and 
+*Yes, often* (3).
+
+Data used in the study were collected from 1,172 third through fifth grade 
+students in 13 schools in four districts in a southeastern state. 
+
+## Preliminaries: Load Packages and Data Files
+
+### Load Packages
+
+We use the *lavaan* package [@rosseel_2012], the *dplyr* package [@dplyr_2023],
+the *tidyr* package [@tidyr_2024], the *knitr* package [@xie_2025], and the 
+*mirt* package [@chalmers_2012] for the analysis.
+
+```{r}
+#| echo: TRUE
+#| warning: FALSE  
+#| message: FALSE
+library(lavaan)
+library(semTools)
+library(dplyr) 
+library(tidyr)
+library(knitr)
+library(mirt)
+```
+
+### Load and Assess the Data
+
+Our data file is in a comma separated values (.csv) format and is loaded 
+with the **read.csv** function. The **file = "isolation.csv"** argument 
+designates the data file to use, the **"header = TRUE"** argument indicates that 
+item names are in the first row, and the **sep = ","** argument indicates that 
+data values are separated by a comma (we know this already since it is a .csv 
+file). 
+
+```{r}
+#| echo: TRUE
+isolation <- read.csv(file = "isolation.csv", 
+                      header = TRUE, 
+                      sep = ",")
+```
+
+Once the data file is loaded, we use the R *apply* function to do a quick
+look at response frequencies. This examination will tell us if we have 
+sufficient numbers of responses in each category to continue with the analysis.
+The arguments for this are as follows: **X = SCS** designates the data file,
+**MARGIN = 2** indicates we want a column summary, and **FUN = table** indicates 
+we want results to be displayed in a table.
+
+```{r}
+#| echo: TRUE
+apply(X = isolation, 
+      MARGIN = 2, 
+      FUN = table)
+```
+
+It looks like there is a sufficient number of respondents in each category. 
+Note there is no firm rule about what constitutes 'a sufficient number' but 
+if you have frequncies of, say, less than 20 you should probably merge 
+categories through a recode.
+
+# Confirmatory Factor Analysis
+
+## Specify and Assess the CFA Model
+
+The *lavaan* CFA syntax is straightforward. First, we define our model then 
+specify that model in the *cfa* function. The *model syntax* is shown below. In 
+the syntax, we use the standard **<-** operator to create the create a 
+**scale.model** object that we use in the *cfa* function (Note: you can give it
+any name you want).  
+
+```{r}
+#| echo: TRUE
+scale.model <- 'iso =~ Item.1 + Item.2 + Item.3 + Item.4 + Item.5'
+```
+
+Next, we call the *cfa* function and use the following arguments:
+
+* **model = scale.model** links the *model syntax* 
+* **data = isolation.csv** specifies the data file to be used
+* **estimator = "WSLMV** specifies a Weighted least square means and variances 
+(WLSMV) fitting function
+* **ordered = TRUE** specifies all variable as ordinal
+* **mimic = "MPlus"** ask *lavaan* to mimic MPlus by using the computational 
+procedures used in the MPlus program and produces output similar to that 
+generated in MPlus. 
+
+```{r}
+#| echo: TRUE
+fit.mod <- cfa(model = scale.model, 
+               data = isolation, 
+               estimator = "WLSMV",
+               ordered = TRUE,
+               mimic = "MPlus")
+```
+
+## Model Fit
+
+Researchers using CFA typically examine model fit statistics before proceeding 
+to interpret parameter estimates. The null hypothesis in a CFA analysis is that 
+the matrix implied or reproduced by the data and specified model is 
+statistically the same as the input or analysis matrix. In our study, overall 
+”fit” refers to how well the specified model is able to reproduce the original 
+polychoric correlation analysis matrix. Contrary to usual hypothesis testing, we 
+hope to *retain* the null hypothesis that the two matrices are statistically the 
+same. It is worth mentioning that the following analysis used *robust* methods
+which are usually required for ordinal data. 
+
+We start by assessing model fit with a chi-square test obtained from *lavaan* 
+output as follows:
+
+```{r}
+#| echo: true
+fitMeasures(fit.mod, c("chisq.scaled", "df", "pvalue.scaled"))
+```
+
+The scaled (robust) chi-square for our model was *X^2^(df)* = 441.90(14), which 
+was statistically significant at the p <= .05 level. In null hypothesis testing 
+terms, we rejected the null hypothesis of no difference between the implied and 
+actual polychoric correlation matrices and concluded there was a difference. 
+While this conclusion is contrary to what we hoped would be accurately 
+reproduced correlations, we know that chi-square is sensitive to sample size and 
+that, given a large sample, even small departures will be significant.
+
+The root mean square error of approximation (RMSEA) is a popular measure of the 
+discrepancy between the model-based and observed correlation matrices. It makes 
+adjustments based on model complexity (parsimony-adjusted) and has a known 
+sampling distribution so it is possible to compute confidence intervals. We 
+obtained scaled RMSEA values from *lavaan* output as follows:    
+
+```{r}
+#| echo: true
+fitMeasures(fit.mod, c("rmsea.scaled", "rmsea.ci.lower.scaled", 
+                       "rmsea.ci.upper.scaled", "rmsea.pvalue.scaled"))
+```
+
+Various interpretation RMSEA guidelines have been put forth --- for this example 
+we used an RMSEA <= .05 as the cutoff for close fit; RMSEA = .05 -- .08 as 
+reasonable fit; RMSEA >= .10 as poor fit. Based on the obtained RMSEA point 
+estimate = .096 and the 90% CI [.089, .104], we concluded that the model had an 
+medicore fit.  
+
+We used two additional popular fit measures --- the Comparative Fit Index (CFI) 
+and the standardized root mean square residual (SRMR) --- to assess model 
+adequacy. The CFI is a member of a family of incremental fit indexes that 
+compare your model to a restricted baseline model. As the name implies, the 
+srmr is based on the actual differences (discrepancies) between the model-based 
+correlations and the actual correlations. We obtained scaled CFI and srmr values 
+from *lavaan* as follows:     
+
+```{r}
+#| echo: true
+fitMeasures(fit.mod, c("cfi.scaled", "srmr"))
+```
+
+Various interpretation guidelines for these measures also have been put forth. For this example, we used CFI >= .95 and srmr <= .08 as our threshold values. Based on the thresholds, we concluded that the obtained CFI.scaled value = .99 and srmr = .037 both offered further evidence that our model was plausible.
+
+Finally, it is worthwhile to look at correlation residuals. These pairwise coefficients provide detail about possible locations of model misfit. We obtained residuals from *lavaan* output as follows: 
+
+```{r}
+#| echo: true
+residuals(fit.mod)$cov
+```
+
+Using a suggested threshold of .10 to flag problematic coefficients 
+[@maydeu_2017], there does not appear to be any substantive problems in the 
+model based on residual coefficients. 
+ 
+## Factor Parameter Estimates (Loadings)
+ 
+Based on the various fit measures, we concluded that our model was plausible. 
+Given the acceptable model, we moved to an examination of various item parameter 
+estimates. We obtained the unstandardized estimates from *lavaan* output as 
+follows:
+
+```{r}
+#| echo: FALSE
+parameterEstimates(fit.mod, standardized = FALSE) |> 
+  filter(op == "=~") |> 
+  select(Item = rhs, Estimate = est, SE = se, Z = z, 'p-value' = pvalue,
+         ci.lower, ci.upper)
+```
+
+The standardized loadings....
+
+```{r}
+#| echo: TRUE
+parameterEstimates(fit.mod, standardized = TRUE) |> 
+  filter(op == "=~") |> 
+  select(Item=rhs, Beta=std.all, SE=se, Z=z, 'p-value'=pvalue)
+```
+
+This output presents the standardized factor loadings and their standard errors 
+for the six items on the academic motivation  latent variable. These results 
+support the conclusion that the scale is unidimensional. The loadings ranged 
+from .71 to .91, indicating that the magnitude of the relationships of items to 
+the factor were adequate (although there are no strict cutoffs for acceptable 
+loadings). Loadings provide useful information to a researcher; they indicate 
+how much scores on an item change with a one-unit change in the latent factor. 
+Items with higher loadings are more sensitive to changes in levels of the latent 
+construct the items measure and play a larger role in defining the construct 
+than items will lower loadings.
+
+## R^2^
+
+Related to factor loadings are the item R^2^s, also called squared multiple 
+correlations or SMCs. R^2^s are the squared standardized loadings of items; they 
+indicate the percentage of variance of each item that is explained by the 
+academic motivation factor. The higher the percentage of variance of an item 
+that is explained by the factor, the better the item is at measuring the factor. 
+We obtained the R^2^ coefficients from *lavaan* output as follows: 
+
+```{r}
+#| echo: TRUE
+parameterEstimates(object = fit.mod, standardized = TRUE, rsquare = TRUE) |> 
+  filter(op == "r2") |> 
+  select(Item = rhs, R2 = est)
+```
+
+The values presented range from .50 to .83. There is no strict cutoff for 
+acceptable R^2^s, but over .50 is desirable and higher is better. The percent of 
+unexplained variance (error, unique, or residual variance) is the complement of 
+the R^2^, that is, explained and unexplained variance of an item add up to 100% 
+of its observed variance. 
+
+# Item Response Theory
+
+## Fit the Graded Response Model
+
+Using the *mirt* function, We define a graded response model and fit a full 
+information maximum likelihood fitting function. We also request fit indexes 
+from the M2 family of GRM limited information indexes. 
+
+```{r}
+#| echo: true
+mod1 <- (mirt(data = isolation, 
+              model = 1, 
+              verbose = FALSE, 
+              itemtype = 'graded', 
+              SE = TRUE))
+```
+
+### Assess the Model
+
+```{r}
+#| echo: true
+options(digits = 3)
+M2(obj = mod1, 
+   type = "C2") 
+```
+
+Using various recommended interpretation frameworks for fit indexes, we conclude 
+we have a plausible GRM.
+
+### Assess Item fit
+
+We check the fit of each item:
+
+```{r}
+#| echo: true
+itemfit(x = mod1)
+```
+
+Based on RMSEA values, items seem to have a good fit.
+
+## IRT Item Parameters
+
+IRT item parameters are shown below —-- a-parameters are referred to as slope or 
+discrimination parameters and are measures of the strength of the relationship 
+between a item and the latent variable; b-parameters are
+referred to as location parameters and are interpreted as the point on theta 
+where a respondent has a .5 
+probability of responding to a category or higher. 
+
+```{r}
+#| echo: true
+coef(object = mod1, 
+     IRTpars = TRUE, 
+     simplify = TRUE)
+```
+
+Factor analysis parameters are shown next --- F1 parameters are factor loadings 
+and can be interpreted as a strength of the relationship between an item and the 
+latent variable; h2 parameters are squared values of factor loadings and 
+represent variance accounted for in an item by the latent trait.
+
+### Factor Analysis Item Parameters
+
+```{r}
+#| echo: true
+summary(object = mod1)
+```
+
+## IRT Plots
+
+A strength of IRT is the ability to examine item and scale characteristics using 
+various plots. Graphs are particularly helpful in determining how items and the 
+scale operate along the isolation continuum of scores (theta).
+
+### Category Characteristic Curves
+
+```{r}
+#| echo: true
+plot(x = mod1, 
+     type = 'trace', 
+     facet_items = TRUE, 
+     as.table = TRUE,
+     auto.key=list(columns=3, space = 'top', cex = .8),
+     theta_lim = c(-4, 4), 
+     main="")
+```
+
+The trace lines show how the probability of responding to a category for an item 
+rises and then falls as theta increases.
+
+### Item Information Curves
+
+```{r}
+#| echo: true
+plot(x = mod1, 
+     type = 'infotrace', 
+     facet_items =TRUE, 
+     as.table = TRUE,
+     theta_lim = c(-4, 4), 
+     main="")
+```
+
+Information is a statistical concept that measures the strength of the 
+relationship between an item and the latent trait. Higher a-parameters indicate 
+higher information.
+
+### Scale Information and Standard Errors
+
+```{r}
+#| echo: true
+plot(x = mod1, 
+     type = 'infoSE', 
+     theta_lim = c(-4,4),
+     main = "")
+```
+
+Item information can be summed to form a test (scale) information function where 
+higher values indicate a stronger relationship between the scale and the latent 
+trait. Conditional standard errors are measures of the 
+precision of score estimates. Information and standard errors are mathematically 
+related with higher
+information values giving rise to smaller standard errors.
+
+### Conditional Reliability
+
+```{r}
+#| echo: true
+plot(x = mod1, 
+     type = 'rxx', 
+     theta_lim = c(-4,4), 
+     main = "")
+```
+
+Conditional reliability, information, and standard errors also are 
+mathematically related with higher information and lower standard errors giving 
+rise to higher conditional reliability.
+
+### expected test (scale) scores
+
+```{r}
+#| echo: true
+plot(x = mod1, 
+     type = 'score', 
+     theta_lim = c(-4,4), 
+     main = "")
+```
+
+This plot shows the relationship between estimated theta scores and estimated
+true scores. These estimated true scores are model-based meaning that they are 
+generated using item parameters and are expressed in the original scale metric.
+
+```{r}
+#| echo: FALSE
+#| fig.align: "center"
+#| warning: FALSE
+#| message: FALSE
+library(ggplot2)
+Theta <- matrix(seq(-4,4, .01))
+expected <- expected.test(mod1, Theta)
+X <- Theta
+Y <- expected
+DF <- data.frame(X, Y)
+# vertical line
+vsegment <- function(x, X, Y) {
+  geom_segment(aes(x = x, xend = x, y = -Inf, yend = approx(X, Y, x)$y),
+               linetype = 2, linewidth = 1, colour = "blue")  
+}
+# horizontal line
+hsegment <- function(x, X, Y) {
+  geom_segment(aes(x = -Inf, xend = x, y = approx(X, Y, x)$y, 
+                   yend = approx(X, Y, x)$y),
+               linetype = 2, linewidth = 1, colour = "blue")  
+}
+myplot <- ggplot(data = DF,
+                 aes(x = X,
+                     y = Y)) +
+  geom_point(size = 1) +
+  geom_line(colour = "blue", linewidth = 1) +
+  vsegment(1, X, Y) +
+  hsegment(1, X, Y) +
+  labs(x = "Theta", y = "Expected True Score")
+myplot + theme_classic()
+```
+
+# Take Aways
+
+As we noted above, the purpose of this vignette is to describe how item 
+response theory (IRT) modeling can be used in conjunction with confirmatory 
+factor analysis (CFA) to fully evaluate the quality of scales with dichotomous 
+and polytomous (ordinal) items. CFA and IRT are sophisticated methods for 
+examining scale quality. Each contributes unique information about item and 
+scale quality that builds the argument for the validity of scale scores and 
+their use in research and practice.  

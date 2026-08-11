@@ -1,0 +1,12 @@
+name: measurement_in_the_social_sciences
+title: Measurement in the Social Sciences
+username: gjb46
+account: gjb46
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 019fed9c-109e-1a25-cc3a-1ba53c590b60
+bundleId:
+url: https://connect.posit.cloud/gjb46/content/019fed9c-109e-1a25-cc3a-1ba53c590b60
+version: 1
+asMultiple: FALSE
+asStatic: TRUE

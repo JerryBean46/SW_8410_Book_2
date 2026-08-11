@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Natasha K. Bowen">
+
+<title>Confirmatory Factor Analysis - Model Fitting – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./CFA2.html" rel="next">
+<link href="./EFA1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CFA1.html"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#the-cfa-process" id="toc-the-cfa-process" class="nav-link" data-scroll-target="#the-cfa-process">The CFA Process</a></li>
+  <li><a href="#load-packages-and-data-file" id="toc-load-packages-and-data-file" class="nav-link" data-scroll-target="#load-packages-and-data-file">Load Packages and Data File</a></li>
+  <li><a href="#step-1-select-variables-and-describe-data" id="toc-step-1-select-variables-and-describe-data" class="nav-link" data-scroll-target="#step-1-select-variables-and-describe-data">Step 1: Select Variables and Describe Data</a>
+  <ul class="collapse">
+  <li><a href="#select-variables" id="toc-select-variables" class="nav-link" data-scroll-target="#select-variables">Select Variables</a></li>
+  <li><a href="#describe-data" id="toc-describe-data" class="nav-link" data-scroll-target="#describe-data">Describe Data</a></li>
+  </ul></li>
+  <li><a href="#step-2-specify-the-model-and-analysis-procedures" id="toc-step-2-specify-the-model-and-analysis-procedures" class="nav-link" data-scroll-target="#step-2-specify-the-model-and-analysis-procedures">Step 2: Specify the Model and Analysis Procedures</a></li>
+  <li><a href="#step-3-run-the-model-and-assess-model-fit" id="toc-step-3-run-the-model-and-assess-model-fit" class="nav-link" data-scroll-target="#step-3-run-the-model-and-assess-model-fit">Step 3: Run the Model and Assess Model Fit</a>
+  <ul class="collapse">
+  <li><a href="#interpret-fit-indices" id="toc-interpret-fit-indices" class="nav-link" data-scroll-target="#interpret-fit-indices">Interpret Fit Indices</a></li>
+  </ul></li>
+  <li><a href="#step-4-address-causes-of-inadequate-fit-if-appropriate" id="toc-step-4-address-causes-of-inadequate-fit-if-appropriate" class="nav-link" data-scroll-target="#step-4-address-causes-of-inadequate-fit-if-appropriate">Step 4: Address Causes of Inadequate Fit if Appropriate</a></li>
+  <li><a href="#step-5-if-fit-criteria-are-met-interpret-parameter-estimates" id="toc-step-5-if-fit-criteria-are-met-interpret-parameter-estimates" class="nav-link" data-scroll-target="#step-5-if-fit-criteria-are-met-interpret-parameter-estimates">Step 5: If Fit Criteria are Met, Interpret Parameter Estimates</a></li>
+  <li><a href="#step-6-consider-next-steps" id="toc-step-6-consider-next-steps" class="nav-link" data-scroll-target="#step-6-consider-next-steps">Step 6: Consider Next Steps</a>
+  <ul class="collapse">
+  <li><a href="#considering-a-1-factor-model" id="toc-considering-a-1-factor-model" class="nav-link" data-scroll-target="#considering-a-1-factor-model">Considering a 1-factor Model</a></li>
+  </ul></li>
+  <li><a href="#conclusions" id="toc-conclusions" class="nav-link" data-scroll-target="#conclusions">Conclusions</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Natasha K. Bowen </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Confirmatory Factor Analysis (CFA) is an advanced statistical technique used to evaluate how well multiple scale items collectively measure one or more latent constructs. CFA is based on the structural equation modeling approach and often follows EFA in the steps of scale development. It is not used only in scale development, however. Confirming the quality of the latent variable measurement model is a necessary first step in testing substantive hypotheses in general structural equation models–even if researchers are using scales that have been carefully developed and tested previously. Every time researchers test hypotheses using latent variables, they have to first confirm that their latent variables are adequate measures of their constructs <span class="citation" data-cites="anderson_1988 bollen_1989">(<a href="#ref-anderson_1988" role="doc-biblioref">Anderson &amp; Gerbing, 1988</a>; <a href="#ref-bollen_1989" role="doc-biblioref">Bollen, 1989</a>)</span>.</p>
+<p>Purposes of CFA include:</p>
+<ul>
+<li>Conducting rigorous advanced testing of new scales.</li>
+<li>Confirming that a scale being used in research and practice collects data that accurately reflect a latent construct.</li>
+<li>Determining if items available in an existing dataset can be used to create a viable latent variable for a construct the researcher is interested in.</li>
+<li>Testing research hypotheses with scores for constructs that have minimal error.</li>
+</ul>
+<p>This vignette illustrates how to run and interpret results from a CFA process. We present a step-by-step example of a CFA of two widely used mental health scales.</p>
+</section>
+<section id="the-cfa-process" class="level2">
+<h2 class="anchored" data-anchor-id="the-cfa-process">The CFA Process</h2>
+<p>CFA is commonly used in social work, psychology, education, and other social sciences. CFA, as the name implies, is a confirmatory procedure. Remember that in an <em>EFA</em> with multiple factors, all indicators are allowed to load on all factors. The researcher then examines results to decide how many factors underlie the observed variables’ scores and which indicators seem to measure which factors. In other words, <em>the analysis tells the researcher</em> what the factor structure is. In contrast, in CFA, <em>the researcher tells the analysis</em> what the factor structure is.The researcher specifies how many factors there are, which indicators load on each latent factor, and which factors are correlated.</p>
+<p>A typical CFA process comprises the following steps and decisions.</p>
+<ul>
+<li>Step 1: Select Variables and Describe Data</li>
+<li>Step 2: Specify the Model and Analysis Procedures</li>
+<li>Step 3: Run the Model and Assess Model Fit</li>
+<li>Step 4. Address Causes of Inadequate Fit if Appropriate</li>
+<li>Step 5: If Fit Criteria are Met, Interpret Parameter Estimates</li>
+<li>Step 6: Consider Next Steps</li>
+</ul>
+</section>
+<section id="load-packages-and-data-file" class="level2">
+<h2 class="anchored" data-anchor-id="load-packages-and-data-file">Load Packages and Data File</h2>
+<p>In this analysis we will use the <em>lavaan</em> package <span class="citation" data-cites="rosseel_2012">(<a href="#ref-rosseel_2012" role="doc-biblioref">Rosseel, 2012</a>)</span>, the <em>dplyr</em> package <span class="citation" data-cites="dplyr_2023">(<a href="#ref-dplyr_2023" role="doc-biblioref">Wickham et al., 2023</a>)</span>, the <em>tidyr</em> package <span class="citation" data-cites="tidyr_2024">(<a href="#ref-tidyr_2024" role="doc-biblioref">Wickham et al., 2024</a>)</span>, and the <em>knitr</em> package <span class="citation" data-cites="xie_2025">(<a href="#ref-xie_2025" role="doc-biblioref">Xie, 2025</a>)</span> for the analysis.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych) </span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lavaan)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr) </span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Next, we read in our comma-separated data file using the <strong>read.csv</strong> function. The <strong>file = “GADPHQnoMV.csv”</strong> argument designates the data file to use, the <strong>“header = TRUE”</strong> argument indicates that item names are in the first row, and the <strong>sep = “,”</strong> argument indicates that data values are separated by a comma. We are creating a datafile object called GADPHQ that will be referred to in later syntax. The <strong>head(GADPHQ)</strong> function displays the first six rows of the data file so we confirm the data are being read correctly. The <strong>dim(GADPHQ)</strong> function displays the dimensions of the data file (number of rows and columns). After reviewing the output for head and dim, we can feel confident that the data file has been read correctly.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>GADPHQ <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"GADPHQnoMV.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>                 <span class="at">sep =</span> <span class="st">","</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(GADPHQ)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  GAD_1 GAD_2 GAD_3 GAD_4 GAD_5 GAD_6 GAD_7 PHQ_1 PHQ_2 PHQ_3 PHQ_4 PHQ_5 PHQ_6
+1     1     0     0     0     3     2     2     0     0     0     1     0     0
+2     0     0     0     0     0     1     0     1     0     0     1     1     0
+3     0     0     0     0     0     1     0     0     0     0     1     0     0
+4     0     0     0     0     0     0     0     1     0     0     0     0     0
+5     0     0     0     0     0     1     0     1     0     1     0     0     0
+6     3     2     1     3     3     1     1     1     1     1     1     0     2
+  PHQ_7 PHQ_8 PHQ_9 gender age ID
+1     0     0     0      1  74  1
+2     0     0     0      1  55  2
+3     0     0     0      2  46  3
+4     0     0     0      1  42  4
+5     0     0     0      2  72  5
+6     1     0     0      2  30  6</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">dim</span>(GADPHQ)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 3169   19</code></pre>
+</div>
+</div>
+</section>
+<section id="step-1-select-variables-and-describe-data" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-select-variables-and-describe-data">Step 1: Select Variables and Describe Data</h2>
+<section id="select-variables" class="level3">
+<h3 class="anchored" data-anchor-id="select-variables">Select Variables</h3>
+<p>The GADPHQ data file contains responses from adults on two commonly used mental health screeners: the Generalized Anxiety Disorder 7 (GAD-7) and the Patient Health Questionnaire (PHQ-9) for major depressive disorder. The data were made available through a study conducted in Germany which was designed to examine the GAD-7 using Item Response Theory methods <span class="citation" data-cites="jordan_2017">(<a href="#ref-jordan_2017" role="doc-biblioref">Jordan et al., 2017</a>)</span>. The data set contains complete responses for 3,169 adult primary care patients who took part in a study that aimed to evaluate a health care network for the treatment of somatoform disorders. All ethical approvals were obtained. The authors were committed to open data sharing and, thus, made their data set available for interested researchers.</p>
+<p>The GAD-7 is a seven-item, self-report questionnaire used to screen for generalized anxiety disorder (GAD) <span class="citation" data-cites="spitzer_2006">(<a href="#ref-spitzer_2006" role="doc-biblioref">Spitzer et al., 2006</a>)</span>. The GAD-7 asks respondents to indicate the frequency of the following (verbatim) anxiety symptoms over the past two weeks:</p>
+<ul>
+<li>Feeling nervous, anxious, or on edge</li>
+<li>Inability to stop or control worrying</li>
+<li>Worrying too much about different things</li>
+<li>Trouble relaxing</li>
+<li>Being restless</li>
+<li>Becoming easily annoyed or irritable</li>
+<li>Feeling afraid, as if something terrible might happen</li>
+</ul>
+<p>The response categories are <em>Not at all</em> (0), <em>Several days</em> (1) <em>More than half the days</em> (2), and <em>Nearly every day</em> (3). In practice settings, item responses are summed to create a composite score that ranges from 0 to 21, with higher scores corresponding to higher feelings of generalized anxiety. The clinical cutoff for the GAD-7 is typically a score of 10 or higher, with 10-14 indicating a moderate level of anxiety and 15 to 21 indicating a severe level of anxiety. Based on these scores, clinicians may refer individuals for further evaluation.</p>
+<p>The PHQ-9 is a nine-item, self-report questionnaire used to screen for major depressive disorder (MDD) <span class="citation" data-cites="kroenke_2001">(<a href="#ref-kroenke_2001" role="doc-biblioref">Kroenke et al., 2001</a>)</span>. The PHQ-9 asks respondents to indicate the frequency of the following (verbatim) depressive symptoms over the past two weeks. It uses the same response options as the GAD-7:</p>
+<ul>
+<li>Little interest or pleasure in doing things</li>
+<li>Feeling down, depressed, or hopeless</li>
+<li>Trouble falling or staying asleep, or sleeping too much</li>
+<li>Feeling tired or having little energy</li>
+<li>Poor appetite or overeating</li>
+<li>Feeling bad about yourself—or that you are a failure or have let yourself or your family down</li>
+<li>Trouble concentrating on things, such as reading the newspaper or watching television</li>
+<li>Moving or speaking so slowly that other people could have noticed? Or the opposite—being so fidgety or restless that you have been moving around a lot more than usual</li>
+<li>Thoughts that you would be better off dead or of hurting yourself in some way</li>
+</ul>
+<p>In practice settings, item responses are summed to create a composite score that ranges from 0 to 27, with higher scores corresponding to higher levels of depressive symptoms. The clinical cutoff for the PHQ-9 is typically a score of 10 or higher, with 10-14 indicating moderate depression, 15-19 indicating moderately severe depression, and 20-27 indicating severe depression. Based on these scores, clinicians may refer individuals for further evaluation.</p>
+</section>
+<section id="describe-data" class="level3">
+<h3 class="anchored" data-anchor-id="describe-data">Describe Data</h3>
+<p>Now that the data file is loaded, we can get some univariate statistics on the variables. We can look at just the GAD items by creating a new object called GADSCALE with those seven items. The <em>sapply</em> function presents the frequencies in a table. In addition to becoming familiar with the patterns of responses more generally, we want to be sure the sample sizes for all response options across the variables are sufficient. Note there is no firm rule about what constitutes “a sufficient number.” In a sample of over 3,000 cases, frequencies below 100 might be considered undesirable. The lowest frequency below is for the response <em>Nearly every day</em> for the item “being so restless that it is hard to sit still.” Recoding variables to collapse two categories into one can resolve the problem of low frequencies. However, based on our admittedly arbitrary cutoff of 100, we will continue without recoding the variables.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>GADSCALE <span class="ot">&lt;-</span> (GADPHQ[,<span class="fu">c</span>(<span class="st">"GAD_1"</span>, <span class="st">"GAD_2"</span>, <span class="st">"GAD_3"</span>, <span class="st">"GAD_4"</span>, </span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"GAD_5"</span>, <span class="st">"GAD_6"</span>, <span class="st">"GAD_7"</span>)])</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sapply</span>(GADSCALE, </span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>       <span class="at">FUN =</span> table)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  GAD_1 GAD_2 GAD_3 GAD_4 GAD_5 GAD_6 GAD_7
+0  1445  1886  1552  1322  2168  1441  2043
+1  1170   863  1062  1134   673  1270   794
+2   289   254   310   422   203   307   185
+3   265   166   245   291   125   151   147</code></pre>
+</div>
+</div>
+<p>We can also use the <em>describe</em> function from the <em>psych</em> package to obtain descriptive statistics for the GAD-7 items, including means, standard deviations, and medians. This information provides a more comprehensive understanding of the data distribution for each item. Consistent with the high frequencies we saw for the <em>Not at All</em> response category above, the means for the GAD-7 items are relatively low–less than 1.0. Still, about one-half or more of the respondents reported feeling symptoms of anxiety <em>Several Days</em> in the last 2 weeks or more frequently.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">describe</span>(GADSCALE)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      vars    n mean   sd median trimmed  mad min max range skew kurtosis   se
+GAD_1    1 3169 0.80 0.92      1    0.65 1.48   0   3     3 1.05     0.28 0.02
+GAD_2    2 3169 0.59 0.85      0    0.42 0.00   0   3     3 1.41     1.21 0.02
+GAD_3    3 3169 0.76 0.92      1    0.61 1.48   0   3     3 1.09     0.30 0.02
+GAD_4    4 3169 0.90 0.95      1    0.76 1.48   0   3     3 0.84    -0.26 0.02
+GAD_5    5 3169 0.46 0.78      0    0.27 0.00   0   3     3 1.77     2.46 0.01
+GAD_6    6 3169 0.74 0.82      1    0.61 1.48   0   3     3 1.03     0.60 0.01
+GAD_7    7 3169 0.51 0.80      0    0.33 0.00   0   3     3 1.66     2.14 0.01</code></pre>
+</div>
+</div>
+<p>The syntax below repeats the steps above for the PHQ-9 items. The pattern of responses on the PHQ is similar to that of the GAD-7 items, although there are also some differences. Close to or above 2,000 sample members chose the <em>Not at all</em> response to several PHQ items; and fewer than 50 sample members chose the <em>Nearly every day</em> response for PHQ 8 and 9. We will proceed without recodes, but will be alert for analysis problems with those two items later. Means for most PHQ items are lower than those for the GAD items, but two are higher (over 1.0).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>PHQSCALE <span class="ot">&lt;-</span> (GADPHQ[,<span class="fu">c</span>(<span class="st">"PHQ_1"</span>, <span class="st">"PHQ_2"</span>, <span class="st">"PHQ_3"</span>, <span class="st">"PHQ_4"</span>, <span class="st">"PHQ_5"</span>, </span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"PHQ_6"</span>, <span class="st">"PHQ_7"</span>, <span class="st">"PHQ_8"</span>, <span class="st">"PHQ_9"</span>)])</span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="fu">sapply</span>(PHQSCALE, </span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>       <span class="at">FUN =</span> table)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  PHQ_1 PHQ_2 PHQ_3 PHQ_4 PHQ_5 PHQ_6 PHQ_7 PHQ_8 PHQ_9
+0  1606  1965  1164  1055  1867  2294  1944  2601  2794
+1  1169   873  1162  1311   865   593   883   413   274
+2   234   208   436   460   277   145   218   113    63
+3   160   123   407   343   160   137   124    42    38</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">describe</span>(PHQSCALE)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      vars    n mean   sd median trimmed  mad min max range skew kurtosis   se
+PHQ_1    1 3169 0.67 0.82      0    0.52 0.00   0   3     3 1.23     1.05 0.01
+PHQ_2    2 3169 0.52 0.78      0    0.36 0.00   0   3     3 1.54     1.87 0.01
+PHQ_3    3 3169 1.03 1.01      1    0.91 1.48   0   3     3 0.70    -0.61 0.02
+PHQ_4    4 3169 1.03 0.95      1    0.91 1.48   0   3     3 0.69    -0.42 0.02
+PHQ_5    5 3169 0.60 0.85      0    0.44 0.00   0   3     3 1.36     1.07 0.02
+PHQ_6    6 3169 0.41 0.77      0    0.22 0.00   0   3     3 2.03     3.51 0.01
+PHQ_7    7 3169 0.53 0.79      0    0.37 0.00   0   3     3 1.51     1.74 0.01
+PHQ_8    8 3169 0.24 0.58      0    0.10 0.00   0   3     3 2.68     7.34 0.01
+PHQ_9    9 3169 0.16 0.50      0    0.02 0.00   0   3     3 3.61    14.08 0.01</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="step-2-specify-the-model-and-analysis-procedures" class="level2">
+<h2 class="anchored" data-anchor-id="step-2-specify-the-model-and-analysis-procedures">Step 2: Specify the Model and Analysis Procedures</h2>
+<p>Running the CFA in <em>lavaan</em> takes two steps. The first step is to specify the factor model; the second is to fit the model using the <em>cfa</em> function. The syntax for the model is shown below. The standard <strong>&lt;-</strong> operator is used to create an object for use in the <em>cfa</em> function. Here we name the scale object CFAGPmodel1 (short for CFA for GAD (G) and PHQ (P); we used 1 at the end of the object name to indicate this is the first model of the variables we are running) <span class="citation" data-cites="chen_2024">(<a href="#ref-chen_2024" role="doc-biblioref">Chen &amp; Yung, 2024</a>)</span>.</p>
+<p>The syntax specifies a GAD factor measured by the seven GAD items, a PHQ factor measured by the nine PHQ items, and a covariance/correlation between the two factors. The symbol <strong>=~</strong> indicates that the latent variable is <em>measured by</em> the observed variables (indicators). The symbol <strong><sub></sub></strong> indicates the two latent variables are correlated.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>CFAGPmodel1 <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a><span class="st">  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + </span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a><span class="st">         PHQ_8 + PHQ_9</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD ~~ PHQ '</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="step-3-run-the-model-and-assess-model-fit" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-run-the-model-and-assess-model-fit">Step 3: Run the Model and Assess Model Fit</h2>
+<p>To run the model, we use the <em>cfa()</em> function from the <em>lavaan</em> package. Below we have called the analysis object <em>runCFA1</em>. We will refer back to that object in subsequent syntax. The first two arguments in the <em>cfa</em> function specify that the model to fit is CFAGPmodel1 and the data file to use is GADPHQ. The next two arguments tell Lavaan two additional important pieces of information. The GAD and PHQ variables are ordinal, which requires a different analysis matrix and a different estimator than the SEM defaults <span class="citation" data-cites="bollen_1989 flora_2004">(<a href="#ref-bollen_1989" role="doc-biblioref">Bollen, 1989</a>; <a href="#ref-flora_2004" role="doc-biblioref">Flora &amp; Curran, 2004</a>)</span>. The estimator = “WLSMV” argument tells the program to use the Weighted Least Squares Mean and Variance Adjusted estimator (WLSMV) instead of Maximum Likelihood (ML). WLSMV uses a different algorithm for obtaining estimates and analyzes a polychoric correlation matrix instead of the usual covariance matrix. The <strong>ordered = TRUE</strong> argument tells R that all variables are ordinal. Finally, the <strong>mimic = “MPlus”</strong> argument asks <em>lavaan</em> to mimic MPlus by using the computational procedures used in the MPlus program and produces output similar to that generated in MPlus. This output can be easier to read than the default <em>lavaan</em> output.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>runCFA1 <span class="ot">=</span> <span class="fu">cfa</span>(<span class="at">model =</span> CFAGPmodel1, </span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>          <span class="at">data =</span> GADPHQ, </span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>          <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>          <span class="at">mimic =</span> <span class="st">"MPlus"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="interpret-fit-indices" class="level3">
+<h3 class="anchored" data-anchor-id="interpret-fit-indices">Interpret Fit Indices</h3>
+<p>The analysis has been run and results are stored in the <em>runCF1</em> object, but we want to see the results! We’ll start by looking at model fit statistics. One way or another, all fit statistics provide information about the degree of similarity between the observed analysis matrix (our polychoric correlation matrix) and a corresponding matrix reproduced by the analysis. A well-specified model will fit the data well, meaning it is able to closely reproduce the correlations in the observed analysis matrix. Good model fit provides evidence that the model is plausible and we can proceed to interpret parameter estimates. Poor model fit indicates that the model is not consistent with the data. In the case of poor fit, researchers should not proceed to interpret parameter estimates; basically, we are rejecting the CFA model because it is not supported by the data.</p>
+<p>Before conducting an analysis, researchers must pre-specify the fit index cutoffs they will use to evaluate their models and provide citations to justify their choices. We followed common recommendations for cutoffs that are summarized in a recent publication <span class="citation" data-cites="west_2023">(<a href="#ref-west_2023" role="doc-biblioref">West et al., 2023</a>)</span>. We sought a nonsignificant chi-square statistic, however, because of its sensitivity to sample size, we also proposed to examine other fit indices. We sought TLI and CFI values of .95 or higher, and an RMSEA point estimate below .06 with an upper 90% confidence interval also below .06. We will also examine the residual correlation matrix to determine if any residuals were above the recommended cutoff of .10, which would indicate poor reproduction of the analysis matrix <span class="citation" data-cites="maydeu_2017">(<a href="#ref-maydeu_2017" role="doc-biblioref">Maydeu-Olivares, 2017</a>)</span>.</p>
+<p>First, we will request fit indices individually using the <strong>fitMeasures</strong> function. We will start with the chi-square statistic.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(<span class="at">object =</span> runCFA1, </span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>            <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>, </span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>              <span class="st">"df"</span>, </span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>              <span class="st">"pvalue.scaled"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> chisq.scaled            df pvalue.scaled 
+     1573.608       103.000         0.000 </code></pre>
+</div>
+</div>
+<p>Remember that chi-square values closer to 0 and nonsignificant are desirable. Our chi-square value is very large and statistically significant. However, the model has many degrees of freedom and our sample size is large, so we will not conclude that the model has poor fit on the basis of this index alone. Next we request the RMSEA values, which also conveys the magnitude of discrepancy between the model-based and observed correlation matrices. It makes adjustments based on model complexity (parsimony-adjusted) and has a known sampling distribution so it is possible to compute confidence intervals (CI). We will request scaled fit values because in R they are adjusted for the fact that GAD and PHQ items are ordinal and nonnormally distributed.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(<span class="at">object =</span> runCFA1, </span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>            <span class="fu">c</span>(<span class="st">"rmsea.scaled"</span>, </span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"rmsea.pvalue.scaled"</span> ))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.067                 0.064                 0.070 
+  rmsea.pvalue.scaled 
+                0.000 </code></pre>
+</div>
+</div>
+<p>The scaled RMSEA point estimate is .067 with a 90% confidence interval of .064 and .070. The CI suggest there is a high probability the RMSEA is above our pre-specified criterion of .06. So far, our fit indices do not support a conclusion of good fit! Next we request the CFI, TLI, and SRMR values.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(<span class="at">object =</span> runCFA1, </span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>            <span class="fu">c</span>(<span class="st">"cfi.scaled"</span>, </span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"tli.scaled"</span>, </span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>cfi.scaled tli.scaled       srmr 
+     0.978      0.974      0.039 </code></pre>
+</div>
+</div>
+<p>Both the scaled CFI and TLI are above .95, supporting a conclusion of good fit. The SRMR value of .039, is well below our cutoff of .08, another piece of information in favor of a conclusion of good fit. However, the mixed results across the five fit indices suggest it would be advisable also to look at the residual correlation matrix to see if there are any large residuals that indicate some correlations from the analysis matrix were not well-reproduced by the analysis.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="fu">residuals</span>(runCFA1)<span class="sc">$</span>cov</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       GAD_1  GAD_2  GAD_3  GAD_4  GAD_5  GAD_6  GAD_7  PHQ_1  PHQ_2  PHQ_3
+GAD_1  0.000                                                               
+GAD_2  0.015  0.000                                                        
+GAD_3 -0.001  0.059  0.000                                                 
+GAD_4  0.006 -0.027 -0.011  0.000                                          
+GAD_5 -0.029 -0.095 -0.094  0.045  0.000                                   
+GAD_6 -0.046 -0.063 -0.046  0.011  0.050  0.000                            
+GAD_7  0.031 -0.004  0.001 -0.044 -0.036 -0.010  0.000                     
+PHQ_1 -0.012 -0.025 -0.020 -0.018 -0.014  0.030 -0.041  0.000              
+PHQ_2  0.012  0.024  0.005 -0.023 -0.030 -0.010  0.046  0.062  0.000       
+PHQ_3  0.003 -0.017 -0.010  0.064  0.013 -0.014 -0.032 -0.040 -0.066  0.000
+PHQ_4 -0.006 -0.049 -0.027  0.051  0.005  0.035 -0.032  0.000 -0.039  0.090
+PHQ_5 -0.024 -0.048 -0.044 -0.006  0.033  0.030 -0.033  0.016 -0.058  0.023
+PHQ_6 -0.008  0.001 -0.010 -0.039  0.008  0.017  0.057 -0.011  0.014 -0.085
+PHQ_7  0.000 -0.042 -0.048  0.024  0.073  0.049 -0.004 -0.013 -0.057 -0.032
+PHQ_8 -0.002 -0.064 -0.048 -0.054  0.137  0.061  0.005 -0.035 -0.058 -0.051
+PHQ_9 -0.024 -0.001 -0.027 -0.058 -0.014 -0.032  0.059  0.012  0.032 -0.018
+       PHQ_4  PHQ_5  PHQ_6  PHQ_7  PHQ_8  PHQ_9
+GAD_1                                          
+GAD_2                                          
+GAD_3                                          
+GAD_4                                          
+GAD_5                                          
+GAD_6                                          
+GAD_7                                          
+PHQ_1                                          
+PHQ_2                                          
+PHQ_3                                          
+PHQ_4  0.000                                   
+PHQ_5  0.050  0.000                            
+PHQ_6 -0.063  0.013  0.000                     
+PHQ_7 -0.022  0.020  0.022  0.000              
+PHQ_8 -0.038  0.048 -0.006  0.100  0.000       
+PHQ_9 -0.048 -0.020  0.086 -0.016 -0.025  0.000</code></pre>
+</div>
+</div>
+<p>The residual correlation matrix shows the differences between corresponding elements of the observed analysis matrix and the reproduced matrix. Only one residual correlation is above the .10 cutoff we specified (.137 for the correlation between PHQ_8 and GAD_5), and one is at the cutoff (PHQ8 and PHQ7). The fact that almost all correlations in the reproduced matrix were reproduced well by the analysis is additional evidence (along with the CFI, TLI, and SRMR) in favor of the conclusion that our model has adequate fit. Note that our accepting the model is a judgment call that other researchers may disagree with. As researchers, we have to justify our conclusions based on the evidence we have and the standards we set before conducting the analysis. When the evidence is mixed, the decision is not clear-cut.</p>
+</section>
+</section>
+<section id="step-4-address-causes-of-inadequate-fit-if-appropriate" class="level2">
+<h2 class="anchored" data-anchor-id="step-4-address-causes-of-inadequate-fit-if-appropriate">Step 4: Address Causes of Inadequate Fit if Appropriate</h2>
+<p>Because we concluded that fit was adequate, we will not explore ways to improve fit. We will cover this step in the CFA Part II vignette and resources.</p>
+</section>
+<section id="step-5-if-fit-criteria-are-met-interpret-parameter-estimates" class="level2">
+<h2 class="anchored" data-anchor-id="step-5-if-fit-criteria-are-met-interpret-parameter-estimates">Step 5: If Fit Criteria are Met, Interpret Parameter Estimates</h2>
+<p>Based on the various fit measures, we concluded that our model was plausible. Now we can proceed to examine parameter estimates. Before presenting unstandardized (default) and standardized parameter estimates from <em>lavaan</em>, the syntax below requests the fit statistics we looked at above. In the output below, the fit information is more visually appealing. It is convenient to request fit and parameter output all at once.</p>
+<p>The first thing lavaan reports is how many iterations it took for the model to converge, that is, to find the solution. If the number of iterations is very high, there may be something wrong with the model or data. With 32 iterations, we do not have a problem. DWLS is what lavaan calls the mean and variance-adjusted weighted least squares estimator. Lavaan tells us how many parameters are freely estimated and the number of cases included in the analysis. All this information is useful for confirming that the model statement and data have been read correctly. Next the output reports the chi-square fit index we have already looked at. Some additional information about characteristics of the analysis follow. Then the parameter estimates are presented.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(<span class="at">object =</span> runCFA1, </span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>        <span class="at">fit.measures =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>        <span class="at">standardized =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 32 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        65
+
+  Number of observations                          3169
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               826.814    1573.608
+  Degrees of freedom                               103         103
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.531
+  Shift parameter                                           15.555
+    simple second-order correction (WLSMV)                        
+
+Model Test Baseline Model:
+
+  Test statistic                            197701.691   67143.207
+  Degrees of freedom                               120         120
+  P-value                                           NA       0.000
+  Scaling correction factor                                  2.948
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.996       0.978
+  Tucker-Lewis Index (TLI)                       0.996       0.974
+                                                                  
+  Robust Comparative Fit Index (CFI)                         0.921
+  Robust Tucker-Lewis Index (TLI)                            0.908
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.047       0.067
+  90 Percent confidence interval - lower         0.044       0.064
+  90 Percent confidence interval - upper         0.050       0.070
+  P-value H_0: RMSEA &lt;= 0.050                    0.944       0.000
+  P-value H_0: RMSEA &gt;= 0.080                    0.000       0.000
+                                                                  
+  Robust RMSEA                                               0.100
+  90 Percent confidence interval - lower                     0.095
+  90 Percent confidence interval - upper                     0.105
+  P-value H_0: Robust RMSEA &lt;= 0.050                         0.000
+  P-value H_0: Robust RMSEA &gt;= 0.080                         1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.039       0.039
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+  GAD =~                                                                
+    GAD_1             1.000                               0.827    0.827
+    GAD_2             1.090    0.011   98.418    0.000    0.902    0.902
+    GAD_3             1.050    0.011   92.254    0.000    0.868    0.868
+    GAD_4             1.032    0.012   88.945    0.000    0.854    0.854
+    GAD_5             0.911    0.015   58.961    0.000    0.754    0.754
+    GAD_6             0.887    0.014   62.278    0.000    0.734    0.734
+    GAD_7             0.989    0.012   79.366    0.000    0.818    0.818
+  PHQ =~                                                                
+    PHQ_1             1.000                               0.773    0.773
+    PHQ_2             1.159    0.015   76.112    0.000    0.897    0.897
+    PHQ_3             0.897    0.017   52.087    0.000    0.694    0.694
+    PHQ_4             1.046    0.015   67.610    0.000    0.809    0.809
+    PHQ_5             0.899    0.018   49.141    0.000    0.696    0.696
+    PHQ_6             1.059    0.018   59.493    0.000    0.819    0.819
+    PHQ_7             0.986    0.018   56.209    0.000    0.763    0.763
+    PHQ_8             0.881    0.024   36.621    0.000    0.681    0.681
+    PHQ_9             0.962    0.025   39.167    0.000    0.744    0.744
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+  GAD ~~                                                                
+    PHQ               0.581    0.011   50.682    0.000    0.907    0.907
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    GAD_1|t1         -0.111    0.022   -4.954    0.000   -0.111   -0.111
+    GAD_1|t2          0.935    0.026   35.699    0.000    0.935    0.935
+    GAD_1|t3          1.381    0.032   43.158    0.000    1.381    1.381
+    GAD_2|t1          0.241    0.023   10.698    0.000    0.241    0.241
+    GAD_2|t2          1.114    0.028   39.656    0.000    1.114    1.114
+    GAD_2|t3          1.622    0.037   43.854    0.000    1.622    1.622
+    GAD_3|t1         -0.026    0.022   -1.154    0.248   -0.026   -0.026
+    GAD_3|t2          0.934    0.026   35.668    0.000    0.934    0.934
+    GAD_3|t3          1.423    0.033   43.447    0.000    1.423    1.423
+    GAD_4|t1         -0.209    0.022   -9.317    0.000   -0.209   -0.209
+    GAD_4|t2          0.755    0.025   30.533    0.000    0.755    0.755
+    GAD_4|t3          1.330    0.031   42.708    0.000    1.330    1.330
+    GAD_5|t1          0.479    0.023   20.635    0.000    0.479    0.479
+    GAD_5|t2          1.262    0.030   41.950    0.000    1.262    1.262
+    GAD_5|t3          1.757    0.041   43.283    0.000    1.757    1.757
+    GAD_6|t1         -0.114    0.022   -5.096    0.000   -0.114   -0.114
+    GAD_6|t2          1.060    0.027   38.589    0.000    1.060    1.060
+    GAD_6|t3          1.668    0.038   43.733    0.000    1.668    1.668
+    GAD_7|t1          0.371    0.023   16.246    0.000    0.371    0.371
+    GAD_7|t2          1.255    0.030   41.862    0.000    1.255    1.255
+    GAD_7|t3          1.681    0.038   43.686    0.000    1.681    1.681
+    PHQ_1|t1          0.017    0.022    0.764    0.445    0.017    0.017
+    PHQ_1|t2          1.154    0.029   40.351    0.000    1.154    1.154
+    PHQ_1|t3          1.640    0.037   43.816    0.000    1.640    1.640
+    PHQ_2|t1          0.306    0.023   13.493    0.000    0.306    0.306
+    PHQ_2|t2          1.257    0.030   41.884    0.000    1.257    1.257
+    PHQ_2|t3          1.765    0.041   43.233    0.000    1.765    1.765
+    PHQ_3|t1         -0.339    0.023  -14.906    0.000   -0.339   -0.339
+    PHQ_3|t2          0.625    0.024   26.119    0.000    0.625    0.625
+    PHQ_3|t3          1.134    0.028   40.007    0.000    1.134    1.134
+    PHQ_4|t1         -0.432    0.023  -18.743    0.000   -0.432   -0.432
+    PHQ_4|t2          0.664    0.024   27.489    0.000    0.664    0.664
+    PHQ_4|t3          1.236    0.030   41.612    0.000    1.236    1.236
+    PHQ_5|t1          0.225    0.022   10.025    0.000    0.225    0.225
+    PHQ_5|t2          1.090    0.028   39.185    0.000    1.090    1.090
+    PHQ_5|t3          1.640    0.037   43.816    0.000    1.640    1.640
+    PHQ_6|t1          0.594    0.024   25.017    0.000    0.594    0.594
+    PHQ_6|t2          1.347    0.031   42.872    0.000    1.347    1.347
+    PHQ_6|t3          1.714    0.039   43.534    0.000    1.714    1.714
+    PHQ_7|t1          0.288    0.023   12.751    0.000    0.288    0.288
+    PHQ_7|t2          1.238    0.030   41.635    0.000    1.238    1.238
+    PHQ_7|t3          1.761    0.041   43.259    0.000    1.761    1.761
+    PHQ_8|t1          0.918    0.026   35.260    0.000    0.918    0.918
+    PHQ_8|t2          1.656    0.038   43.774    0.000    1.656    1.656
+    PHQ_8|t3          2.219    0.060   37.164    0.000    2.219    2.219
+    PHQ_9|t1          1.183    0.029   40.838    0.000    1.183    1.183
+    PHQ_9|t2          1.854    0.044   42.490    0.000    1.854    1.854
+    PHQ_9|t3          2.257    0.062   36.431    0.000    2.257    2.257
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+   .GAD_1             0.315                               0.315    0.315
+   .GAD_2             0.186                               0.186    0.186
+   .GAD_3             0.246                               0.246    0.246
+   .GAD_4             0.271                               0.271    0.271
+   .GAD_5             0.432                               0.432    0.432
+   .GAD_6             0.461                               0.461    0.461
+   .GAD_7             0.330                               0.330    0.330
+   .PHQ_1             0.402                               0.402    0.402
+   .PHQ_2             0.196                               0.196    0.196
+   .PHQ_3             0.519                               0.519    0.519
+   .PHQ_4             0.345                               0.345    0.345
+   .PHQ_5             0.516                               0.516    0.516
+   .PHQ_6             0.329                               0.329    0.329
+   .PHQ_7             0.418                               0.418    0.418
+   .PHQ_8             0.536                               0.536    0.536
+   .PHQ_9             0.446                               0.446    0.446
+    GAD               0.685    0.013   53.325    0.000    1.000    1.000
+    PHQ               0.598    0.016   38.571    0.000    1.000    1.000</code></pre>
+</div>
+</div>
+<p>The <em>Latent Variable</em> section shows the unstandardized factor loadings in the <em>Estimate</em> column. Note that the left column starts with the syntax used to specify a factor: GAD =~ followed by its indicators. The same is true for the covariance of the two factors: GAD<sub></sub>PHQ.</p>
+<p>Also note that the first item for each factor has a loading of 1.0. The first loading has by default been fixed to 1.0 in order to identify the latent variable. The 1.0 equates the variance of GAD to the <em>explained</em> variance of GAD_1. Without this constraint, there would be infinite options for the parameters of the GAD factor. Imagine trying to quantify the height of an individual without knowing if you were using inches, centimeters, meters, feet, or any other unit; without knowing a unit, there is no way to assign values to levels of the variable. Also note that because the two loadings have been fixed at 1.0–we set the their value to 1.0; by definition they are not estimated. Therefore they do not have standard errors or p values. Items that are used in this way are called “referent” or “marker” indicators. All other loading values are estimated relative to that first item.</p>
+<p>The last column of the <em>Latent Variable</em> section (std.all) provides fully standardized loadings, meaning scores on both the latent variable and indicators have been standardized to create the estimate. We are used to interpreting the magnitude of standardized loadings, so we will pay special attention to those. (For the computation of the Std.lv, only the latent variables scores were standardized.)</p>
+<p>The <em>Covariances</em> section presents the unstandardized (covariance) and standardized (correlation) estimates of the relationship between the two latent variables. The correlation of .907 is high enough that we should consider rerunning the model to see if one factor is a viable way to model the data <span class="citation" data-cites="brown_2015">(<a href="#ref-brown_2015" role="doc-biblioref">Brown, 2015</a>)</span>. We will come back to this idea after reviewing the rest of the output.</p>
+<p>The <em>Thresholds</em> section shows the thresholds that link each item’s theoretical underlying normal distribution to its four observed ordinal response categories. Although thresholds are informative, researcher often do not interpret them in single sample CFAs, but they are evaluated in tests of measurement invariance across groups.</p>
+<p><em>Variances</em> is the last section of the output. It presents the <em>residual</em> variance of each item, that is, the amount of variance in each indicator that is <em>not</em> explained by the latent factor. Residual variances are the complement of R^2s. We would like the residual variances to be small. A large residual variance indicates that the indicator is not well explained by the latent variable; therefore it is not a good measure of the latent construct. The values presented range from .186 to .536. There is no strict cutoff for acceptable residual variances, but under .50 is certainly desirable and lower is better. Three of the values are over .50. (Do not confuse the residual variances of individual items with the residual correlations in the residual correlation matrix presented earlier.)</p>
+<p>The <em>Variances</em> section ends with the variances of the two latent variances. These variances are not residual variances–the two latent variables are not endogenous. Therefore, they are the actual variances of scores on the latent variables. The two variances are statistically significant meaning they capture variation in respondents on the latent constructs. Factor variances almost always are statistically significant but it is important to check. A nonsignificant variance can indicate there is a major misspecification in the model or other data problem <span class="citation" data-cites="brown_2015">(<a href="#ref-brown_2015" role="doc-biblioref">Brown, 2015</a>)</span>.</p>
+</section>
+<section id="step-6-consider-next-steps" class="level2">
+<h2 class="anchored" data-anchor-id="step-6-consider-next-steps">Step 6: Consider Next Steps</h2>
+<section id="considering-a-1-factor-model" class="level3">
+<h3 class="anchored" data-anchor-id="considering-a-1-factor-model">Considering a 1-factor Model</h3>
+<p>Given the high correlation between the GAD and PHQ factors (.907), it is a good idea to determine if a 1-factor model is superior . We can do this by specifying and running a 1-factor model and comparing its fit statistics to that of the 2-factor model. The syntax below specifies a 1-factor model called CFAGPmodel2 in which all GAD and PHQ items load on a single latent variable called OneFactorGP First we specify the revised model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>CFAGPmodel2 <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a><span class="st">  OneFactorGP =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7 + </span></span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a><span class="st">                 PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + PHQ_8 + </span></span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a><span class="st">                 PHQ_9'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Then we specify the analysis:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>runCFA2 <span class="ot">=</span> <span class="fu">cfa</span>(<span class="at">model =</span> CFAGPmodel2, </span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>          <span class="at">data =</span> GADPHQ, </span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>          <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>          <span class="at">mimic =</span> <span class="st">"MPlus"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We’ll ask for all the fit indices at once:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(<span class="at">object =</span> runCFA2, </span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>            <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>, </span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>              <span class="st">"df"</span>, </span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>              <span class="st">"pvalue.scaled"</span>, </span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>              <span class="st">"rmsea.scaled"</span>, </span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>              <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>              <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>              <span class="st">"rmsea.pvalue.scaled"</span>,</span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a>              <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>              <span class="st">"tli.scaled"</span>, </span>
+<span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a>              <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         chisq.scaled                    df         pvalue.scaled 
+             2342.687               104.000                 0.000 
+         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.082                 0.080                 0.085 
+  rmsea.pvalue.scaled            cfi.scaled            tli.scaled 
+                0.000                 0.967                 0.961 
+                 srmr 
+                0.047 </code></pre>
+</div>
+</div>
+<p>Chi square, the RMSEA, and SRMR became larger (worse), while the CFI, TLI became smaller (worse). The conclusion, however is similar to the 2-factor model–mixed results on these five fit indices.</p>
+<p>Out of curiosity, we’ll look at the parameter estimates of the 1-factor model. With the use of <em>fit.measures = FALSE</em> we can remove most of the fit information from the output.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(<span class="at">object =</span> runCFA2, </span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>        <span class="at">fit.measures =</span> <span class="cn">FALSE</span>, </span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>        <span class="at">standardized=</span><span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 32 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        64
+
+  Number of observations                          3169
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                              1276.575    2342.687
+  Degrees of freedom                               104         104
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.549
+  Shift parameter                                           17.215
+    simple second-order correction (WLSMV)                        
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+  OneFactorGP =~                                                        
+    GAD_1             1.000                               0.812    0.812
+    GAD_2             1.093    0.011   98.004    0.000    0.888    0.888
+    GAD_3             1.053    0.011   91.825    0.000    0.856    0.856
+    GAD_4             1.030    0.012   89.009    0.000    0.837    0.837
+    GAD_5             0.908    0.015   58.840    0.000    0.738    0.738
+    GAD_6             0.883    0.014   62.180    0.000    0.718    0.718
+    GAD_7             0.987    0.012   79.147    0.000    0.802    0.802
+    PHQ_1             0.930    0.014   67.666    0.000    0.756    0.756
+    PHQ_2             1.069    0.012   91.461    0.000    0.869    0.869
+    PHQ_3             0.831    0.015   56.294    0.000    0.675    0.675
+    PHQ_4             0.968    0.012   79.052    0.000    0.787    0.787
+    PHQ_5             0.835    0.017   49.996    0.000    0.678    0.678
+    PHQ_6             0.983    0.014   68.848    0.000    0.799    0.799
+    PHQ_7             0.914    0.014   63.581    0.000    0.743    0.743
+    PHQ_8             0.818    0.021   38.359    0.000    0.665    0.665
+    PHQ_9             0.895    0.022   40.741    0.000    0.727    0.727
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    GAD_1|t1         -0.111    0.022   -4.954    0.000   -0.111   -0.111
+    GAD_1|t2          0.935    0.026   35.699    0.000    0.935    0.935
+    GAD_1|t3          1.381    0.032   43.158    0.000    1.381    1.381
+    GAD_2|t1          0.241    0.023   10.698    0.000    0.241    0.241
+    GAD_2|t2          1.114    0.028   39.656    0.000    1.114    1.114
+    GAD_2|t3          1.622    0.037   43.854    0.000    1.622    1.622
+    GAD_3|t1         -0.026    0.022   -1.154    0.248   -0.026   -0.026
+    GAD_3|t2          0.934    0.026   35.668    0.000    0.934    0.934
+    GAD_3|t3          1.423    0.033   43.447    0.000    1.423    1.423
+    GAD_4|t1         -0.209    0.022   -9.317    0.000   -0.209   -0.209
+    GAD_4|t2          0.755    0.025   30.533    0.000    0.755    0.755
+    GAD_4|t3          1.330    0.031   42.708    0.000    1.330    1.330
+    GAD_5|t1          0.479    0.023   20.635    0.000    0.479    0.479
+    GAD_5|t2          1.262    0.030   41.950    0.000    1.262    1.262
+    GAD_5|t3          1.757    0.041   43.283    0.000    1.757    1.757
+    GAD_6|t1         -0.114    0.022   -5.096    0.000   -0.114   -0.114
+    GAD_6|t2          1.060    0.027   38.589    0.000    1.060    1.060
+    GAD_6|t3          1.668    0.038   43.733    0.000    1.668    1.668
+    GAD_7|t1          0.371    0.023   16.246    0.000    0.371    0.371
+    GAD_7|t2          1.255    0.030   41.862    0.000    1.255    1.255
+    GAD_7|t3          1.681    0.038   43.686    0.000    1.681    1.681
+    PHQ_1|t1          0.017    0.022    0.764    0.445    0.017    0.017
+    PHQ_1|t2          1.154    0.029   40.351    0.000    1.154    1.154
+    PHQ_1|t3          1.640    0.037   43.816    0.000    1.640    1.640
+    PHQ_2|t1          0.306    0.023   13.493    0.000    0.306    0.306
+    PHQ_2|t2          1.257    0.030   41.884    0.000    1.257    1.257
+    PHQ_2|t3          1.765    0.041   43.233    0.000    1.765    1.765
+    PHQ_3|t1         -0.339    0.023  -14.906    0.000   -0.339   -0.339
+    PHQ_3|t2          0.625    0.024   26.119    0.000    0.625    0.625
+    PHQ_3|t3          1.134    0.028   40.007    0.000    1.134    1.134
+    PHQ_4|t1         -0.432    0.023  -18.743    0.000   -0.432   -0.432
+    PHQ_4|t2          0.664    0.024   27.489    0.000    0.664    0.664
+    PHQ_4|t3          1.236    0.030   41.612    0.000    1.236    1.236
+    PHQ_5|t1          0.225    0.022   10.025    0.000    0.225    0.225
+    PHQ_5|t2          1.090    0.028   39.185    0.000    1.090    1.090
+    PHQ_5|t3          1.640    0.037   43.816    0.000    1.640    1.640
+    PHQ_6|t1          0.594    0.024   25.017    0.000    0.594    0.594
+    PHQ_6|t2          1.347    0.031   42.872    0.000    1.347    1.347
+    PHQ_6|t3          1.714    0.039   43.534    0.000    1.714    1.714
+    PHQ_7|t1          0.288    0.023   12.751    0.000    0.288    0.288
+    PHQ_7|t2          1.238    0.030   41.635    0.000    1.238    1.238
+    PHQ_7|t3          1.761    0.041   43.259    0.000    1.761    1.761
+    PHQ_8|t1          0.918    0.026   35.260    0.000    0.918    0.918
+    PHQ_8|t2          1.656    0.038   43.774    0.000    1.656    1.656
+    PHQ_8|t3          2.219    0.060   37.164    0.000    2.219    2.219
+    PHQ_9|t1          1.183    0.029   40.838    0.000    1.183    1.183
+    PHQ_9|t2          1.854    0.044   42.490    0.000    1.854    1.854
+    PHQ_9|t3          2.257    0.062   36.431    0.000    2.257    2.257
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+   .GAD_1             0.340                               0.340    0.340
+   .GAD_2             0.212                               0.212    0.212
+   .GAD_3             0.268                               0.268    0.268
+   .GAD_4             0.300                               0.300    0.300
+   .GAD_5             0.456                               0.456    0.456
+   .GAD_6             0.485                               0.485    0.485
+   .GAD_7             0.356                               0.356    0.356
+   .PHQ_1             0.429                               0.429    0.429
+   .PHQ_2             0.245                               0.245    0.245
+   .PHQ_3             0.544                               0.544    0.544
+   .PHQ_4             0.381                               0.381    0.381
+   .PHQ_5             0.540                               0.540    0.540
+   .PHQ_6             0.362                               0.362    0.362
+   .PHQ_7             0.448                               0.448    0.448
+   .PHQ_8             0.558                               0.558    0.558
+   .PHQ_9             0.471                               0.471    0.471
+    OneFactorGP       0.660    0.013   51.558    0.000    1.000    1.000</code></pre>
+</div>
+</div>
+<p>This example demonstrates how the choice of a factor model can be difficult. If we had hypothesized a 1-factor model and run it first, we might have come to the same conclusion as we did with the 2-factor model. Fit was mixed, factor loadings were adequate. In another lesson we will explore two strategies for gaining further understanding of the factor structure of these data: (a) examining possible tweaks to the factor structure, (b) comparing the two models statistically using a chi-square difference test; and (c) evaluating two other more complex factor structures.</p>
+</section>
+</section>
+<section id="conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="conclusions">Conclusions</h2>
+<p>This large-sample CFA of the GAD-7 and PHQ-9 suggests that each scale performs adequately on its own in a two-factor model, although there is a high correlation between them suggesting, that the two constructs are closely related. The finding is not surprising given the empirical and clinical evidence of comorbidity of the two internalizing mental health condition. We have lingering dissatisfaction about the quality of the model, however. In a subsequent vignette, we will explore additional analyses to help us decide on the best factor structure for these data.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-anderson_1988" class="csl-entry" role="listitem">
+Anderson, J. C., &amp; Gerbing, D. W. (1988). Structural equation modeling in practice: A review and recommended two-step approach. <em>Psychological Bulletin</em>, <em>103</em>(3), 411–423. <a href="https://doi.org/10.1037/0033-2909.103.3.411">https://doi.org/10.1037/0033-2909.103.3.411</a>
+</div>
+<div id="ref-bollen_1989" class="csl-entry" role="listitem">
+Bollen, K. A. (1989). <em>Structural equations with latent variables</em>. Wiley.
+</div>
+<div id="ref-brown_2015" class="csl-entry" role="listitem">
+Brown, T. A. (2015). <em>Confirmatory factor analysis for applied research</em> (2nd ed.). Guilford Press.
+</div>
+<div id="ref-chen_2024" class="csl-entry" role="listitem">
+Chen, D., &amp; Yung, Y. F. (2024). <em>Structural equation modeling using r/SAS</em> [Book]. CRC Press.
+</div>
+<div id="ref-flora_2004" class="csl-entry" role="listitem">
+Flora, D. B., &amp; Curran, P. J. (2004). An empirical evaluation of alternative methods of estimation for confirmatory factor analysis with ordinal data. <em>Psychological Methods</em>, <em>9</em>(4), 466–491. <a href="https://doi.org/10.1037/1082-989X.9.4.466">https://doi.org/10.1037/1082-989X.9.4.466</a>
+</div>
+<div id="ref-jordan_2017" class="csl-entry" role="listitem">
+Jordan, P., Shedden-Mora, M. C., &amp; Lowe, B. (2017). Psychometric analysis of the generalized anxiety disorder scale (GAD-7) in primary care using modern item response theory. <em>PLos One</em>, <em>12</em>(8), 1–14. <a href="https://doi.org/10.1037/journal.pone.0182162">https://doi.org/10.1037/journal.pone.0182162</a>
+</div>
+<div id="ref-kroenke_2001" class="csl-entry" role="listitem">
+Kroenke, K., Spitzer, R. L., &amp; Williams, J. B. &amp;. (2001). The PHQ-9: Validity of a brief depression severity measurea. <em>Journal of General Internal Medicine</em>, <em>16</em>(9), 606–613. <a href="https://doi.org/10.1046/j.1525-1497.2001.016009606.x">https://doi.org/10.1046/j.1525-1497.2001.016009606.x</a>
+</div>
+<div id="ref-maydeu_2017" class="csl-entry" role="listitem">
+Maydeu-Olivares, A. (2017). Assessing the size of model misfit in structural equation models. <em>Psychometrika</em>, <em>82</em>(3), 533–558. <a href="https://doi.org/10.1007/s11336-016-9552-7">https://doi.org/10.1007/s11336-016-9552-7</a>
+</div>
+<div id="ref-rosseel_2012" class="csl-entry" role="listitem">
+Rosseel, Y. (2012). <span class="nocase">lavaan</span>: An <span>R</span> package for structural equation modeling. <em>Journal of Statistical Software</em>, <em>48</em>(2), 1–36. <a href="https://doi.org/10.18637/jss.v048.i02">https://doi.org/10.18637/jss.v048.i02</a>
+</div>
+<div id="ref-spitzer_2006" class="csl-entry" role="listitem">
+Spitzer, P. L., Kroenke, K., Williams, J. B. L., &amp; Lowe, B. (2006). A brief measure for assessing generalized anxiety disorder—the GAD-7. <em>Asia Pacific Educational Review</em>, <em>166</em>(10), 1097–1097. <a href="https://doi.org/10.1010/archinte.166.10.1092">https://doi.org/10.1010/archinte.166.10.1092</a>
+</div>
+<div id="ref-west_2023" class="csl-entry" role="listitem">
+West, S. G., Wu, W., McNeish, D., &amp; Savord, A. (2023). Model fit in structural equation modeling [Book Section]. In R. H. Hoyle (Ed.), <em>Handbook of structural equation modeling</em> (2nd ed., pp. 184–205). Guilford Press.
+</div>
+<div id="ref-dplyr_2023" class="csl-entry" role="listitem">
+Wickham, H., François, R., Henry, L., Müller, K., &amp; Vaughan, D. (2023). <em>Dyplr: A grammar of data manipulation</em>. <a href="https://doi.org/10.32614/CRAN.package.dplyr">https://doi.org/10.32614/CRAN.package.dplyr</a>
+</div>
+<div id="ref-tidyr_2024" class="csl-entry" role="listitem">
+Wickham, H., Vaughan, D., &amp; Girlich, M. (2024). <em>Tidyr: Tidy messy data</em>. <a href="https://doi.org/10.32614/CRAN.package.tidyr">https://doi.org/10.32614/CRAN.package.tidyr</a>
+</div>
+<div id="ref-xie_2025" class="csl-entry" role="listitem">
+Xie, Y. (2025). <em>Knitr: A general purpose package for dynamic report generation</em>. <a href="https://yihui.org/knitr/">https://yihui.org/knitr/</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./EFA1.html" class="pagination-link" aria-label="Exploratory Factor Analysis">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Exploratory Factor Analysis</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./CFA2.html" class="pagination-link" aria-label="Confirmatory Factor Analysis - Model Improvement">
+        <span class="nav-page-text"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

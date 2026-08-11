@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jerry Bean">
+
+<title>Item Response Theory - Polytomous Responses – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./DIF_DTF.html" rel="next">
+<link href="./IRT1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./IRT2.html"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#the-scale" id="toc-the-scale" class="nav-link" data-scroll-target="#the-scale">The Scale</a></li>
+  <li><a href="#the-analysis" id="toc-the-analysis" class="nav-link" data-scroll-target="#the-analysis">The Analysis</a></li>
+  <li><a href="#preliminaries-load-packages-and-data-file" id="toc-preliminaries-load-packages-and-data-file" class="nav-link" data-scroll-target="#preliminaries-load-packages-and-data-file">Preliminaries: Load Packages and Data File</a></li>
+  <li><a href="#step-1-assess-data" id="toc-step-1-assess-data" class="nav-link" data-scroll-target="#step-1-assess-data">Step 1: Assess Data</a></li>
+  <li><a href="#step-2-assess-irt-assumptions" id="toc-step-2-assess-irt-assumptions" class="nav-link" data-scroll-target="#step-2-assess-irt-assumptions">Step 2: Assess IRT Assumptions</a>
+  <ul class="collapse">
+  <li><a href="#monotonicity" id="toc-monotonicity" class="nav-link" data-scroll-target="#monotonicity">Monotonicity</a></li>
+  <li><a href="#unidimensionality" id="toc-unidimensionality" class="nav-link" data-scroll-target="#unidimensionality">Unidimensionality</a></li>
+  <li><a href="#local-independence" id="toc-local-independence" class="nav-link" data-scroll-target="#local-independence">Local Independence</a></li>
+  </ul></li>
+  <li><a href="#step-3-assess-model-item-and-person-fit" id="toc-step-3-assess-model-item-and-person-fit" class="nav-link" data-scroll-target="#step-3-assess-model-item-and-person-fit">Step 3: Assess Model, Item, and Person Fit</a>
+  <ul class="collapse">
+  <li><a href="#model-fit" id="toc-model-fit" class="nav-link" data-scroll-target="#model-fit">Model Fit</a></li>
+  <li><a href="#item-fit" id="toc-item-fit" class="nav-link" data-scroll-target="#item-fit">Item Fit</a></li>
+  <li><a href="#person-fit" id="toc-person-fit" class="nav-link" data-scroll-target="#person-fit">Person Fit</a></li>
+  </ul></li>
+  <li><a href="#step-4-examine-item-parameter-estimates" id="toc-step-4-examine-item-parameter-estimates" class="nav-link" data-scroll-target="#step-4-examine-item-parameter-estimates">Step 4: Examine Item Parameter Estimates</a>
+  <ul class="collapse">
+  <li><a href="#irt-parameters" id="toc-irt-parameters" class="nav-link" data-scroll-target="#irt-parameters">IRT Parameters</a></li>
+  <li><a href="#standardized-factor-loadings" id="toc-standardized-factor-loadings" class="nav-link" data-scroll-target="#standardized-factor-loadings">Standardized Factor Loadings</a></li>
+  </ul></li>
+  <li><a href="#step-5-examine-and-interpret-various-plots" id="toc-step-5-examine-and-interpret-various-plots" class="nav-link" data-scroll-target="#step-5-examine-and-interpret-various-plots">Step 5: Examine and Interpret Various Plots</a>
+  <ul class="collapse">
+  <li><a href="#category-characteristic-curves" id="toc-category-characteristic-curves" class="nav-link" data-scroll-target="#category-characteristic-curves">Category characteristic curves</a></li>
+  <li><a href="#item-information-curves" id="toc-item-information-curves" class="nav-link" data-scroll-target="#item-information-curves">Item information curves</a></li>
+  <li><a href="#scale-information-and-conditional-standard-errors" id="toc-scale-information-and-conditional-standard-errors" class="nav-link" data-scroll-target="#scale-information-and-conditional-standard-errors">Scale information and conditional standard errors</a></li>
+  <li><a href="#conditional-reliability" id="toc-conditional-reliability" class="nav-link" data-scroll-target="#conditional-reliability">Conditional reliability</a></li>
+  </ul></li>
+  <li><a href="#step-6-compute-scores" id="toc-step-6-compute-scores" class="nav-link" data-scroll-target="#step-6-compute-scores">## Step 6: Compute scores</a></li>
+  <li><a href="#scale-characteristic-curve" id="toc-scale-characteristic-curve" class="nav-link" data-scroll-target="#scale-characteristic-curve">Scale characteristic curve</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Jerry Bean </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Many of the scales used in applied research and practice are composed of items that use polytomous response scales. For example, Likert-type items where a respondent is asked to rate the level of agreement or disagreement with an item are popular and qualify as polytomous in nature. This vignette is designed to illustrate how item response theory (IRT) methods can be used to do a detailed analysis of polytomous items. Although there are multiple IRT modelling frameworks useful for polytomous responses <span class="citation" data-cites="hambleton_2010">(<a href="#ref-hambleton_2010" role="doc-biblioref">Hambleton et al., 2010</a>)</span>, we will use the graded response model (GRM) framework in our example analysis. The GRM is useful in applied measurement research <span class="citation" data-cites="paek_cole_2020">(<a href="#ref-paek_cole_2020" role="doc-biblioref">Paek &amp; Cole, 2020</a>)</span>, and is a suitable model for scales measuring constructs like attitudes, opinions, satisfaction, or severity of symptoms, all of which are commonly used in applied assessments.</p>
+</section>
+<section id="the-scale" class="level2">
+<h2 class="anchored" data-anchor-id="the-scale">The Scale</h2>
+<p>The Adolescent Health School Connectedness Scale (SCS) is designed to be used in school needs assessments and program evaluations <span class="citation" data-cites="furlong_2011">(<a href="#ref-furlong_2011" role="doc-biblioref">Furlong et al., 2011</a>)</span>. The data used in this study came from 3,994 seventh grade students in seventeen school districts in a large mid-western urban county. The data were collected as a part of a coordinated, county-wide effort to identify academic, social, and emotional needs of seventh grade students.</p>
+<p>The SCS scale items are:</p>
+<ol type="1">
+<li>I feel close to people at my school</li>
+<li>I am happy to be at my school</li>
+<li>I feel like I am a part of my school</li>
+<li>I feel safe at my school</li>
+</ol>
+<p>The Likert-type response categories are <em>Strongly disagree</em> (1), <em>Disagree</em> (2), <em>Can’t decide</em> (3), <em>Agree</em> (4), and <em>Strongly agree</em> (5). The scoring rule for the scale is straightforward — it is a the sum of item responses and has a range of 4 to 20. Higher scores correspond to higher school connectedness.</p>
+</section>
+<section id="the-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="the-analysis">The Analysis</h2>
+<p>We follow a structured approach to our analysis composed of the following recommended steps:</p>
+<ol type="1">
+<li>Assess data</li>
+<li>Assess IRT assumptions</li>
+<li>Assess model, item, and person fit</li>
+<li>Examine parameter estimates</li>
+<li>Examine and interpret plots</li>
+<li>Compute and interpret scores</li>
+<li>Draw conclusions</li>
+</ol>
+</section>
+<section id="preliminaries-load-packages-and-data-file" class="level2">
+<h2 class="anchored" data-anchor-id="preliminaries-load-packages-and-data-file">Preliminaries: Load Packages and Data File</h2>
+<p>We use the <em>mirt</em> package <span class="citation" data-cites="chalmers_2012">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>)</span>, the <em>psych</em> package <span class="citation" data-cites="revelle_2025">(<a href="#ref-revelle_2025" role="doc-biblioref">Revelle, 2025</a>)</span>, and the <em>mokken</em> <span class="citation" data-cites="mokken_2012">(<a href="#ref-mokken_2012" role="doc-biblioref">Van der Ark, 2012</a>)</span> package for the analysis. We use the <em>library</em> function to load them for this analysis session.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mirt)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mokken)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Our data file is in a comma separated values (.csv) format and is loaded with the <strong>read.csv</strong> function. The <strong>file = “connect.csv”</strong> argument designates the data file to use, the <strong>“header = TRUE”</strong> argument indicates that item names are in the first row, and the <strong>sep = “,”</strong> argument indicates that data values are separated by a comma (we know this already since it is a .csv file).</p>
+<p>The SCS items are in the first four columns so we need to select those columns with the <strong>data[c(1:4)]</strong> code and assign them to an object called <strong>SCS</strong>. The <strong>&lt;-</strong> is called the assignment operator in R and is used to create new objects. We refer to the <strong>SCS</strong> object in various steps that follow.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"connect.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>                 <span class="at">sep =</span> <span class="st">","</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>SCS <span class="ot">&lt;-</span>(data[,<span class="dv">1</span><span class="sc">:</span><span class="dv">4</span>])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="step-1-assess-data" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-assess-data">Step 1: Assess Data</h2>
+<p>Once the data file is loaded, we use the R <em>apply</em> function to do a quick look at response frequencies. This examination will tell us if we have sufficient numbers of responses in each category to continue with the analysis. The arguments for this are as follows: <strong>X = SCS</strong> designates the data file, <strong>MARGIN = 2</strong> indicates we want a column summary, and <strong>FUN = table</strong> indicates we want results to be displayed in a table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">apply</span>(<span class="at">X =</span> SCS, </span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">MARGIN =</span> <span class="dv">2</span>, </span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">FUN =</span> table)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  sc.1 sc.2 sc.3 sc.4
+1  118  231  189  183
+2  247  333  368  294
+3  660  697  730  641
+4 2075 1782 1852 1657
+5  894  951  855 1219</code></pre>
+</div>
+</div>
+<p>These frequencies indicate that students tended to endorse categories 4 and 5 (the <em>Agree</em> and <em>Strongly agree</em> categories). To provide a little more detailed look the items, the <em>itemstats</em> function in <em>mirt</em> has some helpful data summary methods that we illustrate below. We stress here that you will have examined your data carefully before you start the IRT analysis - checking for missing vales, recoding variables, looking at distributions, etc. We are providing this material because it is a part of the <em>mirt</em> package and because it produces nice, quickly examined data summaries that are specifically oriented towards measurement.</p>
+<p>First, let’s examine response proportions. We know from our <em>apply</em> frequency analysis that the <em>Agree</em> or <em>Strongly agree</em> response categories had the highest number of responses. Since these are counts, we also are interested in what proportion (or percentage) of respondents endorsed a particular category. The <em>itemstats</em> function in <em>mirt</em> does this as shown below. First, we create an <strong>istats</strong> object from the <strong>itemstats(SCS)</strong> function call. The <strong>istats</strong> object has three sections each of which we can select by the <strong>istats$</strong> code. For example, to view the response proportion section we use the <strong>istats$proportions</strong> call.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>istats <span class="ot">&lt;-</span> <span class="fu">itemstats</span>(SCS)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>istats<span class="sc">$</span>proportions</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         1     2     3     4     5
+sc.1 0.030 0.062 0.165 0.520 0.224
+sc.2 0.058 0.083 0.175 0.446 0.238
+sc.3 0.047 0.092 0.183 0.464 0.214
+sc.4 0.046 0.074 0.160 0.415 0.305</code></pre>
+</div>
+</div>
+<p>We see in the above proportions that over 40% of the students selected the <em>Agree</em> and well over 60% of the students selected either the <em>Agree</em> or <em>Strongly agree</em> categories.</p>
+<p>The next statement - <strong>istats$itemstats</strong> - generates a table displaying various summaries.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>istats<span class="sc">$</span>itemstats</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        N K  mean    sd total.r total.r_if_rm alpha_if_rm
+sc.1 3994 5 3.846 0.938   0.689         0.477       0.745
+sc.2 3994 5 3.723 1.091   0.792         0.592       0.685
+sc.3 3994 5 3.705 1.051   0.813         0.637       0.659
+sc.4 3994 5 3.860 1.074   0.753         0.533       0.718</code></pre>
+</div>
+</div>
+<p>The mean for each item reflects the fact that responses were concentrated in the positive end of the scale, e.g., each of the means located just below 4. Standard deviations were similar. The <strong>total.r</strong> displays item-scale correlations with the items included. These correlations were high indicating strong inter-item relationships. The <strong>total.r_if_rm</strong> column is displays item-scale correlations with the item removed. These correlations also are high. Finally, the <strong>alpha_if_rm</strong> column displays the change in alpha if an item is dropped. For example, for sc.3 the drop from .76 to .66 was substantial; there was also a large drop for sc.2 from .76 to .69. If dropping an item causes a decrease in coefficient alpha, it means the removed item was likely contributing to the overall reliability of the test. This suggests the dropped item is measuring the same construct, helps to strengthen the overall measurement of the intended construct, and important for overall reliability, its removal leads to a less reliable measure. According to this analysis, sc.2 and sc.3 are important to the reliability of the school connectedness construct.</p>
+<p>Finally, the <strong>istats$overall</strong> statement produces summary statistics for the overall score (sum score).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>istats<span class="sc">$</span>overall</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    N mean_total.score sd_total.score ave.r  sd.r alpha SEM.alpha
+ 3994           15.135          3.172 0.441 0.076  0.76     1.554</code></pre>
+</div>
+</div>
+<p>The the mean of the sum scale is 15.16 and the standard deviation is 3.17. Coefficient alpha acceptable with a value of .76 and the scale standard error is 1.55.</p>
+</section>
+<section id="step-2-assess-irt-assumptions" class="level2">
+<h2 class="anchored" data-anchor-id="step-2-assess-irt-assumptions">Step 2: Assess IRT Assumptions</h2>
+<p>In the prior chapter describing how to use IRT methods for dichotomous response, we discussed the need to examine assumtions prior to moving forward with an analysis. The same assumptions apply when analyzing polytomous responses.</p>
+<section id="monotonicity" class="level3">
+<h3 class="anchored" data-anchor-id="monotonicity">Monotonicity</h3>
+<p>Again, we use the <strong>check.monotonicity</strong> function in the <strong>mokken</strong> package to assess this assumption. We create a <strong>mono</strong> object and print it with the <strong>summary</strong> function. We are primarily interested in the #vi column which lists the number of monotonicity violations found. We see in the table that item violations were all zero.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>mono <span class="ot">&lt;-</span> <span class="fu">check.monotonicity</span>(SCS)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(mono)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     ItemH #ac #vi #vi/#ac maxvi sum sum/#ac zmax #zsig crit
+sc.1  0.41  60   0       0     0   0       0    0     0    0
+sc.2  0.48  60   0       0     0   0       0    0     0    0
+sc.3  0.51  60   0       0     0   0       0    0     0    0
+sc.4  0.45  60   0       0     0   0       0    0     0    0</code></pre>
+</div>
+</div>
+<p>Next, we use rest-score graphs to present a visualization helpful in the evaluation the monotonicity assumption. We do a graph for each item.</p>
+<p>To generate the graphs, we use the <strong>plot</strong> function in the <em>mokken</em> package with the following arguments:</p>
+<ul>
+<li><strong>x = mono</strong> is the object we created using the <strong>check.monotonicity</strong> function above</li>
+<li><strong>curves = “IRF”</strong> indicates that we want an item response function</li>
+<li><strong>items = </strong> indicates which item is to be used in that plot</li>
+<li><strong>plot.ci = TRUE</strong> indicates we want confidence envelops</li>
+<li><strong>ask = FALSE</strong> turns off the interactive features of the plot function</li>
+</ul>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mono, <span class="at">curves =</span> <span class="st">"IRF"</span>, <span class="at">items =</span> <span class="dv">1</span>, <span class="at">plot.ci =</span> <span class="cn">TRUE</span>, <span class="at">ask =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mono, <span class="at">curves =</span> <span class="st">"IRF"</span>, <span class="at">items =</span> <span class="dv">2</span>, <span class="at">plot.ci =</span> <span class="cn">TRUE</span>, <span class="at">ask =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mono, <span class="at">curves =</span> <span class="st">"IRF"</span>, <span class="at">items =</span> <span class="dv">3</span>, <span class="at">plot.ci =</span> <span class="cn">TRUE</span>, <span class="at">ask =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mono, <span class="at">curves =</span> <span class="st">"IRF"</span>, <span class="at">items =</span> <span class="dv">4</span>, <span class="at">plot.ci =</span> <span class="cn">TRUE</span>, <span class="at">ask =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell quarto-layout-panel" data-layout-nrow="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid" width="672"></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-8-2.png" class="img-fluid" width="672"></p>
+</div>
+</div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-8-3.png" class="img-fluid" width="672"></p>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: center;">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-8-4.png" class="img-fluid" width="672"></p>
+</div>
+</div>
+</div>
+<p>We see in the above graphs that the line steadily increases over rest score grouping. This is exactly what we want to see — that there is a positive increasing relationship between the item response function and the rest score groups. We conclude that the monotonicity assumption for our scale items in met.</p>
+</section>
+<section id="unidimensionality" class="level3">
+<h3 class="anchored" data-anchor-id="unidimensionality">Unidimensionality</h3>
+<p>We use the <em>unidim</em> function in the <em>psych</em> package to assess unidimensionality. The <strong>key = SCS</strong> argument tells <em>unidim</em> to use the four SCS items and the <strong>cor = “poly”</strong> argument tells <em>unidim</em> to use polychoric correlations which are appropriate for polytomous items.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">unidim</span>(<span class="at">key =</span> SCS, </span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>       <span class="at">cor =</span> <span class="st">"poly"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+A measure of unidimensionality 
+ Call: unidim(keys = SCS, cor = "poly")
+
+Unidimensionality index = 
+       u      tau    rho_c    alpha     av.r median.r      CFI      ECV 
+    0.98     0.98     1.00     0.80     0.50     0.52     0.99     0.95 
+   F1/F2      MAP 
+    3.87     0.11 
+
+unidim adjusted index reverses negatively scored items.
+alpha    Based upon reverse scoring some items.
+average and median  correlations are based upon reversed scored items</code></pre>
+</div>
+</div>
+<p>In this output, we are primarily interested in the ‘u’ index. This index has a range of 0 – 1.0 with a higher value corresponding to an increased confidence that the scale is unidimensional. Given our obtained value of u = .98, we confidently conclude our items are unidimensional.</p>
+</section>
+<section id="local-independence" class="level3">
+<h3 class="anchored" data-anchor-id="local-independence">Local Independence</h3>
+<p>Finally, although there several indices available for assessing local independence, we will focus on standardized residual correlations.</p>
+<p>The commands to do this analysis are shown below (these are also the commands we used for our dichotomous data). First, We create an R object - <strong>mod1</strong> - as a function of the <em>mirt</em> call. In that call we ask <em>mirt</em> to use the SCS items (<strong>data = SCS</strong>) to compute a one factor (<strong>model = 1</strong>) GRM (<strong>itemtype = “graded”</strong>) with standard errors (<strong>SE = TRUE</strong>). The <strong>verbose = FALSE</strong> arguments means we do not want the estimation cycles shown in the output. The second command calls the <em>residuals</em> function and asks it to use the mod1 object (<strong>obj = mod1</strong>). Standardized residual correlations are produced as a default when no addional arguments are included.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>mod1 <span class="ot">&lt;-</span> (<span class="fu">mirt</span>(<span class="at">data =</span> SCS, </span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">model =</span> <span class="dv">1</span>, </span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>              <span class="at">itemtype =</span> <span class="st">'graded'</span>, </span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>              <span class="at">SE =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>              <span class="at">verbose =</span> <span class="cn">FALSE</span>))</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a><span class="fu">residuals</span>(mod1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>LD matrix (lower triangle) and standardized residual correlations (upper triangle)
+
+Upper triangle summary:
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+ -0.096  -0.083  -0.080  -0.028   0.041   0.089 
+
+        sc.1    sc.2    sc.3   sc.4
+sc.1          -0.084   0.082 -0.080
+sc.2 111.562          -0.080  0.089
+sc.3 106.994 101.054         -0.096
+sc.4 101.474 126.103 145.778       </code></pre>
+</div>
+</div>
+<p>In this output we are primarily interested in the standardized residual correlations shown in the upper triangle (above the diagonal). Summary measures for the 6 pairwise residual correlations are as follows: min = -.096, max = .089, and Mean = -.028. Measurement researchers suggest that a residual correlation greater than .20 should be flagged as possible violation of local dependence <span class="citation" data-cites="demars_2010">(<a href="#ref-demars_2010" role="doc-biblioref">DeMars, 2010</a>)</span>. Using that rule, we determined there was no evidence of violations of local independence.</p>
+</section>
+</section>
+<section id="step-3-assess-model-item-and-person-fit" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-assess-model-item-and-person-fit">Step 3: Assess Model, Item, and Person Fit</h2>
+<p>Once we determine that our model assumptions have been met, we can then examine model, item, and person fit.</p>
+<section id="model-fit" class="level3">
+<h3 class="anchored" data-anchor-id="model-fit">Model Fit</h3>
+<p>We assess model fit using four recommended measures: C2, C2-RMSEA, standardized root mean square residual (SRMR), and comparative fit index (CFI).</p>
+<ul>
+<li>C2 is a limited information fit index developed specifically for polytomous response data <span class="citation" data-cites="cai_monroe_2014">(<a href="#ref-cai_monroe_2014" role="doc-biblioref">Cai &amp; Monroe, 2014</a>)</span>. It is a chi-square type measure and is, therefore, susceptible to sample size in its interpretation. The main problem with interpreting C2 when using large samples is that the test can be overly sensitive, leading to statistically significant results even when the observed differences are not practically significant.</li>
+<li>A better measure is to use the C2-based root mean square error of approximation (C2-RMSEA) fit index. Unlike the C2 index, C2-RMSEA is not effected by sample size and, importantly, is considered an effect size with confidence intervals. <span class="citation" data-cites="maydeu_joe_2014">Maydeu-Olivares &amp; Joe (<a href="#ref-maydeu_joe_2014" role="doc-biblioref">2014</a>)</span> recommend the following C2-RMSEA cutoffs: &lt;= .08 for adequate fit and &lt;= .05 for close fit.</li>
+<li>The standardized root mean square residual is a measure of model fit that assess the average difference between the observed and expected (model implied) correlations in a dataset. It essentially quantifies the discrepancy between the data and the model predictions, with lower values indicating a better fit. <span class="citation" data-cites="maydeu_joe_2014">Maydeu-Olivares &amp; Joe (<a href="#ref-maydeu_joe_2014" role="doc-biblioref">2014</a>)</span> recommend the following SRMR cutoffs: &lt;= .05 for adequate fit and &lt;= .027 for close fit.</li>
+<li>The Comparative Fit Index (CFI) is a goodness-of-fit index that assesses how well a proposed model fits the data, compared to a baseline model (an independence or null model). It ranges from 0 to 1, with higher values indicating a better fit. Values &gt;= .95 are considered indicative of good fit <span class="citation" data-cites="hu_bentler_1999">(<a href="#ref-hu_bentler_1999" role="doc-biblioref">Hu &amp; Bentler, 1999</a>)</span>.</li>
+</ul>
+<p>The commands to assess model fit are shown below. We call the <em>M2</em> function, ask it to use the mod1 object (<strong>obj = mod1</strong>) to compute the C2 index (<strong>type = “C2”</strong>) and related indexes.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">5</span>)</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a><span class="fu">M2</span>(<span class="at">obj =</span> mod1, </span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>   <span class="at">type =</span> <span class="st">"C2"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          M2 df p RMSEA RMSEA_5 RMSEA_95 SRMSR   TLI   CFI
+stats 28.201  2 0 0.057    0.04    0.077 0.022 0.983 0.994</code></pre>
+</div>
+</div>
+<p>The obtained values for C2-RMSEA = .057 (95% CI[.040, .077]), SRMSR = .022, and CFI = .995 suggest that the model fits the data reasonably well using suggested cutoff values listed above.</p>
+</section>
+<section id="item-fit" class="level3">
+<h3 class="anchored" data-anchor-id="item-fit">Item Fit</h3>
+<p>Our second area of fit interest is to assess how well each item fits the model. Poorly fitting items in IRT models can lead to inaccurate theta score estimates, misclassifications if a scale is used to classify respondents, and compromised scale validity.</p>
+<p>For this assessment, we use a recommended index – the generalized <em>S-X2</em> index. This index is specifically designed to be used with polytomous items assessed by a GRM model <span class="citation" data-cites="kang_chen_2011">(<a href="#ref-kang_chen_2011" role="doc-biblioref">Kang &amp; Chen, 2011</a>)</span>. Since <em>S-X2</em> is a chi-square, it suffers from the same problem discussed above with the C2 index. When using large samples, <em>S-X2</em> is overly sensitive, meaning that it will find item misfit (a significant p-value) more as a function of sample size than actual misfit. What we are looking for in an item fit index is a p-value &gt;= to .05 (in effect, we want to see non-significant p-values).</p>
+<p>To aid in the interpretation of item misfit, <em>mirt</em> computes an <em>RMSEA</em> value which can be used to assess degree of item fit. We can use the cutoffs listed above where values &lt;= .08 are considered evidence of acceptable item fit.</p>
+<p>The call for itemfit is <strong>itemfit(mod1)</strong>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">itemfit</span>(mod1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  item   S_X2 df.S_X2 RMSEA.S_X2 p.S_X2
+1 sc.1 79.008      28      0.021  0.000
+2 sc.2 35.592      26      0.010  0.099
+3 sc.3 35.915      25      0.010  0.073
+4 sc.4 94.716      28      0.024  0.000</code></pre>
+</div>
+</div>
+<p>All of the RMSEA values are &lt;= .08 indicating that each item had an adequate fit with the model.</p>
+</section>
+<section id="person-fit" class="level3">
+<h3 class="anchored" data-anchor-id="person-fit">Person Fit</h3>
+<p>Person fit in IRT assesses how well an individual’s response pattern matches what the IRT model predicts. It can identify inconsistent behaviors like random guessing or faking by using statistics that flag unusual response sequences<span class="citation" data-cites="felt_2017 jones_2023">(<a href="#ref-felt_2017" role="doc-biblioref"><span class="nocase">Felt et al.</span>, 2017</a>; <a href="#ref-jones_2023" role="doc-biblioref">Jones et al., 2023</a>)</span>.</p>
+<p>The core concepts of person fit are as follows:</p>
+<ul>
+<li><strong>Model-Data Congruence:</strong> Person fit checks if an individual’s responses align with expected probabilities given their estimated theta</li>
+<li><strong>Detects Aberrant Response Behavior:</strong> It detects aberrant response behavior due to guessing or careless errors, faking or misinterpretation, inconsistent responding, or extreme responding (e.g., straight lining).</li>
+<li><strong>Method Effects:</strong> Finally, person fit is an excellent tool for detecting method effects in social and psychological surveys.</li>
+</ul>
+<p>We assessed person fit using the following code. We used the <strong>personfit</strong> function with the <strong>x = mod1</strong>, <strong>method = “EAP”</strong> scoring method, and <strong>stat.only = FALSE</strong> arguments to create the <strong>pfit</strong> object. We sorted the output with the <strong>sorted.dat &lt;- pfit[order(pfit$Zh),]</strong> and listed the first 20 records with the <strong>head(sorted.dat,20)</strong> function and the last 20 records with the <strong>tail(sorted.dat,20)</strong> function.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>pfit <span class="ot">&lt;-</span> <span class="fu">personfit</span>(<span class="at">x =</span> mod1, </span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>                  <span class="at">method =</span> <span class="st">"EAP"</span>, </span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>                  <span class="at">stats.only =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>sorted.dat <span class="ot">&lt;-</span> pfit[<span class="fu">order</span>(pfit<span class="sc">$</span>Zh),]</span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(sorted.dat,<span class="dv">20</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     sc.1 sc.2 sc.3 sc.4 outfit z.outfit  infit z.infit      Zh
+790     5    1    5    1 7.2364   3.1629 7.7179  3.2910 -4.9161
+2341    1    1    5    5 8.6503   3.3470 8.6230  3.3550 -4.8730
+344     5    1    1    5 3.5261   2.7463 3.5044  2.7265 -4.8393
+345     5    1    1    5 3.5261   2.7463 3.5044  2.7265 -4.8393
+1724    1    5    2    1 3.4480   2.8330 3.6235  2.9637 -4.6263
+224     1    5    1    4 4.1681   2.9744 3.9429  2.8329 -4.4247
+358     5    2    5    1 5.8600   2.6675 6.4252  2.8388 -4.3087
+2365    2    5    5    2 5.3874   2.4423 5.9248  2.5749 -4.1943
+501     5    5    1    5 9.2146   3.4553 6.8394  2.8415 -4.1334
+3876    5    5    1    5 9.2146   3.4553 6.8394  2.8415 -4.1334
+22      1    3    5    2 3.9491   2.5277 3.7382  2.4041 -4.1196
+1124    5    2    5    2 4.3587   2.1475 4.4883  2.2014 -3.7806
+3214    5    1    5    3 5.7520   2.5612 5.5883  2.5252 -3.7408
+1       5    1    5    5 8.3659   3.3868 8.0752  3.2074 -3.7265
+958     5    1    5    5 8.3659   3.3868 8.0752  3.2074 -3.7265
+3658    5    1    5    5 8.3659   3.3868 8.0752  3.2074 -3.7265
+657     3    5    1    5 4.9481   2.5899 4.2014  2.2906 -3.6705
+3699    5    4    1    1 3.2169   2.4975 3.1793  2.4652 -3.5754
+93      3    1    5    5 5.9297   2.5854 5.7422  2.5433 -3.5732
+3088    1    3    1    5 2.9252   2.4140 2.9413  2.4277 -3.4755</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tail</span>(sorted.dat,<span class="dv">20</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     sc.1 sc.2 sc.3 sc.4   outfit z.outfit     infit z.infit     Zh
+3787    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3788    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3805    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3810    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3825    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3845    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3847    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3860    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3861    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3879    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3904    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3910    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3912    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3915    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3918    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3927    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3940    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3951    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3954    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841
+3968    4    4    4    4 0.010314   -1.812 0.0085618 -1.8652 1.2841</code></pre>
+</div>
+</div>
+<p>In this output we are interested the the zH value <span class="citation" data-cites="drasgow_1985">(<a href="#ref-drasgow_1985" role="doc-biblioref">Drasgow et al., 1985</a>)</span>. This value measures how unusual a person’s response pattern is compared to what is expected by the fitted model. A large absolute zH value, say beyond 3, signals atypical behavior (faking, guessing, misunderstanding), while values near zero (like 0.5, 1.5) suggest the person fits the model well, that is, indicating responding consistent with the model. Because zH is a standardized z-score it can have either a negative or positive value. In some applications (e.g., testing), a positive high value (&gt; 3) indicates a response pattern that is over-fitted (e.g., straight-lining) whereas a large negative values (&lt; 3) suggests under-fitting (e.g., random responding, or highly atypical patterns reflecting carelessness).</p>
+<p>Using a ± 3 threshold for Zh, the sorted output above indicates we have some questionable response patterns. Our large negative Zh values flag misfitting, atypical response patterns where a respondent’s answers are less consistent than those expected for their estimated theta level. With only four items it is a challenge to assess why these response patterns are atypical but one reason is that these students had a tendency to consistently select Strongly disagree and Strongly agree responses. This tendency is known as an extreme response style and is often the reason patterns are flagged as not fitting well. In a real world, high stakes survey analysis the patterns with Zh values in excess of -3 would be dropped from further analysis.</p>
+</section>
+</section>
+<section id="step-4-examine-item-parameter-estimates" class="level2">
+<h2 class="anchored" data-anchor-id="step-4-examine-item-parameter-estimates">Step 4: Examine Item Parameter Estimates</h2>
+<section id="irt-parameters" class="level3">
+<h3 class="anchored" data-anchor-id="irt-parameters">IRT Parameters</h3>
+<p>Now that we have determined that model assumptions have been met and that we have good model and item fit to the data, we can examine and interpret item parameters. In a GRM, two types of parameters are estimated.</p>
+<ul>
+<li><p>First, an a-parameter (slope or discrimination parameter) is a measure of how well an item differentiates respondents with different levels of the latent trait. Larger values are better at differentiating values of theta. An a-parameter also can be interpreted as an indicator of the strength of a relationship between and item and the latent trait, with higher larger values corresponding to stronger relationships.</p></li>
+<li><p>Multiple b-parameters (boundary or threshold parameters) are estimated for polytomous models. Each b-parameter is interpreted as the point on theta where a respondent has a .5 probability of responding at or above that location on an item. There are m-1 b-parameters where m refers to the number of response categories. The SCS has five possible responses so there are four location parameters for each item. The b-parameters are expressed in theta units (standard normal z-scores) so a negative sign indicates that a parameter falls below the mean (= 0) on the theta scale and a positive value indicates that a parameter falls above the mean.</p></li>
+</ul>
+<p>To view parameters, we call the <em>coef</em> function specifying the <strong>obj = mod1</strong>,<br>
+<strong>IRTpars = TRUE</strong>, and <strong>simplify = TRUE</strong> produces a table of parameter estimates. (Note: We create a <strong>parms</strong> object and then use the <strong>parms$items</strong> to view the table).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>parms <span class="ot">&lt;-</span> <span class="fu">coef</span>(<span class="at">object =</span> mod1, </span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">IRTpars =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>              <span class="at">simplify =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>parms<span class="sc">$</span>items</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          a      b1      b2       b3      b4
+sc.1 1.3750 -3.1299 -2.1126 -1.00631 1.19933
+sc.2 2.0705 -2.0704 -1.3830 -0.61638 0.90990
+sc.3 2.6185 -2.0213 -1.2746 -0.54299 0.93433
+sc.4 1.6328 -2.4925 -1.6728 -0.80525 0.72872</code></pre>
+</div>
+</div>
+<p>The estimated parameters are shown above. The values of the a-parameters ranged from 1.38 (sc.1) to 2.62 (sc.3). All estimates are considered high or very high using these guidelines: .01 - .34 = very low; .35 - .64 = low; .65 - 1.34 = moderate; 1.35 - 1.69 = high; &gt; 1.70 = very high <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. In this framework, a-parameters for Connect.1 and Connect.4 would be considered high, and those for Connect.2 and Connect.3 would be considered very high.</p>
+<p>The b-parameters parameters for each of our items indicated that they provided good coverage at lower ends of theta. For example, an interpretation of the sc.1 location parameter b3 = -1.01 is that it is the point on theta where a respondent has a .5 probability of responding to response categories “Agree”, or “Strongly agree”. Similarly, the sc.3 location parameter b4 = .93 is the point on theta where a respondent has a .5 probability of responding to the “Strongly agree” response category. We will see the effects of these parameters in plots later in the vignette.</p>
+</section>
+<section id="standardized-factor-loadings" class="level3">
+<h3 class="anchored" data-anchor-id="standardized-factor-loadings">Standardized Factor Loadings</h3>
+<p>It is also possible to use the <em>summary</em> function in <em>mirt</em> to extract a standardized factor loading for each item. A few comments are in order here. IRT can be considered a form of confirmatory item factor analysis <span class="citation" data-cites="wirth_edwards_2007">(<a href="#ref-wirth_edwards_2007" role="doc-biblioref">Wirth &amp; Edwards, 2007</a>)</span>. In GRM models, the item a-parameter is closely related to the factor loading in a latent factor model (like ours). A factor loading can be interpreted like any standardized loading in an item factor analysis, it is a correlation between the item and the factor.</p>
+<p>The <em>summary</em> function is straightforward - we specify the <strong>object = mod1</strong> and <strong>SE = FALSE</strong> to suppress SE output (to get standard errors specify <strong>SE = TRUE</strong>).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(<span class="at">object =</span> mod1,</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>        <span class="at">SE =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        F1    h2
+sc.1 0.628 0.395
+sc.2 0.772 0.597
+sc.3 0.838 0.703
+sc.4 0.692 0.479
+
+SS loadings:  2.174 
+Proportion Var:  0.543 
+
+Factor correlations: 
+
+   F1
+F1  1</code></pre>
+</div>
+</div>
+<p>All of our loadings exceeded a practically significant cutoff value of .50 (while .70 is often seen as desirable, .50 indicates a moderate to strong relationship between the observed variable and the underlying latent construct). The <em>SS loadings</em> value of 2.17 is the sum of the squared loadings and the <em>proportion var</em> value of .543 is the proportion of total variance accounted for by the latent trait. It can be interpreted as follows: Of the total variance in the observed item responses, 54.3% is explained by the latent trait.</p>
+</section>
+</section>
+<section id="step-5-examine-and-interpret-various-plots" class="level2">
+<h2 class="anchored" data-anchor-id="step-5-examine-and-interpret-various-plots">Step 5: Examine and Interpret Various Plots</h2>
+<p>A strength of IRT is the ability to visually examine item and scale characteristics using various plots. These plots display how each item and the total scale relate to the latent trait across trait values.</p>
+<p>In this example, we explore item and latent trait relationships using:</p>
+<ul>
+<li>Threshold Plots</li>
+<li>Category characteristic curves</li>
+<li>Item information curves</li>
+<li>Scale information and conditional standard error curves</li>
+<li>Conditional reliability curve</li>
+<li>Scale characteristic curve</li>
+</ul>
+<section id="category-characteristic-curves" class="level3">
+<h3 class="anchored" data-anchor-id="category-characteristic-curves">Category characteristic curves</h3>
+<p>It often is of interest to examine the probabilities of responding to specific categories in an item’s response scale. These probabilities are graphically displayed in the category characteristic curves (CCCs) shown below.</p>
+<p>The commands shown below create the CCC plots. The plot function for these plots use the following arguments:</p>
+<ul>
+<li><strong>x = mod1</strong> indicates plot should use the mod1 object</li>
+<li><strong>type = ‘trace’</strong> indicates it should plot CRCs</li>
+<li><strong>facet_items = FALSE</strong> means to not overlay ICCs on one plot</li>
+<li><strong>main = “Category Characteristic Curves”</strong> is the plot title</li>
+<li><strong>auto.key = list(columns = 1, space = ‘top’)</strong> are for the legend</li>
+<li><strong>theta_lim = c(3,3)</strong> means that the range of plotted theta values is -3 to +3</li>
+</ul>
+<div class="cell" data-layout-align="center">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mod1, </span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>     <span class="at">type =</span> <span class="st">'trace'</span>, </span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>     <span class="at">facet_items =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb30-4"><a href="#cb30-4" aria-hidden="true" tabindex="-1"></a>     <span class="at">as.table =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb30-5"><a href="#cb30-5" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">"Category Response Curves"</span>,</span>
+<span id="cb30-6"><a href="#cb30-6" aria-hidden="true" tabindex="-1"></a>     <span class="at">auto.key=</span><span class="fu">list</span>(<span class="at">columns =</span> <span class="dv">5</span>, <span class="at">space =</span> <span class="st">'top'</span>),</span>
+<span id="cb30-7"><a href="#cb30-7" aria-hidden="true" tabindex="-1"></a>     <span class="at">theta_lim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="dv">3</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-16-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>Each symmetrical curve represents the probability of endorsing a response category (P1 = ‘Strongly disagree’, P2 = ‘Disagree”, P3 = “Neither agree or disagree”, P4 = “Agree, and P5 “Strongly agree”). These curves have a functional relationship with theta; As theta increases, the probability of endorsing a category increases then response probabilities transition to the next higher category. The curve intersections (transition points) correspond to b-parameter locations. Also, the impact of category response frequencies can be noted - the curve for the <em>“Agree”</em> category (P4) is much larger than the other categories. The CCCs indicate that the response categories are located in the lower range of theta. This can be interpreted as follows: For most items it does not take a high level of school connectedness to endorse a response category.</p>
+</section>
+<section id="item-information-curves" class="level3">
+<h3 class="anchored" data-anchor-id="item-information-curves">Item information curves</h3>
+<p>Information is a statistical concept that refers to the ability of an item to accurately estimate scores on theta. Item level information clarifies how well each item contributes to score estimation precision with higher levels of information leading to more accurate score estimates.</p>
+<p>The commands shown below create the IIC plots:</p>
+<ul>
+<li><strong>x = mod1</strong> indicates plot should use the mod1 object</li>
+<li><strong>type = ‘infotrace’</strong> indicates it should plot item information curves</li>
+<li><strong>facet_items = TRUE</strong> means to display ICCs on separate plots</li>
+<li><strong>main = “Item Information Curves”</strong> is the plot title</li>
+<li><strong>as.table = TRUE</strong> puts items in order in the table</li>
+<li><strong>theta_lim = c(3,3)</strong> means that the range of plotted theta values is -3 to +3</li>
+</ul>
+<div class="cell" data-layout-align="center">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mod1, </span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a>     <span class="at">type =</span> <span class="st">'infotrace'</span>, </span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>     <span class="at">facet_items =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a>     <span class="at">as.table =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">"Item Information Curves"</span>,</span>
+<span id="cb31-6"><a href="#cb31-6" aria-hidden="true" tabindex="-1"></a>     <span class="at">theta_lim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="dv">3</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-17-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>In polytomous models, the amount of information an item contributes depends on its slope parameter—–the larger the parameter, the more information the item provides. Further, the farther apart the location parameters (b1, b2, b3, b4), the more information the item provides. Typically, an optimally informative polytomous item will have a large a-parameter and broad category coverage (as indicated by b-parameters parameters) over theta.</p>
+<p>Information functions are best illustrated by the item information curves for each item as displayed above. These curves show that item information is not a static quantity, rather, it is conditional on levels of theta. The relationship between slopes and information is illustrated here. Connect.1 has the lowest a-parameter and is, therefore, the least informative item. On the other hand, Connect.3 has the highest slope and provides the highest amount of statistical information. Items tended to provide the most information between -2 to + 1 theta range.</p>
+<p>The “wavy” form of the curves reflects the fact that item information is a composite of category information, that is, each category has an information function which is then combined to form the item information function. The dips in each in curve suggest that the response category <em>Agree</em> is not as informative as the <em>Strongly disagree</em>, <em>Disagree</em>, <em>Neither agree or disagree</em>, and <em>Strongly agree</em> response categories (but only by a small margin as indicated by the shallow dip).</p>
+</section>
+<section id="scale-information-and-conditional-standard-errors" class="level3">
+<h3 class="anchored" data-anchor-id="scale-information-and-conditional-standard-errors">Scale information and conditional standard errors</h3>
+<p>One particularly helpful IRT capacity is that information for individual items can be summed to form a scale information function. A scale information function is a summary of how well items, overall, provide statistical information about the latent trait. Further, scale information values can be used to compute conditional standard errors which indicate how precisely scores can be estimated across different values of theta.</p>
+<p>The commands shown below create the scale information and standard errors plots:</p>
+<ul>
+<li><strong>x = mod1</strong> indicates plot should use the mod1 object</li>
+<li><strong>type = ‘infoSE’</strong> indicates it should plot information and SEs</li>
+<li><strong>main = “Information and Standard Errors”</strong> is the plot title</li>
+<li><strong>theta_lim = c(3,3)</strong> means that the range of plotted theta values is -3 to +3</li>
+</ul>
+<div class="cell" data-layout-align="center">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mod1, </span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>     <span class="at">type =</span> <span class="st">'infoSE'</span>,</span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">"Scale Information and Standard Errors"</span>,</span>
+<span id="cb32-4"><a href="#cb32-4" aria-hidden="true" tabindex="-1"></a>     <span class="at">theta_lim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="dv">3</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-18-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The relationship between scale information and conditional standard errors is illustrated above. The solid blue line represents the scale information function. The overall scale provided the most information in the range -2 to + 1. The red line provides a visual reference about how estimate precision varies across theta with smaller values corresponding to better estimate precision. Because conditional standard errors mathematically mirror the scale information curve, estimated score precision was best in the -2 to + 1 theta range.</p>
+</section>
+<section id="conditional-reliability" class="level3">
+<h3 class="anchored" data-anchor-id="conditional-reliability">Conditional reliability</h3>
+<p>In IRT, conditional reliability refers to the reliability of a scale score at a specific level of the latent trait. Unlike classical test theory, where reliability is often treated as a single, overall index such as coefficient alpha, IRT acknowledges that measurement precision can vary across different ability levels. Essentially, it examines how consistently a test measures an individual’s ability given their estimated location on the underlying trait.</p>
+<p>The commands shown below create the conditional reliability plot:</p>
+<ul>
+<li><strong>x = mod1</strong> indicates plot should use the mod1 object</li>
+<li><strong>type = ‘rxx’</strong> indicates it should plot conditional reliability</li>
+<li><strong>main = “Information and Standard Errors”</strong> is the plot title</li>
+<li><strong>theta_lim = c(3,3)</strong> means that the range of plotted theta values is -3 to +3</li>
+</ul>
+<div class="cell" data-layout-align="center">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(<span class="at">x =</span> mod1, </span>
+<span id="cb33-2"><a href="#cb33-2" aria-hidden="true" tabindex="-1"></a>     <span class="at">type =</span> <span class="st">'rxx'</span>, </span>
+<span id="cb33-3"><a href="#cb33-3" aria-hidden="true" tabindex="-1"></a>     <span class="at">main =</span> <span class="st">"Conditional Reliability"</span>,</span>
+<span id="cb33-4"><a href="#cb33-4" aria-hidden="true" tabindex="-1"></a>     <span class="at">theta_lim =</span> <span class="fu">c</span>(<span class="sc">-</span><span class="dv">3</span>, <span class="dv">3</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-19-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The concept of conditional reliability is illustrated in the above plot. You can see reliability is high (hovering around .80) at the low end of the theta scale. It stays high through about theta = 1 where it starts to decrease. Thus, scores are most reliable at the low to mid range of theta. We should note and emphasize that the conditional reliability curve is mathematically related to both scale information and conditional standard errors through simple transformations.</p>
+<p>Although the examination of the conditional reliability of a scale is important, examining single-value reliability coefficients can provide insights into item-scale relationships. For example, we saw that coefficient alpha = .79 for the scale. Alpha is a measure of internal consistency reliability where a cutoff of .70 is frequently recommended for an acceptably reliable scale.</p>
+<p>Two other measures of reliability are available in <em>mirt</em> -— marginal reliability and empirical reliability. In IRT, marginal reliability is a measure of the consistency or precision of a scale as a whole across the range of the latent trait. It is reported as a single coefficient with a possible value range between 0 and 1. It is interpreted as the percent of variance in observed scores due to true differences in the latent trait.</p>
+<p>We obtain an estimate of marginal reliability with a call to the <em>marginal_rxx</em> function specifying that it use the (<strong>mod1</strong>) object.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">marginal_rxx</span>(mod1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.78548</code></pre>
+</div>
+</div>
+<p>Our obtained value of .78 can be interpreted as follows. It indicates that 78% of the variance in observed scores is due to true differences in the latent trait, with the remaining 22% due to measurement error. Because it is similar to coefficient alpha, the .70 standard for acceptable reliability can be used. We see that our marginal reliability value exceeds that cutoff.</p>
+</section>
+</section>
+<section id="step-6-compute-scores" class="level2">
+<h2 class="anchored" data-anchor-id="step-6-compute-scores">## Step 6: Compute scores</h2>
+<p>In our context of schools, the purpose of the SCS is to scale individual student differences on school connectedness – it is its intended use. There are three sets of scores available to do that scaling. First, the most straightforward scoring procedure is to simply sum the items. As noted, the SCS summary scale score is a total of the four items yielding a score of 4 to 20 with higher scores corresponding to higher levels of connectedness. Scale users should be aware that using this approach assumes that items are equally weighted, that is, each item equally contributes to the total score. We know this assumption is not strictly met as evidenced by the variability in IRT parameter estimates (especially the a-parameter variability) and factor loadings. The differences, however, are not so substantial that the sum scoring strategy should be ruled out.</p>
+<p>As an alternative, we can use our model parameters to generate estimates of respondent theta scores. These scores are referred to as person parameters in IRT (or factor scores in CFA). To produce these scores, we use a latent trait scoring procedure called <em>expected a posteriori</em> (EAP) estimation to generate the scores <span class="citation" data-cites="brown_croudace_2015">(<a href="#ref-brown_croudace_2015" role="doc-biblioref">Brown &amp; Croudace, 2015</a>)</span>.</p>
+<p>The commands shown below estimate the EAP scores and create some additional helpful output:</p>
+<ul>
+<li>In the first line, we create and object called <strong>eapscores</strong> using the <em>fscores</em> function and and define it as a dataframe with the <strong>as.data.frame</strong> function</li>
+<li>In the fscores function we specify the object as mod1 (<strong>object = mod1</strong>), define the method as EAP (<strong>method = “EAP”</strong>), and use the <strong>full.scores = FALSE</strong> argument to display response patterns.</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>eapscores <span class="ot">&lt;-</span> <span class="fu">as.data.frame</span>(<span class="fu">fscores</span>(<span class="at">object =</span> mod1, </span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a>                     <span class="at">method =</span> <span class="st">'EAP'</span>, </span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a>                     <span class="at">full.scores =</span> <span class="cn">FALSE</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>A third type of reliability -— empirical reliability -— is computed in the <em>fscores</em> function. It provides an estimate of reliability based on the specific sample data and the estimated theta parameters for the sample. The range of empirical reliability values is 0 to 1 with higher values corresponding to better reliability.</p>
+<p>Our obtained value of .78 suggests that roughly 78% of the observed variance in our scale scores is due to the respondent’s true score (the actual level of the trait being measured) and 22% of observed score variance is due to measurement error. Values above .70 suggest that the scale has good reliability. As with the marginal reliability estimate, we see that our empirical reliability value is acceptable.</p>
+<p>In the next output, we take a look at the estimated theta scores (F1) and the standard errors of those estimated scores (SE_F1). It is important to keep in mind that estimated scores are for patterns of responses. For example, the number of possible patterns for the SCS is as follows: there are 5 possible responses for the 4 items so the number of unique patterns is <span class="math inline">\(5^4\)</span> or 625. Individual respondents who share same response patterns get the same estimated theta scores with the same standard errors.</p>
+<p>The <em>headTail</em> function the <em>psych</em> package lists details of EAP score estimates using the arguments: <strong>eapscores</strong> is the object, <strong>top = 10</strong> and <strong>bottom = 10</strong> designate the number of patterns in the top and bottom of the output object.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="fu">headTail</span>(eapscores, <span class="at">top =</span> <span class="dv">10</span>, <span class="at">bottom =</span> <span class="dv">10</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    sc.1 sc.2 sc.3 sc.4    F1 SE_F1
+1      1    1    1    1 -2.69  0.54
+2      1    1    1    2 -2.36  0.48
+3      1    1    1    3 -2.18  0.49
+4      1    1    1    4 -2.05  0.52
+5      1    1    1    5 -1.98  0.54
+6      1    1    2    1  -2.1  0.46
+7      1    1    2    2 -1.91  0.43
+8      1    1    2    3 -1.74  0.43
+9      1    1    2    4 -1.59  0.46
+10     1    1    2    5  -1.5  0.49
+...  ...  ...  ...  ...   ...   ...
+411    5    5    3    5  0.66  0.55
+412    5    5    4    2  0.45  0.51
+413    5    5    4    3   0.5  0.49
+414    5    5    4    4  0.69  0.46
+415    5    5    4    5  1.02  0.48
+416    5    5    5    1   1.1  0.54
+417    5    5    5    2   1.1  0.54
+418    5    5    5    3  1.13  0.53
+419    5    5    5    4  1.26   0.5
+420    5    5    5    5  1.72  0.58</code></pre>
+</div>
+</div>
+<p>In the output, the F1 column presents the theta estimates. Some highlights about F1 score are:</p>
+<ul>
+<li>Higher values on F1 generally indicate a higher level of the latent trait. On our SCS scale a higher theta score corresponds to a higher positive sense of school connectedness.</li>
+<li>The scores are standardized (they are z-scores) with a mean =f 0 and a standard deviation = 1. Negative scores are below the mean while positive scores are the mean.</li>
+<li>The scores have all the characteristics of normal distributions which can be quite useful in statistical testing.</li>
+</ul>
+<p>The SE_F1 column presents the standard error (SE) for each estimate. There are three ways to think about standard errors:</p>
+<ul>
+<li>As a measure of precision: The SE represents the uncertainty or precision associated with each individual’s EAP score. A smaller SE indicates a more precise estimate of the latent trait (e.g., school connectedness).</li>
+<li>Confidence intervals (CIs): You can use the SE to construct confidence intervals around the EAP scores. For example, a 95% confidence interval for an individual’s EAP score would be approximately EAP score ± 1.96 * SE. This interval indicates the range within which the individual’s true score is likely to lie with a 95% probability. The <em>mirt</em> program does not provide CIs for estimates but they are easy to compute.</li>
+<li>Relationship to reliability: The SE is directly related to the reliability of the test or scale used to generate the scores. A lower SE suggests higher reliability, meaning the test is providing more consistent and accurate estimates of the latent trait.</li>
+</ul>
+<p>In summary, IRT model-based theta scores have favorable properties that improve on a summed score approach. First, model-based scores reflect the impacts of parameter estimates obtained from the IRT model used. As a result, because they are weighted by item parameters, theta score estimates often show more variability than summed scores. As we noted above, they also can be interpreted in the standard normal framework; because they are given in a standard normal metric, we can use our knowledge of the standard normal distribution to make score comparisons across individuals. Lastly, theta can be used in statistical procedures and model testing.</p>
+</section>
+<section id="scale-characteristic-curve" class="level2">
+<h2 class="anchored" data-anchor-id="scale-characteristic-curve">Scale characteristic curve</h2>
+<p>Once model-based theta score estimates are computed, it can be useful to transform those estimates into the original scale metric. A scale characteristic function provides a means of transforming estimated theta scores to expected true scores in the original scale metric. This transformation back into the original scale metric provides a more familiar frame of reference for interpreting scores <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. In this study, expected true scores refer to scores on the SCS scale metric (4 to 20) that are expected as a function of estimated student theta scores.</p>
+<p>The following lists some important elements of true score estimation:</p>
+<ul>
+<li><p>Theta Scores: As we discussed above, an EAP theta score represents a respondent’s estimated trait level on the SCS scale. Because it is expressed in standard normal units,is has no inherent unit of measurement besides its position relative to other theta scores.</p></li>
+<li><p>True Scores: True scores, in this context, represent the expected score a respondent would obtain on the SCS if there were no measurement error. In IRT, true scores are expressed on the original scale metric. In our case, the total score range is 4 - 20.</p></li>
+<li><p>Scale Characteristic Curve (SCC): The SCC is a graphical representation of the relationship between theta scores and their corresponding expected true scores on the measurement scale (in our case the SCS). It essentially shows how the probability of the the SCS overall expected score changes as the estimated theta score changes.</p></li>
+</ul>
+<p>*Transformation: By using the SCC, you can plug in a theta score and find the corresponding expected true score on the original scale. This allows you to translate the abstract theta score into a more familiar and interpretable score within the original measurement context.</p>
+<p>The code to produce the following plot uses another R graphics system called ggplot2. As you can see it is fairly complicated so we don’t explain it in detail. The ggplot2 package is very popular and can produce a variety of helpful graphic displays.</p>
+<div class="cell" data-layout-align="center">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb39"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb39-1"><a href="#cb39-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(ggplot2)</span>
+<span id="cb39-2"><a href="#cb39-2" aria-hidden="true" tabindex="-1"></a>Theta <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">seq</span>(<span class="sc">-</span><span class="dv">3</span>,<span class="dv">3</span>, .<span class="dv">01</span>))</span>
+<span id="cb39-3"><a href="#cb39-3" aria-hidden="true" tabindex="-1"></a>expected <span class="ot">&lt;-</span> <span class="fu">expected.test</span>(mod1, Theta)</span>
+<span id="cb39-4"><a href="#cb39-4" aria-hidden="true" tabindex="-1"></a>X <span class="ot">&lt;-</span> Theta</span>
+<span id="cb39-5"><a href="#cb39-5" aria-hidden="true" tabindex="-1"></a>Y <span class="ot">&lt;-</span> expected</span>
+<span id="cb39-6"><a href="#cb39-6" aria-hidden="true" tabindex="-1"></a>DF <span class="ot">&lt;-</span> <span class="fu">data.frame</span>(X, Y)</span>
+<span id="cb39-7"><a href="#cb39-7" aria-hidden="true" tabindex="-1"></a><span class="co"># vertical line</span></span>
+<span id="cb39-8"><a href="#cb39-8" aria-hidden="true" tabindex="-1"></a>vsegment <span class="ot">&lt;-</span> <span class="cf">function</span>(x, X, Y) {</span>
+<span id="cb39-9"><a href="#cb39-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(<span class="at">x =</span> x, <span class="at">xend =</span> x, <span class="at">y =</span> <span class="sc">-</span><span class="cn">Inf</span>, <span class="at">yend =</span> <span class="fu">approx</span>(X, Y, x)<span class="sc">$</span>y),</span>
+<span id="cb39-10"><a href="#cb39-10" aria-hidden="true" tabindex="-1"></a>               <span class="at">linetype =</span> <span class="dv">2</span>, <span class="at">linewidth =</span> <span class="dv">1</span>, <span class="at">colour =</span> <span class="st">"blue"</span>)  </span>
+<span id="cb39-11"><a href="#cb39-11" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb39-12"><a href="#cb39-12" aria-hidden="true" tabindex="-1"></a><span class="co"># horizontal line</span></span>
+<span id="cb39-13"><a href="#cb39-13" aria-hidden="true" tabindex="-1"></a>hsegment <span class="ot">&lt;-</span> <span class="cf">function</span>(x, X, Y) {</span>
+<span id="cb39-14"><a href="#cb39-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_segment</span>(<span class="fu">aes</span>(<span class="at">x =</span> <span class="sc">-</span><span class="cn">Inf</span>, <span class="at">xend =</span> x, <span class="at">y =</span> <span class="fu">approx</span>(X, Y, x)<span class="sc">$</span>y, </span>
+<span id="cb39-15"><a href="#cb39-15" aria-hidden="true" tabindex="-1"></a>                   <span class="at">yend =</span> <span class="fu">approx</span>(X, Y, x)<span class="sc">$</span>y),</span>
+<span id="cb39-16"><a href="#cb39-16" aria-hidden="true" tabindex="-1"></a>               <span class="at">linetype =</span> <span class="dv">2</span>, <span class="at">linewidth =</span> <span class="dv">1</span>, <span class="at">colour =</span> <span class="st">"blue"</span>)  </span>
+<span id="cb39-17"><a href="#cb39-17" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb39-18"><a href="#cb39-18" aria-hidden="true" tabindex="-1"></a>myplot <span class="ot">&lt;-</span> <span class="fu">ggplot</span>(<span class="at">data =</span> DF,</span>
+<span id="cb39-19"><a href="#cb39-19" aria-hidden="true" tabindex="-1"></a>                 <span class="fu">aes</span>(<span class="at">x =</span> X,</span>
+<span id="cb39-20"><a href="#cb39-20" aria-hidden="true" tabindex="-1"></a>                     <span class="at">y =</span> Y)) <span class="sc">+</span></span>
+<span id="cb39-21"><a href="#cb39-21" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_point</span>(<span class="at">size =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb39-22"><a href="#cb39-22" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">"blue"</span>, <span class="at">linewidth =</span> <span class="dv">1</span>) <span class="sc">+</span></span>
+<span id="cb39-23"><a href="#cb39-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">vsegment</span>(<span class="dv">0</span>, X, Y) <span class="sc">+</span></span>
+<span id="cb39-24"><a href="#cb39-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">hsegment</span>(<span class="dv">0</span>, X, Y) <span class="sc">+</span></span>
+<span id="cb39-25"><a href="#cb39-25" aria-hidden="true" tabindex="-1"></a>  <span class="fu">labs</span>(<span class="at">x =</span> <span class="st">"Theta"</span>, <span class="at">y =</span> <span class="st">"Expected True Score"</span>)</span>
+<span id="cb39-26"><a href="#cb39-26" aria-hidden="true" tabindex="-1"></a>myplot <span class="sc">+</span> <span class="fu">theme_classic</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT2_files/figure-html/unnamed-chunk-23-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>The scale characteristic function can be graphically displayed as shown above. It has a straightforward use; for any given estimated theta score we can easily find a corresponding expected true score in the sum scale score metric. For example, an estimated theta score of 0 would translate into an expected true score of 16. These true score transformations often are of interest in practical situations where scale users are not familiar with theta scores. Also, true score estimates can be used in other important statistical analyses and are often improvements over traditional summed scores.</p>
+<p>Although the model-based EAP scoring and model-based true score scoring offer substantive improvements over traditional sum score scoring, there are some challenges. Foremost among the challenges is that specialized software is required for the model-based approaches. You need software that will conduct IRT modeling and that can generate EAP scores. The <em>mirt</em> package is excellent and is free.</p>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>The overall conclusion we reach about the SCS based on our IRT analysis is that the scale is a plausible measure of school connectedness. What follows is a brief summary of our conclusions.</p>
+<ol type="1">
+<li>The SCS measures a general construct (latent trait) of school connectedness. Both model fit and item fit indexes were acceptable.</li>
+<li>Each SCS item had a substantive relationship with school connectedness. Items slope parameters indicated they were able to differentiate respondents with different levels of the construct. Connect.3 – I feel like I am part of this school – was the most informative item. Connect.1 – I feel close to people at this school – was the least informative item.</li>
+<li>Threshold parameters indicated that SCS items tend to measure lower levels of the school connectedness latent trait. This result is common in situations where most of the endorsements to items are in the positive end of the response scale (e.g., <em>Agree</em> and <em>Strongly Agree</em>). The scale development implication of this finding is that items which measure higher levels of school connectedness should be considered.</li>
+<li>Scale information, conditional standard errors, and conditional reliability all operate best in the -2 to +1 theta range. Score estimates are more precise in this range than at the tails.</li>
+<li>Reliability indexes were similar and acceptable (alpha = .76, marginal reliability = .79, and empirical reliability = .78).</li>
+<li>A sum score for the scale is defensible. The item slopes and loadings were acceptably large (&gt;= .50). EAP scores estimates have some desirable characteristics that make them more attractive for applied use, e.g., greater variability, normally distributed, etc. Finally, estimated true scores are model-based and are expressed the the original score metric. They can be useful when users are not as familiar with theta score terminology <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>.</li>
+</ol>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-baker_kim_2017" class="csl-entry" role="listitem">
+Baker, F., &amp; Kim, S.-H. (2017). <em>The basics of item response theory using <span>R</span></em>. Springer.
+</div>
+<div id="ref-brown_croudace_2015" class="csl-entry" role="listitem">
+Brown, A., &amp; Croudace, T. (2015). Evaluation fit in IRT models. In S. P. Resise &amp; D. A. Revicki (Eds.), <em>Handbook of item response theory: Applications to typical performance assessment</em> (pp. 307–333). Routledge.
+</div>
+<div id="ref-cai_monroe_2014" class="csl-entry" role="listitem">
+Cai, L., &amp; Monroe, S. (2014). <em>A new statistic for evaluating item response theory models for ordinal data</em> [Technical Report]. National Center for Research on Evaluation, Standards, &amp; Student Testing.
+</div>
+<div id="ref-chalmers_2012" class="csl-entry" role="listitem">
+Chalmers, R. P. (2012). <span class="nocase">mirt</span>: A multidimensional item response theory package for the <span>R</span> environment. <em>Journal of Statistical Software</em>, <em>48</em>(6), 1–29. <a href="https://doi.org/10.18637/jss.v048.i06">https://doi.org/10.18637/jss.v048.i06</a>
+</div>
+<div id="ref-demars_2010" class="csl-entry" role="listitem">
+DeMars, C. (2010). <em>Item response theory</em>. Oxford.
+</div>
+<div id="ref-drasgow_1985" class="csl-entry" role="listitem">
+Drasgow, F., Levine, M. V., &amp; Williams, E. A. (1985). Appropriateness measurement with polychotomous item response modles and standardized indices. <em>British Journal of Mathematical and Statistical Psychology</em>, <em>38</em>(1), 67–86. <a href="https://doi.org/10.1111/j.2044-8317.1985.tb00817.x">https://doi.org/10.1111/j.2044-8317.1985.tb00817.x</a>
+</div>
+<div id="ref-felt_2017" class="csl-entry" role="listitem">
+<span class="nocase">Felt, J. R., Castaneda, R., Tiemensma, J., &amp; Depaoli, s.</span> (2017). Using person fit statistics to detect outliers in survey research. <em>Frontiers in Psychology: Quantitative Psychology and Measurement</em>, <em>8</em>, 1–8. <a href="https://doi.org/10.3389/psyg.2017.00863">https://doi.org/10.3389/psyg.2017.00863</a>
+</div>
+<div id="ref-furlong_2011" class="csl-entry" role="listitem">
+Furlong, M. J., O’Brennan, L. M., &amp; You, S. (2011). Psychometric properties of the add health school connectedness scale for 18 sociocultural groups. <em>Psychology in the Schools</em>, <em>48</em>(10), 986–997. <a href="https://doi.org/10.1002/pits.2069">https://doi.org/10.1002/pits.2069</a>
+</div>
+<div id="ref-hambleton_2010" class="csl-entry" role="listitem">
+Hambleton, R. K., Linden, W. J. van der, &amp; Wells, C. S. (2010). IRT models for the anlaysis of polytomously scored data: Brief and selected history of model building advances. In M. L. Nering &amp; R. Ostini (Eds.), <em>Handbook of polytomous item response theory models</em> (1st ed., pp. 21–42). Routledge.
+</div>
+<div id="ref-hu_bentler_1999" class="csl-entry" role="listitem">
+Hu, L., &amp; Bentler, P. A. (1999). Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. <em>Structural Equation Modeling: A Multidisciplinary Journal</em>, <em>6</em>(1), 1–55. <a href="https://doi.org/10.1080/10705519909540118">https://doi.org/10.1080/10705519909540118</a>
+</div>
+<div id="ref-jones_2023" class="csl-entry" role="listitem">
+Jones, E. A., Wind, S. A., Tsai, C., &amp; Ge, Y. (2023). Comparing person-fi and traditional indices across careless response patterns in surveys. <em>Applied Psychological Measurement</em>, <em>47</em>(5-6), 365–385. <a href="https://doi.org/10.1177/01466216231194358">https://doi.org/10.1177/01466216231194358</a>
+</div>
+<div id="ref-kang_chen_2011" class="csl-entry" role="listitem">
+Kang, T., &amp; Chen, T. T. (2011). Performance of the <em>generalized s-X2</em> item fit index for the graded response model. <em>Asia Pacific Educational Review</em>, <em>12</em>, 89–96. <a href="https://doi.org/10.1007/s12564-010-9082-4">https://doi.org/10.1007/s12564-010-9082-4</a>
+</div>
+<div id="ref-maydeu_joe_2014" class="csl-entry" role="listitem">
+Maydeu-Olivares, A., &amp; Joe, H. (2014). Assessing approximate fit in categorical data analysis. <em>Multivariate Behavioral Research</em>, <em>49</em>, 305–328. <a href="https://doi.org/10.1080/00273171.2014.911075">https://doi.org/10.1080/00273171.2014.911075</a>
+</div>
+<div id="ref-paek_cole_2020" class="csl-entry" role="listitem">
+Paek, I., &amp; Cole, K. (2020). <em>Using <span>R</span> for item response theory applications</em> (1st ed.). Routledge.
+</div>
+<div id="ref-revelle_2025" class="csl-entry" role="listitem">
+Revelle, W. (2025). <em>Psych: Procedures for psychological, psychometric, and personality research</em>. <a href="https://CRAN.R-project.org/package=psych">https://CRAN.R-project.org/package=psych</a>
+</div>
+<div id="ref-mokken_2012" class="csl-entry" role="listitem">
+Van der Ark, L. A. (2012). New developments in mokken scale analysis in <span>R</span>. <em>Journal of Statistical Software</em>, <em>48</em>(5), 1–27. <a href="https://doi.org/10.18637/jss.v048.i05">https://doi.org/10.18637/jss.v048.i05</a>
+</div>
+<div id="ref-wirth_edwards_2007" class="csl-entry" role="listitem">
+Wirth, R. J., &amp; Edwards, M. C. (2007). Item factor analysis: Current approaches and future directions. <em>Psychological Methods</em>, <em>12</em>(1), 58–79. <a href="https://doi.org/10.1037/1082-989X.12.1.58">https://doi.org/10.1037/1082-989X.12.1.58</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./IRT1.html" class="pagination-link" aria-label="Item Response Theory - Dichotomous Responses">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./DIF_DTF.html" class="pagination-link" aria-label="Differential Item Functioning and Differential Test Functioning">
+        <span class="nav-page-text"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

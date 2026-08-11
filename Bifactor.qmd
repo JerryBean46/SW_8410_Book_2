@@ -1,0 +1,813 @@
+---
+title: Bifactor Analysis
+author: 
+  - name: Jerry Bean
+---
+
+## Introduction 
+
+In this chapter, we introduce a powerful method --- bifactor analysis --- 
+useful for assessing the dimensionality and reliability of measurement tools 
+that have a complicated data structure. The main strength of a bifactor analysis
+lies in its ability to simultaneously model a general, over-arching factor along
+side multiple, independent group (aka specific or subscale) factors. Many 
+measurement scales have a structure that can be successfully modeled using 
+bifactor methods. For example, clinical scales frequently are designed to 
+measure both levels of an overall construct and subscales designed to measure 
+more specific dimensions of a potential disorder. For example, the popular 
+Center for Epidemiogical Studies - Depression (CES-D) is a 20 item scale 
+designed to assess a general factor of depression. In addition, the CES-D items 
+are divided into four primary subscales that can also be scored and interpreted:
+
+-   Depressed Affect: Measures sad mood, crying, and feelings of 
+loneliness, worthlessness, and fear.
+-   Somatic Complaints: Evaluates physical and behavioral symptoms 
+such as poor appetite, restless sleep, and lack of energy.
+-   Positive Affect: Assesses the presence of positive feelings 
+(e.g., happiness, hope, feeling just as good as others). These items are 
+reverse-coded when calculating the total.
+-   Interpersonal Difficulties: Measures perceived social 
+isolation and whether the respondent feels people are unfriendly or dislike 
+them.
+
+A bifactor analysis of the CES-D would seek to determine if it is feasible to 
+score the general depression factor and, also, to score each subscale 
+[@fong_2016].
+
+Bifactor methods are popular in many applied fields including psychopathology, 
+personality, academic testing, intelligence and cognitive testing, health care 
+outcomes, and in the fields of psychometrics and test development 
+[@bornovalova_2020;@chen_2012; @reise_2012]. More relevant to our interest, 
+studies have illustrated the utility of bifactor modeling for assessing school 
+climate [@galvez_2024], school engagement [@stefansson_2016], adolescent risks 
+and needs assessment [@strand_2019], student psychological climate 
+[@frazier_2015] and child well-being [@savahl_2023]. 
+
+Finally, bifactor methods are not new --- they have been around for 80 years or 
+so --- rather, they have been “rediscovered” and championed as a set of helpful 
+tools to rethink and refine measurement scales [@reise_2012]. The fact that a 
+bifactor analysis can be developed either using a confirmatory factor analysis 
+(CFA) framework or an item response theory (IRT) framework adds to their 
+flexibility and popularity [@reise_2012; @stucky_2015]. 
+
+## Study Goal
+
+Our goal is to illustrate how a bifactor modeling approach 
+can be helpful addressing an applied measurement problem. We will focus on three 
+scales designed to be used in middle and high school 
+needs assessment surveys and program evaluations. The scales measure the 
+constructs of school connectedness, academic motivation, and academic press (aka 
+academic expectations), all of which have been identified in the literature 
+as indicators of a positive school climate [@bates_2026].  
+
+The scales and items are listed as follows:
+
+**School Connectedness**
+
+1. I feel close to people at my school
+2. I am happy to be at my school
+3. I feel like I am a part of my school
+4. I feel safe at my school
+5. In general, I am proud to be a student at my school
+
+**Academic Efficacy**
+
+1. I have a positive attitude toward school
+2. I am performing to the best of my ability in school
+3. I feel I have made the most of my school experiences so far
+4. I like the challenges of learning new things in school
+5. I am confident in my ability to manage my school work
+6. I feel my school experience is preparing me well for adulthood
+
+**Academic Press**
+
+1. My school sets high standards for academic performance for all students
+2. Students at my school respect others who get good grades
+3. Students at school try hard to improve their school work
+4. Students at school believe they can achieve the academic goals that have 
+    been set for them
+5. My time at school is organized to help me do my best in my classes
+6. Decisions at my school always focus on what is best for learning
+    
+The response scale for all items is *Strongly disagree* (1), *Disagree* (2), 
+*Can't decide* (3), *Agree* (4), and *Strongly agree* (5). 
+
+### Research Questions
+
+In this example, we plan to rethink the traditional way these scales have 
+been analyzed and scored. Using bifactor modeling techniques, we explore three 
+questions/hypotheses about the scales that may have implications for 
+alternative views of scale scoring and use in practice:
+
+1. Is there a **general factor** that runs across the scales? Because the scales 
+are designed as measures of a school climate construct, our hypothesis is that 
+there is a meaningful general factor underlying the scale set.
+2. Can we re-think our concept of the **reliability** of the scales? For 
+example, does our assessment of scale reliability change when using 
+**model-based reliability coefficients** vs. using the traditional 
+**coefficient alpha** that has been used historically?
+3. Are there **revised scoring implications** for the scales? More specifically,
+does **bifactor model-based reliability** change how we approach the traditional
+scoring rules used for the scales? 
+
+## Load Packages and Data File
+
+For this analysis we use IRT bifactor methods as implemented in the *mirt* 
+package [@chalmers_2012]. In addition, we use the *BifactorIndicesCalculator* 
+[@dueber_2025] package which is designed to compute the various 
+bifactor indices we discuss below. We load the packages with the following 
+commands:
+
+```{r}
+#| echo: TRUE
+#| warning: FALSE  
+#| message: FALSE
+library(mirt)
+library(BifactorIndicesCalculator)
+```
+
+The data for our example came from 918 middle and high school students. We read 
+the data file as follows:
+
+```{r}
+#| echo: TRUE
+data <- read.csv("bifactor.csv", 
+                 header = TRUE, 
+                 sep=",")
+```
+
+## Analysis Strategy
+
+We structure our analysis strategy following recommendations by @li_2025, 
+@reise_2018, and @rodriguez_2016a. 
+
+### Model Fitting
+
+As a first step in our analysis, we fit a *one-factor model* to all items. 
+This model is a 'baseline' that gives us a sense about how all the items load
+on a general factor and how well that model fits the data. Factor loading 
+results from this model are also used in model comparisons and in bifactor 
+indices calculations.
+
+The second model we fit is a *restricted bifactor model*. This model 
+specifies that the covariance among a set of item responses can be accounted for
+by a single general factor that reflects the common variance running among all 
+items and a set of group factor (sometimes referred to as specific factors) 
+that reflect additional variance attributed to each group factor. It is 
+assumed that the general factors and group factors are all orthogonal 
+(uncorrelated). This orthogonality allows for a partitioning of variance that is 
+necessary in the computation of bifactor indices discussed below. 
+
+Following suggestions of @maydeu_2015, we assess the overall fit of both 
+models using two indices: root mean square error of approximation 
+(RMSEA) and standardized root mean square residual (SRMR). The RMSEA is 
+computed from the M2\* limited information fit statistic for 
+ordinal data [@cai_2013] (it is like a chi-square). RMSEA values ≤ .08 are
+generally taken to indicate adequate fit, while values ≤ .05 indicate a close
+model fit. The SRMR is a measure of the difference between actual correlations 
+of items and model-implied correlations with smaller values indicating closer 
+model-data fit. SRMR values ≤. .05 generally suggest an adequately fitted model.
+
+### Bifactor Indices
+
+Once a plausible bifactor model has been fit, a number of important indices are 
+available to assist in informing our research questions [@reise_2012;
+@rodriguez_2016a]. We discuss them in some detail in the context of our research 
+questions as follows:
+
+**Question 1. Is there a general factor that runs across the scales?**
+
+**Explained common variance (ECV):** The ECV index expresses the percent of 
+common variance explained by the general factor in a bifactor model; it is a 
+unidimensionality index that is directly related to the strength of the general 
+factor.
+
+The ECV equation is:
+
+$$
+\text{ECV} = \frac{\sum_{i=1}^{p} \lambda_{i, \text{general}}^2}{\sum_{i=1}^{p} 
+\sum_{k=1}^{m} \lambda_{i, k}^2}
+$$
+
+where the numerator represents the total common variance attributable to the 
+general factor and the denominator represents both general factor common
+variance and common variance attributable to group factors (in our case the 
+three subscales). Thus, the ECV is expressed as the proportion of common variance
+attributable to the general factor with higher values indicating a stronger 
+general factor. 
+
+**Percent of Uncontaminated Correlations (PUC):** The PUC index is used in 
+conjunction with the ECV index to further assess dimensionality. The PUC 
+measures the proportion of item-to-item correlations in a scale that are 
+influenced by only one latent source (the general factor) without being 
+"contaminated" by multidimensionality (group/specific factors). Higher values 
+for the PUC indicate that a higher percentage of correlations are not 
+contaminated by the correlations that measure both the general and group 
+factors.
+
+The PUC equation is:
+
+$$
+PUC = 1 - \frac{\sum_{j=1}^{k} \frac{p_j (p_j - 1)}{2}}{\frac{p (p - 1)}{2}}
+$$
+where $p$ is the total number of items in the scale, $p_{j}$ is the number of 
+items that load on a specific group factor $j$, $k$ is the total number of 
+group factors, $\frac{p(p-1)}{2}$ represents the total number of unique item 
+correlations, and $\frac{p_{j}(p_{j}-1)}{2}$ represents the number of correlations 
+confounded ("contaminated") by multidimensionality. Subtracting the right side 
+value from 1 gives the proportion of uncontaminated correlations.
+
+**Average Relative Parameter Bias (APRB):** The APRB helps determine how much 
+the estimated general item factor loadings are influenced by the inclusions of 
+group factors in a bifactor model compared to a simpler unidimensional model. It 
+is computed by taking the difference between an item’s loading on the general 
+factor in a bifactor model and the item’s loading on the unidimensional model, 
+then dividing that difference by the general factor loading. 
+The APRB is that difference averaged over all items. 
+
+The ARPB equation is:
+
+$$
+ARPB = \frac{1}{k} \sum_{i=1}^{k} \left| \frac{\lambda_{i(uni)} - \lambda_{i(gen)}}{\lambda_{i(gen)}} \right|
+$$
+
+where $\lambda _{i(uni)}$ is the item's loading in the unidimensional model,
+$\lambda _{i(gen)}$ is the general factor loading of that item in the bifactor 
+model, and $k$ = total number of items.
+
+**2. Can we re-think our concept of the reliability of the scales?**
+
+Bifactor analysis [@reise_2012] popularized model-based reliability by providing 
+a framework to estimate the unique internal consistency of both the 
+general factor and group factors simultaneously [@reise_2013]. *OmegaH* and 
+*OmegaHS* are reliability indices.
+
+### OmegaH
+
+Omega hierarchical measures the amount of variance in observed scores that is 
+accounted for by the general factor after controlling for the variance explained 
+by the group/specific factors. It also can be interpreted as the portion of true 
+score variance solely due to the general construct. A value of 0.80, for 
+instance, implies that 80% of the variance in the total scale score is accounted 
+for by the general factor, and not the specific group factors or measurement 
+error. 
+
+The following equation shows how $\omega$-hierarchical is computed once a model
+has been fitted. 
+
+$$
+\omega_H = \frac{(\sum \lambda_{general})^2}{(\sum \lambda_{general})^2 + 
+(\sum \lambda_{SC})^2 + \sum \lambda_{AE})^2 + \sum \lambda_{AP})^2 + \sum (1 - h_i^2)}
+$$
+The components of the equation are defined as follows:
+
+- The numerator term ${(\sum \lambda_{general})^2}$ is the sum of the general
+factor loadings squared. It represents the general score variance explained as 
+a function of the item factor loadings. 
+
+- The denominator term 
+${(\sum\lambda_{general})^2 +  
+(\sum \lambda_{SC})^2 + \sum \lambda_{AE})^2 + \sum \lambda_{AP})^2 + 
+\sum (1 - h_i^2)}$ 
+is the sum of the general factor loadings squared, group factor loadings 
+squared, and the sum of the error (1 - communality).
+
+### OmegaHS
+
+Omega hierarchical subscale coefficients represent the proportion of subscale 
+score variance attributable to a specific group factor, after removing variance 
+explained by the general factor. It indicates if a subscore has enough unique, 
+reliable variance to be useful beyond the total score.
+
+The following equation shows how omega hierarchical subscale is computed once a 
+model has been fitted. 
+
+$$
+\omega_{HS} = \frac{(\sum_{i=1}^{k} \lambda_{\text{group}})^2}{(\sum_{i=1}^{k}  
+\lambda_{general})^2 + (\lambda_{\text{group}})^2 + \sum_{i=1}^{k} \sum (1 - h_i^2)}
+$$
+
+The components of the equation are defined as follows (note: this equation is 
+for each group):
+
+- The numerator term ${(\sum_{i=1}^{k} \lambda_{, \text{group}})^2}$ is the sum 
+of the group factor loadings squared. It represents the score variance for that
+group explained as a function of the item factor loadings. 
+
+- The denominator term 
+${(\sum \lambda_{general})^2 + (\sum \lambda_{group})^2 + \sum (1 - h_i^2)}$ 
+is the sum of the group factor loadings squared and the sum of the group error 
+(1 - communality).
+
+## The Analysis
+
+The path diagram guiding our primary data analysis plan is shown in Figure 1. 
+Individual measured items are listed in rectangles, whereas constructs (factors) 
+are shown in ellipses. From a bifactor perspective, the important part of this 
+illustration is that item responses are influenced by two sources --— a general 
+construct and a group construct to which an item belongs. For example, a 
+student’s response to Item Connect.1 (“I feel close to people at my school”) is
+influenced by both the general school climate construct and the group school 
+connectedness construct as indicated by the two arrows coming into the School 
+Connectedness (SC) Connect.1 rectangle. 
+
+![Figue 1. Path Diagram for the Bifactor Model](bifactor_model.png){width="75%"}
+
+To test whether the items measure the group construct to which they were 
+attached (e.g., academic motivation) as well as the general school climate 
+construct, we examine and compare both a one-factor model (where each item 
+loads on only one general factor) and a bifactor model (where each item loads 
+on both the general factor and one group factor). 
+
+### One-Factor Model
+
+We start our analysis by running a one-factor model using the following 
+*mirt* syntax:
+
+```{r}
+#| echo: true
+uni.mod <- mirt(data = data, 
+                model = 1, 
+                verbose = FALSE, 
+                itemtype = 'graded', 
+                SE = FALSE)
+```
+
+Next, we call for model fit indices:
+
+```{r}
+#| echo: true
+options(digits = 3)
+M2(uni.mod, 
+   type = "M2*", 
+   QMC = TRUE)
+```
+
+Our obtained coefficients of RMSEA = .060 and SRMSR = .104 present 
+a mixed picture about this model. Although the RMSEA value is well within 
+acceptable cutoff boundaries, the SRMSR value does not meet a recommended 
+cutoff. However, technically a model is not acceptable if any major fit index 
+falls outside the recommended range. Despite the fact that this is not a good 
+fitting moel, it is important in the next few steps.
+
+### Bifactor Model
+
+The following *mirt* syntax runs a bifactor model:
+
+```{r}
+#| echo: true
+specific <- c(1,1,1,1,1,
+              2,2,2,2,2,2,
+              3,3,3,3,3,3)
+bi.mod <- bfactor(data = data, 
+                  model = specific, 
+                  verbose = FALSE, 
+                  itemtype = 'graded', 
+                  SE = TRUE)
+```
+
+We call for our bifactor model fit indices:
+
+```{r}
+#| echo: true
+options(digits=3)
+M2(bi.mod, 
+   type = "M2*", 
+   QMC = TRUE)
+```
+
+Our obtained coefficients of RMSEA = .037 and SRMSR = .051 both suggest that 
+this is an acceptably fitting model. 
+
+### List and Compare One Factor and BiFactor Standardized Loadings
+
+In the next step in the process, one-factor and bifactor model comparisons can 
+be substantively informed by an examination of factor loadings [@li_2025]. 
+Loadings provide granular insights into factor-item relations.
+
+#### A Quick Aside on Variance Partitionng and Factor Orthogonality
+
+Before we start an examination of loadings, however, we should present a brief 
+discussion about variance partitioning. This is a strength of bifactor 
+modeling and is a product of the orthogonality of factors in a bifactor model. 
+Orthogonality is the assumption that the general factor and the group factors 
+are completely uncorrelated (statistically independent). This restriction allows 
+the model to clearly separate and quantify how much unique variance in an item 
+is driven by the general factor versus the item's group factor.  
+
+We illustrate this at the item level. For a standardized item $i$, its total 
+variance can be partitioned as follows: 
+
+1.	*General Factor Variance:* The proportion of variance explained by the 
+overarching, construct-wide factor. This is calculated as the square of the 
+standardized loading on the general factor ($\lambda_{general}^2$). 
+2.	*Specific Factor Variance:* The proportion of variance uniquely captured by 
+the group (or subscale) to which the item belongs, controlling for the general 
+factor. This is calculated as the square of the standardized loading on the 
+group factor ($\lambda_{group}^2$). 
+3.	*Measurement Error:* The remaining variance not accounted for by any of the 
+latent factors. This represents unreliability and unique item variance, 
+calculated as $1 - (\lambda_{general}^2 + \lambda_{group}^2)$.  
+
+ The formula for the total variance of an item as a sum of constituent parts is:
+
+$$
+\small \text{Total Variance} = \lambda_{general}^2 + \lambda_{group}^2 + 
+(1 - \lambda_{general}^2 + \lambda_{group}^2) = 1.0
+$$
+
+To find out exactly what proportion of an item's variance comes from the 
+general factor, its associated group factor, and error, the above formula, 
+when applied to the item Connect.1, is instructive (see factor loading output
+below):
+
+$$
+\small \text{Connect.1 Total Variance} = .629^2 + .435^2 + .415 = 1.0
+$$
+Following through with the math, you get:
+
+$$
+\small \text{Connect.1 Total Variance} = .396 + .189 + .415 = 1.0
+$$
+where .396 is the variance accounted for by the general factor, .189 is the 
+variance accounted for by the group factor, and .415 is the remaining or 
+error variance.
+
+#### Factor Loadings
+
+Factor loading estimates for the both models are shown below. 
+
+```{r}
+#| echo: false
+#| include: false
+loadings_uni <- summary(uni.mod)$rotF
+loadings_bi <- summary(bi.mod)$rotF
+
+# Combine
+combined_loadings <- as.table(cbind(loadings_uni, loadings_bi))
+colnames(combined_loadings) <- c("One-Factor", "General", 
+                                 "Connectedness", "Efficacy",
+                                 "Press")
+```
+
+```{r}
+#| echo: true
+combined_loadings <- round(combined_loadings, 3)
+print(combined_loadings, zero.print = ".")
+```
+
+Focusing first on the "One-factor" coefficients and using a cutoff of 
+$\geq$ .50 [@li_2025], all items had a substantive relationship with the school 
+climate construct. The item with the lowest loading (.542) was Efficacy.2 (“I am 
+performing to the best of my ability in school”) and the item with the highest 
+loading (.860) was Connect.5 (“In general, I am proud to be a student at my 
+school”). All-in-all, despite the fact that the 
+one-factor model was not a good fitting model, item factor loadings were 
+acceptable.
+
+Turning to the "General" bifactor loadings, a similar picture obtains. Although 
+the loadings were slightly smaller compared to the One-factor loadings, all but 
+one for item Efficacy.5 (= .498) was $\leq$ .50. The largest general factor 
+loading = .818) was for item Efficacy.6 ("I feel my school experience is 
+preparing me for adulthood").
+ 
+Next, after controlling for the general factor, the loadings on group factors 
+were generally quite good (using a recommended minimal loading cutoff of 
+$\geq$ .30). Keep in mind that these loadings represent residual variance, that 
+is, variance shared after general factor variance has been accounted for. It is 
+generally expected that group factors will smaller than general factor loadings, 
+although in our case there are some exceptions (Efficacy.5, for example, has a 
+general factor loading =.498 and a group factor loading = .641;  Press.4 and 
+Press.5 show a similar pattern). These high factor loadings indicate that the 
+group constructs are plausible even after the effects of the general factor have 
+been partialled out. There is one loading pattern that is an exception. Although 
+the item Efficacy.6 group loading (=.135) is small, its loading on the general 
+factor is the largest General factor loading (again = .818). This means that 
+most of the variance accounted for in item Efficacy.6 can be attributed to the 
+general factor and very little can be attributed to the group factor. 
+
+After examining our factor loadings, our conclusion is that using a cutoff of 
+.50, all items had a substantive relationship with the school climate construct 
+(as indicated by both the One-factor and General factor loadings). Also, using a 
+cutoff of > .30, loadings on the group factors were acceptable for school 
+connectedness, for motivation (except for Efficacy.6 as we discussed above),
+and for academic press (except for Press.5). 
+
+### Examine Bifactor Indices
+
+Finally, we examine important bifactor indices that will help us answer our 
+research questions. 
+
+```{r}
+#| echo: false
+#| message: false
+#| warning: false
+#| cache: true
+#| include: false
+options(digits = 3)
+bi.indices <- bifactorIndices(Lambda = bi.mod, 
+                              UniLambda = uni.mod)
+```
+
+#### Model level Indices
+
+Our first research question is:
+
+1. Is there a **general factor** that runs across the scales?
+
+The three indices that help us answer the first question are ECV.G (explained
+common variance for the general factor), PUC (percent of uncontaminated 
+correlations), and OmgeaH.G (OmegaH for the general factor). We use the 
+following recommended cutoffs [@reise_2013] to decide if the scale items are 
+essentially unidimensional (the indices and their computational formulas are 
+discussed above). These authors suggest that when the PUC is lower than .80,
+an ECV value > .60 and an OmegaH value > .70 can serve as cutoffs to decide if
+the general factor in a bifactor model can be treated as essentially 
+unidimensional. Also, an ARPB index < .10 can be factored into our 
+dimensionality determination. Recall that the APRB is a measure of the average 
+difference between general factor loadings and unidimensional factor loadings; 
+it quantifies how much the loadings are biased if we ignore the group factors.
+
+Model level output from the *bifactorIndices* package are:
+
+```{r}
+#| echo: true
+options(digits=3)
+bi.indices$ModelLevelIndices 
+```
+
+The obtained values: 
+
+-   ECV.G = .645 indicates that the general factor explains 65% of the common 
+variance
+-   PUC = .706 indicates that 71 percent of the item correlations are 
+uncontaminated by measuring both general and group factors
+-   OmegaH = .818 indicates that 82 percent of the variance in the total score
+is true score variance (attributable to the general latent variable)
+-   ARPB = .094 falls in the range of acceptable bias.  
+
+Taken together and using recommended cutoff noted above, our obtained model 
+level indices support the argument that our three scales measure a general 
+factor in common (that it is unidimensional). 
+
+#### Factor Level Indices
+
+Our second research question is:
+
+2. Can we re-think our concept of the **reliability** of the scales? Does our 
+view of scale reliability change when using model-based coefficients?
+
+We start the discussion of this question by reporting coefficient alpha 
+($\alpha$) for each scale. Alpha is a traditional measure of internal 
+consistency reliability and is the method used most often in applied uses of the 
+scales. 
+
+-   School Connectedness: $\alpha$ = .870
+-   Academic Efficacy: $\alpha$ = .823
+-   Academic Press: $\alpha$ = .861
+
+Recall that $\alpha$ is an index indicating how well a group of questions 
+measures a single, overall concept. It can be interpreted as representing the 
+proportion of variance in a scale that is attributable to true underlying 
+differences between respondents, rather than random measurement error. 
+
+For example, the obtained $\alpha$ = .87 for the school connectedness scale 
+can be interpreted as indicating that 87% of the differences in student scores 
+reflect actual differences in their true scores. The remaining 13% is due to 
+random noise (e.g., guessing, fatigue, or poorly worded questions. Similarly, 
+the obtained $\alpha$ = .82 for academic efficacy can be interpreted as 
+indicating that 82% of the true score variance reflects student differences, 
+whereas 18% is measurement error. Finally, the obtained $\alpha$ = .86 for 
+academic press can be interpreted as indicating that 86% of the true score 
+variance reflects student differences, whereas 14% is measurement error. Using 
+a cutoff of .70 as representing an acceptable level of reliability, we conclude 
+that items for each scale are internally consistent. 
+
+We now turn our attention to the model-based reliability indices shown in the 
+following output. To answer question 2, we focus on the OmegaH column using the 
+following guide for rows: G is $\omega_H$ for the general factor; S1 is 
+$\omega_{HS}$ for the school connectedness scale; S2 $\omega_{HS}$ for the 
+academic efficacy scale; and S3 is $\omega_{HS}$ for the academic press scale. 
+
+```{r}
+#| echo: true
+options(digits = 3)
+bi.indices$FactorLevelIndices
+```
+
+When interpreting these indices, keep in mind that they are a product of 
+the orthogonality of the scales. Thus,
+
+- *$\omega_H$* represents the proportion of variance in the total score that is
+attributable to the general factor alone.
+- Each *$\omega_{HS}$* represents the proportion of variance in a specific 
+subscale score attributed solely to the targeted group factor, after controlling 
+for the general factor. 
+
+Starting first with *$\omega_H$*, recall that it measures the amount of true 
+score variance in observed scores that is accounted for by the general factor 
+after controlling for the variance explained by the group/specific factors. Our 
+obtained value of .818 indicates that 82% of the variance in the 
+total scale score is accounted for by the general factor, and not the specific 
+group factors or measurement error. Another way of interpreting our finding 
+is to say that our $\omega_H$ index indicates that 82% of the reliable variance 
+in the total score is due specifically to the general school climate factor, 
+independent of the variance contributed by the specific subscale factors. 
+This is a higher-is-better index where a recommended cutoff of $\geq$ .80 
+indicates that the general factor is a reliable factor (we discussed this above 
+in Question 1). 
+
+Next we examine each of the $\omega_{HS}$ coefficients for the group factors. 
+These coefficients are residualized — each represents the proportion of 
+reliable variance in the group score after the general factor variance has been 
+partialed out. Because they are based on residuals, $\omega_{HS}$ values tend to 
+be smaller and thus cutoff recommendations tend to be smaller. For example, a 
+cutoff of $\geq$ .30 indicates that the group factor explains a meaningful 
+amount of unique reliable variance and can be considered to have "added value", 
+whereas a value between .20 - .30 suggests that a group factor provides some 
+localized information, but should be interpreted with caution, usually in 
+conjunction with the general factor [@smits_2015]. We need to add here that 
+recommendations in the literature about subscale cutoffs is quite variable and 
+appears to depend on the type of (or purpose for) use. Our cutoffs are at the 
+low end of the recommendation spectrum.
+
+Two of our group factors have a value of $\omega_{HS}$ > .30 — Academic 
+Efficacy ( = .322) and Academic Press (= .334). This suggests that these scales 
+have meaning over and above the general school climate construct. 
+The coefficient for School Connectedness (= .262) falls into the "interpret 
+with caution" category. All-in-all, these are positive findings. In many 
+bifactor applications, $\omega_{HS}$ < .20 values are common, which can create 
+interpretation challenges.
+
+In addition, the coefficients in the Omega column of the above table are 
+are model-based equivalents of coefficient alpha. Like alpha, they are 
+"composite" reliability indices where composite means they measure the overall 
+reliability of a set of items rather than the reliability of a single item. 
+
+The coefficients for each scale are:
+
+-   School Connectedness: $\alpha$ = .870; $\omega$ = .910;
+-   Academic Efficacy: $\alpha$ = .823; $\omega$ = .892)
+-   Academic Press: $\alpha$ = .861; $\omega$ = .917
+
+You will note that the coefficients are 'in the same ballpark'. The key 
+difference between them is due to how they are computed. Alpha uses item and 
+scale variances in its computation. Omega is based on a factor analytic 
+approach, and uses factor loadings to estimate the variance components needed to
+estimate reliability. The general consensus is that because it is model-based, 
+Omega provides a more accurate, robust, and realistic estimate.
+
+Finally, the answer to question 2 — Can we re-think our concept of the 
+reliability of our scales? — is relatively straight-forward. If we focus on 
+coefficient alpha (or Omega, for that matter), our conclusion is that because 
+each of the reliability coefficients exceed a $\geq$ .70 cutoff, the individual 
+scales can be considered as reliable. However, that picture changes if we look 
+at reliability in the bifactor context. What we discover is that we have 
+strong general factor that accounts for 82% of the observed total score variance 
+that is true score variance. It is a reliable general factor. Once the true 
+score variance attributed to the general factor is accounted for, individual 
+group true score reliability is attenuated. We see that in the smaller
+$\omega_{HS}$ coefficients.
+
+#### Item Level Indices
+
+Finally, we use an an index — item-level explained common variance (I-ECV) — to 
+identify items that are predominantly influenced by the general factor with 
+little group factor influence [@stucky_2015]. Specifically, the I-ECV  measures 
+the proportion of an item's common variance explained by the general factor, 
+relative to its group factor.
+
+The formula for the I-ECV is:
+
+$$\text{I-ECV}_j = \frac{\lambda_{Gj}^{2}}{\lambda_{Gj}^{2} + \sum_{s=1}^{m}\lambda_{sj}^{2}}$$
+
+where the numerator $\lambda_{Gj}^{2}$ is the item factor loading on the general 
+factor squared, and the denominator $\lambda_{Gj}^{2} + \sum_{s=1}^{m}\lambda_{sj}^{2}
+and $\lambda_{Gj}^{2} + \sum_{s=1}^{m}\lambda_{sj}^{2}$ is the item factor 
+loading on the general factor plus the sum of squared factor loadings for the 
+other items in the group.
+
+The I-ECV has a couple of uses. First, it flags items that appear to 
+predominantly measure the general factor, but do not appear to  be a measure of 
+their group factor in any substantive way. Second, results from the I-ECV 
+analysis can inform the construction of a shorter scale that can be used as a 
+proxy for the full scale [@stucky_2015]. 
+
+```{r}
+#| echo: true
+options(digits = 3)
+bi.indices$ItemLevelIndices
+```
+
+Using a recommended cutoff value of .85 [@stucky_2015], two items have 
+non-trivial I-ECV values: Efficacy.6 (= .974) and Press.5 (= .902). We saw 
+evidence of these high I-EVC values in the group factor loadings for each item 
+where Efficacy.6 = .135 and Press.5 = .246. Because of the dominance of the 
+variance accounted for by the general factor in these items, they should 
+probably be excluded from group scale scores.
+
+A second helpful item level index is the item relative parameter bias 
+(I-RPB). The I-RPB compares an item's loading on the general factor to its 
+loading on the unidimensional model.
+
+The formula for the I-RPB is:
+
+$$ \text{I-RPB} = \frac{\lambda_{uni} - \lambda_{gen}}{\lambda_{gen}} $$
+Where $\lambda_{uni}$ is the standardized factor loading in the unidimensional 
+solution, and $\lambda_{gen}$ is the general factor loading in the bifactor 
+solution. The I-RPB tells you the exact distortion for a specific item; if an 
+item's loading changes significantly when going from the bifactor model to the 
+unidimensional model it has high bias.
+
+We can see the relationship between unidimensional and general factor loadings 
+and the I-RPB. The loadings for Press.5 for the unidimensional model is .747 and 
+is .744 on the general factor. Using the above equation, the I-RPB for this item 
+is a very small .004. The difference between the Press.3 unidimensional loading 
+of .692 and the general factor loading of .554 is quite large, resulting in a 
+high I-RPB of .225. The suggested cutoff for an acceptable I-RPB is ≤ .15, which 
+implies that the differences between loadings is slight meaning that the item 
+can be safely used in a total, unidimensional score. A score > .15 indicates 
+that the multidimensionality implied by the bifactor model is too strong to 
+ignore and forcing the item into a unidimensional score distorts the item's true
+meaning. Items Press.2, Press.3, and Press.4 exceed the cutoff. Because the 
+item's variance is significantly tied to the specific subscale, researchers are 
+justified in scoring and interpreting that subscale independently. If multiple 
+items in the same domain display I-RPB values \(> .15\), it indicates the 
+subscale provides unique, actionable information that is clinically or 
+practically meaningful, independent of the general factor.
+
+Lastly, our question 3 is:
+
+3. Are there **revised scoring implications** for the scales?
+
+Ultimately, our interest in these scales is in the student scores they produce. 
+We use these scores for a number of purposes: (1) in developing school-wide
+programs that address school climate (as measured by school connectedness, 
+academic efficacy, and academic press, (2) in evaluating those programs using 
+structured evaluation designs, and (3) in some instances, flagging students who 
+might be in need of individualized attention for, say, problems with academic 
+efficacy, and using that scale to track outcome progress over time. 
+
+Historically, the scales have been scored as sum scores (or mean scores) using 
+coefficient alpha as a justification for that scoring strategy. There has not 
+been consideration given to the fact that the individual scales might measure a 
+larger construct that also might be helpful in applied settings — evaluating a 
+program designed to improve school-wide climate, for example.
+
+Based on our bifactor results, we make the following recommendations about 
+scoring these scales:
+
+-   **School climate:** We recommend that scale users compute a composite score 
+for all items. Results indicate that the general factor is a
+strong factor and that, despite the multidimensionality in the data, a total 
+composite score is viable.
+-   **School Connectedness:** We noted above that the $\omega_{HS}$ = .262 puts 
+it in the category "interpret with caution" category. However, we still 
+think this scale has added value and could be used for specific planning and/or 
+evaluation tasks in a school setting. 
+-   **Academic Efficacy:** A composite score for this scale is acceptable. One 
+consideration has to do with the Efficacy.6 item. It has a low loading on the 
+efficacy factor and a high loading on the general factor. Also, consistent with 
+this loading pattern, the I-ECV a very high with nearly 97% of the variance in 
+this item explained by the general factor. As we noted above, this item should 
+probably be excluded from the scale's scoring.
+-   **Academic Press:** A composite score for this scale is acceptable. Again, 
+consideration needs to be given to including Press.5 item. It has a low 
+loading on the press factor and a high loading on the general factor. Also, the 
+I-ECV is high with just over 90% of the variance in the item explained by the 
+general factor. This item should probably be excluded from the scale's scoring.
+
+## Conclusions
+
+We hope this vignette provides an accessible example of how 
+using bifactor modeling in assessing scales designed for use in school settings
+has benefits. Taking a broader view, we think bifactor methods are potentially 
+highly useful to social work measurement researchers, primarily because it 
+allows them to simultaneously measure a broad, underlying concept (like school 
+climate) while capturing the unique variance of specific dimensions (like school 
+connectedness, academic efficacy, or academic press).
+
+Some key benefit of bifactor modeling social work measurement include:
+
+-   **Clarifying Dimensionality:** Many social work scales (e.g., life 
+satisfaction, trauma symptoms, and social functioning) measure complex, 
+multifaceted behaviors. A bifactor model explicitly tells a researcher whether 
+a scale is better represented by one single composite score or by multiple,
+distinct subscale scores.
+-   **Isolating General vs. Specific Effects:** Researchers can determine how 
+much of a client's response is driven by the general construct versus a specific 
+subscale. In practical use, this distinction is critical for evaluating whether 
+a targeted interventions impacts the broad condition or only specific areas.
+-   **Improving Precision:** By parsing out general variance, researchers can 
+see whether specific subscales provide any useful information beyond 
+the general construct. If the general factor accounts for most of the variance, 
+it guides the practitioner to rely on the total score rather than 
+over-interpreting minor subscale differences.
+-   **Handling Multidimensionality:** Social work instruments can be 
+inadvertently multidimensional due to factors like varying item wording 
+(e.g., positively vs. negatively framed statements). Bifactor modeling can 
+account for this nuisance variance safely, preventing the incorrect assumption 
+that an instrument is strictly unidimensional.
+
+## References
+

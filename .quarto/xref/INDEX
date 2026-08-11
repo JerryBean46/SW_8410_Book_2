@@ -1,0 +1,53 @@
+{
+  "index.qmd": {
+    "index.html": "310322cd"
+  },
+  "intro.qmd": {
+    "intro.html": "45ef65fc"
+  },
+  "Prelims.qmd": {
+    "Prelims.html": "0033a843"
+  },
+  "CTT.qmd": {
+    "CTT.html": "ab4e7c55"
+  },
+  "EFA1.qmd": {
+    "EFA1.html": "8047573f"
+  },
+  "CFA1.qmd": {
+    "CFA1.html": "75c5fe3d"
+  },
+  "CFA2.qmd": {
+    "CFA2.html": "456db4cb"
+  },
+  "MI.qmd": {
+    "MI.html": "68904513"
+  },
+  "IRT1.qmd": {
+    "IRT1.html": "b842ceab"
+  },
+  "IRT2.qmd": {
+    "IRT2.html": "e45a53e7"
+  },
+  "DIF_DTF.qmd": {
+    "DIF_DTF.html": "6501d015"
+  },
+  "Bifactor.qmd": {
+    "Bifactor.html": "fec06d4a"
+  },
+  "Reliability.qmd": {
+    "Reliability.html": "495c2066"
+  },
+  "Introduction.qmd": {
+    "Introduction.html": "65963d44"
+  },
+  "Models.qmd": {
+    "Models.html": "511fe0a0"
+  },
+  "CFA_IRT.qmd": {
+    "CFA_IRT.html": "e219c4b9"
+  },
+  "Constructs.qmd": {
+    "Constructs.html": "e079320b"
+  }
+}

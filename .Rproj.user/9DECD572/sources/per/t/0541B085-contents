@@ -1,0 +1,1050 @@
+---
+title: Reliability
+subtitle: "SW 8410: Measurement and Scale Development in the Social Sciences"
+author:
+  name: Jerry Bean & Natasha K. Bowen
+  affiliation: 
+    name: The Ohio State University
+date: "`r Sys.Date()`"
+execute:
+  cache: true
+  warning: false
+  message: false 
+format:
+  html:
+    citations-hover: false
+    toc: true
+    toc-expand: true
+    toc-location: left
+    html-math-method: katex
+    theme: cosmo
+    embed-resources: true
+    include-in-header:
+      - text: |
+          <style>
+          figcaption {
+            font-size: 1.0em; /* Sets size relative to body text */
+          }
+          </style>
+bibliography:
+  - references.bib
+  - packages.bib
+csl: apa.csl
+---
+
+## Introduction
+
+Given the importance of the decisions that social workers make in their daily 
+practice, we take the position here that any measurement tool supporting a
+decision should be the product of an argument-based validity assessment 
+process. Argument-based validity in social work measurement research focuses on 
+building a logical case --- a validity argument --- to justify the 
+interpretation and use of scores [@bowen_2008]. The basic principles of 
+argument-based validity are elaborated in the most recent *Standards for 
+Educational and Psychological Testing* [@standards_2014]. The various components 
+of argument-based validity are shown below:
+
+![Figure 1. Elements of Argument-based Validity](validity_arguments.jpg)
+
+In this vignette, we focus on scale reliability which is a component of the
+'evidence based on the internal structure of a scale' argument. Scale (or test) 
+reliability is truly a cornerstone of argument-based validity. Reliability 
+assesses the consistency, stability, and precision of measurements, all of which 
+are necessary prerequisites for drawing valid inferences. In argument-based 
+validity, reliability provides the foundational evidence needed to support the 
+claim that a test or scale measures a construct accurately across different 
+times, settings, raters, or respondents. The following quote captures the 
+importance of reliability to a validity argument:
+
+"... It should be recognized that the level of reliability of scores 
+has implications for validity. Reliability of data bears on the generalizability
+or dependability of the scores and/or the consistency of classifications of 
+individuals derived from the scores. To the extent that scores are not 
+consistent across replications of the testing procedure (i.e., to the extent
+that they reflect random errors of measurement), their potential for accurate 
+prediction of criteria, for beneficial examinee diagnosis, and for wise decision
+making is limited" [@standards_2014, p.34-35].
+
+## Reliability in Social Work Measurement
+
+Social work practitioners regularly use scales to inform decisions
+they make about clients. Making a decision about the level of depression or 
+anxiety a client is experiencing could require the use of a diagnostic or 
+screening scale (the PHQ-9 or GAD-7, for example). In a larger 
+context, a school social worker responsible for school-wide prevention 
+programming could use the results of a needs assessment to design interventions. 
+Such an assessment would require collecting student data using carefully 
+designed scales dealing with diverse areas of potential need (e.g., school 
+climate, bullying, safety). The list of possible use for measurement scales in 
+practice is endless --- social workers use them everyday in the real world. Some 
+impacts of measurement reliability in social work practice measurement 
+include:
+
+- **Accurate Decision-Making:** Reliable tools can ensure that data 
+gathered regarding client needs, strengths, and barriers are consistent over 
+time and settings. Unreliable tools and scales cloud the accuracy of clinical or
+practice decision-making.
+
+- **Effective Monitoring and Evaluation:** Reliable measurements allow 
+practitioners to track client progress accurately. If an instrument is 
+unreliable, changes in client scores might reflect a faulty tool rather than 
+real improvements in a client’s outcome.
+
+- **Confidence in Outcomes:** The first two impacts lead to this --- if we use 
+reliable instruments to guide our practice decision-making and use reliable 
+tools to track and monitor client outcomes, we increase our confidence that 
+our assessment of those client outcomes is accurate and consistent. 
+
+## Goal of the Vignette
+
+Measurement reliability is an extensive topic. @revelle_2019 describe these 
+alternative estimates of reliability: test-retest 
+of total scores, alternate forms, split-half using a Spearman-Brown adjustment 
+for test-length, and internal consistency reliability.  In this vignette, our 
+focus is on two measures of **internal consistency reliability** --- coefficient 
+alpha and the family of model-based omega coefficients. Internal consistency 
+reliability measures how well different items on a test, survey, or scale relate 
+to each other and measure the same underlying construct. 
+
+## Coefficient Alpha
+
+Coefficient alpha is extremely popular and widely used in the social sciences
+[@raykov_2019]. It is probably the coefficient you are most used to seeing in a
+measurement research article. Alpha has its roots in the Classical Test Theory 
+(CTT) measurement framework [@devellis_2006; @allen_yen_2002]. It is derived 
+from the key components of CTT which state that an observed score (O) for a 
+respondent or test-taker is the sum of a true score (T) and measurement error 
+(E). $$ O = T + E $$
+This equation, when expressed in variance terms, defines reliability as the 
+proportion of total variance in an observed score (which is typically a 
+composite score or a sum score) that is attributed to true score variance:
+
+$$\small \text{Reliability} (R_{xx}) = \frac{\text{True Score Variance}}
+{\text{Observed Score Variance}} = \frac{\sigma^2_T}{\sigma^2_O}$$
+
+One problem with the above equation is that a true score, and therefore true 
+score variance, is latent. This creates a challenge in the estimation of 
+internal consistency reliability based on the CTT model. The coefficient alpha 
+equation shown below deals with the unknown true score variance by utilizing 
+observed item variances and total test variance to calculate the ratio of true 
+score variance to total variance [@allen_yen_2002]. The classic equation for 
+coefficient alpha reliability is:
+
+$$ \alpha = \frac{k}{k-1} \left( 1 - \frac{\sum_{i=1}^{k} 
+\sigma_{y_i}^2}{\sigma_x^2} \right) $$
+
+The following are the key elements in this equation:
+
+- The term $\sigma_x^2$ is the variance of the total composite score. It 
+contains both *true score variance* and *error variance*.
+
+- The term $\sum_{i=1}^{k}\sigma_{y_i}^2$ is the sum of the variances of each 
+item. This represents the unshared or unique variance for items. 
+
+- The term $\frac{\sum_{i=1}^{k}\sigma_{y_i}^2}{\sigma_x^2}$ is the variance 
+ratio. It compares the sum of individual item variability to total test 
+variability. Subtracting this term from 1 yields the proportion of variance
+explained by the covariances between items. If items do not correlate at all,
+$\sigma_x^2$ = $\sigma_{y_i}^2$ the ratio becomes 1, and $\alpha$ becomes 0.
+
+- Finally, the term $\frac{k}{k-1}$ is a correction for the number of items. 
+Because a sample variance is a biased estimator of the population variance,
+this term adjusts the estimate upwards. It also accounts for the fact that as 
+you add more items to a test, the reliability tends to increase, even if the
+average correlation between items remains the same.
+
+In summary, coefficient alpha is interpreted as a measure of the internal 
+consistency or reliability of a set of scale items, indicating how closely 
+related the set of items is as a group. It estimates the degree to which items 
+measure the same underlying construct, with higher values (closer to 1.0) 
+indicating higher internal consistency. Various threshold values have been put
+for use in interpreting the adequacy of the reliability of a scale based alpha
+with >= .70 being the most commonly cited value [@nunnally_1994; see 
+@lance_2006 for an interesting discussion about alpha cutoffs].
+
+### Key Assumptions 
+
+Accurate estimation of coefficient alpha relies on meeting two assumptions: 
+unidimensionality and tau-equivalence. Unidimensionality refers to the 
+assertion that a set of items measure a single underlying construct. Stated 
+differently, unidimensionality assumes the one, and only one, factor accounts
+for the correlations between items. Tau-equivalence assumes all items measure 
+the same underlying construct equally well. It also assumes that measurement 
+errors are uncorrelated with each other and with the latent variable. In factor 
+analysis terms, tau-equivalence is reflected in equal factor loadings or, stated 
+differently,it assumes that all items on a scale measure the underlying 
+construct with equal precision.
+
+Violating unidimensionality is generally considered worse for coefficient alpha 
+than violating tau-equivalence. Violations of tau-equivalence typically cause 
+minor negative bias (underestimation) of alpha, whereas violations of 
+unidimensionality (multidimensionality) lead to serious, ambiguous 
+interpretations of what the coefficient actually represents. 
+
+### Summary Comments about Coefficient Alpha
+
+Despite its popularity, coefficient alpha has had its critics [@mcneish_2018; 
+@sijtsma_2009; @hoekstra_2019]. Key criticisms and limitations of coefficient 
+alpha include:
+
+- **Does Not Measure unidimensionality:** A high alpha value does not guarantee 
+that a scale measures only one latent construct. A scale with multiple 
+dimensions can still produce a high alpha.
+- **Over-sensitive to Test Length:** Coefficient alpha increases with the number 
+of items, meaning very long, redundant tests can appear highly reliable, even if 
+they possess low-quality items.
+- **Violations of Tau-Equivalence:** If items do not measure the construct with 
+equal precision (i.e., tau-equivalence does not hold), alpha will likely 
+underestimate the true reliability. This is a common problem in using alpha.
+- **Ignores Correlated Errors:** If items share common variance due to factors 
+other than the main construct (e.g., similar phrasing), alpha can misrepresent 
+the scale's true reliability.
+- **Sample Sensitivity:** Coefficient alpha depends on the variance of the 
+sample in its computation; a homogeneous group (low variance) will result in a 
+lower than a heterogeneous group.
+
+Finally, notwithstanding its critics, coefficient has been a mainstay in 
+reliability reporting for the past half-century (or more) [@hayes_2020] and does
+not appear to be going away [@savalei_2019]. The following attributes account, 
+in part, for its popularity and persistence:
+
+- **Simplicity:** It is easy to calculate and requires only one test or scale
+administration. 
+- **Accessibility:** All major statistical packages include alpha in their 
+reliability options.
+- **Historical Dominance:** Coefficient alpha was popularized by Cronbach around
+1951, and since that time it became the standard measure for reliability in many
+fields (e.g., psychology, education, public health, social work. etc.). It is 
+the most commonly reported reliability statistic [@cho_2015; @raykov_2019].
+- **Durabilty:** Despite criticisms, coefficient alpha has been 
+durable, weathering the criticisms and persisting in popularity [@raykov_2019].
+
+## Model-based Reliability - The Omega Family
+
+Model-based reliability (specifically coefficient omega [@mcdonald_1999]) 
+emerged, at least in part, as a direct methodological response to the strict, 
+often unrealistic assumptions of tau-equivalence required by coefficient alpha 
+[@hayes_2020; @green_2009; @watkins_2017]. Although alpha assumes that 
+all items in a scale are essentially tau-equivalent (i.e., they measure the 
+construct on the same scale, meaning all factor loadings are equal), 
+real-world data often violate this, leading to violations of item uniformity and 
+underestimation of reliability.
+
+Model-based reliability refers to an estimation process that explicitly models
+the underlying structure of measurement data using a latent variable modeling 
+technique such as confirmatory factor analysis or item response theory 
+[@reise_2012]. Factor loading from these models are then used to 
+compute various omega reliability coefficients (discussed below). This
+approach to reliability stands in contrast to the alpha estimation approach
+using item correlations or item and total scale variances [@revelle_2019].
+
+As we note above, a strength of omega coefficients is that they do not require 
+that a tau-equivalence assumption be met. Factor loadings can be variable (this 
+is referred to as *congeneric* where items can measure the same construct but 
+they do not necessarily do so with the same precision). However, the assumption 
+of the unidimesionality and homogeneity of items is still required for omega
+coefficients. As is the case in estimating coefficient alpha, estimating omega 
+using multidimensional data makes interpretation difficult. 
+
+### McDonald's Omega
+
+The following equation is for the McDonald's omega coefficient. It is used to
+assess the reliability of a single scale. Coefficient omega can be defined as a
+factor analytic "model-based" estimate of the proportion of variance in the 
+unit-weighted total score (true score) attributable to all sources of 
+common variance [@rodriguez_2016a]. It is a model-based alternative to 
+coefficient alpha [@reise_2018].
+
+The equation for coefficient omega is:
+
+$$
+\omega = \frac{(\sum_{i=1}^{k} \lambda_i)^2}{(\sum_{i=1}^{k} \lambda_i)^2 + 
+\sum (1 - h_i^2)}
+$$
+
+The components of the equation are defined as follows:
+
+- The numerator term ${(\sum_{i=1}^{k}\lambda_i)^2}$ is the sum of item factor
+loadings squared. It represents the total score variance explained by the 
+common factor as a function of the item factor loadings. This can also be
+referred to as *true score variance*.
+
+- The denominator term ${(\sum_{i=1}^{k} \lambda_i)^2 + \sum (1 - h_i^2)}$ is 
+the sum of the item factor loadings plus the sum of errors (1 - communality).
+It represents the *total variance* of the observed scores (it is the sum of
+true score variance and total error variance).
+
+This ratio of *true score variance* explained by the common factor to *total 
+variance* is the omega reliability coefficient for the scale. It can be 
+interpreted, for example, as follows: $\omega$ = .85 means that 85% of the total 
+composite score is estimated to be true score variance, while the remaining 15% 
+is due to measurement error. 
+
+## Thoughts about Alpha and Omega
+
+Key Differences: 
+
+- **Assumptions:** Alpha assumes all items in a scale measure the same construct 
+(unidimensional) and contribute equally (tau-equivalent) to the estimate. 
+Violations of these assumptions can cause problems in the
+interpretation of alpha (i.e., alpha represents a lower bound of reliability
+when tau-equivalence is violated). Omega does not require the assumption of 
+tau-equivalence (items can be congeneric) but it does require that the scale 
+items measure the same construct. 
+- **Accuracy:** If the tau-equivalence assumption is are met, alpha and omega 
+are identical. However, if those assumptions are violated (common in social 
+work), omega is a more robust measure of internal consistency reliability. 
+- **Calculation Method:** Alpha is based on item and scale variance 
+(or inter-item correlations), while omega is calculated using factor loadings 
+from a Confirmatory Factor Analysis (CFA). 
+- **Use Cases:** Omega is generally preferred as it is less likely to produce a 
+biased reliability estimate than alpha. However, if an analysis of assumptions 
+indicates that tau-equivalence and unidimensionality assumptions are met, either 
+alpha or omega can be used [@savalei_2019].
+- **Reliability to model; Model to reliability:** In calculating alpha or omega, 
+the analysis flow is, to some extent, reversed. Alpha typically is assessed 
+before model fitting using item and scale variances its computation. Omega, on 
+the other hand, is assessed after a model has been fitted and it is computed 
+using factor loadings from the fitted model as described above.
+
+## Which to Use?
+
+Many recent researchers strongly recommend using  McDonald's omega over 
+Cronbach's alpha [@hayes_2020; @flora_2020; @watkins_2017; @mcneish_2018; 
+@revelle_2019]. However, it is important to note that sometimes the difference 
+between them is negligible, so the choice may not affect the results as much as 
+some researchers and practitioners believe (see @savalei_2019 for an extended 
+discussion about some key consideration in using alpha and omega). In fact, if
+the assumptions of tau-equivalence and unidimensionality hold for a scale, alpha 
+and omega are equivalent[@flora_2020].
+
+
+## Bifactor Model Reliability
+
+Bifactor analysis [@reise_2012] popularized model-based reliability by providing 
+a superior framework to estimate the unique internal consistency of both a 
+general, overarching factor and specific sub-scale factors simultaneously 
+[@reise_2013]. By allowing all items to load onto a general factor while 
+specific factors exist in parallel, it enables calculating $\omega$-hierarchical 
+($\omega_H$) and $\omega$-subscale ($\omega_{HS}$)) coefficients, moving beyond 
+simple sum-score reliability. 
+
+Key characteristics of bifactor models that have supported its popularization 
+include:
+
+- **Superior Fit:** Bifactor models frequently show better statistical fit for 
+multidimensional data compared to traditional higher-order models, driving their 
+adoption in psychology, personality, cognitive, and medical outcomes research. 
+We should note here that superior fit has also been an area of criticism, with 
+some critics arguing that bifactors have a best fit propensity, that is, they 
+will provide a best fit to almost any data [@bader_2022]
+- **Precision in Reliability:** They allow researchers to determine how much 
+variance in a score is due to the general factor vs. specific subdomain factors.
+This partitioning of variance is a powerful element of the next characteristic.
+- **Separating General and Specific Variance:** Bifactor models allow for the 
+calculation of reliability for a "general factor" while simultaneously 
+accounting for, and measuring, the variance of specific, narrower group factors.
+- **Validation Tool:** It has become standard for evaluating the structure of 
+complex constructs, facilitating the use of other model-based indices like 
+Explained Common Variance (ECV) to determine if a set of items can be treated as 
+essentially unidimensional [@reise_2018; @rodriguez_2016a; @rodriguez_2016b].
+
+Keep in mind that a bifactor model is typically used to assess how multiple
+scales might share variance common to a general factor that influences 
+all items, and how they share variance common to a group factor (sometimes 
+called a specific factor). For example, in the analysis described below we 
+hypothesize that items on the three scales (academic motivation, school 
+connectedness, and academic press) not only measure each construct (group 
+factor) but also measure a general factor we call school climate 
+(see @bates_2026). The general factor and group factors are kept 
+orthogonal in the estimation process (orthogonality means that the latent 
+factors are uncorrelated with each other). Because they are orthogonal, each 
+factor --- both the general and each group factor --- provides completely 
+separate information about the construct through factor loadings.
+
+#### OmegaH
+
+The following equation shoes how $\omega$-hierarchical is computed once a model
+has been fitted. 
+
+$$
+\omega_H = \frac{(\sum \lambda_{general})^2}{(\sum \lambda_{general})^2 + 
+(\sum \lambda_{AM})^2 + \sum \lambda_{SC})^2 + \sum \lambda_{AP})^2 + \sum (1 - h_i^2)}
+$$
+The components of the equation are defined as follows:
+
+- The numerator term ${(\sum \lambda_{general})^2}$ is the sum of the general
+factor loadings squared. It represents the general score variance explained as 
+a function of the item factor loadings. 
+
+- The denominator term 
+${(\sum\lambda_{general})^2 +  
+(\sum \lambda_{AM})^2 + \sum \lambda_{SC})^2 + \sum \lambda_{AP})^2 + 
+\sum (1 - h_i^2)}$ 
+is the sum of the general factor loadings squared, group factor loadings 
+squared, and the sum of the error (1 - communality).
+
+Omega hierarchical measures the amount of variance in observed scores that is 
+accounted for by the general factor after controlling for the variance explained 
+by the group/specific factors. It also can be interpreted as the portion of true 
+score variance solely due to the general construct. A value of 0.80, for 
+instance, implies that 80% of the variance in the total scale score is accounted 
+for by the general factor, and not the specific group factors or measurement 
+error. 
+
+#### OmegaHS
+
+The following equation shows how omega hierarchical subscale is computed once a 
+model has been fitted. 
+
+$$
+\omega_{HS} = \frac{(\sum_{i=1}^{k} \lambda_{\text{group}})^2}{(\sum_{i=1}^{k}  
+\lambda_{general})^2 + (\lambda_{\text{group}})^2 + \sum_{i=1}^{k} \sum (1 - h_i^2)}
+$$
+
+The components of the equation are defined as follows (note: this equation is 
+for each group:
+
+- The numerator term ${(\sum_{i=1}^{k} \lambda_{, \text{group}})^2}$ is the sum 
+of the group factor loadings squared. It represents the score variance for that
+group explained as a function of the item factor loadings. 
+
+- The denominator term 
+${(\sum \lambda_{general})^2 + (\sum \lambda_{group})^2 + \sum (1 - h_i^2)}$ 
+is the sum of the group factor loadings squared and the sum of the group error 
+(1 - communality).
+
+Omega hierarchical subscale coefficients represent the proportion of subscale 
+score variance attributable to a specific group factor, after removing variance 
+explained by the general factor. It indicates if subscores have enough unique, 
+reliable variance (typically \(>0.50\) or \(0.60\)) to be useful beyond the 
+total score.
+
+#### Explained Common Variance
+
+Another index in bifactor modeling --- Explained Common Variance --- is a key 
+diagnostic statistic measuring the proportion of common variance explained by 
+the general factor. It helps to determine if a scale is essentially 
+unidimensional, with high ECV (generally > .60–.70) suggesting that a single 
+general factor is sufficient for interpretation, despite multidimensional 
+structure. Stated another way, ECV provides a basis for deciding to score a 
+scale using the general factor to create those scores, even in the presence of 
+sub-scales [@reise_2013]. 
+
+## The Study
+
+In the remainder of the vignette, we will examining the reliability of three 
+scales that are a part of the Community and Youth Collaborative Institute School 
+Experience Surveys compendium [@anderson_2020]. The scales and items are:
+
+**Academic Motivation**
+
+1. I have a positive attitude towards school
+2. I feel I have made the most of my school experiences so far
+3. I like the challenges of learning new things in school
+4. I am confident in my ability to manage my school work
+5. I feel my school experience is preparing me well for adulthood
+
+**School Connectedness**
+
+1. I enjoy coming to school
+2. I am proud to be a student at my school
+3. I feel like I belong at my school
+
+**Academic Press**
+
+1. Decisions at my school always focus on what is best for learning
+2. My teachers provide helpful feedback to students about their academic 
+performance 
+3. My teachers monitor whether students are learning on a regular basis
+4. My school values students' learning
+
+The response scale for all items was *Strongly disagree*, *Disagree*,
+*Neither disagree or agree*, *Agree*, and *Strongly agree*.
+
+The data for the vignette came from 2347 middle and high school students. The 
+data were collected as a part of a comprehensive school-wide needs assessment.
+We load the data file with the following commands. Note that we also create 
+three individual scales for our *unidim* and *alpha* analyses.
+
+```{r}
+#| echo: true
+data <- read.csv("bifactor_12_item.csv", 
+                 header = TRUE, 
+                 sep=",")
+motivation <- (data[c(1:5)])
+connectedness <- (data[c(6:8)])
+press <- (data[c(9:12)])
+```
+
+## Load Packages and Data Set
+
+We used the following packages for various analyses and reporting tasks:
+
+- the *psych* package [@revelle_2025]
+- the *lavaan* package [@rosseel_2012]
+- the *BifactorIndicesCalculator* package [@dueber_2025] 
+- the *semTools* package [@semtools_2025]
+- the *dplyr* package [@dplyr_2023]
+- the *tidyr* package [@tidyr_2024]
+- the *knitr* package [@knitr_2014]
+
+We load the packages as follows:
+
+```{r}
+#| echo: true
+#| warnings: false
+#| message: false
+options(digits = 3)
+library(psych)
+library(lavaan)
+library(BifactorIndicesCalculator)
+library(semTools)
+library(dplyr) 
+library(tidyr)
+library(knitr)
+```
+
+## Reliability for a Single Scale
+
+In this section, we take a look at both coefficient alpha and omega for each of 
+our single scales. This is probably the most common application of 
+reliability assessment. Before we compute alpha, we need to assess
+the key assumptions of unidimensionality and tau-equivalence for each scale. 
+
+### Assessing Assumptions for the Three Scales
+
+For this analysis, we use a fairly new function in the *psych* package called 
+the *unidim* function. *unidim* was designed to assess scale homogeneity and 
+unidimensionality in a simple, compact format [@revelle_2025]. In addition to 
+presenting a unidimensionality index, it also computes a similar index for
+tau-equivalence fit and congeneric fit. 
+
+#### Academic Motivation Assumptions
+
+We start first with a *unidim* assessment of the Academic Motivation scale:
+
+```{r}
+#| echo: true
+options(digits = 2)
+uni_motive <- unidim(motivation, cor = "poly")
+uni_motive$uni
+```
+
+There are three indices in this output of interest to us: *u*, *tau*, and 
+*rho-c*. *u* is the primary index of unidimensionality. It has a score range of 
+0 - 1 where higher values correspond to higher degrees of unidimensionality. Our
+obtained value of .99 indicates that the academic motivation scale is acceptably
+unidimensional. Tau is a similar index measuring tau-equivalence. It, too, has a
+0 - 1 range with higher values corresponding to more acceptable levels of tau-
+equivalence. Our obtained value of .99 indicates our scale is essentially
+tau-equivalent (the interested reader is encouraged to read about the *unidim* 
+logic in @revelle_2025).
+
+#### School Connectedness Assumptions
+
+Next, we assess the Academic Motivation scale assumptions:
+
+```{r}
+#| echo: true
+options(digits = 3)
+uni_connect <- unidim(connectedness, cor = "poly")
+uni_connect$uni
+```
+
+We see from the results that the scale is both unidimensional and essentally 
+tau-equivalent.
+
+#### Academic Press Assumptions
+
+Finally, we assess the Academic Press scale assumptions:
+
+```{r}
+#| echo: true
+options(digits = 3)
+uni_press <- unidim(press)
+uni_press$uni
+```
+
+We see from the results that the scale is both unidimensional and essentally 
+tau-equivalent.
+
+### Coefficient Alpha for the Three Scales
+
+Once we have concluded that our scales met the assumptions of unidimensionality 
+and tau-equivalence, we proceed to estimate coefficient alphas for each scale. 
+We use the *alpha* function in the *psych* package to compute the scale 
+reliabilities. 
+
+#### Acamdemic Motivation
+
+First, we compute alpha for the academic motivation scale:
+
+```{r}
+#| echo: true
+options(digits = 3)
+alpha_mot <- alpha(motivation)
+alpha_mot$total$raw_alpha
+```
+
+Using an often-cited cutoff value of .70 as a guide, we interpret our 
+obtained value = .807 as acceptable, and conclude that our items consistently 
+measure our academic motivation construct. However, we should stress here that 
+uncritically using cutoffs is not good practice. A better practice is to 
+consider the context in which the scale score is to used. A scale designed to 
+measure high-stakes constructs like depression or anxiety should have high 
+reliability (say >= .90), whereas a general purpose scale for use in a survey 
+might tolerate a slightly lower reliability (say >= .70). You, as the scale 
+user, should be the determinant of acceptable reliability.
+
+#### School Connectedness
+
+Next, we compute alpha for the school connectedness scale: 
+
+```{r}
+#| echo: true
+options(digits = 3)
+alpha_con <- alpha(connectedness)
+alpha_con$total$raw_alpha
+```
+
+Using the caveats discussed above, we interpret our obtained value = .831 as 
+acceptable, and conclude that our items consistently measure our school 
+connectedness construct.
+
+#### Academic Press
+
+Finally, we compute alpha for the academic press scale: 
+
+```{r}
+#| echo: true
+options(digits = 3)
+alpha_pre <- alpha(press)
+alpha_pre$total$raw_alpha
+```
+
+We see that our obtained value = .835 is acceptable, and conclude that our items 
+consistently measure the academic press construct.
+
+### Omega for the Three Scales
+
+Next, we turn our attention to the index of model-based reliability - omega. 
+Because computing omega requires that a model be fitted, we start with *lavaan* 
+CFA model for each scale. 
+
+#### Academic Motivation
+
+Our *lavaan* syntax for CFA model for Academic Motivation scale is specified as 
+follows:
+
+```{r}
+#| echo: true
+#| warnings: false
+model.mot <- 'motivation =~ am.1 + am.2 + am.3 + am.4  + am.5'
+mot.fit <- cfa(model = model.mot, 
+               data = data, 
+               ordered = TRUE,
+               estimator = "WLSMV",
+               std.lv = TRUE)
+```
+
+After fitting the model, we need to examine various fit indexes to assess model 
+plausibility. Following suggestions of @flora_2020 we focus
+on The root mean square error of approximation (RMSEA), comparative fit index 
+(CFI), Tucker-Lewis fit index (TLI), and the standardized root mean square 
+error (SRMR) coefficients. For the RMSEA, a cutoff value of <= .08 suggests a 
+plausible model. For the CFI and TFI a cutoff value of >= .95 indicates better 
+model fit. Finally, a SRMR cutoff value of <= .08 suggests that the actual 
+correlation matrix and the model-predicted correlation matrix has a 
+reasonably close fit.
+
+```{r}
+#| echo: true
+fitmeasures(mot.fit, fit.measures = c("rmsea.scaled",
+                                      "rmsea.ci.lower.scaled",
+                                      "rmsea.ci.upper.scaled",
+                                      "cfi.scaled", 
+                                      "tli.scaled",
+                                      "srmr"))
+```
+
+Our obtained coefficients of RMSEA = .056, CFI = .995, TLI = .990, and 
+SRMR = .018 indicate that this is an acceptable model. The implication is that 
+we can interpret our obtained model-based omega coefficient shown below with 
+faith that it based on a good model.
+
+We compute an omega reliability coefficient using the *BifctorIndicesCalculator* 
+package: 
+
+```{r}
+#| scho: true
+#| warnings: false
+#| message: false
+options(digits = 2)
+motivation.fit <- bifactorIndices(mot.fit)
+motivation.fit$FactorLevelIndices$Omega
+```
+
+Our obtained omega value = .81 means that 81 percent of the variance in our 
+Academic Motivation scale is estimated to be true score variance, while the 
+remaining 19 percent is due to measurement error. Similar to interpreting 
+coefficient alpha, interpreting when an omega coefficient indicates that a scale 
+is reliable enough for applied use is somewhat of an art. There has 
+been a suggestion that an omega value of .70 is a standard "rule of thumb" for 
+an acceptable level of reliability (which would correspond to 30 percent error) 
+but, again, use context is a critical determinant of acceptability.
+
+#### School Connectedness
+
+Fitting this model is interesting. In CFA, a model with only three 
+items is "just-identified" which means, in practical terms, that it has 
+zero degrees of freedom (df = 0). Thus, the model implies there are
+as many parameters to be estimated as there are data points (variances and 
+covariances), which leads to a perfectly fitting model (e.g., RMSEA = 0; 
+CFI = 1).
+
+Our *lavaan* syntax for the School Connectedness scale is specified below.
+
+```{r}
+#| echo: true
+#| warnings: false
+model.connect <- 'connectedness =~ sc.1 + sc.2 + sc.3'
+connect.fit <- cfa(model = model.connect, 
+               data = data, 
+               ordered = TRUE,
+               estimator = "WLSMV",
+               std.lv = TRUE)
+```
+
+```{r}
+#| echo: false
+fitmeasures(connect.fit, fit.measures = c("rmsea.scaled",
+                                      "rmsea.ci.lower.scaled",
+                                      "rmsea.ci.upper.scaled",
+                                      "cfi.scaled", 
+                                      "tli.scaled",
+                                      "srmr"))
+```
+
+Our obtained coefficients of RMSEA = .00, CFI = 1, TLI = 1, and SRMR = 0 are 
+functions of our just-identified model. 
+
+Although fit indices are not produced in our model, other coefficients are 
+estimated. An alternative to model assessment is to examine 
+standardized factor loadings where a set of strong factor loadings (>= .70) 
+suggest a good fitting model. 
+
+```{r}
+#| echo: true
+parameterEstimates(connect.fit, standardized = TRUE) |> 
+  filter(op == "=~") |> 
+  select(Item=rhs, Beta=std.all, SE=se, Z=z, 'p-value'=pvalue)
+```
+
+The factor loadings shown above suggest that each item has a substantive 
+relationship with the latent factor of school connectedness. Item 2 (I am
+proud to be a student at my school) has a particularly strong relationship 
+(= .901) with school connectedness. 
+
+We compute an omega reliability coefficient for the scale: 
+
+```{r}
+#| scho: true
+#| warnings: false
+#| message: false
+options(digits = 3)
+connected.fit <- bifactorIndices(connect.fit)
+connected.fit$FactorLevelIndices$Omega
+```
+
+The Omega value of .83 here means that 83 percent of the variance in our School
+Connectedness scale is estimated to be true score variance, while the remaining 
+17 percent is due to measurement error.
+
+#### Academic Press
+
+Finally, our *lavaan* syntax for fitting that Academic Motivation scale is:
+
+```{r}
+#| echo: true
+#| warnings: false
+model.press <- 'motivation =~ ap.1 + ap.2 + ap.3 + ap.4'
+press.fit <- cfa(model = model.press, 
+               data = data, 
+               ordered = TRUE,
+               estimator = "WLSMV",
+               std.lv = TRUE)
+```
+
+```{r}
+#| echo: true
+fitmeasures(press.fit, fit.measures = c("rmsea.scaled",
+                                      "rmsea.ci.lower.scaled",
+                                      "rmsea.ci.upper.scaled",
+                                      "cfi.scaled", 
+                                      "tli.scaled",
+                                      "srmr"))
+```
+
+Our obtained coefficients of RMSEA = .132, CFI = .992, TLI = .976, and 
+SRMR = .028 present a mixed picture about this model's fit. All of the indices 
+except the RMSEA = .132 support a plausible model. However, technically a model 
+is rejected if any major fit index falls outside the acceptable range. There has 
+been a suggestion that with a model with only a few indicators, a high RMSEA is 
+not necessarily discounting if the srmr and CFI values are both acceptable (as 
+in our case).
+
+To further assess model plausibility, we examine our standardized factor 
+loadings. High loadings would provide additional evidence the acceptability of 
+our model. 
+
+```{r}
+#| echo: true
+parameterEstimates(press.fit, standardized = TRUE) |> 
+  filter(op == "=~") |> 
+  select(Item=rhs, Beta=std.all, SE=se, Z=z, 'p-value'=pvalue)
+```
+
+We see that our standardized factor loadings all exceed the cutoff >= . 70. 
+Because this additional evidence supports our model, we compute an omega for the 
+scale. 
+
+```{r}
+#| scho: true
+#| warnings: false
+#| message: false
+options(digits = 3)
+aca_press.fit <- bifactorIndices(press.fit)
+aca_press.fit$FactorLevelIndices$Omega
+```
+
+Similar to school connectedness. the omega value of .83 means that 83 percent of 
+the variance in our Academic Press scale is estimated to be true score variance, 
+while the remaining 17 percent is due to measurement error.
+
+### Summary of Our Single Scale Analysis
+
+In summary, after determining that necessary assumptions were met for each 
+scale for alpha, we computed both alpha and omega reliabilities. They are 
+summarized as follows:
+
+- Academic Motivation
+  - alpha = .801
+  - omega = .812
+  
+- School connectedness
+  - alpha = .831
+  - omega = .831
+  
+- Academic Press
+  - alpha = .835
+  - omega = .834
+  
+A couple of comments about these reliabilities coefficients are in order. First, 
+the cynical alpha fan might say what is the big deal about omega. The 
+coefficients for alpha and omega are equal or nearly equal. However, recall that 
+both alpha and omega assume that the scale is unidimensional and alpha adds the 
+further assumption of tau-equivalence. Our *unidim* analysis found that all 
+three of the scales met both assumptions. Given that, it is no surprise that our 
+coefficients are very similar [@savalei_2019]. 
+
+Also, another reason for this similarity is that these scales have evolved over 
+time, items have been modified in a series of applied studies, the upshot being 
+that we would expect mature scales to have similar reliabilities. The same might 
+not be true for newly developed scales or for scales used in substantively 
+different populations.
+
+Finally, alpha and omega reliability coefficients are unlikely to be similar 
+when the strict assumptions of tau-equivalence is not met. In the case where 
+these is a violation of tau-equivalence, omega is the preferred measure of 
+reliability [@flora_2020; @savalei_2019]. 
+
+## Reliability for Bifactor Models
+
+When dealing with scales that might be related (that is, they might be 
+measuring a construct in common), a lesson learned from bifactor modeling 
+research is that the situation where a general factor is present is common in 
+many cases (this cuts across discipline such as psychology, medical outcomes, 
+education, personality research, etc.). Guided by this research, we hypothesized
+that a general factor --- we call it school climate --- is common to our 
+Academic Motivation, School Connectedness, and Academic Motivation scales 
+[@bates_2026].
+
+We start by examining the bivariate correlations between the scale scores. High 
+correlations would suggest that the scales do, in fact, measure something in 
+common. 
+
+```{r}
+#| echo: false
+attach(data)
+motivation_score <- am.1 + am.2 + am.3 + am.4 + am.5
+connect_score <- sc.1 + sc.2 + sc.3
+press_score <- ap.1 + ap.2 + ap.3 + ap.4 
+
+scores <- as.data.frame(cbind(motivation_score,
+                              connect_score,
+                              press_score))
+```
+
+```{r}
+#| echo: true
+options(digits = 2)
+cor(scores)
+```
+
+We see that the scale correlations are quite high. The highest correlation 
+( = .74) is between academic motivation and school connectedness. The lowest 
+correlation (= .60) is between academic press and school connectedness. The high 
+correlations indicate that the scales do measure something in common, and that a
+bifactor analysis would be an appropriate way to model our data.
+
+We use the following *lavaan* syntax to specify our bifactor model:
+
+```{r}
+#| echo: true
+#| cache: true
+model.bi <- 'general =~ am.1 + am.2 + am.3 + am.4  + am.5 +
+                        sc.1 + sc.2 + sc.3 + 
+                        ap.1 + ap.2 + ap.3 + ap.4 
+              motivation =~ am.1 + am.2 + am.3 + am.4  + am.5 
+              connectedness =~ sc.1 + sc.2 + sc.3
+              press =~ ap.1 + ap.2 + ap.3 + ap.4'
+## Fit Model
+bi.fit <- sem(model = model.bi, 
+              data = data,
+              orthogonal = TRUE, 
+              ordered = TRUE,
+              estimator = "WLSMV",
+              std.lv = TRUE)
+
+options(digits = 3)
+bifactor_indices <- bifactorIndices(bi.fit)
+```
+
+```{r}
+#| echo: true
+fitmeasures(bi.fit, fit.measures = c("rmsea.scaled",
+                                      "rmsea.ci.lower.scaled",
+                                      "rmsea.ci.upper.scaled",
+                                      "cfi.scaled", 
+                                      "tli.scaled",
+                                      "srmr"))
+```
+
+Our obtained coefficients of RMSEA = .86, CFI = .978, TLI = .966, and 
+SRMR = .030 meet all of the cutoffs for model acceptability. 
+
+The next step in a bifactor analysis is to carefully examine the factor loadings
+shown below. Recall that these loading are a product of orthogonality, that 
+is, all factor loadings --- general, academic motivation (AM), school 
+connectedness (SC), and academic press (AP) --- are estimates made after 
+controlling for the effects of every other factor in the model.
+
+```{r}
+#| echo: false
+loadings_matrix <- inspect(bi.fit, what = "std")$lambda
+loadings_df <- as.data.frame(unclass(loadings_matrix))
+loadings_df <- round(loadings_df, 3)
+loadings_df[loadings_df == 0] <- ""
+print(loadings_df)
+```
+
+First, we can see that loading on the general factor are fairly high for all 
+items ranging from .55 (ap.3) to .83 (am.1). Using .50 as a cutoff, we consider
+all of these loadings to be substantive. We see that the loadings for academic 
+motivation, after controlling for the effects of the general factor and the 
+factors are quite low, with none exceeding .50, The same can be said for the 
+school connectedness scale. One item academic press item (ap.3) exceeded the 
+.50 cutoff (ap.3). This loading pattern indicates that there is a dominant 
+general factor that we should further examine.
+
+We do that by looking at model level indices. We followed suggestions that 
+two bifactor model coefficients and their cutoff values are useful in making 
+the decision that a multidimensional bifactor model can be scored as 
+unidimensional: an EVC ≥ .60 and an omegaH ≥ .70 [@reise_2013]. 
+
+```{r}
+#| echo: true
+options(digits = 3)
+bifactor_indices$ModelLevelIndices
+```
+
+Our obtained ECV.general was .77, indicating that 77% of the common variance 
+among items was attributable to the general factor, with the remaining 23% 
+attributable to group factors. The ECV coefficient measures factor strength with 
+higher values corresponding to increased strength. Although there is no 
+recommended cutoff for assessing factor strength via the ECV, our general factor 
+accounted for just over three-quarters of the common variance which we 
+interpreted as substantive. 
+
+The omegaH.general coefficient represents the proportion of variance in total 
+scale scores (true score variance) accounted for by the single general factor, 
+after controlling for the variance explained by group factors and measurement 
+error. A High (> .75) omegaH value indicates that the total scale score reflects 
+a single, dominant, stable, person-specific latent construct, and can be an 
+indicator suggesting that subscales may not be needed for scoring [@reise_2013].
+Our omegaH = .863 indicates that the general factor accounts for 86% of the true
+score variance in our scores and, coupled with the ECV - .77, indicates that 
+these 12 items can be reliably scored as measures of the school climate general 
+construct.
+ 
+As indicted above, a strong general factor could suggest that subscale scoring 
+might not be indicated. We can examine this in the factor level indices output 
+shown below.
+
+```{r}
+#| echo: true
+bifactor_indices$FactorLevelIndices
+```
+
+In this output, we are primarily interested in the omegaH values for each 
+subscale (these values are omegaHS coefficients although they are not labelled 
+as such). You can see that once general factor factor variance has been 
+partitioned out, subscale reliabilities are considerably smaller than their
+omega counterparts. This is particularly true for the academic motivation 
+(= .07) and school connectedness (= .10). The academic press omegaHS value 
+(= .32) does have a higher omegaHS value, but it is well below the suggested 
+cutoff  of .50 needed to justify using the subscale scores. 
+
+### Summary of Our Bifactor Analysis
+
+These coefficient were key for interpreting our bifactor reliability analysis:
+
+  - ECV = .776
+  - omegaH = .864 for the General Factor
+  - omegaHS = .072 for Academic Motivation
+  - omegaHS = .097 for School Connectedness
+  - omegaHS = .315 for Academic Press
+ 
+Taken together, the obtained ECV = .776 and omegaH = .864 made a strong 
+argument for treating the 12-item scale as unidimensional and scoring it as such 
+(by using, for example, a sum score). The low omegaHS coefficients rule out 
+the use of these individual scales in the context of the strong general factor. 
+They are not measures that have acceptable reliability in this context.
+
+## Recommendations
+
+
+In conclusion, we recommend the following for social work measurement 
+researchers when considering and reporting the reliability of a scale:
+
+- Reporting alpha should be accompanied by a discussion about how the 
+assumptions of tau-equivalence and unidimensionality were assessed (*unidim* is 
+a perfect tool for that assessment). In the event that assumptions were not met,
+if a researcher proceeds to report and interpret alpha an effort should be to
+discuss why that alpha should be taken seriously.
+- In the case of omega, we recommend that details about the fit of the model 
+used to compute omega be reported (using RMSEA, CFI, TLI, srmr). An omega 
+estimated from a poorly fitting model should be be cautiously reported with
+caveats noted.
+- Researchers should avoid perfunctory interpretations about the strength 
+of either alpha or omega. As we noted above, a cutoff values should be 
+considered relative to the importance of a scale's use. High stakes clinical 
+scales, for example, should have high cutoffs for acceptability.
+- In any measurement study, an effort should be made to tie results back 
+into a validity-based argument for that scale. 
+
+## References
+
+
+

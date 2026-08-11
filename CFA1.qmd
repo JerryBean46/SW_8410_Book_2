@@ -1,0 +1,528 @@
+---
+title: Confirmatory Factor Analysis - Model Fitting
+author: 
+  - name: Natasha K. Bowen
+---
+
+## Introduction 
+
+Confirmatory Factor Analysis (CFA) is an advanced statistical technique used to 
+evaluate how well multiple scale items collectively measure one or more latent 
+constructs. CFA is based on the structural equation modeling approach and often 
+follows EFA in the steps of scale development. It is not used only in scale 
+development, however. Confirming the quality of the latent variable measurement 
+model is a necessary first step in testing substantive hypotheses in general 
+structural equation models--even if researchers are using scales that have been 
+carefully developed and tested previously. Every time researchers test 
+hypotheses using latent variables, they have to first confirm that their latent 
+variables are adequate measures of their constructs [@anderson_1988; 
+@bollen_1989]. 
+
+Purposes of CFA include:
+
+* Conducting rigorous advanced testing of new scales.
+* Confirming that a scale being used in research and practice collects data that 
+accurately reflect a latent construct. 
+* Determining if items available in an existing dataset can be used to create a 
+viable latent variable for a construct the researcher is interested in. 
+* Testing research hypotheses with scores for constructs that have minimal error.
+
+This vignette illustrates how to run and interpret results from a CFA process. 
+We present a step-by-step example of a CFA of two widely used mental health 
+scales.
+
+## The CFA Process
+
+CFA is commonly used in social work, psychology, education, and other social 
+sciences. CFA, as the name implies, is a confirmatory procedure. Remember that 
+in an *EFA* with multiple factors, all indicators are allowed to load on all 
+factors. The researcher then examines results to decide how many factors 
+underlie the observed variables' scores and which indicators seem to measure 
+which factors. In other words, *the analysis tells the researcher* what the 
+factor structure is. In contrast, in CFA, *the researcher tells the analysis* 
+what the factor structure is.The researcher specifies how many factors there 
+are, which indicators load on each latent factor, and which factors are 
+correlated. 
+
+A typical CFA process comprises the following steps and decisions.
+
+* Step 1: Select Variables and Describe Data
+* Step 2: Specify the Model and Analysis Procedures
+* Step 3: Run the Model and Assess Model Fit 
+* Step 4. Address Causes of Inadequate Fit if Appropriate
+* Step 5: If Fit Criteria are Met, Interpret Parameter Estimates
+* Step 6: Consider Next Steps
+
+## Load Packages and Data File
+
+In this analysis we will use the *lavaan* package [@rosseel_2012], the *dplyr* 
+package [@dplyr_2023], the *tidyr* package [@tidyr_2024], and the *knitr* 
+package [@xie_2025] for the analysis.
+  
+```{r}
+#| echo: TRUE
+#| warning: FALSE  
+#| message: FALSE
+library(psych) 
+library(lavaan)
+library(dplyr) 
+library(tidyr)
+library(knitr)
+```
+
+Next, we read in our comma-separated data file using the **read.csv** function. 
+The **file = "GADPHQnoMV.csv"** argument designates the data file to use, the 
+**"header = TRUE"** argument indicates that item names are in the first row, and 
+the **sep = ","** argument indicates that data values are separated by a comma. 
+We are creating a datafile object called GADPHQ that will be referred to in 
+later syntax. The **head(GADPHQ)** function displays the first six rows of the 
+data file so we confirm the data are being read correctly. The **dim(GADPHQ)** 
+function displays the dimensions of the data file (number of rows and columns). 
+After reviewing the output for head and dim, we can feel confident that the data 
+file has been read correctly.
+
+```{r}
+#| echo: TRUE
+GADPHQ <- read.csv(file = "GADPHQnoMV.csv", 
+                 header = TRUE, 
+                 sep = ",")
+head(GADPHQ)
+dim(GADPHQ)
+```
+
+## Step 1: Select Variables and Describe Data
+
+### Select Variables
+
+The GADPHQ data file contains responses from adults on two commonly used mental 
+health screeners: the Generalized Anxiety Disorder 7 (GAD-7) and the Patient 
+Health Questionnaire (PHQ-9) for major depressive disorder. The data were made 
+available through a study conducted in Germany which was designed to examine the 
+GAD-7 using Item Response Theory methods [@jordan_2017]. The data set contains 
+complete responses for 3,169 adult primary care patients who took part in a 
+study that aimed to evaluate a health care network for the treatment of 
+somatoform disorders. All ethical approvals were obtained. The authors were 
+committed to open data sharing and, thus, made their data set available for 
+interested researchers. 
+
+The GAD-7 is a seven-item, self-report questionnaire used to screen for 
+generalized anxiety disorder (GAD) [@spitzer_2006]. The GAD-7 asks respondents 
+to indicate the frequency of the following (verbatim) anxiety symptoms over the 
+past two weeks: 
+
+* Feeling nervous, anxious, or on edge
+* Inability to stop or control worrying
+* Worrying too much about different things
+* Trouble relaxing
+* Being restless
+* Becoming easily annoyed or irritable
+* Feeling afraid, as if something terrible might happen
+
+The response categories are *Not at all* (0), *Several days* (1) *More than half 
+the days* (2), and *Nearly every day* (3). In practice settings, item responses 
+are summed to create a composite score that ranges from 0 to 21, with higher 
+scores corresponding to higher feelings of generalized anxiety. The clinical 
+cutoff for the GAD-7 is typically a score of 10 or higher, with 10-14 indicating 
+a moderate level of anxiety and 15 to 21 indicating a severe level of anxiety. 
+Based on these scores, clinicians may refer individuals for further evaluation.
+
+The PHQ-9 is a nine-item, self-report questionnaire used to screen for major 
+depressive disorder (MDD) [@kroenke_2001]. The PHQ-9 asks respondents to 
+indicate the frequency of the following (verbatim) depressive symptoms over the 
+past two weeks. It uses the same response options as the GAD-7:
+
+* Little interest or pleasure in doing things
+* Feeling down, depressed, or hopeless
+* Trouble falling or staying asleep, or sleeping too much
+* Feeling tired or having little energy
+* Poor appetite or overeating
+* Feeling bad about yourself—or that you are a failure or have let yourself or 
+your family down
+* Trouble concentrating on things, such as reading the newspaper or watching 
+television
+* Moving or speaking so slowly that other people could have noticed? Or the 
+opposite—being so fidgety or restless that you have been moving around a lot 
+more than usual
+* Thoughts that you would be better off dead or of hurting yourself in some way
+
+In practice settings, item responses are summed to create a composite score that 
+ranges from 0 to 27, with higher scores corresponding to higher levels of 
+depressive symptoms. The clinical cutoff for the PHQ-9 is typically a score of 
+10 or higher, with 10-14 indicating moderate depression, 15-19 indicating 
+moderately severe depression, and 20-27 indicating severe depression. Based on 
+these scores, clinicians may refer individuals for further evaluation.
+
+### Describe Data  
+
+Now that the data file is loaded, we can get some univariate statistics on the 
+variables. We can look at just the GAD items by creating a new object called 
+GADSCALE with those seven items. The *sapply* function presents the frequencies 
+in a table. In addition to becoming familiar with the patterns of responses more generally, we want to be sure the sample sizes for all response options across 
+the variables are sufficient. Note there is no firm rule about what constitutes 
+"a sufficient number." In a sample of over 3,000 cases, frequencies below 100 
+might be considered undesirable. The lowest frequency below is for the response 
+*Nearly every day* for the item "being so restless that it is hard to sit 
+still." Recoding variables to collapse two categories into one can resolve the 
+problem of low frequencies.  However, based on our admittedly arbitrary cutoff 
+of 100, we will continue without recoding the variables.
+
+```{R}
+#| echo: true
+GADSCALE <- (GADPHQ[,c("GAD_1", "GAD_2", "GAD_3", "GAD_4", 
+                       "GAD_5", "GAD_6", "GAD_7")])
+sapply(GADSCALE, 
+       FUN = table)
+```
+
+We can also use the *describe* function from the *psych* package to obtain 
+descriptive statistics for the GAD-7 items, including means, standard 
+deviations, and medians. This information provides a more comprehensive 
+understanding of the data distribution for each item. Consistent with the high 
+frequencies we saw for the *Not at All* response category above, the means for 
+the GAD-7 items are relatively low--less than 1.0. Still, about one-half or more 
+of the respondents reported feeling symptoms of anxiety *Several Days* in the 
+last 2 weeks or more frequently. 
+
+```{r}
+#| echo: TRUE
+describe(GADSCALE)
+```
+
+The syntax below repeats the steps above for the PHQ-9 items. The pattern of 
+responses on the PHQ is similar to that of the GAD-7 items, although there are 
+also some differences. Close to or above 2,000 sample members chose the *Not at 
+all* response to several PHQ items; and fewer than 50 sample members chose the 
+*Nearly every day* response for PHQ 8 and 9. We will proceed without recodes, 
+but will be alert for analysis problems with those two items later. Means for 
+most PHQ items are lower than those for the GAD items, but two are higher 
+(over 1.0). 
+
+```{R}
+#| echo: TRUE
+PHQSCALE <- (GADPHQ[,c("PHQ_1", "PHQ_2", "PHQ_3", "PHQ_4", "PHQ_5", 
+                       "PHQ_6", "PHQ_7", "PHQ_8", "PHQ_9")])
+sapply(PHQSCALE, 
+       FUN = table)
+describe(PHQSCALE)
+```
+
+## Step 2: Specify the Model and Analysis Procedures
+
+Running the CFA in *lavaan* takes two steps. The first step is to specify the 
+factor model; the second is to fit the  model using the *cfa* function. The 
+syntax for the model is shown below. The standard **<-** operator 
+is used to create an object for use in the *cfa* function. Here we name the 
+scale object CFAGPmodel1 (short for CFA for GAD (G) and PHQ (P); we used 1 at 
+the end of the object name to indicate this is the first model of the variables 
+we are running) [@chen_2024]. 
+
+The syntax specifies a GAD factor measured by the seven GAD items, a PHQ factor 
+measured by the nine PHQ items, and a covariance/correlation between the two 
+factors. The symbol **=~** indicates that the latent variable is *measured by* 
+the observed variables (indicators). The symbol **~~** indicates the two latent 
+variables are correlated. 
+
+```{r}
+#| echo: TRUE
+CFAGPmodel1 <- '
+  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7
+  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + 
+         PHQ_8 + PHQ_9
+  GAD ~~ PHQ '
+```
+
+## Step 3: Run the Model and Assess Model Fit 
+
+To run the model, we use the *cfa()* function from the *lavaan* package. 
+Below we have called the analysis object *runCFA1*. We will refer back to that 
+object in subsequent syntax. The first two arguments in the *cfa* function 
+specify that the model to fit is CFAGPmodel1 and the data file to use is GADPHQ. 
+The next two arguments tell Lavaan two additional important pieces of 
+information. The GAD and PHQ variables are ordinal, which requires a different 
+analysis matrix and a different estimator than the SEM defaults [@bollen_1989;
+@flora_2004]. The estimator = "WLSMV" argument tells the program to use the 
+Weighted Least Squares Mean and Variance Adjusted estimator (WLSMV) instead of 
+Maximum Likelihood (ML). WLSMV uses a different algorithm for obtaining 
+estimates and analyzes a polychoric correlation matrix instead of the usual 
+covariance matrix. The **ordered = TRUE** argument tells R that all variables 
+are ordinal.  Finally, the **mimic = "MPlus"** argument asks *lavaan* to mimic 
+MPlus by using the computational procedures used in the MPlus program and 
+produces output similar to that generated in MPlus. This output can be easier to 
+read than the default *lavaan* output. 
+
+```{r}
+#| echo: TRUE
+runCFA1 = cfa(model = CFAGPmodel1, 
+          data = GADPHQ, 
+          estimator = "WLSMV",
+          ordered = TRUE,
+          mimic = "MPlus")
+```
+
+### Interpret Fit Indices 
+
+The analysis has been run and results are stored in the *runCF1* object, but we 
+want to see the results! We'll start by looking at model fit statistics.  One 
+way or another, all fit statistics provide information about the degree of 
+similarity between the observed analysis matrix (our polychoric correlation 
+matrix) and a corresponding matrix reproduced by the analysis. A well-specified 
+model will fit the data well, meaning it is able to closely reproduce the 
+correlations in the observed analysis matrix. Good model fit provides evidence 
+that the model is plausible and we can proceed to interpret parameter estimates. 
+Poor model fit indicates that the model is not consistent with the data. In the 
+case of poor fit, researchers should not proceed to interpret parameter 
+estimates; basically, we are rejecting the CFA model because it is not supported 
+by the data.
+
+Before conducting an analysis, researchers must pre-specify the fit index 
+cutoffs they will use to evaluate their models and provide citations to justify 
+their choices. We followed common recommendations for cutoffs that are 
+summarized in a recent publication [@west_2023]. We sought a nonsignificant 
+chi-square statistic, however, because of its sensitivity to sample size, we 
+also proposed to examine other fit indices. We sought TLI and CFI values of .95 
+or higher, and an RMSEA point estimate below .06 with an upper 90% confidence 
+interval also below .06. We will also examine the residual correlation matrix to 
+determine if any residuals were above the recommended cutoff of .10, which would 
+indicate poor reproduction of the analysis matrix [@maydeu_2017]. 
+
+First, we will request fit indices individually using the **fitMeasures**
+function. We will start with the chi-square statistic.
+
+```{r}
+#| echo: TRUE
+fitMeasures(object = runCFA1, 
+            c("chisq.scaled", 
+              "df", 
+              "pvalue.scaled"))
+```
+
+Remember that chi-square values closer to 0 and nonsignificant are desirable. 
+Our chi-square value is very large and statistically significant. However, the 
+model has many degrees of freedom and our sample size is large, so we will not 
+conclude that the model has poor fit on the basis of this index alone. Next we 
+request the RMSEA values, which also conveys the magnitude of discrepancy 
+between the model-based and observed correlation matrices. It makes adjustments 
+based on model complexity (parsimony-adjusted) and has a known sampling 
+distribution so it is possible to compute confidence intervals (CI). We will 
+request scaled fit values because in R they are adjusted for the fact that GAD 
+and PHQ items are ordinal and nonnormally distributed.
+
+```{r}
+#| echo: TRUE
+fitMeasures(object = runCFA1, 
+            c("rmsea.scaled", 
+                       "rmsea.ci.lower.scaled", 
+                       "rmsea.ci.upper.scaled", 
+                       "rmsea.pvalue.scaled" ))
+```
+
+The scaled RMSEA point estimate is .067 with a 90% confidence interval of .064 
+and .070. The CI suggest there is a high probability the RMSEA is above our 
+pre-specified criterion of .06. So far, our fit indices do not support a 
+conclusion of good fit! Next we request the CFI, TLI, and SRMR values.
+
+```{r}
+#| echo: TRUE
+fitMeasures(object = runCFA1, 
+            c("cfi.scaled", 
+                       "tli.scaled", 
+                       "srmr"))
+```
+
+Both the scaled CFI and TLI are above .95, supporting a conclusion of good fit. 
+The SRMR value  of .039, is well below our cutoff of .08, another piece of 
+information in favor of a conclusion of good fit. However, the mixed results 
+across the five fit indices suggest it would be advisable also to look at the 
+residual correlation matrix to see if there are any large residuals that 
+indicate some correlations from the analysis matrix were not well-reproduced 
+by the analysis.
+
+```{r}
+#| echo: TRUE
+residuals(runCFA1)$cov
+``` 
+
+The residual correlation matrix shows the differences between corresponding 
+elements of the observed analysis matrix and the reproduced matrix. Only one 
+residual correlation is above the .10 cutoff we specified (.137 for the 
+correlation between PHQ_8 and GAD_5), and one is at the cutoff (PHQ8 and PHQ7). 
+The fact that almost all correlations in the reproduced matrix were reproduced 
+well by the analysis is additional evidence (along with the CFI, TLI, and SRMR) 
+in favor of the conclusion that our model has adequate fit. Note that our 
+accepting the model is a judgment call that other researchers may disagree with. 
+As researchers, we have to justify our conclusions based on the evidence we have 
+and the standards we set before conducting the analysis. When the evidence is 
+mixed, the decision is not clear-cut.
+
+## Step 4: Address Causes of Inadequate Fit if Appropriate
+
+Because we concluded that fit was adequate, we will not explore ways to improve 
+fit. We will cover this step in the CFA Part II vignette and resources.
+
+## Step 5: If Fit Criteria are Met, Interpret Parameter Estimates
+ 
+Based on the various fit measures, we concluded that our model was plausible. 
+Now we can proceed to examine parameter estimates. Before presenting 
+unstandardized (default) and standardized parameter estimates from *lavaan*, 
+the syntax below requests the fit statistics we looked at above. In the output 
+below, the fit information is more visually appealing. It is convenient to 
+request fit and parameter output all at once. 
+
+The first thing lavaan reports is how many iterations it took for the model to 
+converge, that is, to find the solution. If the number of iterations is very 
+high, there may be something wrong with the model or data. With 32 iterations, 
+we do not have a problem. DWLS is what lavaan calls the mean and 
+variance-adjusted weighted least squares estimator. Lavaan tells us how many 
+parameters are freely estimated and the number of cases included in the 
+analysis. All this information is useful for confirming that the model statement 
+and data have been read correctly. Next the output reports the chi-square fit 
+index we have already looked at. Some additional information about 
+characteristics of the analysis follow. Then the parameter estimates are presented.
+
+```{r}
+#| echo: TRUE
+summary(object = runCFA1, 
+        fit.measures = TRUE, 
+        standardized = TRUE)
+```
+
+The *Latent Variable* section shows the unstandardized factor loadings in the 
+*Estimate* column. Note that the left column starts with the syntax used to 
+specify a factor: GAD =~ followed by its indicators.  The same is true for the 
+covariance of the two factors: GAD~~PHQ.
+ 
+Also note that the first item for each factor has a loading of 1.0. The first 
+loading has by default been fixed to 1.0 in order to identify the latent 
+variable. The 1.0 equates the variance of GAD to the *explained* variance of 
+GAD_1. Without this constraint, there would be infinite options for the 
+parameters of the GAD factor. Imagine trying to quantify the height of an 
+individual without knowing if you were using inches, centimeters, meters, feet, 
+or any other unit; without knowing a unit, there is no way to assign values to 
+levels of the variable. Also note that because the two loadings have been fixed 
+at 1.0--we set the their value to 1.0; by definition they are not estimated. 
+Therefore they do not have standard errors or p values. Items that are used in 
+this way are called "referent" or "marker" indicators. All other loading values 
+are estimated relative to that first item. 
+
+The last column of the *Latent Variable* section (std.all) provides fully 
+standardized loadings, meaning scores on both the latent variable and indicators 
+have been standardized to create the estimate. We are used to interpreting the 
+magnitude of standardized loadings, so we will pay special attention to those. 
+(For the computation of the Std.lv, only the latent variables scores were 
+standardized.)
+
+The *Covariances* section presents the unstandardized (covariance) and 
+standardized (correlation) estimates of the relationship between the two latent 
+variables. The correlation of .907 is high enough that we should consider 
+rerunning the model to see if one factor is a viable way to model the data 
+[@brown_2015]. We will come back to this idea after reviewing the rest of the 
+output. 
+
+The *Thresholds* section shows the thresholds that link each item's theoretical 
+underlying normal distribution to its four observed ordinal response categories. 
+Although thresholds are informative, researcher often do not interpret them in 
+single sample CFAs, but they are evaluated in tests of measurement invariance 
+across groups.
+
+*Variances* is the last section of the output. It presents the *residual* 
+variance of each item, that is, the amount of variance in each indicator that is
+*not* explained by the latent factor. Residual variances are the complement of 
+R^2s. We would like the residual variances to be small. A large residual 
+variance indicates that the indicator is not well explained by the latent 
+variable; therefore it is not a good measure of the latent construct. The values
+presented range from .186 to .536. There is no strict cutoff for acceptable 
+residual variances, but under .50 is certainly desirable and lower is better. 
+Three of the values are over .50. (Do not confuse the residual variances of 
+individual items with the residual correlations in the residual correlation 
+matrix presented earlier.)
+
+The *Variances* section ends with the variances of the two latent variances. 
+These variances are not residual variances--the two latent variables are not 
+endogenous. Therefore, they are the actual variances of scores on the latent 
+variables. The two variances are statistically significant meaning they capture 
+variation in respondents on the latent constructs. Factor variances almost 
+always are statistically significant but it is important to check. A 
+nonsignificant variance can indicate there is a major misspecification in the 
+model or other data problem [@brown_2015].
+
+## Step 6: Consider Next Steps
+
+### Considering a 1-factor Model
+
+Given the high correlation between the GAD and PHQ factors (.907), it is a good 
+idea to determine if a 1-factor model is superior . We can do this by specifying 
+and running a 1-factor model and comparing its fit statistics to that of the 
+2-factor model. The syntax below specifies a 1-factor model called CFAGPmodel2 
+in which all GAD and PHQ items load on a single latent variable called 
+OneFactorGP First we specify the revised model. 
+
+```{r}
+#| echo: TRUE
+CFAGPmodel2 <- '
+  OneFactorGP =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7 + 
+                 PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + PHQ_8 + 
+                 PHQ_9'
+```
+
+Then we specify the analysis:
+
+```{r}
+#| echo: TRUE
+runCFA2 = cfa(model = CFAGPmodel2, 
+          data = GADPHQ, 
+          estimator = "WLSMV",
+          ordered = TRUE,
+          mimic = "MPlus")
+```
+
+We'll ask for all the fit indices at once:
+
+```{r}
+#| echo: TRUE
+fitMeasures(object = runCFA2, 
+            c("chisq.scaled", 
+              "df", 
+              "pvalue.scaled", 
+              "rmsea.scaled", 
+              "rmsea.ci.lower.scaled", 
+              "rmsea.ci.upper.scaled", 
+              "rmsea.pvalue.scaled",
+              "cfi.scaled", 
+              "tli.scaled", 
+              "srmr"))
+```
+
+Chi square, the RMSEA, and SRMR became larger (worse), while the CFI, TLI became 
+smaller (worse). The conclusion, however is similar to the 2-factor model--mixed 
+results on these five fit indices.  
+
+Out of curiosity, we'll look at the parameter estimates of the 1-factor model. 
+With the use of *fit.measures = FALSE* we can remove most of the fit information 
+from the output. 
+
+```{r}
+#| echo: TRUE
+summary(object = runCFA2, 
+        fit.measures = FALSE, 
+        standardized=TRUE)
+``` 
+
+This example demonstrates how the choice of a factor model can be difficult. If 
+we had hypothesized a 1-factor model and run it first, we might have come to the 
+same conclusion as we did with the 2-factor model. Fit was mixed, factor 
+loadings were adequate. In another lesson we will explore two strategies for 
+gaining further understanding of the factor structure of these data: (a) 
+examining possible tweaks to the factor structure, (b) comparing the two models 
+statistically using a chi-square difference test; and (c) evaluating two other 
+more complex factor structures.
+
+## Conclusions
+
+This large-sample CFA of the GAD-7 and PHQ-9 suggests that each scale performs 
+adequately on its own in a two-factor model, although there is a high 
+correlation between them suggesting, that the two constructs are closely related. 
+The finding is not surprising given the empirical and clinical evidence of 
+comorbidity of the two internalizing mental health condition. We have lingering 
+dissatisfaction about the quality of the model, however. In a subsequent 
+vignette, we will explore additional analyses to help us decide on the best 
+factor structure for these data.

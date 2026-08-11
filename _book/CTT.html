@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jerry Bean">
+
+<title>Classical Test Theory – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./EFA1.html" rel="next">
+<link href="./Constructs.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CTT.html"><span class="chapter-title">Classical Test Theory</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#classical-test-theory-overview" id="toc-classical-test-theory-overview" class="nav-link" data-scroll-target="#classical-test-theory-overview">Classical Test Theory Overview</a></li>
+  <li><a href="#the-test" id="toc-the-test" class="nav-link" data-scroll-target="#the-test">The Test</a></li>
+  <li><a href="#load-packages-and-data-file" id="toc-load-packages-and-data-file" class="nav-link" data-scroll-target="#load-packages-and-data-file">Load Packages and Data File</a></li>
+  <li><a href="#score-the-exam" id="toc-score-the-exam" class="nav-link" data-scroll-target="#score-the-exam">Score the Exam</a></li>
+  <li><a href="#conduct-an-item-analysis" id="toc-conduct-an-item-analysis" class="nav-link" data-scroll-target="#conduct-an-item-analysis">Conduct An Item Analysis</a></li>
+  <li><a href="#conduct-a-distractor-analysis" id="toc-conduct-a-distractor-analysis" class="nav-link" data-scroll-target="#conduct-a-distractor-analysis">Conduct A Distractor Analysis</a></li>
+  <li><a href="#assess-reliability" id="toc-assess-reliability" class="nav-link" data-scroll-target="#assess-reliability">Assess Reliability</a>
+  <ul class="collapse">
+  <li><a href="#split-half-reliability" id="toc-split-half-reliability" class="nav-link" data-scroll-target="#split-half-reliability">Split-half reliability</a></li>
+  <li><a href="#coefficent-aplha" id="toc-coefficent-aplha" class="nav-link" data-scroll-target="#coefficent-aplha">Coefficent aplha</a></li>
+  </ul></li>
+  <li><a href="#compute-a-standard-error-of-measurement-and-confidence-intervals" id="toc-compute-a-standard-error-of-measurement-and-confidence-intervals" class="nav-link" data-scroll-target="#compute-a-standard-error-of-measurement-and-confidence-intervals">Compute a Standard Error of Measurement and Confidence Intervals</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Classical Test Theory</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Jerry Bean </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Classical test theory (CTT) has a long history as a primary framework for developing and evaluating educational and psychological tests and scales <span class="citation" data-cites="devillis_2006 crocker_algina_1986">(<a href="#ref-crocker_algina_1986" role="doc-biblioref">Crocker &amp; Algina, 1986</a>; <a href="#ref-devillis_2006" role="doc-biblioref">DeVillis, 2006</a>)</span> and in social work measurement <span class="citation" data-cites="unick_stone_2010">(<a href="#ref-unick_stone_2010" role="doc-biblioref">Unick &amp; Stone, 2010</a>)</span>. Although it has lost ground to more modern approaches to measurement assessment (e.g., Item Response Theory), it still has relevance to many measurement tasks. CTT should be in the toolbox of every measurement researcher.</p>
+</section>
+<section id="classical-test-theory-overview" class="level2">
+<h2 class="anchored" data-anchor-id="classical-test-theory-overview">Classical Test Theory Overview</h2>
+<p>CTT is a theory about test scores based on the basic assumption that a person’s observed score on a test or scale is determined by a true score and random error. The equation expressing this relationship is <span class="math display">\[O = T + E\]</span> where <span class="math inline">\(O\)</span> is the individual’s observed score, <span class="math inline">\(T\)</span> is the true score, and <span class="math inline">\(E\)</span> is the error term <span class="citation" data-cites="allen_yen_2002">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>)</span>. The true score and error terms in the equation are theoretical constructs – they are not directly observable but are assumed to influence a person’s observes score. The true score term is defined as the mean of a distribution of scores obtained by repeated independent testing of an individual using the same test or, alternatively, as the expected score over responses to a set of parallel tests. The error term consists of random fluctuations in the independent testing situations. It is defined as the difference between the observed score and its theoretical true score. Thus, the error score is ‘that part of the obtained score which is unsystematic, random, due to chance. It is the accumulated effects of all uncontrolled and unspecified influencing factors included in the test score’ <span class="citation" data-cites="allen_yen_2002">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>)</span>. In application, a respondent’s observed score, which is usually a summed score, is an estimate of that respondent’s true score plus an error term. A smaller error term gives rise to a more precise true score estimate.</p>
+<p>A number of important item and scale characteristics were derived from this equation <span class="citation" data-cites="allen_yen_2002">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>)</span>. Foremost among these were the concepts of reliability and the standard error of measurement (SEM). In everyday terms, a reliable instrument is one that performs in a consistent and predictable way. There are several types of reliability. For example, test-retest reliability is concerned with the extent to which an instrument produces consistent scores from one administration to another. This type of reliability is referred to as the temporal stability of an instrument. If true parallel forms of an instrument are constructed, the correlation between the administrations of the two forms to the same group of people produces an alternate-forms reliability coefficient. If it is not feasible to create two strictly parallel forms of an instrument, it may be possible to split an instrument into two sets of items and compute a correlation between responses to those sets. This type of reliability is called split-half reliability.</p>
+<p>Another popular measure of reliability is called Cronbach’s coefficient alpha. Coefficient alpha is a measure of the extent to which a set of items measure something in common as indicated by high correlations between items. While there are various definitions of coefficient alpha, the best way to think about it is that it is an index how much of the proportion of total variance in a set of items is due to true score variance. If a scale is perfectly reliable from an internal consistency standpoint, all of the variance in the set of items is due to true score variance. Thus, coefficient alpha is numerically expressed as the proportion of the observed score variance accounted for by true score variance and has a value that will fall between 0 and 1.0.</p>
+<p>Finally, the standard error of measurement is defined as the standard deviation of the error term. It is a measure of the variability of theoretical errors over a large number of instrument administrations expressed in standard deviation units. Smaller SEM coefficients are desirable since the smaller the SEM, the smaller the effect that errors of measurement have on estimated true scores. When the SEM of a scale is zero, observed scores and true scores are equivalent. Importantly, a scale’s reliability and its SEM are inversely related with a higher scale reliability coefficient giving rise to a smaller SEM value. Finally, an SEM coefficient is useful for constructing confidence intervals for true scores estimates <span class="citation" data-cites="allen_yen_2002">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>)</span>.</p>
+</section>
+<section id="the-test" class="level2">
+<h2 class="anchored" data-anchor-id="the-test">The Test</h2>
+<p>This vignette describes a CTT analysis of a test designed to measure social work doctoral student’s knowledge of statistics. It is an actual test used at the OSU College of Social Work some years ago. It was designed to determine what kind of statistical instruction was needed for incoming doctoral students. The test contained 25 true-false items, 45 multiple choice items, and a set of five applied problems. In this analysis, we will focus on 20 of the multiple choice items.</p>
+</section>
+<section id="load-packages-and-data-file" class="level2">
+<h2 class="anchored" data-anchor-id="load-packages-and-data-file">Load Packages and Data File</h2>
+<p>We use the <em>CTT</em> package <span class="citation" data-cites="willse_2018">(<a href="#ref-willse_2018" role="doc-biblioref">Willse, 2018</a>)</span> and <em>schoolmath</em> package <span class="citation" data-cites="schoolmath_2023">(<a href="#ref-schoolmath_2023" role="doc-biblioref"><span class="nocase">große Schlarmann</span>, 2023</a>)</span> for the analysis. An accessible overview of the <em>CTT</em> package is provided by <span class="citation" data-cites="sheng_2019">Sheng (<a href="#ref-sheng_2019" role="doc-biblioref">2019</a>)</span>. We use the <em>library</em> function to load the packages for our analysis session.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(CTT)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(schoolmath)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The data file is in a comma separated values (.csv) format and is loaded with the <strong>read.csv</strong> function. The <strong>file = “exam_m_c.csv”</strong> argument designates the data file to use, the <strong>“header = TRUE”</strong> argument indicates that item names are in the first row, and the <strong>sep = “,”</strong> argument indicates that it is a comma delimited file.</p>
+<p>The test items are in the last twenty columns of the file so we select those columns with the second command <strong>mcdata[,2:21]</strong> and assign them to an object called <strong>statsdata</strong>. We use the <strong>head(statsdata)</strong> to make sure we have the correct data.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>mcdata <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"exam_m_c.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                   <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>                   <span class="at">sep=</span><span class="st">","</span>)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>statsdata <span class="ot">&lt;-</span> (mcdata[,<span class="dv">2</span><span class="sc">:</span><span class="dv">21</span>])</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(statsdata)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Q.1 Q.2 Q.3 Q.4 Q.5 Q.6 Q.7 Q.8 Q.9 Q.10 Q.11 Q.12 Q.13 Q.14 Q.15 Q.16 Q.17
+1   A   B   B   B   B   C   B   C   B    D    D    C    A    B    A    D    B
+2   C   D   A   D   C   B   D   B   D    A    D    D    A    B    C    C    C
+3   B   D   C   D   A   B   A   C   B    D    B    A    A    D    D    A    B
+4   C   C   D   D   D   A   A   D   D    D    A    B    C    B    D    B    C
+5   A   A   A   D   A   A   D   B   A    C    A    D    C    C    C    C    A
+6   A   A   B   C   C   A   A   A   A    A    B    C    C    C    C    B    D
+  Q.18 Q.19 Q.20
+1    D    A    C
+2    A    D    C
+3    C    B    B
+4    B    C    A
+5    A    A    B
+6    C    D    D</code></pre>
+</div>
+</div>
+</section>
+<section id="score-the-exam" class="level2">
+<h2 class="anchored" data-anchor-id="score-the-exam">Score the Exam</h2>
+<p>The first step in the analysis is to score the exam. We see from the above output that answers in the file are in the original response options (e.g., A, B, C D). In this step, we need to transform those responses into a correct-incorrect format. We do that as follows. First, we create a <strong>key</strong> object which is a list of correct answers (using the <strong>c()</strong> concatenation function). Next we create a <strong>testscore</strong> object using the <strong>score</strong> function with <strong>items = statsdata</strong>, <strong>key = key</strong>, <strong>output.scored = TRUE</strong> arguments. The final object <strong>scored</strong> contains the correct-incorrect (0 = incorrect and 1 = correct) scoring that we use in following analysis. The <strong>head(scored)</strong> functions lists the first six records in the recoded file.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>key <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"D"</span>,<span class="st">"C"</span>,<span class="st">"A"</span>,<span class="st">"D"</span>,<span class="st">"D"</span>,<span class="st">"A"</span>,<span class="st">"D"</span>,<span class="st">"B"</span>,<span class="st">"D"</span>,<span class="st">"A"</span>,<span class="st">"A"</span>,<span class="st">"D"</span>,<span class="st">"C"</span>,</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>         <span class="st">"C"</span>,<span class="st">"B"</span>,<span class="st">"C"</span>,<span class="st">"D"</span>,<span class="st">"A"</span>,<span class="st">"A"</span>,<span class="st">"B"</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>testscore <span class="ot">&lt;-</span> <span class="fu">score</span>(<span class="at">items =</span> statsdata, </span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>                    <span class="at">key =</span> key, </span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>                    <span class="at">output.scored =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>scored <span class="ot">&lt;-</span> testscore<span class="sc">$</span>scored</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(scored)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     Q.1 Q.2 Q.3 Q.4 Q.5 Q.6 Q.7 Q.8 Q.9 Q.10 Q.11 Q.12 Q.13 Q.14 Q.15 Q.16
+[1,]   0   0   0   0   0   0   0   0   0    0    0    0    0    0    0    0
+[2,]   0   0   1   1   0   0   1   1   1    1    0    1    0    0    0    1
+[3,]   0   0   0   1   0   0   0   0   0    0    0    0    0    0    0    0
+[4,]   0   1   0   1   1   1   0   0   1    0    1    0    1    0    0    0
+[5,]   0   0   1   1   0   1   1   1   0    0    1    1    1    1    0    1
+[6,]   0   0   0   0   0   1   0   0   0    1    0    0    1    1    0    0
+     Q.17 Q.18 Q.19 Q.20
+[1,]    0    0    1    0
+[2,]    0    1    0    0
+[3,]    0    0    0    1
+[4,]    0    0    0    0
+[5,]    0    1    1    1
+[6,]    1    0    0    0</code></pre>
+</div>
+</div>
+</section>
+<section id="conduct-an-item-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="conduct-an-item-analysis">Conduct An Item Analysis</h2>
+<p>In CTT there are two important item characteristics: difficulty and discrimination <span class="citation" data-cites="shultz_2021 allen_yen_2002 crocker_algina_1986">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>; <a href="#ref-crocker_algina_1986" role="doc-biblioref">Crocker &amp; Algina, 1986</a>; <a href="#ref-shultz_2021" role="doc-biblioref">Shultz et al., 2021</a>)</span>. Item difficulty refers to the proportion of test-takers who answer a particular item correctly. It is often represented by a “p-value,” which ranges from 0 to 1, where 0 means no one answered correctly and 1 means everyone did. A lower p-value indicates a more difficult item. For items with only two possible responses (like ours), the p-value is calculated by dividing the number of correct answers by the total number of test-takers. A difficulty index of 0.5 (50%) is often considered ideal, as it suggests the item is neither too easy nor too difficult for the test-taking population. Items with difficulty indices below 0.2 are generally considered difficult, while those above 0.8 are considered easy. It is important to keep in mind that although it is referred to as item difficulty, it is essentially a measure of how easy the item is. A low p-value (high difficulty) means the item was hard to get right, while a high p-value (low difficulty) means it was easy.</p>
+<p>Item discrimination refers to an item’s ability to differentiate between individuals with varying levels of the underlying trait being measured by a test. A good item discriminator will tend to be answered correctly by those who score highly on the overall test (high ability) and incorrectly by those who score low on the overall test (low ability). Ideally, an item should be able to distinguish between individuals who possess more or less of the characteristic being measured. For example, on our test test, a good item should be answered correctly by students who understand statistics and incorrectly by those who have<br>
+less of an understanding. Item discrimination is often measured using a correlation coefficient, such as the point-biserial correlation, which compares the performance on an individual item to the overall test score. A positive correlation indicates that the item is working as expected, differentiating between high and low scorers. A negative correlation suggests the item is flawed, with high-scoring individuals performing poorly on it and low-scoring individuals performing well. This is a major red flag, potentially indicating a miskeyed item, poor wording, or that the item is measuring something different from the rest of the test. An item with zero discrimination does not differentiate between individuals and may be measuring something other than the intended construct, or the item may be too easy or too difficult. Items with good discrimination are crucial for a test’s overall ability to accurately measure what it is intended to measure and to provide meaningful results.</p>
+<p>We do an item analysis using the <strong>itemAnalysis</strong> function in the <em>CTT</em> package. There are several arguments available for this function. We use the <strong>items = scored</strong> argument to tell the function which items we are interested in analyzing (all items in this case). The <strong>itemReport = TRUE</strong> argument indicates we want a report. The <strong>hardFlag = .2</strong> and <strong>easyFlag = .8</strong> indicate we want an item with a mean (<em>p</em>-value) less than .20 to be flagged as easy item, an item with a mean greater than .80 (<em>p</em>-value) to be flagged as a hard item. The <strong>pBisFlag = .2</strong> and <strong>bisFlag = .2</strong> indicate that we want an item flagged as having low discrimination. The <strong>flagStyle = c(“X”,““)</strong> indicates that items flagged using the above cutoffs are designated with an <strong>X</strong> if flagged, and a blank otherwise. Finally, we ask for the report with the <strong>iA$itemreport</strong> command.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits=</span><span class="dv">3</span>)</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>iA <span class="ot">&lt;-</span><span class="fu">itemAnalysis</span>(<span class="at">items =</span> scored, <span class="at">itemReport =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>                  <span class="at">hardFlag =</span> .<span class="dv">2</span>, </span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>                  <span class="at">easyFlag =</span> .<span class="dv">8</span>, </span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>                  <span class="at">pBisFlag =</span> .<span class="dv">2</span>,</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>                  <span class="at">bisFlag  =</span> .<span class="dv">2</span>,  </span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>                  <span class="at">flagStyle =</span> <span class="fu">c</span>(<span class="st">"X"</span>,<span class="st">""</span>))</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>iA<span class="sc">$</span>itemReport</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   itemName itemMean  pBis   bis alphaIfDeleted hard easy lowPBis lowBis
+1       Q.1     0.47 0.535 0.672          0.796                         
+2       Q.2     0.53 0.471 0.591          0.800                         
+3       Q.3     0.55 0.230 0.289          0.813                         
+4       Q.4     0.36 0.443 0.568          0.801                         
+5       Q.5     0.37 0.376 0.481          0.805                         
+6       Q.6     0.82 0.267 0.390          0.810         X               
+7       Q.7     0.71 0.466 0.618          0.800                         
+8       Q.8     0.57 0.363 0.457          0.806                         
+9       Q.9     0.30 0.295 0.388          0.809                         
+10     Q.10     0.52 0.278 0.348          0.810                         
+11     Q.11     0.40 0.511 0.648          0.797                         
+12     Q.12     0.58 0.527 0.666          0.796                         
+13     Q.13     0.62 0.264 0.337          0.811                         
+14     Q.14     0.52 0.518 0.649          0.797                         
+15     Q.15     0.38 0.252 0.321          0.812                         
+16     Q.16     0.32 0.170 0.222          0.816                 X       
+17     Q.17     0.41 0.465 0.588          0.800                         
+18     Q.18     0.32 0.394 0.514          0.804                         
+19     Q.19     0.33 0.340 0.442          0.807                         
+20     Q.20     0.40 0.415 0.526          0.803                         </code></pre>
+</div>
+</div>
+<p>We can interpret the item analysis as follows. The <strong>itemMean</strong> column presents the proportion of students who got the item correct (it is the p-value). The ‘hard’ and ‘easy’ columns show the flag values we set in the function arguments using the ‘X’ symbol. We see that only one item (Q.6) was flagged (itemMean = .82) as too easy.</p>
+<p>The <strong>pBis</strong> column presents values for the point-biserial correlation. A few comments about this measure might be helpful. A point-biserial correlation is a statistical measure used to assess the relationship between a dichotomous item and a continuous variable (in our case the total score on the test). It essentially indicates how well an item discriminates between high and low-scoring individuals on the overall test. For example, a positive point-biserial correlation (closer to +1) suggests that students who score high on the overall test are more likely to get the item correct, indicating a good item. A point-biserial correlation near zero suggests that the item doesn’t differentiate well between high and low scorers, indicating a weak item. We see that one item (Q.16) was flagged as having a low pBis (pBis = .17).</p>
+</section>
+<section id="conduct-a-distractor-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="conduct-a-distractor-analysis">Conduct A Distractor Analysis</h2>
+<p>A distractor analysis is a process of evaluating how well the incorrect answer options (distractors) in multiple-choice questions function to discriminate between students of different ability levels. It helps assess whether distractors are effectively attracting students who have a weaker understanding of the material while being avoided by those with a stronger grasp. Here is a more detailed explanation:</p>
+<ul>
+<li>A distractor is an incorrect answer option in a multiple-choice question. Ideally, distractors should be plausible and appealing to students who are struggling with the material, but not to those who understand it well.</li>
+<li>The purpose of distractor analysis is to identify poorly functioning distractor. Distractors that are frequently chosen by high-scoring students or not chosen at all by anyone are considered ineffective and should be revised or removed.</li>
+<li>By analyzing distractor performance, test developers can refine the wording and content of distractors to make them more effective in differentiating between ability levels.</li>
+<li>If a distractor is consistently chosen by a particular group of students, it may indicate a common misconception about the topic.</li>
+<li>By ensuring that distractors are functioning as intended, distractor analysis contributes to the overall quality and fairness of the test.</li>
+</ul>
+<p>A distractor analysis typically involves calculating the proportion of students at different ability levels (e.g., based on total test scores) who choose each distractor. The results are then examined to see if the distractors are performing as expected, with higher proportions of low-scoring students selecting them compared to high-scoring students.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>da <span class="ot">&lt;-</span> <span class="fu">distractorAnalysis</span>(statsdata, </span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>                         key, </span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>                         <span class="at">digits =</span> <span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Let’s look at a reasonably ‘good’ question through a distractor analysis lens. Q.3 is presented as follows:</p>
+<p><em>Which of the following is the least influenced by outliers?</em></p>
+<ul>
+<li><em>A. Median</em></li>
+<li><em>B. Mean</em></li>
+<li><em>C. Variance</em></li>
+<li><em>D. Standard deviation</em></li>
+</ul>
+<p>Q.3 output from our distractor analysis is:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>da<span class="sc">$</span>Q<span class="fl">.3</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  correct key  n rspP   pbis discrim lower mid50 mid75 upper
+A       *   A 55 0.55  0.230   0.409 0.433 0.462  0.56 0.842
+B           B 17 0.17 -0.291  -0.214 0.267 0.154  0.16 0.053
+C           C 12 0.12 -0.131  -0.081 0.133 0.038  0.24 0.053
+D           D 16 0.16 -0.257  -0.114 0.167 0.346  0.04 0.053</code></pre>
+</div>
+</div>
+<p>First, we see that just over half of the students (resP = .55) got the correct answer (A). The “pbis” column presents a key statistic used to evaluate the effectiveness of each answer option, including the correct answer and the incorrect options (distractors). It measures the relationship between performance on a specific response option and overall test performance. A good distractor analysis will show that the correct answer has a positive pbis (meaning high-scoring students tend to choose it), while distractors have negative or near-zero or negative pbis values (meaning high-scoring students are less likely to choose them). Pbis Values &gt; .20 suggests that students who perform well on the overall test are more likely to select the correct answer. Our obtained value of .23 indicates this is the case for our students.</p>
+<p>The “discrim” column refers to the discrimination index for each distractor (this index is also called the D index). This value indicates how well a particular distractor differentiates between students who perform well on the overall test (high ability) and those who perform poorly (low ability). In effect, it is a measure of the effectiveness of a distractor. Ideally, a good distractor should be more appealing to students with lower overall test scores (lower ability) than to students with higher scores (higher ability).</p>
+<p>The discrimination index is typically calculated by comparing the proportion of students in the high-scoring group (e.g., top 25%) who chose that distractor with the proportion of students in the low-scoring group (e.g., bottom 25%) who chose the same distractor. Negative Values indicate that the distractor is functioning as intended, attracting more low-performing students than high-performing students. The closer the value is to -1, the more effective the distractor is at distinguishing between the two groups. Values Near zero suggest that the distractor is not effectively discriminating between high and low performers, meaning it’s equally likely to be chosen by both groups. It may be too easy to rule out or simply not plausible. Positive Values may signal a problematic distractor, where high-performing students are selecting it more often than low-performing students. This could indicate a flaw in the item or that the distractor is, in fact, arguably correct. A strong negative discrimination value for a distractor indicates that it’s functioning effectively, while a near-zero or positive value suggests that the distractor might need revision or removal. Our distractor D values (B = -.29, C = -.08, D = -.11) indicate they are working as designed for this question.</p>
+<p>Now let’s take a look at a question that might need some revision. The question is (Q.16):</p>
+<p><em>If you wanted to measure the association between gender (2-level categorical) and scores on an eating disorder risk scale (continuous), you would use:</em></p>
+<ul>
+<li><em>A. Spearman’s rho</em></li>
+<li><em>B. A dependent samples t-test</em></li>
+<li><em>C. An independent samples t-test</em></li>
+<li><em>D. Chi-square</em></li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>da<span class="sc">$</span>Q<span class="fl">.16</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  correct key  n rspP   pbis discrim lower mid50 mid75 upper
+A           A 26 0.26 -0.228  -0.156 0.367 0.154  0.28 0.211
+B           B 25 0.25 -0.121   0.030 0.233 0.346  0.16 0.263
+C       *   C 32 0.32  0.170   0.254 0.167 0.269  0.48 0.421
+D           D 17 0.17 -0.229  -0.128 0.233 0.231  0.08 0.105</code></pre>
+</div>
+</div>
+<p>We see that about one-third of the students (resP = .32) got the correct answer (C). The pbis value (= .17) indicates that students who perform well on the test are not necessarily more likely to select the correct answer (recall that a value &gt;= .20 is desirable). Our distractor D values (A = -.16, B = .03, D = -.13) indicate they are not working as designed for this question. The positive discrim value for distractor B suggests that this is a confusing option for students.</p>
+<p>Finally, let’s examine the question that was flagged as too easy (Q.6). The question is:</p>
+<p><em>Which of the following is an important value in analyzing data?</em></p>
+<ul>
+<li><em>A. Always looking for practical implications of results</em></li>
+<li><em>B. Wanting to prove a point</em></li>
+<li><em>C. Needing to find complicated solutions</em></li>
+<li><em>D. Focusing on statistical significance</em></li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a>da<span class="sc">$</span>Q<span class="fl">.6</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  correct key  n rspP   pbis discrim lower mid50 mid75 upper
+A       *   A 82 0.82  0.267   0.333 0.667 0.692     1     1
+B           B  9 0.09 -0.264  -0.133 0.133 0.192     0     0
+C           C  7 0.07 -0.257  -0.133 0.133 0.115     0     0
+D           D  2 0.02 -0.188  -0.067 0.067 0.000     0     0</code></pre>
+</div>
+</div>
+<p>In this output we see that over 80% (rspP = .82) of the students got this item correct. All students in the mid75 and upper categories of the total score got it correct. None of the students in the mid75 and upper categories got it correct. The pbis value (= .27) was acceptable indicating that students who performed well on the test were likely to get the item correct.</p>
+</section>
+<section id="assess-reliability" class="level2">
+<h2 class="anchored" data-anchor-id="assess-reliability">Assess Reliability</h2>
+<p>The concept of reliability is a cornerstone of CTT. In fact, CTT was developed to understand and improve the reliability of psychological tests <span class="citation" data-cites="devillis_2006">(<a href="#ref-devillis_2006" role="doc-biblioref">DeVillis, 2006</a>)</span>. CTT’s foundational equation, O = T + E (Observed Score = True Score + Error), directly addresses the concept of reliability by aiming to minimize the error (E) component to get closer to the true score (T). A test is considered reliable if it consistently measures a construct across different administrations or forms of a test. Within the CTT framework, various methods are used to estimate reliability, including:</p>
+<ul>
+<li>Test-retest reliability: Administering the same test to a group at two different times and correlating the scores.</li>
+<li>Internal consistency reliability: Examining the consistency of results across items within a single test, using measures like Cronbach’s coefficient alpha.</li>
+</ul>
+<p>In this section, we estimate two forms of internal consistency reliability: split-half reliability and coefficient alpha. Split-half reliability assesses how consistently different parts of a test measure the same construct, indicating the degree to which items on a test are measuring the same underlying concept. The method involves dividing a test into two halves (e.g., odd-numbered vs.&nbsp;even-numbered items) and correlating the scores on those halves. A high correlation between the two halves indicates that the test has high internal consistency, meaning the different parts of the test are measuring the same construct consistently.</p>
+<section id="split-half-reliability" class="level3">
+<h3 class="anchored" data-anchor-id="split-half-reliability">Split-half reliability</h3>
+<p>First, we compute a split-half reliability coefficient with the following code. The <strong>subtest1 &lt;- scored[,is.odd(1:20)]</strong> and <strong>subtest2 &lt;- scored[,is.even(1:20)]</strong> codes splits the items into two sets of scores. The <strong>subscore1 &lt;- apply(subtest1,1,sum)</strong> and <strong>subscore2 &lt;- apply(subtest2,1,sum)</strong> codes creates a sum score for each set of scores. The <strong>cor(subscore1, subscore2)</strong> correlates the two subscores and puts them in the <strong>corr</strong> object. We then display that object.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>subtest1 <span class="ot">&lt;-</span> scored[,<span class="fu">is.odd</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">20</span>)]</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>subtest2 <span class="ot">&lt;-</span> scored[,<span class="fu">is.even</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">20</span>)]</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>subscore1 <span class="ot">&lt;-</span> <span class="fu">apply</span>(subtest1,<span class="dv">1</span>,sum)</span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>subscore2 <span class="ot">&lt;-</span> <span class="fu">apply</span>(subtest2,<span class="dv">1</span>,sum)</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>corr <span class="ot">&lt;-</span> <span class="fu">cor</span>(subscore1, subscore2)</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>corr</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.725</code></pre>
+</div>
+</div>
+<p>This correlation (= .725) between our split halves is the split-half reliability coefficient. As noted, it is a measure the internal consistency of the test by dividing it into two halves and correlating the scores obtained on those halves. A high correlation indicates that the two halves are measuring the same construct, suggesting good internal consistency and overall reliability. Given a cutoff of &gt;= .70 for an acceptable reliability coefficient, we would consider our test to be sufficiently reliable.</p>
+<p>We should be cautious reporting this version of the reliability coefficient, however, because it is based on a test of reduced length (10 items). Instead, we should report the reliability coefficient computed using the Spearman-Brown formula <span class="citation" data-cites="sheng_2019">(<a href="#ref-sheng_2019" role="doc-biblioref">Sheng, 2019</a>)</span>. This formula is used to estimate the reliability of a test after changing its length, particularly when dealing with split-half reliability. It adjusts the correlation coefficient obtained from a split-half test to estimate the reliability of the full test, accounting for the reduced length of the split halves.</p>
+<p>We can use the <em>spearman.brown</em> function to make an adjustment to the original split-half reliability estimate. The arguments for the function are shown below: the <strong>r.xx = corr</strong> argument indicates the function should use the <strong>corr</strong> estimate computed above, the <strong>input = 2</strong> indicates the test length should be doubled, and the <strong>n.or.r =“n”</strong> argument asks function to display the Spearman-Brown version of the reliability estimate.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">spearman.brown</span>(<span class="at">r.xx =</span> corr,</span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>               <span class="at">input =</span> <span class="dv">2</span>, </span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>               <span class="at">n.or.r =</span> <span class="st">"n"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>$r.new
+[1] 0.841</code></pre>
+</div>
+</div>
+<p>We see that the adjusted reliability coefficient (= . 841) is substantially higher than the original estimate. Again, given a cutoff of &gt;= .70 for an acceptable reliability coefficient, we would consider our test to be sufficiently reliable.</p>
+</section>
+<section id="coefficent-aplha" class="level3">
+<h3 class="anchored" data-anchor-id="coefficent-aplha">Coefficent aplha</h3>
+<p>Coefficient alpha is a another measure of the extent to which a set of items measures something in common as indicated by high correlations between items. As a reliability measure, it is as an index of how much of the proportion of total variance in a set of items is due to true score variance. If a scale is perfectly reliable (alpha = 1.0) from an internal consistency standpoint, all of the variance in the set of items is due to true score variance. Thus, coefficient alpha is numerically expressed as the proportion of the observed score variance accounted for by true score variance.</p>
+<p>Alpha was computed in the <em>itemAnalysis</em> function and can be called with the <strong>iA$alpha</strong> code.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>iA<span class="sc">$</span>alpha</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.813</code></pre>
+</div>
+</div>
+<p>Our obtained value (= .81) can be interpreted as 81% in of the variance in our test scores is attributable to true score variance and 19% is attributed to measurement error. As noted above, a cutoff value of &gt;= .70 for a reliability coefficient is considered to be the threshold for acceptable reliability. Thus, from an alpha standpoint, we consider our test to be sufficiently reliable.</p>
+</section>
+</section>
+<section id="compute-a-standard-error-of-measurement-and-confidence-intervals" class="level2">
+<h2 class="anchored" data-anchor-id="compute-a-standard-error-of-measurement-and-confidence-intervals">Compute a Standard Error of Measurement and Confidence Intervals</h2>
+<p>The Standard Error of Measurement (SEM) indexes the amount of error in a test score. It represents the standard deviation of scores if a person were to take the same test repeatedly, assuming their true ability remains constant. A smaller SEM indicates greater precision in the measurement, suggesting that the observed score is a more accurate reflection of the individual’s true ability.</p>
+<p>The formula for computing an <em>SEM</em> is <span class="math inline">\(SEM_{\text{test}} = s \sqrt{1 - r_{xx}}\)</span> where s is the standard deviation of the total test score and r<sub>xx</sub> is coefficient alpha. Using this formula, we compute SEM as follows.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a>sem <span class="ot">&lt;-</span> <span class="fl">4.52</span> <span class="sc">*</span> <span class="fu">sqrt</span>(<span class="dv">1</span> <span class="sc">-</span> .<span class="dv">81</span>)</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>sem</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 1.97</code></pre>
+</div>
+</div>
+<p>Our obtained SEM value is 1.97. Again, this value quantifies the amount of error in a test score. It tells you, on average, how much a test taker’s observed score might fluctuate if they were to take the same test multiple times. A smaller SEM indicates a more precise measurement, while a larger SEM suggests more measurement error. In some ways, it is a smaller is better index that does not have specific cutoffs useful for interpretation.</p>
+<p>The better use of the SEM is to use it in the calculation of score confidence intervals (CIs). The confidence interval for a test score, assuming a normal distribution, is calculated using the formula: Observed Score ± (Z-score * SEM). The Z-score corresponds to the desired confidence level (e.g., 1.96 for 95%).</p>
+<p>We compute our confidence intervals as follows. First, we compute a <strong>sumScore</strong> object using <strong>rowSums</strong> function specifying that it use the <strong>scored</strong> data frame. Then we compute a <strong>LowerCI</strong> by subtracting the product of the SEM and the z-value corresponding to the desired 95% confidence interval. Next, we compute an UpperCI using the same logic but adding it to the sumScore rather than subtracting it. Finally, we use the <strong>cbind</strong> function to concatenate The <strong>LowerCI, sumScore, UpperCI</strong> vectors.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>sumScore <span class="ot">&lt;-</span> <span class="fu">rowSums</span>(scored)</span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>LowerCI <span class="ot">&lt;-</span> sumScore <span class="sc">-</span> (<span class="fl">1.96</span><span class="sc">*</span><span class="fl">1.97</span>)</span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>UpperCI <span class="ot">&lt;-</span> sumScore <span class="sc">+</span> (<span class="fl">1.96</span><span class="sc">*</span><span class="fl">1.97</span>)</span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>ScoreCI <span class="ot">&lt;-</span> <span class="fu">cbind</span>(LowerCI, sumScore, UpperCI)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Using SEM values to compute confidence intervals takes us into the realm of inferential statistics. Recall that inferential methods are used to estimate population parameters based on sample data, allowing researchers to make inferences about a larger group based on a smaller, representative sample. Although our study was not designed to be inferential in nature, for purposes of exposition, we will treat our data as randomly obtained.</p>
+<p>A score on our exam represents a measured value obtained from a sample, while a confidence interval provides a range of plausible values in the population. Essentially, a confidence interval indicates how much uncertainty there is around the score, providing a sense of how well it estimates the true population value. The score serves as a point estimate, which is our best guess for the corresponding population parameter. However, this single score does not tell us how much the true population value might vary. It is likely that the true population score (parameter) is slightly different from the sample score.</p>
+<p>A confidence interval provides a range of values that are likely to contain the true population parameter. The confidence level (e.g., 95%) represents the probability that the interval will contain the true population parameter if the study were repeated many times. For example, a 95% confidence interval means that if our study was repeated, say 100 times, in 95 of those studies, CIs would contain the true population parameter.</p>
+<p>We view the first and last few records of our confidence interval data using the <strong>head</strong> and <strong>tail</strong> functions.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(ScoreCI)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>     LowerCI sumScore UpperCI
+[1,]   -2.86        1    4.86
+[2,]    5.14        9   12.86
+[3,]   -1.86        2    5.86
+[4,]    3.14        7   10.86
+[5,]    9.14       13   16.86
+[6,]    1.14        5    8.86</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="fu">tail</span>(ScoreCI)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       LowerCI sumScore UpperCI
+ [95,]    3.14        7    10.9
+ [96,]    8.14       12    15.9
+ [97,]   11.14       15    18.9
+ [98,]   13.14       17    20.9
+ [99,]    6.14       10    13.9
+[100,]   12.14       16    19.9</code></pre>
+</div>
+</div>
+<p>The practical impact of CIs is shown in the above output. For example, CIs for a score value of 13 were LowerCI = 9.14 and UpperCI = 16.86. We can interpret this by saying we can be 95% confident that the true score value in study is between 9.14 and 16.86. Or, More precisely, a 95% confidence interval means that if you were to repeat the study (using the same methodology and sample size) many times, 95% of the calculated confidence intervals would contain the true population score value.</p>
+<p>CIs are measure of estimate precision - larger CIS mean less precise estimates. Our CIs are fairly large. There are two ways to reduce confidence intervals through the calculation of the SEM. One way is to improve reliability. Another way is to reduce scale variability. However, once you have your data, you have your data. Plans to improve the reliability and the standard error of measurement are for the next study.</p>
+</section>
+<section id="summary" class="level2">
+<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<p>What follows is a brief summary of our conclusions.</p>
+<ol type="1">
+<li>These twenty items appear to measure a general construct (latent trait) of knowledge of statistics.</li>
+<li>Two items were flagged as needing attention. Q.6 was flagged as being too easy. Q.16 was flagged as having a low PBis. These items need to be reviewed and revised.</li>
+<li>Reliability indexes were similar and acceptable (split-half reliability = .84 and alpha = .81).</li>
+<li>All-in-all, these items are acceptable (with some minor revisions) as measures of doctoral student knowledge of statistics.</li>
+</ol>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-allen_yen_2002" class="csl-entry" role="listitem">
+Allen, M. J., &amp; Yen, W. M. (2002). <em>Introduction to measurement theory</em>. Waveland Press.
+</div>
+<div id="ref-crocker_algina_1986" class="csl-entry" role="listitem">
+Crocker, L., &amp; Algina, J. (1986). <em>Introduction to measurement theory</em>. Wadsworth.
+</div>
+<div id="ref-devillis_2006" class="csl-entry" role="listitem">
+DeVillis, R. F. (2006). Classical test theory. <em>Medical Care</em>, <em>44</em>(11), S50–S59. <a href="https://doi.org/10.1097/01.mlr.0000245426.10853.30">https://doi.org/10.1097/01.mlr.0000245426.10853.30</a>
+</div>
+<div id="ref-schoolmath_2023" class="csl-entry" role="listitem">
+<span class="nocase">große Schlarmann, J.</span> (2023). <em>Schoolmath: Functions and datasets for math used in school</em>. <a href="https://doi.org/10.32614/CRAN.package.schoolmath">https://doi.org/10.32614/CRAN.package.schoolmath</a>
+</div>
+<div id="ref-sheng_2019" class="csl-entry" role="listitem">
+Sheng, Y. (2019). CTT package in r. <em>Measurement: Interdisciplinary Research and Perspectives</em>, <em>17</em>(4), 211–219. <a href="https://doi.org/10.1080/15366367.2018.1699893">https://doi.org/10.1080/15366367.2018.1699893</a>
+</div>
+<div id="ref-shultz_2021" class="csl-entry" role="listitem">
+Shultz, K. S., Whitney, D. J., &amp; Zickar, D. J. (2021). Classical test theory item analysis. In <em>Measurement theory in action</em> (pp. 184–206). Routledge.
+</div>
+<div id="ref-unick_stone_2010" class="csl-entry" role="listitem">
+Unick, G. J., &amp; Stone, S. (2010). State of modern measurement approaches in social work research literature. <em>Social Work Research</em>, <em>34</em>(2), 94–101. <a href="https://doi.org/10.1093/swr/32.2.94">https://doi.org/10.1093/swr/32.2.94</a>
+</div>
+<div id="ref-willse_2018" class="csl-entry" role="listitem">
+Willse, J. T. (2018). <em>CTT: Classical test theory functions</em>. <a href="https://doi.org/10.32614/CRAN.package.CTT">https://doi.org/10.32614/CRAN.package.CTT</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Constructs.html" class="pagination-link" aria-label="Constructs, Literature Reveiw, and Item Generation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./EFA1.html" class="pagination-link" aria-label="Exploratory Factor Analysis">
+        <span class="nav-page-text"><span class="chapter-title">Exploratory Factor Analysis</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

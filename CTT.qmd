@@ -1,0 +1,610 @@
+---
+title: Classical Test Theory
+author: 
+  - name: Jerry Bean
+---
+
+## Introduction
+
+Classical test theory (CTT) has a long history as a primary framework
+for developing and evaluating educational and psychological tests and
+scales [@devillis_2006; @crocker_algina_1986] and in social work measurement
+[@unick_stone_2010]. Although it has lost ground to more modern
+approaches to measurement assessment (e.g., Item Response Theory), it
+still has relevance to many measurement tasks. CTT should be in the
+toolbox of every measurement researcher.
+
+## Classical Test Theory Overview
+
+CTT is a theory about test scores based on the basic assumption that a person’s 
+observed score on a test or scale is determined by a true score and random 
+error. The equation expressing this relationship is $$O = T + E$$ where $O$ is 
+the individual’s observed score, $T$ is the true score, and $E$ is the error 
+term [@allen_yen_2002]. The true score and error terms in the equation are 
+theoretical constructs – they are not directly observable but are assumed to 
+influence a person’s observes score. The true score term is defined as the mean 
+of a distribution of scores obtained by repeated independent testing of an 
+individual using the same test or, alternatively, as the expected score over 
+responses to a set of parallel tests. The error term consists of random 
+fluctuations in the independent testing situations. It is defined as the 
+difference between the observed score and its theoretical true score. Thus, the 
+error score is ‘that part of the obtained score which is unsystematic, random, 
+due to chance. It is the accumulated effects of all uncontrolled and unspecified 
+influencing factors included in the test score’ [@allen_yen_2002]. In 
+application, a respondent’s observed score, which is usually a summed score, is 
+an estimate of that respondent’s true score plus an error term. A smaller error 
+term gives rise to a more precise true score estimate.  
+
+A number of important item and scale characteristics were derived from this 
+equation [@allen_yen_2002]. Foremost among these were the concepts of 
+reliability and the standard error of measurement (SEM). In everyday terms, a 
+reliable instrument is one that performs in a consistent and predictable way. 
+There are several types of reliability. For example, test-retest reliability is 
+concerned with the extent to which an instrument produces consistent scores from 
+one administration to another. This type of reliability is referred to as the 
+temporal stability of an instrument. If true parallel forms of an instrument are 
+constructed, the correlation between the administrations of the two forms to the 
+same group of people produces an alternate-forms reliability coefficient. If it 
+is not feasible to create two strictly parallel forms of an instrument, it may 
+be possible to split an instrument into two sets of items and compute a 
+correlation between responses to those sets. This type of reliability is called 
+split-half reliability. 
+
+Another popular measure of reliability is called Cronbach’s coefficient alpha. 
+Coefficient alpha is a measure of the extent to which a set of items measure 
+something in common as indicated by high correlations between items. While there 
+are various definitions of coefficient alpha, the best way to think about it is 
+that it is an index how much of the proportion of total variance in a set of 
+items is due to true score variance. If a scale is perfectly reliable from an 
+internal consistency standpoint, all of the variance in the set of items is due 
+to true score variance. Thus, coefficient alpha is numerically expressed as the 
+proportion of the observed score variance accounted for by true score variance 
+and has a value that will fall between 0 and 1.0. 
+
+Finally, the standard error of measurement is defined as the standard deviation 
+of the error term. It is a measure of the variability of theoretical errors over 
+a large number of instrument administrations expressed in standard deviation 
+units. Smaller SEM coefficients are desirable since the smaller the SEM, the 
+smaller the effect that errors of measurement have on estimated true scores. 
+When the SEM of a scale is zero, observed scores and true scores are equivalent. 
+Importantly, a scale’s reliability and its SEM are inversely related with a 
+higher scale reliability coefficient giving rise to a smaller SEM value. 
+Finally, an SEM coefficient is useful for constructing confidence intervals for 
+true scores estimates [@allen_yen_2002].
+
+## The Test
+
+This vignette describes a CTT analysis of a test designed to measure
+social work doctoral student's knowledge of statistics. It is an actual
+test used at the OSU College of Social Work some years ago. It was
+designed to determine what kind of statistical instruction was needed
+for incoming doctoral students. The test contained 25 true-false items,
+45 multiple choice items, and a set of five applied problems. In this
+analysis, we will focus on 20 of the multiple choice items.
+
+## Load Packages and Data File
+
+We use the *CTT* package [@willse_2018] and *schoolmath* package
+[@schoolmath_2023] for the analysis. An accessible overview of the *CTT*
+package is provided by @sheng_2019. We use the *library* function to
+load the packages for our analysis session.
+
+```{r}
+#| echo: TRUE
+#| warning: FALSE  
+#| message: FALSE
+library(CTT)
+library(schoolmath)
+```
+
+The data file is in a comma separated values (.csv) format and is loaded
+with the **read.csv** function. The **file = "exam_m_c.csv"** argument
+designates the data file to use, the **"header = TRUE"** argument
+indicates that item names are in the first row, and the **sep = ","**
+argument indicates that it is a comma delimited file.
+
+The test items are in the last twenty columns of the file so we select
+those columns with the second command **mcdata\[,2:21\]** and assign
+them to an object called **statsdata**. We use the **head(statsdata)**
+to make sure we have the correct data.
+
+```{r}
+#| echo: TRUE
+mcdata <- read.csv(file = "exam_m_c.csv", 
+                   header = TRUE, 
+                   sep=",")
+statsdata <- (mcdata[,2:21])
+head(statsdata)
+```
+
+## Score the Exam
+
+The first step in the analysis is to score the exam. We see from the
+above output that answers in the file are in the original response
+options (e.g., A, B, C D). In this step, we need to transform those
+responses into a correct-incorrect format. We do that as follows. First,
+we create a **key** object which is a list of correct answers (using the
+**c()** concatenation function). Next we create a **testscore** object
+using the **score** function with **items = statsdata**, **key = key**,
+**output.scored = TRUE** arguments. The final object **scored** contains
+the correct-incorrect (0 = incorrect and 1 = correct) scoring that we
+use in following analysis. The **head(scored)** functions lists the
+first six records in the recoded file.
+
+```{r}
+#| echo: TRUE
+key <- c("D","C","A","D","D","A","D","B","D","A","A","D","C",
+         "C","B","C","D","A","A","B")
+testscore <- score(items = statsdata, 
+                    key = key, 
+                    output.scored = TRUE)
+scored <- testscore$scored
+head(scored)
+```
+
+## Conduct An Item Analysis
+
+In CTT there are two important item characteristics: difficulty and
+discrimination [@shultz_2021; @allen_yen_2002; @crocker_algina_1986]. Item 
+difficulty refers to the proportion of test-takers who answer a particular item 
+correctly. It is often represented by a "p-value," which ranges from 0 to 1, 
+where 0 means no one answered correctly and 1 means everyone did. A lower
+p-value indicates a more difficult item. For items with only two
+possible responses (like ours), the p-value is calculated by dividing
+the number of correct answers by the total number of test-takers. A
+difficulty index of 0.5 (50%) is often considered ideal, as it suggests
+the item is neither too easy nor too difficult for the test-taking
+population. Items with difficulty indices below 0.2 are generally
+considered difficult, while those above 0.8 are considered easy. It is
+important to keep in mind that although it is referred to as item
+difficulty, it is essentially a measure of how easy the item is. A low
+p-value (high difficulty) means the item was hard to get right, while a
+high p-value (low difficulty) means it was easy.
+
+Item discrimination refers to an item's ability to differentiate between
+individuals with varying levels of the underlying trait being measured
+by a test. A good item discriminator will tend to be answered correctly
+by those who score highly on the overall test (high ability) and
+incorrectly by those who score low on the overall test (low ability).
+Ideally, an item should be able to distinguish between individuals who
+possess more or less of the characteristic being measured. For example,
+on our test test, a good item should be answered correctly by students
+who understand statistics and incorrectly by those who have\
+less of an understanding. Item discrimination is often measured using a
+correlation coefficient, such as the point-biserial correlation, which
+compares the performance on an individual item to the overall test
+score. A positive correlation indicates that the item is working as
+expected, differentiating between high and low scorers. A negative
+correlation suggests the item is flawed, with high-scoring individuals
+performing poorly on it and low-scoring individuals performing well.
+This is a major red flag, potentially indicating a miskeyed item, poor
+wording, or that the item is measuring something different from the rest
+of the test. An item with zero discrimination does not differentiate
+between individuals and may be measuring something other than the
+intended construct, or the item may be too easy or too difficult. Items
+with good discrimination are crucial for a test's overall ability to
+accurately measure what it is intended to measure and to provide
+meaningful results.
+
+We do an item analysis using the **itemAnalysis** function in the *CTT*
+package. There are several arguments available for this function. We use
+the **items = scored** argument to tell the function which items we are
+interested in analyzing (all items in this case). The **itemReport =
+TRUE** argument indicates we want a report. The **hardFlag = .2** and
+**easyFlag = .8** indicate we want an item with a mean (*p*-value) less
+than .20 to be flagged as easy item, an item with a mean greater than
+.80 (*p*-value) to be flagged as a hard item. The **pBisFlag = .2** and
+**bisFlag = .2** indicate that we want an item flagged as having low
+discrimination. The **flagStyle = c("X","")** indicates that items
+flagged using the above cutoffs are designated with an **X** if flagged,
+and a blank otherwise. Finally, we ask for the report with the
+**iA\$itemreport** command.
+
+```{r}
+#| echo: TRUE
+options(digits=3)
+iA <-itemAnalysis(items = scored, itemReport = TRUE, 
+                  hardFlag = .2, 
+                  easyFlag = .8, 
+                  pBisFlag = .2,
+                  bisFlag  = .2,  
+                  flagStyle = c("X",""))
+iA$itemReport
+```
+
+We can interpret the item analysis as follows. The **itemMean** column
+presents the proportion of students who got the item correct (it is the
+p-value). The 'hard' and 'easy' columns show the flag values we set in
+the function arguments using the 'X' symbol. We see that only one item
+(Q.6) was flagged (itemMean = .82) as too easy.
+
+The **pBis** column presents values for the point-biserial correlation.
+A few comments about this measure might be helpful. A point-biserial
+correlation is a statistical measure used to assess the relationship
+between a dichotomous item and a continuous variable (in our case the
+total score on the test). It essentially indicates how well an item
+discriminates between high and low-scoring individuals on the overall
+test. For example, a positive point-biserial correlation (closer to +1)
+suggests that students who score high on the overall test are more
+likely to get the item correct, indicating a good item. A point-biserial
+correlation near zero suggests that the item doesn't differentiate well
+between high and low scorers, indicating a weak item. We see that one
+item (Q.16) was flagged as having a low pBis (pBis = .17).
+
+## Conduct A Distractor Analysis
+
+A distractor analysis is a process of evaluating how well the incorrect
+answer options (distractors) in multiple-choice questions function to
+discriminate between students of different ability levels. It helps
+assess whether distractors are effectively attracting students who have
+a weaker understanding of the material while being avoided by those with
+a stronger grasp. Here is a more detailed explanation:
+
+-   A distractor is an incorrect answer option in a multiple-choice
+    question. Ideally, distractors should be plausible and appealing to
+    students who are struggling with the material, but not to those who
+    understand it well.
+-   The purpose of distractor analysis is to identify poorly functioning
+    distractor. Distractors that are frequently chosen by high-scoring
+    students or not chosen at all by anyone are considered ineffective
+    and should be revised or removed.
+-   By analyzing distractor performance, test developers can refine the
+    wording and content of distractors to make them more effective in
+    differentiating between ability levels.
+-   If a distractor is consistently chosen by a particular group of
+    students, it may indicate a common misconception about the topic.
+-   By ensuring that distractors are functioning as intended, distractor
+    analysis contributes to the overall quality and fairness of the
+    test.
+
+A distractor analysis typically involves calculating the proportion of
+students at different ability levels (e.g., based on total test scores)
+who choose each distractor. The results are then examined to see if the
+distractors are performing as expected, with higher proportions of
+low-scoring students selecting them compared to high-scoring students.
+
+```{r}
+#| echo: TRUE
+da <- distractorAnalysis(statsdata, 
+                         key, 
+                         digits = 3)
+```
+
+Let's look at a reasonably 'good' question through a distractor analysis
+lens. Q.3 is presented as follows:
+
+*Which of the following is the least influenced by outliers?*
+
+-   *A. Median*
+-   *B. Mean*
+-   *C. Variance*
+-   *D. Standard deviation*
+
+Q.3 output from our distractor analysis is:
+
+```{r}
+#| echo: TRUE
+da$Q.3
+```
+
+First, we see that just over half of the students (resP = .55) got the
+correct answer (A). The "pbis" column presents a key statistic used to
+evaluate the effectiveness of each answer option, including the correct
+answer and the incorrect options (distractors). It measures the
+relationship between performance on a specific response option and
+overall test performance. A good distractor analysis will show that the
+correct answer has a positive pbis (meaning high-scoring students tend
+to choose it), while distractors have negative or near-zero or negative
+pbis values (meaning high-scoring students are less likely to choose
+them). Pbis Values \> .20 suggests that students who perform well on the
+overall test are more likely to select the correct answer. Our obtained
+value of .23 indicates this is the case for our students.
+
+The "discrim" column refers to the discrimination index for each
+distractor (this index is also called the D index). This value indicates
+how well a particular distractor differentiates between students who
+perform well on the overall test (high ability) and those who perform
+poorly (low ability). In effect, it is a measure of the effectiveness of
+a distractor. Ideally, a good distractor should be more appealing to
+students with lower overall test scores (lower ability) than to students
+with higher scores (higher ability).
+
+The discrimination index is typically calculated by comparing the
+proportion of students in the high-scoring group (e.g., top 25%) who
+chose that distractor with the proportion of students in the low-scoring
+group (e.g., bottom 25%) who chose the same distractor. Negative Values
+indicate that the distractor is functioning as intended, attracting more
+low-performing students than high-performing students. The closer the
+value is to -1, the more effective the distractor is at distinguishing
+between the two groups. Values Near zero suggest that the distractor is
+not effectively discriminating between high and low performers, meaning
+it's equally likely to be chosen by both groups. It may be too easy to
+rule out or simply not plausible. Positive Values may signal a
+problematic distractor, where high-performing students are selecting it
+more often than low-performing students. This could indicate a flaw in
+the item or that the distractor is, in fact, arguably correct. A strong
+negative discrimination value for a distractor indicates that it's
+functioning effectively, while a near-zero or positive value suggests
+that the distractor might need revision or removal. Our distractor D
+values (B = -.29, C = -.08, D = -.11) indicate they are working as
+designed for this question.
+
+Now let's take a look at a question that might need some revision. The
+question is (Q.16):
+
+*If you wanted to measure the association between gender (2-level
+categorical) and scores on an eating disorder risk scale (continuous),
+you would use:*
+
+-   *A. Spearman's rho*
+-   *B. A dependent samples t-test*
+-   *C. An independent samples t-test*
+-   *D. Chi-square*
+
+```{r}
+#| echo: TRUE
+da$Q.16
+```
+
+We see that about one-third of the students (resP = .32) got the correct
+answer (C). The pbis value (= .17) indicates that students who perform
+well on the test are not necessarily more likely to select the correct
+answer (recall that a value \>= .20 is desirable). Our distractor D
+values (A = -.16, B = .03, D = -.13) indicate they are not working as
+designed for this question. The positive discrim value for distractor B
+suggests that this is a confusing option for students.
+
+Finally, let's examine the question that was flagged as too easy (Q.6).
+The question is:
+
+*Which of the following is an important value in analyzing data?*
+
+-   *A. Always looking for practical implications of results*
+-   *B. Wanting to prove a point*
+-   *C. Needing to find complicated solutions*
+-   *D. Focusing on statistical significance*
+
+```{r}
+#| echo: TRUE
+da$Q.6
+```
+
+In this output we see that over 80% (rspP = .82) of the students got
+this item correct. All students in the mid75 and upper categories of the
+total score got it correct. None of the students in the mid75 and upper
+categories got it correct. The pbis value (= .27) was acceptable
+indicating that students who performed well on the test were likely to
+get the item correct.
+
+## Assess Reliability
+
+The concept of reliability is a cornerstone of CTT. In fact, CTT was
+developed to understand and improve the reliability of psychological
+tests [@devillis_2006]. CTT's foundational equation, O = T + E (Observed
+Score = True Score + Error), directly addresses the concept of
+reliability by aiming to minimize the error (E) component to get closer
+to the true score (T). A test is considered reliable if it consistently
+measures a construct across different administrations or forms of a
+test. Within the CTT framework, various methods are used to estimate
+reliability, including:
+
+-   Test-retest reliability: Administering the same test to a group at
+    two different times and correlating the scores.
+-   Internal consistency reliability: Examining the consistency of
+    results across items within a single test, using measures like
+    Cronbach's coefficient alpha.
+
+In this section, we estimate two forms of internal consistency
+reliability: split-half reliability and coefficient alpha. Split-half
+reliability assesses how consistently different parts of a test measure
+the same construct, indicating the degree to which items on a test are
+measuring the same underlying concept. The method involves dividing a
+test into two halves (e.g., odd-numbered vs. even-numbered items) and
+correlating the scores on those halves. A high correlation between the
+two halves indicates that the test has high internal consistency,
+meaning the different parts of the test are measuring the same construct
+consistently.
+
+### Split-half reliability
+
+First, we compute a split-half reliability coefficient with the
+following code. The **subtest1 \<- scored\[,is.odd(1:20)\]** and
+**subtest2 \<- scored\[,is.even(1:20)\]** codes splits the items into
+two sets of scores. The **subscore1 \<- apply(subtest1,1,sum)** and
+**subscore2 \<- apply(subtest2,1,sum)** codes creates a sum score for
+each set of scores. The **cor(subscore1, subscore2)** correlates the two
+subscores and puts them in the **corr** object. We then display that
+object.
+
+```{r}
+#| echo: TRUE
+subtest1 <- scored[,is.odd(1:20)]
+subtest2 <- scored[,is.even(1:20)]
+subscore1 <- apply(subtest1,1,sum)
+subscore2 <- apply(subtest2,1,sum)
+corr <- cor(subscore1, subscore2)
+corr
+```
+
+This correlation (= .725) between our split halves is the split-half
+reliability coefficient. As noted, it is a measure the internal
+consistency of the test by dividing it into two halves and correlating
+the scores obtained on those halves. A high correlation indicates that
+the two halves are measuring the same construct, suggesting good
+internal consistency and overall reliability. Given a cutoff of \>= .70
+for an acceptable reliability coefficient, we would consider our test to
+be sufficiently reliable.
+
+We should be cautious reporting this version of the reliability
+coefficient, however, because it is based on a test of reduced length
+(10 items). Instead, we should report the reliability coefficient
+computed using the Spearman-Brown formula [@sheng_2019]. This formula is
+used to estimate the reliability of a test after changing its length,
+particularly when dealing with split-half reliability. It adjusts the
+correlation coefficient obtained from a split-half test to estimate the
+reliability of the full test, accounting for the reduced length of the
+split halves.
+
+We can use the *spearman.brown* function to make an adjustment to the
+original split-half reliability estimate. The arguments for the function
+are shown below: the **r.xx = corr** argument indicates the function
+should use the **corr** estimate computed above, the **input = 2**
+indicates the test length should be doubled, and the **n.or.r ="n"**
+argument asks function to display the Spearman-Brown version of the
+reliability estimate.
+
+```{r}
+#| echo= TRUE
+spearman.brown(r.xx = corr,
+               input = 2, 
+               n.or.r = "n")
+```
+
+We see that the adjusted reliability coefficient (= . 841) is
+substantially higher than the original estimate. Again, given a cutoff
+of \>= .70 for an acceptable reliability coefficient, we would consider
+our test to be sufficiently reliable.
+
+### Coefficent aplha
+
+Coefficient alpha is a another measure of the extent to which a set of
+items measures something in common as indicated by high correlations
+between items. As a reliability measure, it is as an index of how much
+of the proportion of total variance in a set of items is due to true
+score variance. If a scale is perfectly reliable (alpha = 1.0) from an
+internal consistency standpoint, all of the variance in the set of items
+is due to true score variance. Thus, coefficient alpha is numerically
+expressed as the proportion of the observed score variance accounted for
+by true score variance.
+
+Alpha was computed in the *itemAnalysis* function and can be called with
+the **iA\$alpha** code.
+
+```{r}
+#| echo: TRUE
+iA$alpha
+```
+
+Our obtained value (= .81) can be interpreted as 81% in of the variance
+in our test scores is attributable to true score variance and 19% is
+attributed to measurement error. As noted above, a cutoff value of \>=
+.70 for a reliability coefficient is considered to be the threshold for
+acceptable reliability. Thus, from an alpha standpoint, we consider our
+test to be sufficiently reliable.
+
+## Compute a Standard Error of Measurement and Confidence Intervals
+
+The Standard Error of Measurement (SEM) indexes the amount of error in a
+test score. It represents the standard deviation of scores if a person
+were to take the same test repeatedly, assuming their true ability
+remains constant. A smaller SEM indicates greater precision in the
+measurement, suggesting that the observed score is a more accurate
+reflection of the individual's true ability.
+
+The formula for computing an *SEM* is $SEM_{\text{test}} = s \sqrt{1 - r_{xx}}$ 
+where s is the standard deviation of the total test score and r~xx~ is
+coefficient alpha. Using this formula, we compute SEM as follows.
+
+```{r}
+#| echo: TRUE
+sem <- 4.52 * sqrt(1 - .81)
+sem
+```
+
+Our obtained SEM value is 1.97. Again, this value quantifies the amount
+of error in a test score. It tells you, on average, how much a test
+taker's observed score might fluctuate if they were to take the same
+test multiple times. A smaller SEM indicates a more precise measurement,
+while a larger SEM suggests more measurement error. In some ways, it is
+a smaller is better index that does not have specific cutoffs useful for
+interpretation.
+
+The better use of the SEM is to use it in the calculation of score
+confidence intervals (CIs). The confidence interval for a test score,
+assuming a normal distribution, is calculated using the formula:
+Observed Score ± (Z-score \* SEM). The Z-score corresponds to the
+desired confidence level (e.g., 1.96 for 95%).
+
+We compute our confidence intervals as follows. First, we compute a
+**sumScore** object using **rowSums** function specifying that it use
+the **scored** data frame. Then we compute a **LowerCI** by subtracting
+the product of the SEM and the z-value corresponding to the desired 95%
+confidence interval. Next, we compute an UpperCI using the same logic
+but adding it to the sumScore rather than subtracting it. Finally, we
+use the **cbind** function to concatenate The **LowerCI, sumScore,
+UpperCI** vectors.
+
+```{r}
+#| echo: TRUE
+sumScore <- rowSums(scored)
+LowerCI <- sumScore - (1.96*1.97)
+UpperCI <- sumScore + (1.96*1.97)
+ScoreCI <- cbind(LowerCI, sumScore, UpperCI)
+```
+
+Using SEM values to compute confidence intervals takes us into the realm
+of inferential statistics. Recall that inferential methods are used to
+estimate population parameters based on sample data, allowing
+researchers to make inferences about a larger group based on a smaller,
+representative sample. Although our study was not designed to be
+inferential in nature, for purposes of exposition, we will treat our
+data as randomly obtained.
+
+A score on our exam represents a measured value obtained from a sample,
+while a confidence interval provides a range of plausible values in the
+population. Essentially, a confidence interval indicates how much
+uncertainty there is around the score, providing a sense of how well it
+estimates the true population value. The score serves as a point
+estimate, which is our best guess for the corresponding population
+parameter. However, this single score does not tell us how much the true
+population value might vary. It is likely that the true population score
+(parameter) is slightly different from the sample score.
+
+A confidence interval provides a range of values that are likely to
+contain the true population parameter. The confidence level (e.g., 95%)
+represents the probability that the interval will contain the true
+population parameter if the study were repeated many times. For example,
+a 95% confidence interval means that if our study was repeated, say 100
+times, in 95 of those studies, CIs would contain the true population
+parameter.
+
+We view the first and last few records of our confidence interval data
+using the **head** and **tail** functions.
+
+```{r}
+#| echo: TRUE
+head(ScoreCI)
+tail(ScoreCI)
+```
+
+The practical impact of CIs is shown in the above output. For example,
+CIs for a score value of 13 were LowerCI = 9.14 and UpperCI = 16.86. We
+can interpret this by saying we can be 95% confident that the true score
+value in study is between 9.14 and 16.86. Or, More precisely, a 95%
+confidence interval means that if you were to repeat the study (using
+the same methodology and sample size) many times, 95% of the calculated
+confidence intervals would contain the true population score value.
+
+CIs are measure of estimate precision - larger CIS mean less precise
+estimates. Our CIs are fairly large. There are two ways to reduce
+confidence intervals through the calculation of the SEM. One way is to
+improve reliability. Another way is to reduce scale variability.
+However, once you have your data, you have your data. Plans to improve
+the reliability and the standard error of measurement are for the next
+study.
+
+## Summary
+
+What follows is a brief summary of our conclusions.
+
+1.  These twenty items appear to measure a general construct (latent
+    trait) of knowledge of statistics.
+2.  Two items were flagged as needing attention. Q.6 was flagged as
+    being too easy. Q.16 was flagged as having a low PBis. These items
+    need to be reviewed and revised.
+3.  Reliability indexes were similar and acceptable (split-half
+    reliability = .84 and alpha = .81).
+4.  All-in-all, these items are acceptable (with some minor revisions)
+    as measures of doctoral student knowledge of statistics.
+
+## References

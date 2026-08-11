@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Natasha K. Bowen">
+
+<title>Confirmatory Factor Analysis - Model Improvement – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./MI.html" rel="next">
+<link href="./CFA1.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./CFA2.html"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#comparing-and-improving-cfa-models" id="toc-comparing-and-improving-cfa-models" class="nav-link active" data-scroll-target="#comparing-and-improving-cfa-models">Comparing and Improving CFA Models</a></li>
+  <li><a href="#the-cfa-process" id="toc-the-cfa-process" class="nav-link" data-scroll-target="#the-cfa-process">The CFA Process</a></li>
+  <li><a href="#load-packages-and-data-file" id="toc-load-packages-and-data-file" class="nav-link" data-scroll-target="#load-packages-and-data-file">Load Packages and Data File</a>
+  <ul class="collapse">
+  <li><a href="#load-packages" id="toc-load-packages" class="nav-link" data-scroll-target="#load-packages">Load Packages</a></li>
+  <li><a href="#load-data-file" id="toc-load-data-file" class="nav-link" data-scroll-target="#load-data-file">Load Data File</a></li>
+  </ul></li>
+  <li><a href="#step-1-select-variables-and-know-your-data" id="toc-step-1-select-variables-and-know-your-data" class="nav-link" data-scroll-target="#step-1-select-variables-and-know-your-data">Step 1: Select Variables and Know Your Data</a></li>
+  <li><a href="#step-2-specify-the-model-and-analysis-procedures" id="toc-step-2-specify-the-model-and-analysis-procedures" class="nav-link" data-scroll-target="#step-2-specify-the-model-and-analysis-procedures">Step 2: Specify the Model and Analysis Procedures</a></li>
+  <li><a href="#step-3-run-the-model-and-assess-model-fit" id="toc-step-3-run-the-model-and-assess-model-fit" class="nav-link" data-scroll-target="#step-3-run-the-model-and-assess-model-fit">Step 3: Run the Model and Assess Model Fit</a></li>
+  <li><a href="#step-4.-address-causes-of-inadequate-fit-if-appropriate-its-appropriate" id="toc-step-4.-address-causes-of-inadequate-fit-if-appropriate-its-appropriate" class="nav-link" data-scroll-target="#step-4.-address-causes-of-inadequate-fit-if-appropriate-its-appropriate">Step 4. Address Causes of Inadequate Fit if Appropriate (It’s appropriate!)</a>
+  <ul class="collapse">
+  <li><a href="#a.-choosing-the-better-model-difference-testing-based-on-chi-square" id="toc-a.-choosing-the-better-model-difference-testing-based-on-chi-square" class="nav-link" data-scroll-target="#a.-choosing-the-better-model-difference-testing-based-on-chi-square">4A. Choosing the Better Model: Difference Testing Based on Chi-square</a></li>
+  <li><a href="#b.-improving-the-fit-of-the-2-factor-model-using-modification-indices-mis" id="toc-b.-improving-the-fit-of-the-2-factor-model-using-modification-indices-mis" class="nav-link" data-scroll-target="#b.-improving-the-fit-of-the-2-factor-model-using-modification-indices-mis">4B. Improving the Fit of the 2-Factor Model Using Modification Indices (MIs)</a></li>
+  </ul></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion">Conclusion</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Natasha K. Bowen </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="comparing-and-improving-cfa-models" class="level2">
+<h2 class="anchored" data-anchor-id="comparing-and-improving-cfa-models">Comparing and Improving CFA Models</h2>
+<p>In the CFA 1 vignette we provided an example of a 2-factor CFA model of the GAD-7 and PHQ-9 scales. Although we argued the model had adequate fit, it did not meet all our pre-specified fit criteria; specifically, the scaled chi-square estimate was statistically significant; and the scaled RMSEA point estimate was .067 with a confidence interval of .064 to .070, above our pre-specified cutoff of &lt; .06. The scaled CFI and TLI, and the SRMR value met our criteria. Consistent with an argument for good fit we saw only one correlation over .10 in the residual matrix (.137 for the correlation between PHQ_8 and GAD_5). We noted that the correlation between the two factors was quite high (.907), so we ran a 1-factor model for comparison. The 1-factor model also had mixed fit results; some of which <em>looked</em> worse than those for the 2-factor model. The RMSEA values became higher, for example, and instead of one residual correlation above .10, there were four.</p>
+<p>In this vignette we examine two CFA modeling strategies. First, we will compare the fit of the 1- and 2-factor models statistically using a chi-square difference test. This analysis will lead to the selection of one of the models. Second, we will examine <em>modification indices</em> to see if and how the fit of the selected model can be improved to meet more of our criteria.</p>
+<p>Two additional resources for this vignette are <em>Guidelines for Assessing Model Quality</em> and <em>Requesting</em> and <em>Using Modification Indices</em>.</p>
+</section>
+<section id="the-cfa-process" class="level2">
+<h2 class="anchored" data-anchor-id="the-cfa-process">The CFA Process</h2>
+<p>We walked through six common analysis steps in the CFA 1 vignette. The primary focus of this vignette is Step 4.</p>
+<ul>
+<li>Step 1: Select Variables and Know Your Data</li>
+<li>Step 2: Specify the Model and Analysis Procedures</li>
+<li>Step 3: Run the Model and Assess Model Fit</li>
+<li>Step 4. Address Causes of Inadequate Fit if Appropriate</li>
+<li>Step 5: If Fit Criteria are Met, Interpret Parameter Estimates</li>
+<li>Step 6: Consider Next Steps</li>
+</ul>
+</section>
+<section id="load-packages-and-data-file" class="level2">
+<h2 class="anchored" data-anchor-id="load-packages-and-data-file">Load Packages and Data File</h2>
+<p>First we will repeat the Preliminaries to prepare for the new analyses.</p>
+<section id="load-packages" class="level3">
+<h3 class="anchored" data-anchor-id="load-packages">Load Packages</h3>
+<p>In this analysis we will use the <strong>lavaan</strong> package <span class="citation" data-cites="rosseel_2012">(<a href="#ref-rosseel_2012" role="doc-biblioref">Rosseel, 2012</a>)</span> for the analysis.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lavaan)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Next, we read in our comma-separated data file using the <strong>read.csv</strong> function. The <strong>file = “GADPHQnoMV.csv”</strong> argument designates the data file to use, the <strong>“header = TRUE”</strong> argument indicates that item names are in the first row, and the <strong>sep = “,”</strong> argument indicates that data values are separated by a comma.</p>
+</section>
+<section id="load-data-file" class="level3">
+<h3 class="anchored" data-anchor-id="load-data-file">Load Data File</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>GADPHQ <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"GADPHQnoMV.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>                 <span class="at">sep =</span> <span class="st">","</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+</section>
+<section id="step-1-select-variables-and-know-your-data" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-select-variables-and-know-your-data">Step 1: Select Variables and Know Your Data</h2>
+<p>Because we examined the data in the CFA 1 vignette, all we will do here is take a quick look at the first six rows of the data file. We can see that the data file contains 19 variables. The first 16 variables are the GAD and PHQ items. The last three variables are gender, age, and ID, which we will not be using in the analyses.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(GADPHQ)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  GAD_1 GAD_2 GAD_3 GAD_4 GAD_5 GAD_6 GAD_7 PHQ_1 PHQ_2 PHQ_3 PHQ_4 PHQ_5 PHQ_6
+1     1     0     0     0     3     2     2     0     0     0     1     0     0
+2     0     0     0     0     0     1     0     1     0     0     1     1     0
+3     0     0     0     0     0     1     0     0     0     0     1     0     0
+4     0     0     0     0     0     0     0     1     0     0     0     0     0
+5     0     0     0     0     0     1     0     1     0     1     0     0     0
+6     3     2     1     3     3     1     1     1     1     1     1     0     2
+  PHQ_7 PHQ_8 PHQ_9 gender age ID
+1     0     0     0      1  74  1
+2     0     0     0      1  55  2
+3     0     0     0      2  46  3
+4     0     0     0      1  42  4
+5     0     0     0      2  72  5
+6     1     0     0      2  30  6</code></pre>
+</div>
+</div>
+</section>
+<section id="step-2-specify-the-model-and-analysis-procedures" class="level2">
+<h2 class="anchored" data-anchor-id="step-2-specify-the-model-and-analysis-procedures">Step 2: Specify the Model and Analysis Procedures</h2>
+<p>First, we create an object containing only the first 16 variables in the GADPHQ data file. The syntax illustrates a more simple way to designate the variables of interest. Rather than naming all the variables it gives the column numbers of the variables to be used. We call the new object MH (for mental health). The MH object will be the data frame that we refer to for the CFA analyses.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>MH <span class="ot">&lt;-</span> GADPHQ[,<span class="dv">1</span><span class="sc">:</span><span class="dv">16</span>]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Note that we started with a .csv datafile called <em>GADPHQnoMV.csv</em>. When we read the .csv file into R, we shortened the name to <em>GADPHQ</em>. We then created a data frame from <em>GADPHQ</em> called <em>MH</em>. <em>MH</em> contains just the 16 factor indicators from GADPHQ that we want to analyze. Going forward we refer to <em>MH</em> anytime we need to specify a data file in our syntax.</p>
+<p>We are going to compare the fit of the 1-factor and 2-factor models from the CFA 1 vignette statistically to determine which to retain. The 1-factor model’s fit statistics and residuals “looked” a little worse than the 2-factor model’s values, but we cannot claim they are worse without a <em>statistical</em> comparison. We create two model objects named MH1 (the 1-factor model) and MH2 (the 2-factor model).</p>
+<p>The 1-factor model:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>MH1 <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="st">  MH1 =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + </span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a><span class="st">              GAD_7 + PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + </span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a><span class="st">              PHQ_6 + PHQ_7 + PHQ_8 + PHQ_9'</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The 2-factor model:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>MH2 <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7</span></span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a><span class="st">  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + </span></span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a><span class="st">  PHQ_8 + PHQ_9</span></span>
+<span id="cb7-5"><a href="#cb7-5" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD ~~ PHQ '</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="step-3-run-the-model-and-assess-model-fit" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-run-the-model-and-assess-model-fit">Step 3: Run the Model and Assess Model Fit</h2>
+<p>We run the two models to create objects that contain the results of the analyses. We name the objects <strong>runMH1</strong> and <strong>runMH2</strong>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>runMH1 <span class="ot">=</span> <span class="fu">cfa</span>(<span class="at">model =</span> MH1, </span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>              <span class="at">data =</span> GADPHQ, </span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>              <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>              <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb8-5"><a href="#cb8-5" aria-hidden="true" tabindex="-1"></a>              <span class="at">mimic =</span> <span class="st">"MPlus"</span>)</span>
+<span id="cb8-6"><a href="#cb8-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb8-7"><a href="#cb8-7" aria-hidden="true" tabindex="-1"></a>runMH2 <span class="ot">=</span> <span class="fu">cfa</span>(<span class="at">model =</span> MH2, </span>
+<span id="cb8-8"><a href="#cb8-8" aria-hidden="true" tabindex="-1"></a>             <span class="at">data =</span> GADPHQ, </span>
+<span id="cb8-9"><a href="#cb8-9" aria-hidden="true" tabindex="-1"></a>             <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb8-10"><a href="#cb8-10" aria-hidden="true" tabindex="-1"></a>             <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb8-11"><a href="#cb8-11" aria-hidden="true" tabindex="-1"></a>             <span class="at">mimic =</span> <span class="st">"MPlus"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Because we are doing a chi-square difference test, for now we’ll look just for the chi-square statistics for the two models. With the WLSMV estimator, we use the <em>scaled</em> chi-square test statistic. The scaled statistic is appropriate with the WLSMV estimator (according to some SEM experts, but not all). The output below is pulled from the full output obtained with this syntax:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(runMH1, <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>, <span class="st">"df.scaled"</span>, <span class="st">"pvalue.scaled"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> chisq.scaled     df.scaled pvalue.scaled 
+     2342.687       104.000         0.000 </code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(runMH2, <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>, <span class="st">"df.scaled"</span>, <span class="st">"pvalue.scaled"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> chisq.scaled     df.scaled pvalue.scaled 
+     1573.608       103.000         0.000 </code></pre>
+</div>
+</div>
+<p>We are reminded of how high and undesirable the values were for both models! Although the magnitude of chi-square can be high in models with many degrees of freedom and large sample sizes, values in the thousands are never welcome. We know from the CFA 1 vignette that fit indices were mixed for both models. We have two questions, (a) which model currently has the best fit, and (b) can that model be improved with acceptable modifications.</p>
+</section>
+<section id="step-4.-address-causes-of-inadequate-fit-if-appropriate-its-appropriate" class="level2">
+<h2 class="anchored" data-anchor-id="step-4.-address-causes-of-inadequate-fit-if-appropriate-its-appropriate">Step 4. Address Causes of Inadequate Fit if Appropriate (It’s appropriate!)</h2>
+<section id="a.-choosing-the-better-model-difference-testing-based-on-chi-square" class="level3">
+<h3 class="anchored" data-anchor-id="a.-choosing-the-better-model-difference-testing-based-on-chi-square">4A. Choosing the Better Model: Difference Testing Based on Chi-square</h3>
+<p>Before we proceed to the comparison, we need to review some basics about comparing models. The type of testing we will be doing applies to <em>nested</em> models. A model is nested in another if it contains the same parameters as the other model <em>except</em> one or more of the other’s parameters are <em>not</em> estimated in the nested model. Many potential paths in a CFA are not estimated. In a 2-factor model, for example, an item usually loads on only one factor; its loading on the other is fixed at 0 (simply by not be drawn in the path diagram or specified in syntax). A nested model has at least one fewer freely estimated parameter than the model in which it is nested; therefore, it also has at least one more degree of freedom. A nested model will always have more degrees of freedom than the model in which it is nested.</p>
+<ul>
+<li>Adding a path –&gt; Uses one degree of freedom</li>
+<li>Fixing a path –&gt; Adds one degree of freedom</li>
+<li>When the number of free parameters goes up –&gt; The number of degrees of freedom goes down</li>
+</ul>
+<p><em>Parsimony</em> refers to how simple or complex a model is based on the number of paths that are freely estimated. The principle of parsimony is that a simpler model (one with fewer freely estimated parameters and more degrees of freedom) is preferred over a more complex model. The more paths that are freely estimated in a model, the better the fit will be. But theoretical parsimony is no less important in evaluating a model.</p>
+<p>The chi-square measure of fit for a nested model will virtually always be worse (higher) than the chi-square for the model it is nested in. So why do we do a chi-square comparison? The difference test comparison question is not <em>whether</em> chi-square goes up when fewer paths are estimated; the question is, is the increase in chi-square statistically significant. If it isn’t, the more parsimonious nested model can be retained.</p>
+<p>The 2-factor model has 103 degrees of freedom. The 1-factor model has 104 degrees of freedom, so it is possible the 1-factor model is nested in the 2-factor model. We also have to meet the criterion that model 1 has a <em>subset</em> of the parameters to be estimated in model 2. Looking at the diagrams below, it is not apparent at first how model 1 could be nested in model 2, however, it is. In path diagram 2, there is a correlation between the two latent factors, GAD and PHQ. As specified, that path will be freely estimated in the analysis. Fixing the path to 1.0, however, makes the two factors perfectly correlated. Even if diagrammed as two factors, it would essentially be a 1-factor model. So, model 1 has a subset of the parameters estimated in model 2; it has everything <em>except</em> a freely estimated correlation between the two factors. We can conduct a chi-square difference test to determine if we can retain the more parsimonious model 1 or not.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="OnefactorMH.png" class="img-fluid figure-img"></p>
+<figcaption>Path Diagram 1: 1-Factor CFA Model for GAD-7 and PHQ-9</figcaption>
+</figure>
+</div>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="TwoFactorMH.png" class="img-fluid figure-img"></p>
+<figcaption>Path Diagram 2: 2-Factor CFA Model for GAD-7 and PHQ-9</figcaption>
+</figure>
+</div>
+<p>If we were using the Maximum Likelihood estimator (for continuous and normal data), we could do a simple calculation of the change in chi-square per change in degrees of freedom and compare it to known value for significant change. (For example, any increase in chi-square greater than 3.84 points for a change of 1 degree of freedom is statistically significant.) However, because we are using the WLSMV estimator, we will use the <strong>lavTestLRT</strong> function from <em>lavaan</em>, which is designed to handle this situation appropriately. LRT stands for Likelihood Ratio Test.</p>
+<p>Now we can run the LRT test. The syntax is simple:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">as.data.frame</span>(<span class="fu">lavTestLRT</span>(runMH1, runMH2))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        Df AIC BIC     Chisq Chisq diff     RMSEA Df diff   Pr(&gt;Chisq)
+runMH2 103  NA  NA  826.8139         NA        NA      NA           NA
+runMH1 104  NA  NA 1276.5753    292.133 0.3763107       1 1.705303e-65</code></pre>
+</div>
+</div>
+<p>LRT test output includes the degrees of freedom for each model on the left (103 for the 2-factor model and 104 for the 1-factor model). It then presents the <em>standard</em> chi-square values for the two models. Above the output, R warns that those standard values were not used for the difference test. The program does not present the scaled values that were actually used. However, the resulting chi-square difference value is the appropriate difference test statistic. The chi-square difference between the two models is 292.1 with a <em>p</em> value so small it is presented in scientific notation. Compared to the 2-factor model, the 1-factor model has much worse fit. All of the steps up to here lead to the conclusion that although the 2-factor model is less parsimonious, its fit is far better. It is the model to retain. Now we will proceed to examine whether the fit of the 2-factor model can be improved. The chi-square difference between the two models is 746.9 with 1 degree of freedom, and a p-value of 0.000. The increase in chi-square is statistically significant, so we reject the more parsimonious model 1 and retain model 2 as the better fitting model.</p>
+</section>
+<section id="b.-improving-the-fit-of-the-2-factor-model-using-modification-indices-mis" class="level3">
+<h3 class="anchored" data-anchor-id="b.-improving-the-fit-of-the-2-factor-model-using-modification-indices-mis">4B. Improving the Fit of the 2-Factor Model Using Modification Indices (MIs)</h3>
+<p>Our question now is: Is it possible to improve the fit of the 2-factor model with acceptable modifications?</p>
+<p>Despite the “confirmatory” nature of SEM, researchers are usually willing to consider minor modifications to their models based on results of initial analyses. The most common way of improving a CFA is adding a path between two variables. The more direct and indirect ways two variables are connected in a model, the better their observed covariance can be reproduced. In CFA, additional paths might include a new inter-factor correlation, a secondary loading of a variable on a second factor, or a correlation between the measurement error terms of two indicators. This last type of modification is the most common in CFA.</p>
+<p>Modification index output lists individual paths that could be added to a model to reduce chi-square. The information provided includes estimates of how much the additional path would reduce chi-square and the magnitude of the the new path’s estimate. MIs do NOT indicate what changes are statistically or theoretically appropriate, and as a rule researchers do not want to make modifications. Therefore, MIs are to be chosen carefully and used sparingly.</p>
+<p>There is clear consensus in the SEM literature that the following are best practices when considering MIs <span class="citation" data-cites="maccallum_1992">(<a href="#ref-maccallum_1992" role="doc-biblioref">MacCallum et al., 1992</a>)</span>. The guidelines apply to all types of SEMs, not just CFAs.</p>
+<ol type="1">
+<li>Do not make modifications if pre-specified fit criteria have been met.</li>
+<li>Any modification of a model must be theoretically justifiable and statistically sensible. (The justification should be provided when reporting on the SEM analysis.)</li>
+<li>Modifications must be made one at a time; do not continue making modifications after adequate fit is achieved.</li>
+<li>Modifications should be minor (e.g., they should not change major hypotheses of a study) and they should not have a major impact on estimates of other parameters in the model.</li>
+</ol>
+<p>The cutoff for a statistically significant change in a standard chi-square for one additional path (a change of 1 degree of freedom) is 3.84. The cutoff is based on known characteristics of the chi-square distribution. Reductions in chi-square will also improve other fit indices because it is part of their derivation. Below we’ll examine and interpret elements of output from a MI report from R. The interpretation of scaled chi-squares, their differences across models, and critical values uses a different formula. Fortunately, <em>lavaan</em> will do the calculations for us.</p>
+<p>We will return to the original 2-factor model with the first loading of each factor fixed at 1.0. As a reminder, the fit statistics for this model were mixed as shown from output obtained with the syntax below. There was also one residual correlation over .10 (.137 for the correlation between PHQ_8 and GAD_5).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(runMH2, <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>, <span class="st">"df.scaled"</span>, <span class="st">"pvalue.scaled"</span>, </span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>,</span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.ci.upper.scaled"</span>, <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"tli.scaled"</span>, <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         chisq.scaled             df.scaled         pvalue.scaled 
+             1573.608               103.000                 0.000 
+         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.067                 0.064                 0.070 
+           cfi.scaled            tli.scaled                  srmr 
+                0.978                 0.974                 0.039 </code></pre>
+</div>
+</div>
+<p>To obtain MIs in <em>lavaan</em>, we use the <strong>modindices</strong> function. The syntax is simple. <strong>runMH2,</strong> specifies the object with analysis output for the 2-factor model should be used; <strong>minimum = 30,</strong> specified that we only want MIs that reduce chi-square by 30 or more points, and <strong>sort=TRUE</strong> asks for the indices to be listed in descending order. By default, the output would include all paths that would improve chi-square by 3.84 points or more (the cutoff for statistical significance for a change of one degree of freedom). With a starting chi-square of 1573.1, however, a 3.84 reduction would not be helpful. It is also possible to ask for any number of the biggest MIs, for example <strong>maximum.number = 5</strong> will lead to the 5 highest MIs regardless of their values.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(runMH2, <span class="at">minimum =</span> <span class="dv">30</span>, <span class="at">sort =</span> <span class="cn">TRUE</span>,  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      lhs op   rhs      mi    epc sepc.lv sepc.all sepc.nox
+149 GAD_2 ~~ GAD_3 127.044  0.113   0.113    0.527    0.527
+233 PHQ_3 ~~ PHQ_4  75.740  0.116   0.116    0.275    0.275
+197 GAD_5 ~~ PHQ_8  55.706  0.152   0.152    0.316    0.316
+218 PHQ_1 ~~ PHQ_2  46.937  0.089   0.089    0.316    0.316
+151 GAD_2 ~~ GAD_5  36.666 -0.110  -0.110   -0.389   -0.389
+251 PHQ_7 ~~ PHQ_8  34.750  0.116   0.116    0.244    0.244
+164 GAD_3 ~~ GAD_5  34.538 -0.108  -0.108   -0.330   -0.330
+129   PHQ =~ GAD_3  30.356 -0.386  -0.298   -0.298   -0.298</code></pre>
+</div>
+</div>
+<p>The table indicates there are eight modifications that could reduce chi-square by 30 or more points. The paths being recommended are presented in the format of the model specification syntax: e.g., <strong>GAD_2 <sub></sub> GAD_3</strong>. The column heading <strong>lhs</strong> refers to the variable on the “left-hand side” of the relationship; <strong>rhs</strong> stands for the variable on the right-hand side. <strong>op</strong> stands for <strong>operator</strong>; in the case of CFA, the operators are <strong>=~</strong> for a factor measured by an indicator, and <strong><sub></sub></strong> for a correlation between factors or between the error terms of indicators and <strong>mi</strong> is the actual modification index —– the expected change in chi-square if the path were added. <em>lavaan</em> also indicates the expected parameter change, <strong>epc</strong>. In the original model the suggested paths were all fixed at 0 (because they were not specified), So the <strong>epc</strong> simply indicates what the path estimate would be if included in the model. The <strong>epc</strong> column lists unstandardized estimates. The next three columns list three different versions of standardized expected estimates. We will use the <strong>sepc.all</strong> column, which contains fully standardized values.</p>
+<p>The first MI refers to a correlation between GAD_2 AND GAD_3. According to the table, adding the correlation to the model would reduce chi-square by 127 points. Unfortunately, the 127 points refers to a reduction in the <em>standard</em> chi-square of the model, not the scale chi-square. Adding the path <em>will</em> lead to a significant reduction in chi-square, but the change is not likely to be 127 points. The actual parameter change from adding the path is also likely to differ from the .527 in the table. However, it <em>is</em> true that adding the parameter will reduce chi square significantly. If we decide to free the parameter and rerun the model, output from the new analysis will provide the appropriate information about the change in scaled chi-square and the path estimate.</p>
+<p>Indicators of latent variables are endogenous variables, which means the actual variables themselves cannot be correlated with each other. The suggested correlation is between the <em>variances of error terms of the two indicators</em>. Error terms represent variance in indicators that is not explained by their factors. Correlated error variances indicate that there is some common cause of the two variables’ unexplained variance. Their scores, for example, could in part be explained by an overarching mental health phenomenon that is distinct from anxiety or depression.</p>
+<p>Can we justify adding the correlation to the 2-factor model? The GAD survey asks respondents to indicate the frequency of seven anxiety symptoms over the past two weeks. GAD_2 and GAD_3 are the following two items:</p>
+<ul>
+<li>GAD_2: Inability to stop or control worrying</li>
+<li>GAD_3: Worrying too much about different things</li>
+</ul>
+<p>The items clearly demonstrate another possible cause of a correlation between their error terms; they both contain the word <em>worrying.</em> Perhaps the word <em>worrying</em> causes a reaction in respondents that is not fully explained by their anxiety; or perhaps the word is interpreted in unintended ways by some respondents. The statistics do not provide substantive insights into error variance, however, the similarity in wording across the two items is a good example of a generally accepted rationale for allowing the modification.</p>
+<p>Let’s see what happens if we make the modification. First, we’ll make a new model object with the additional path. The last line of the syntax below adds the correlation. We have changed the name of the model to MH2a to avoid overwriting the original model 2 object (MH2).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a>MH2a <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7</span></span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a><span class="st">  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + PHQ_8 + PHQ_9</span></span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD ~~ PHQ</span></span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD_2 ~~ GAD_3 '</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Then we run the new model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>runMH2a <span class="ot">=</span> <span class="fu">cfa</span>(<span class="at">model =</span> MH2a, </span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>          <span class="at">data =</span> GADPHQ, </span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>          <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>          <span class="at">mimic =</span> <span class="st">"MPlus"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The selected output below shows that the scaled chi-square has dropped 221 points, from 1573.6 to 1352.2. The fully standardized correlation estimate is .417. Neither of the obtained values match what the MI table told us, but the scaled chi-square and correlation values below are correct.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(runMH2a, <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>, <span class="st">"df.scaled"</span>, <span class="st">"pvalue.scaled"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code> chisq.scaled     df.scaled pvalue.scaled 
+     1352.196       102.000         0.000 </code></pre>
+</div>
+</div>
+<p>We can check the other fit indices we are using to see if we now have met more of our criteria.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitMeasures</span>(runMH2a, <span class="fu">c</span>(<span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"rmsea.ci.upper.scaled"</span>, <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>                       <span class="st">"tli.scaled"</span>, <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.062                 0.059                 0.065 
+           cfi.scaled            tli.scaled                  srmr 
+                0.981                 0.978                 0.037 </code></pre>
+</div>
+</div>
+<p>Indeed the new fit indices are superior to the those shown earlier for the original model without the correlated error. The RMSEA point estimate has dropped from .067 to .062 and its upper CI is now .065 instead of .070. CFI increased from .978 to .981; TLI has increased from .974 to .978. And the SRMR has dropped from .039 to .037. A look at the residuals (not shown) reveals that there is still one residual over .10, but it has dropped from .137 to .132. We can say we are satisfied with this model.</p>
+<p>We have decided to retain the above model with just one modification. But out of curiosity, we will examine the set of modification indices generated from this new model and consider if any of them can be justified.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(runMH2a, <span class="at">minimum =</span> <span class="dv">30</span>, <span class="at">sort =</span> <span class="cn">TRUE</span>,  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      lhs op   rhs     mi   epc sepc.lv sepc.all sepc.nox
+233 PHQ_3 ~~ PHQ_4 76.480 0.117   0.117    0.275    0.275
+197 GAD_5 ~~ PHQ_8 51.723 0.147   0.147    0.306    0.306
+218 PHQ_1 ~~ PHQ_2 46.108 0.088   0.088    0.315    0.315
+251 PHQ_7 ~~ PHQ_8 34.995 0.116   0.116    0.245    0.245</code></pre>
+</div>
+</div>
+<p>After adding a correlated error between GAD_2 and GAD_3, there are four remaining MIs over 30. For demonstration purposes, we’ll consider whether or not each suggestion could be justified.</p>
+<p>The highest MI is for a correlated error between PHQ3 and PHQ4. The items on the scale are:</p>
+<ul>
+<li>PHQ3: Trouble falling or staying asleep, or sleeping too much</li>
+<li>PHQ4: Feeling tired or having little energy</li>
+</ul>
+<p>We could also make an argument for allowing this parameter to be freely estimated because they tap into related concepts. Whatever factors might bias responses to one of the items might also cause error in the other.</p>
+<p>The second suggestion is for a correlated error between GAD_5 and PHQ_8. The two items are:</p>
+<ul>
+<li>GAD_5: Being restless</li>
+<li>PHQ_8: Moving or speaking so slowly that other people could have noticed? Or the opposite—being so fidgety or restless that you have been moving around a lot more than usual</li>
+</ul>
+<p>Despite the vocabulary similarity that could justify this correlation, it is statistically and theoretically undesirable to correlate error terms across factors. We would not choose to make this modification.</p>
+<p>The third MI is for a correlation between PHQ_1 and PHQ_2. The items are:</p>
+<ul>
+<li>PHQ_1 Little interest or pleasure in doing things</li>
+<li>PHQ_2 Feeling down, depressed, or hopeless</li>
+</ul>
+<p>These two items tap into a common affective aspect of depression symptomatology, so an argument <em>could</em> be made for correlating them. On the other hand, interest and sadness are not the same thing. In addition, referring to the broader similarity could apply to multiple other pairs of items on the scale. It would be better to avoid the modification and its broad justification.</p>
+<p>The last MI suggests allowing a correlated error between PHQ_7 and PHQ_8. The two items are:</p>
+<ul>
+<li>PHQ_7: Trouble concentrating on things, such as reading the newspaper or watching television</li>
+<li>PHQ_8: Moving or speaking so slowly that other people could have noticed? Or the opposite—being so fidgety or restless that you have been moving around a lot more than usual</li>
+</ul>
+<p>This MI provides an example of modification that would be logically difficult to justify. It should not be considered as a viable option.</p>
+</section>
+</section>
+<section id="conclusion" class="level2">
+<h2 class="anchored" data-anchor-id="conclusion">Conclusion</h2>
+<p>The many decision-points in the CFA processes we have reviewed underscore how researchers need to respect methodological guidelines and apply theoretical wisdom in scale development. Building the validity argument requires careful attention to both. It is the researchers’ responsibility to follow best practices, fully report procedures and decisions made, and accept that sometimes measurement models aren’t perfect.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>MH2b <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7</span></span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a><span class="st">  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + PHQ_8 + PHQ_9</span></span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD ~~ PHQ</span></span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a><span class="st">  GAD_2 ~~ GAD_3 </span></span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a><span class="st">  PHQ_3 ~~ PHQ_4'</span></span>
+<span id="cb27-7"><a href="#cb27-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb27-8"><a href="#cb27-8" aria-hidden="true" tabindex="-1"></a>runMH2b <span class="ot">=</span> <span class="fu">cfa</span>(<span class="at">model =</span> MH2b, </span>
+<span id="cb27-9"><a href="#cb27-9" aria-hidden="true" tabindex="-1"></a>          <span class="at">data =</span> GADPHQ, </span>
+<span id="cb27-10"><a href="#cb27-10" aria-hidden="true" tabindex="-1"></a>          <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb27-11"><a href="#cb27-11" aria-hidden="true" tabindex="-1"></a>          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb27-12"><a href="#cb27-12" aria-hidden="true" tabindex="-1"></a>          <span class="at">mimic =</span> <span class="st">"MPlus"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">modindices</span>(runMH2b, <span class="at">minimum =</span> <span class="dv">30</span>, <span class="at">sort =</span> <span class="cn">TRUE</span>,  )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      lhs op   rhs     mi   epc sepc.lv sepc.all sepc.nox
+198 GAD_5 ~~ PHQ_8 49.743 0.144   0.144    0.300    0.300
+219 PHQ_1 ~~ PHQ_2 45.229 0.087   0.087    0.313    0.313
+251 PHQ_7 ~~ PHQ_8 34.556 0.115   0.115    0.244    0.244
+182 GAD_4 ~~ PHQ_3 33.822 0.084   0.084    0.222    0.222</code></pre>
+</div>
+</div>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-maccallum_1992" class="csl-entry" role="listitem">
+MacCallum, R. C., Roznowski, M., &amp; Necowitz, L. B. (1992). Model modifications in covariance structure analysis: The problem of capitalization on chance [Journal Article]. <em>Quantitative Methods in Psychology</em>, <em>111</em>(3), 490–504.
+</div>
+<div id="ref-rosseel_2012" class="csl-entry" role="listitem">
+Rosseel, Y. (2012). <span class="nocase">lavaan</span>: An <span>R</span> package for structural equation modeling. <em>Journal of Statistical Software</em>, <em>48</em>(2), 1–36. <a href="https://doi.org/10.18637/jss.v048.i02">https://doi.org/10.18637/jss.v048.i02</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./CFA1.html" class="pagination-link" aria-label="Confirmatory Factor Analysis - Model Fitting">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./MI.html" class="pagination-link" aria-label="Measurement Invariance">
+        <span class="nav-page-text"><span class="chapter-title">Measurement Invariance</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

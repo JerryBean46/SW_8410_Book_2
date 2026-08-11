@@ -1,0 +1,42 @@
+project:
+  type: book
+  output-dir: _book
+  
+execute: 
+  freeze: auto
+
+book:
+  title: ""
+  reader-mode: true
+  
+  page-footer: 
+    left: | 
+      Natasha K. Bowen and Jerry Bean
+    right: |
+      This book was built with <a href="https://quarto.org/">Quarto</a>.
+  date: "today"
+  chapters:
+    - index.qmd
+    - intro.qmd
+    - Prelims.qmd
+    - CTT.qmd
+    - EFA1.qmd
+    - CFA1.qmd
+    - CFA2.qmd
+    - MI.qmd
+    - IRT1.qmd
+    - IRT2.qmd
+    - DIF_DTF.qmd
+    - Bifactor.qmd
+    - Reliability.qmd
+bibliography:
+  - references.bib
+  - packages.bib
+csl: apa.csl
+
+format:
+  html:
+    number-sections: false
+    theme: cosmo
+    embed-resources: false
+

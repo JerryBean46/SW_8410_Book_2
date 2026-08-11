@@ -1,0 +1,52 @@
+project:
+  type: book
+  output-dir: _book
+
+execute: 
+  freeze: auto
+  
+format:
+  html:
+    number-sections: false
+    theme: cosmo
+    embed-resources: false
+
+book:
+  title: "Measurement and Scale Development for Social Work and the Social Sciences"
+  author:
+  - name: Natasha K. Bowen
+    affiliation: The Ohio State University
+  - name: Jerry Bean
+    
+  page-footer: 
+    left: | 
+      Natasha K. Bowen and Jerry Bean
+    right: |
+      This book was built with <a href="https://quarto.org/">Quarto</a>.
+  date: "today"
+  chapters:
+    - text: "Home"
+      file: index.qmd
+    - Introduction.qmd
+    - Prelims.qmd
+    - Constructs.qmd
+    - CTT.qmd
+    - EFA1.qmd
+    - CFA1.qmd
+    - CFA2.qmd
+    - MI.qmd
+    - IRT1.qmd
+    - IRT2.qmd
+    - DIF_DTF.qmd
+    - Bifactor.qmd
+    - Reliability.qmd
+    - Models.qmd
+    - CFA_IRT.qmd
+    
+bibliography:
+  - references.bib
+  - packages.bib
+csl: apa.csl
+    
+  
+

@@ -1,0 +1,80 @@
+---
+title: "Introduction to the Course"
+---
+
+## Course Objectives
+
+This course is an advanced course on a mixed methods approach to measurement and 
+scale development for the social and behavioral sciences. Quality measurement is 
+essential to social science research. Without full understanding of the 
+development and validation of measures, whether they be single items or sets of 
+items capturing a complex construct, PhD students will be ill-prepared to 
+advance the knowledge base and practice in social work and other disciplines. 
+This course provides students with the knowledge and applied skills for 
+implementing a validation process that includes qualitative steps, such as 
+defining a construct through a literature review, obtaining expert feedback on 
+preliminary items, cognitive testing of items; and preliminary to advanced 
+statistical tests, such as assessment of distributions, exploratory factor 
+analysis, confirmatory factor analysis (CFA), Item Response Theory analyses 
+(IRT), and tests of the equivalence of scores across cultural groups, age 
+groups, gender, or other demographic characteristics in both the CFA and IRT 
+frameworks.  
+ 
+Specific Course Objectives: 
+At the conclusion of the course, students will possess the knowledge and skills 
+necessary to implement a high-quality scale development process as well as 
+rigorous evaluation of existing measures and measures found in secondary data 
+sets. Because R is becoming increasingly popular and is freely available, it 
+will be taught and used throughout the course. Specific goals for the course are 
+for students to: 
+
+a)	Understand the centrality of measurement to all social science research; 
+b)	Understand “measurement validity” as score validation through an 
+argument-based process; 
+c)	Have the qualitative skills necessary to define constructs and 
+operationalize them through preliminary items and response sets; 
+d)	Have the skills necessary to use the R platform to conduct a sequence of 
+statistical analyses for developing and testing measures; 
+e)	Have the skills necessary to conduct preliminary statistical analyses of 
+items and scale--i.e., to evaluate distributional characteristics, reliability, 
+and factor structure based on exploratory factor analytic procedures; 
+f)	Understand the contributions CFA can make to a rigorous scale development 
+process. Have the skills necessary to conduct and interpret CFA analyses to 
+confirm or modify a measurement model;
+g)	Understand the contributions IRT can make to a rigorous scale development 
+process. Have the ability to conduct and interpret IRT analyses in order to 
+determine or modify the adequacy of a measurement model;
+h)	Be able to identify and critique analysis methods and measures discussed in publications in their topic areas;
+i)	Have the skills to conduct CFA tests of measurement invariance of items and 
+scales;
+j)	Have the skills to conduct IRT tests of differential functioning of items 
+and scales; 
+k)	Understand how CFA and IRT can be used as complementary approaches to score 
+validation;
+l)	Be prepared to implement best practices for conducting and reporting the 
+range of qualitative and quantitative techniques covered in the course.  
+
+## About this Document
+
+We think that learning is enhanced through the use of applied, real world 
+examples (along with many others). Given that, we designed a set of vignettes 
+that parallel the material we plan to cover in the class. We are using a 
+recently developed document creation tool called *Quarto* which allows us to 
+integrate prose and R code in a very helpful way (we hope you agree). The 
+vignettes describe an application of the following methods:
+
+  * Classical Test Theory
+  * Exploratory Factor Analysis
+  * Confirmatory Factor Analysis
+  * Item Response Theory
+  * Invariance Testing
+  * Differential Item Functioning and Differential Test Functioning
+  * Bifactor Analysis
+  
+We will be sure to provide you with the data sets and R scripts we use in the 
+vignettes so you can replicate the results of each. We think these methods 
+comprise a minimum toolkit for any social work measurement researcher. Each 
+method has both strengths and weaknesses but, taken together, they offer a 
+flexible and comprehensive framework for measurement research.
+  
+

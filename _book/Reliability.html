@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jerry Bean">
+
+<title>Reliability – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Models.html" rel="next">
+<link href="./Bifactor.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Reliability.html"><span class="chapter-title">Reliability</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#measurement-reliability-in-social-work-and-other-applied-professions" id="toc-measurement-reliability-in-social-work-and-other-applied-professions" class="nav-link active" data-scroll-target="#measurement-reliability-in-social-work-and-other-applied-professions">Measurement Reliability in Social Work and Other Applied Professions</a></li>
+  <li><a href="#reliability-in-the-context-of-argument-based-validity" id="toc-reliability-in-the-context-of-argument-based-validity" class="nav-link" data-scroll-target="#reliability-in-the-context-of-argument-based-validity">Reliability in the Context of Argument-based Validity</a></li>
+  <li><a href="#goal-of-the-vignette" id="toc-goal-of-the-vignette" class="nav-link" data-scroll-target="#goal-of-the-vignette">Goal of the Vignette</a></li>
+  <li><a href="#coefficient-alpha" id="toc-coefficient-alpha" class="nav-link" data-scroll-target="#coefficient-alpha">Coefficient Alpha</a>
+  <ul class="collapse">
+  <li><a href="#key-assumptions" id="toc-key-assumptions" class="nav-link" data-scroll-target="#key-assumptions">Key Assumptions</a></li>
+  <li><a href="#summary-comments-about-coefficient-alpha" id="toc-summary-comments-about-coefficient-alpha" class="nav-link" data-scroll-target="#summary-comments-about-coefficient-alpha">Summary Comments about Coefficient Alpha</a></li>
+  </ul></li>
+  <li><a href="#model-based-reliability---the-omega-family" id="toc-model-based-reliability---the-omega-family" class="nav-link" data-scroll-target="#model-based-reliability---the-omega-family">Model-based Reliability - The Omega Family</a>
+  <ul class="collapse">
+  <li><a href="#mcdonalds-omega" id="toc-mcdonalds-omega" class="nav-link" data-scroll-target="#mcdonalds-omega">McDonald’s Omega</a></li>
+  </ul></li>
+  <li><a href="#thoughts-about-alpha-and-omega" id="toc-thoughts-about-alpha-and-omega" class="nav-link" data-scroll-target="#thoughts-about-alpha-and-omega">Thoughts about Alpha and Omega</a></li>
+  <li><a href="#which-to-use" id="toc-which-to-use" class="nav-link" data-scroll-target="#which-to-use">Which to Use?</a></li>
+  <li><a href="#bifactor-model-reliability" id="toc-bifactor-model-reliability" class="nav-link" data-scroll-target="#bifactor-model-reliability">Bifactor Model Reliability</a></li>
+  <li><a href="#the-study" id="toc-the-study" class="nav-link" data-scroll-target="#the-study">The Study</a></li>
+  <li><a href="#load-packages-and-data-set" id="toc-load-packages-and-data-set" class="nav-link" data-scroll-target="#load-packages-and-data-set">Load Packages and Data Set</a></li>
+  <li><a href="#reliability-for-a-single-scale" id="toc-reliability-for-a-single-scale" class="nav-link" data-scroll-target="#reliability-for-a-single-scale">Reliability for a Single Scale</a>
+  <ul class="collapse">
+  <li><a href="#assessing-assumptions-for-the-three-scales" id="toc-assessing-assumptions-for-the-three-scales" class="nav-link" data-scroll-target="#assessing-assumptions-for-the-three-scales">Assessing Assumptions for the Three Scales</a></li>
+  <li><a href="#coefficient-alpha-for-the-three-scales" id="toc-coefficient-alpha-for-the-three-scales" class="nav-link" data-scroll-target="#coefficient-alpha-for-the-three-scales">Coefficient Alpha for the Three Scales</a></li>
+  <li><a href="#omega-for-the-three-scales" id="toc-omega-for-the-three-scales" class="nav-link" data-scroll-target="#omega-for-the-three-scales">Omega for the Three Scales</a></li>
+  <li><a href="#summary-of-our-single-scale-analysis" id="toc-summary-of-our-single-scale-analysis" class="nav-link" data-scroll-target="#summary-of-our-single-scale-analysis">Summary of Our Single Scale Analysis</a></li>
+  </ul></li>
+  <li><a href="#reliability-for-bifactor-models" id="toc-reliability-for-bifactor-models" class="nav-link" data-scroll-target="#reliability-for-bifactor-models">Reliability for Bifactor Models</a>
+  <ul class="collapse">
+  <li><a href="#summary-of-our-bifactor-analysis" id="toc-summary-of-our-bifactor-analysis" class="nav-link" data-scroll-target="#summary-of-our-bifactor-analysis">Summary of Our Bifactor Analysis</a></li>
+  </ul></li>
+  <li><a href="#recommendations" id="toc-recommendations" class="nav-link" data-scroll-target="#recommendations">Recommendations</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Reliability</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Jerry Bean </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="measurement-reliability-in-social-work-and-other-applied-professions" class="level2">
+<h2 class="anchored" data-anchor-id="measurement-reliability-in-social-work-and-other-applied-professions">Measurement Reliability in Social Work and Other Applied Professions</h2>
+<p>Practitioners regularly use scales to inform decisions they make about clients and programs. Making a decision about the level of depression or anxiety a client is experiencing could require the use of a diagnostic or screening scale (the PHQ-9 or GAD-7, for example). In a larger context, a school social worker responsible for school-wide prevention programming could use the results of a needs assessment to design interventions. Such an assessment would require collecting student data using carefully designed scales dealing with diverse areas of potential need (e.g., school climate, bullying, safety). The list of possible use for measurement scales in practice is endless — practitioners use them everyday in the real world. Some impacts of measurement reliability in practice include:</p>
+<ul>
+<li><p><strong>Accurate Decision-Making:</strong> Reliable tools can ensure that data gathered regarding client needs, strengths, and barriers are consistent over time and settings. Unreliable tools and scales cloud the accuracy of clinical or practice decision-making.</p></li>
+<li><p><strong>Effective Monitoring and Evaluation:</strong> Reliable measurements allow practitioners to track client progress accurately. If an instrument is unreliable, changes in client scores might reflect a faulty tool rather than real improvements in a client’s outcome.</p></li>
+<li><p><strong>Confidence in Outcomes:</strong> The first two impacts lead to this — if we use reliable instruments to guide our practice decision-making and use reliable tools to track and monitor client outcomes, we increase our confidence that our assessment of those client outcomes is accurate and consistent.</p></li>
+</ul>
+</section>
+<section id="reliability-in-the-context-of-argument-based-validity" class="level2">
+<h2 class="anchored" data-anchor-id="reliability-in-the-context-of-argument-based-validity">Reliability in the Context of Argument-based Validity</h2>
+<p>Further, given the importance of the decisions that practitioners make in their daily practice, we take the position here that any measurement tool supporting a decision should be the product of an argument-based validity assessment process. Argument-based validity in measurement research focuses on building a logical case — a validity argument — to justify the interpretation and use of scores <span class="citation" data-cites="bowen_2008">(<a href="#ref-bowen_2008" role="doc-biblioref">Bowen, 2008</a>)</span>. The basic principles of argument-based validity are elaborated in the most recent <em>Standards for Educational and Psychological Testing</em> <span class="citation" data-cites="standards_2014">(<a href="#ref-standards_2014" role="doc-biblioref">American Educational Research Association, 2014</a>)</span>. (see the Introduction chapter for a discussion of argument based validation).</p>
+<p>Scale or test reliability is truly a cornerstone of argument-based validity. Reliability assesses the consistency, stability, and precision of measurements, all of which are necessary prerequisites for drawing valid inferences. In argument-based validity, reliability provides the foundational evidence needed to support the claim that a test or scale measures a construct accurately across different times, settings, raters, or respondents. The following quote captures the importance of reliability to a validity argument:</p>
+<blockquote class="blockquote">
+<p>“… It should be recognized that the level of reliability of scores has implications for validity. Reliability of data bears on the generalizability or dependability of the scores and/or the consistency of classifications of individuals derived from the scores. To the extent that scores are not consistent across replications of the testing procedure (i.e., to the extent that they reflect random errors of measurement), their potential for accurate prediction of criteria, for beneficial examinee diagnosis, and for wise decision making is limited” <span class="citation" data-cites="standards_2014">(<a href="#ref-standards_2014" role="doc-biblioref">American Educational Research Association, 2014, pp. 34–35</a>)</span>.</p>
+</blockquote>
+</section>
+<section id="goal-of-the-vignette" class="level2">
+<h2 class="anchored" data-anchor-id="goal-of-the-vignette">Goal of the Vignette</h2>
+<p>In this vignette, our focus is on two measures of <strong>internal consistency reliability</strong> — coefficient alpha and the family of model-based omega coefficients. Internal consistency reliability measures how well different items on a test, survey, or scale relate to each other and measure the same underlying construct. It is the degree to which multiple items within a test or survey — all designed to measure the same underlying trait, skill, or concept — produce similar results. It checks whether the individual parts of a measurement tool are cohesive and consistently pulling in the same direction.</p>
+</section>
+<section id="coefficient-alpha" class="level2">
+<h2 class="anchored" data-anchor-id="coefficient-alpha">Coefficient Alpha</h2>
+<p>Coefficient alpha is extremely popular and widely used in the social sciences <span class="citation" data-cites="raykov_2019">(<a href="#ref-raykov_2019" role="doc-biblioref">Raykov &amp; Marcoulides, 2019</a>)</span>. It is probably the coefficient you are most used to seeing in a measurement research article. Alpha has its roots in the Classical Test Theory (CTT) measurement framework <span class="citation" data-cites="devellis_2006 allen_yen_2002">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>; <a href="#ref-devellis_2006" role="doc-biblioref">DeVellis, 2006</a>)</span>. It is derived from the key components of CTT which state that an observed score (O) for a respondent or test-taker is the sum of a true score (T) and measurement error (E). <span class="math display">\[ O = T + E \]</span> This equation, when expressed in variance terms, defines reliability as the proportion of total variance in an observed score (which is typically a composite score or a sum score) that is attributed to true score variance:</p>
+<p><span class="math display">\[ \text{Reliability} (R_{xx}) = \frac{\text{True Score Variance}}
+{\text{Observed Score Variance}} = \frac{\sigma^2_T}{\sigma^2_O}\]</span></p>
+<p>One problem with the above equation is that a true score, and therefore true score variance, is latent. This creates a challenge in the estimation of internal consistency reliability based on the CTT model. The coefficient alpha equation shown below deals with the unknown true score variance by utilizing observed item variances and total test variance to calculate the ratio of true score variance to total variance <span class="citation" data-cites="allen_yen_2002">(<a href="#ref-allen_yen_2002" role="doc-biblioref">Allen &amp; Yen, 2002</a>)</span>. The classic equation for coefficient alpha reliability is:</p>
+<p><span class="math display">\[ \alpha = \frac{k}{k-1} \left( 1 - \frac{\sum_{i=1}^{k}
+\sigma_{y_i}^2}{\sigma_x^2} \right) \]</span></p>
+<p>The following are the key elements in this equation:</p>
+<ul>
+<li><p>The term <span class="math inline">\(\sigma_x^2\)</span> is the variance of the total composite score. It contains both <em>true score variance</em> and <em>error variance</em>.</p></li>
+<li><p>The term <span class="math inline">\(\sum_{i=1}^{k}\sigma_{y_i}^2\)</span> is the sum of the variances of each item. This represents the unshared or unique variance for items.</p></li>
+<li><p>The term <span class="math inline">\(\frac{\sum_{i=1}^{k}\sigma_{y_i}^2}{\sigma_x^2}\)</span> is the variance ratio. It compares the sum of individual item variability to total test variability. Subtracting this term from 1 yields the proportion of variance explained by the covariances between items. If items do not correlate at all, <span class="math inline">\(\sigma_x^2\)</span> = <span class="math inline">\(\sigma_{y_i}^2\)</span> the ratio becomes 1, and <span class="math inline">\(\alpha\)</span> becomes 0.</p></li>
+<li><p>Finally, the term <span class="math inline">\(\frac{k}{k-1}\)</span> is a correction for the number of items. Because a sample variance is a biased estimator of the population variance, this term adjusts the estimate upwards. It also accounts for the fact that as you add more items to a test, the reliability tends to increase, even if the average correlation between items remains the same.</p></li>
+</ul>
+<p>In summary, coefficient alpha is interpreted as a measure of the internal consistency or reliability of a set of scale items, indicating how closely related the set of items is as a group. It estimates the degree to which items measure the same underlying construct, with higher values (closer to 1.0) indicating higher internal consistency. Various threshold values have been put for use in interpreting the adequacy of the reliability of a scale based alpha with &gt;= .70 being the most commonly cited value <span class="citation" data-cites="nunnally_1994 lance_2006">(<a href="#ref-nunnally_1994" role="doc-biblioref">Nunnally &amp; Bernstein, 1994</a>; see <a href="#ref-lance_2006" role="doc-biblioref">Lance et al., 2006</a> for an interesting discussion about alpha cutoffs)</span>.</p>
+<section id="key-assumptions" class="level3">
+<h3 class="anchored" data-anchor-id="key-assumptions">Key Assumptions</h3>
+<p>Accurate estimation of coefficient alpha relies on meeting two assumptions: unidimensionality and tau-equivalence. Unidimensionality refers to the assertion that a set of items measure a single underlying construct. Stated differently, unidimensionality assumes the one, and only one, factor accounts for the correlations between items. Tau-equivalence assumes all items measure the same underlying construct equally well. It also assumes that measurement errors are uncorrelated with each other and with the latent variable. In factor analysis terms, tau-equivalence is reflected in equal factor loadings or, stated differently,it assumes that all items on a scale measure the underlying construct with equal precision.</p>
+<p>Violating unidimensionality is generally considered worse for coefficient alpha than violating tau-equivalence. Violations of tau-equivalence typically cause minor negative bias (underestimation) of alpha, whereas violations of unidimensionality (multidimensionality) lead to serious, ambiguous interpretations of what the coefficient actually represents.</p>
+</section>
+<section id="summary-comments-about-coefficient-alpha" class="level3">
+<h3 class="anchored" data-anchor-id="summary-comments-about-coefficient-alpha">Summary Comments about Coefficient Alpha</h3>
+<p>Despite its popularity, coefficient alpha has had its critics <span class="citation" data-cites="mcneish_2018 sijtsma_2009 hoekstra_2019">(<a href="#ref-hoekstra_2019" role="doc-biblioref">Hoekstra et al., 2019</a>; <a href="#ref-mcneish_2018" role="doc-biblioref">McNeish, 2018</a>; <a href="#ref-sijtsma_2009" role="doc-biblioref">Sijtsma, 2009</a>)</span>. Key criticisms and limitations of coefficient alpha include:</p>
+<ul>
+<li><strong>Does Not Measure unidimensionality:</strong> A high alpha value does not guarantee that a scale measures only one latent construct. A scale with multiple dimensions can still produce a high alpha.</li>
+<li><strong>Over-sensitive to Test Length:</strong> Coefficient alpha increases with the number of items, meaning very long, redundant tests can appear highly reliable, even if they possess low-quality items.</li>
+<li><strong>Violations of Tau-Equivalence:</strong> If items do not measure the construct with equal precision (i.e., tau-equivalence does not hold), alpha will likely underestimate the true reliability. This is a common problem in using alpha.</li>
+<li><strong>Ignores Correlated Errors:</strong> If items share common variance due to factors other than the main construct (e.g., similar phrasing), alpha can misrepresent the scale’s true reliability.</li>
+<li><strong>Sample Sensitivity:</strong> Coefficient alpha depends on the variance of the sample in its computation; a homogeneous group (low variance) will result in a lower than a heterogeneous group.</li>
+</ul>
+<p>Finally, notwithstanding its critics, coefficient has been a mainstay in reliability reporting for the past half-century (or more) <span class="citation" data-cites="hayes_2020">(<a href="#ref-hayes_2020" role="doc-biblioref">Hayes &amp; Coutts, 2020</a>)</span> and does not appear to be going away <span class="citation" data-cites="savalei_2019">(<a href="#ref-savalei_2019" role="doc-biblioref">Savalei &amp; Reise, 2019</a>)</span>. The following attributes account, in part, for its popularity and persistence:</p>
+<ul>
+<li><strong>Simplicity:</strong> It is easy to calculate and requires only one test or scale administration.</li>
+<li><strong>Accessibility:</strong> All major statistical packages include alpha in their reliability options.</li>
+<li><strong>Historical Dominance:</strong> Coefficient alpha was popularized by Cronbach around 1951, and since that time it became the standard measure for reliability in many fields (e.g., psychology, education, public health, social work. etc.). It is the most commonly reported reliability statistic <span class="citation" data-cites="cho_2015 raykov_2019">(<a href="#ref-cho_2015" role="doc-biblioref">Cho &amp; Kim, 2015</a>; <a href="#ref-raykov_2019" role="doc-biblioref">Raykov &amp; Marcoulides, 2019</a>)</span>.</li>
+<li><strong>Durabilty:</strong> Despite criticisms, coefficient alpha has been durable, weathering the criticisms and persisting in popularity <span class="citation" data-cites="raykov_2019">(<a href="#ref-raykov_2019" role="doc-biblioref">Raykov &amp; Marcoulides, 2019</a>)</span>.</li>
+</ul>
+</section>
+</section>
+<section id="model-based-reliability---the-omega-family" class="level2">
+<h2 class="anchored" data-anchor-id="model-based-reliability---the-omega-family">Model-based Reliability - The Omega Family</h2>
+<p>Model-based reliability (specifically coefficient omega <span class="citation" data-cites="mcdonald_1999">(<a href="#ref-mcdonald_1999" role="doc-biblioref">McDonald, 1999</a>)</span>) emerged, at least in part, as a direct methodological response to the strict, often unrealistic assumptions of tau-equivalence required by coefficient alpha <span class="citation" data-cites="hayes_2020 green_2009 watkins_2017">(<a href="#ref-green_2009" role="doc-biblioref">Green &amp; Yang, 2009</a>; <a href="#ref-hayes_2020" role="doc-biblioref">Hayes &amp; Coutts, 2020</a>; <a href="#ref-watkins_2017" role="doc-biblioref">Watkins, 2017</a>)</span>. Although alpha assumes that all items in a scale are essentially tau-equivalent (i.e., they measure the construct on the same scale, meaning all factor loadings are equal), real-world data often violate this, leading to violations of item uniformity and underestimation of reliability.</p>
+<p>Model-based reliability refers to an estimation process that explicitly models the underlying structure of measurement data using a latent variable modeling technique such as confirmatory factor analysis or item response theory <span class="citation" data-cites="reise_2012">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span>. Factor loading from these models are then used to compute various omega reliability coefficients (discussed below). This approach to reliability stands in contrast to the alpha estimation approach using item correlations or item and total scale variances <span class="citation" data-cites="revelle_2019">(<a href="#ref-revelle_2019" role="doc-biblioref">Revelle &amp; Condon, 2019</a>)</span>.</p>
+<p>As we note above, a strength of omega coefficients is that they do not require that a tau-equivalence assumption be met. Factor loadings can be variable (this is referred to as <em>congeneric</em> where items can measure the same construct but they do not necessarily do so with the same precision). However, the assumption of the unidimesionality and homogeneity of items is still required for omega coefficients. As is the case in estimating coefficient alpha, estimating omega using multidimensional data makes interpretation difficult.</p>
+<section id="mcdonalds-omega" class="level3">
+<h3 class="anchored" data-anchor-id="mcdonalds-omega">McDonald’s Omega</h3>
+<p>The following equation is for the McDonald’s omega coefficient. It is used to assess the reliability of a single scale. Coefficient omega can be defined as a factor analytic “model-based” estimate of the proportion of variance in the unit-weighted total score (true score) attributable to all sources of common variance <span class="citation" data-cites="rodriguez_2016a">(<a href="#ref-rodriguez_2016a" role="doc-biblioref">Rodriguez et al., 2016a</a>)</span>. It is a model-based alternative to coefficient alpha <span class="citation" data-cites="reise_2018">(<a href="#ref-reise_2018" role="doc-biblioref">Reise et al., 2018</a>)</span>.</p>
+<p>The equation for coefficient omega is:</p>
+<p><span class="math display">\[
+\omega = \frac{(\sum_{i=1}^{k} \lambda_i)^2}{(\sum_{i=1}^{k} \lambda_i)^2 +
+\sum (1 - h_i^2)}
+\]</span></p>
+<p>The components of the equation are defined as follows:</p>
+<ul>
+<li><p>The numerator term <span class="math inline">\({(\sum_{i=1}^{k}\lambda_i)^2}\)</span> is the sum of item factor loadings squared. It represents the total score variance explained by the common factor as a function of the item factor loadings. This can also be referred to as <em>true score variance</em>.</p></li>
+<li><p>The denominator term <span class="math inline">\({(\sum_{i=1}^{k} \lambda_i)^2 + \sum (1 - h_i^2)}\)</span> is the sum of the item factor loadings plus the sum of errors (1 - communality). It represents the <em>total variance</em> of the observed scores (it is the sum of true score variance and total error variance).</p></li>
+</ul>
+<p>This ratio of <em>true score variance</em> explained by the common factor to <em>total variance</em> is the omega reliability coefficient for the scale. It can be interpreted, for example, as follows: <span class="math inline">\(\omega\)</span> = .85 means that 85% of the total composite score is estimated to be true score variance, while the remaining 15% is due to measurement error.</p>
+</section>
+</section>
+<section id="thoughts-about-alpha-and-omega" class="level2">
+<h2 class="anchored" data-anchor-id="thoughts-about-alpha-and-omega">Thoughts about Alpha and Omega</h2>
+<p>Key Differences:</p>
+<ul>
+<li><strong>Assumptions:</strong> Alpha assumes all items in a scale measure the same construct (unidimensional) and contribute equally (tau-equivalent) to the estimate. Violations of these assumptions can cause problems in the interpretation of alpha (i.e., alpha represents a lower bound of reliability when tau-equivalence is violated). Omega does not require the assumption of tau-equivalence (items can be congeneric) but it does require that the scale items measure the same construct.</li>
+<li><strong>Accuracy:</strong> If the tau-equivalence assumption is are met, alpha and omega are identical. However, if those assumptions are violated (common in social work), omega is a more robust measure of internal consistency reliability.</li>
+<li><strong>Calculation Method:</strong> Alpha is based on item and scale variance (or inter-item correlations), while omega is calculated using factor loadings from a Confirmatory Factor Analysis (CFA).</li>
+<li><strong>Use Cases:</strong> Omega is generally preferred as it is less likely to produce a biased reliability estimate than alpha. However, if an analysis of assumptions indicates that tau-equivalence and unidimensionality assumptions are met, either alpha or omega can be used <span class="citation" data-cites="savalei_2019">(<a href="#ref-savalei_2019" role="doc-biblioref">Savalei &amp; Reise, 2019</a>)</span>.</li>
+<li><strong>Reliability to model; Model to reliability:</strong> In calculating alpha or omega, the analysis flow is, to some extent, reversed. Alpha typically is assessed before model fitting using item and scale variances its computation. Omega, on the other hand, is assessed after a model has been fitted and it is computed using factor loadings from the fitted model as described above.</li>
+</ul>
+</section>
+<section id="which-to-use" class="level2">
+<h2 class="anchored" data-anchor-id="which-to-use">Which to Use?</h2>
+<p>Many recent researchers strongly recommend using McDonald’s omega over Cronbach’s alpha <span class="citation" data-cites="hayes_2020 flora_2020 watkins_2017 mcneish_2018 revelle_2019">(<a href="#ref-flora_2020" role="doc-biblioref">Flora, 2020</a>; <a href="#ref-hayes_2020" role="doc-biblioref">Hayes &amp; Coutts, 2020</a>; <a href="#ref-mcneish_2018" role="doc-biblioref">McNeish, 2018</a>; <a href="#ref-revelle_2019" role="doc-biblioref">Revelle &amp; Condon, 2019</a>; <a href="#ref-watkins_2017" role="doc-biblioref">Watkins, 2017</a>)</span>. However, it is important to note that sometimes the difference between them is negligible, so the choice may not affect the results as much as some researchers and practitioners believe (see <span class="citation" data-cites="savalei_2019">Savalei &amp; Reise (<a href="#ref-savalei_2019" role="doc-biblioref">2019</a>)</span> for an extended discussion about some key consideration in using alpha and omega). In fact, if the assumptions of tau-equivalence and unidimensionality hold for a scale, alpha and omega are equivalent<span class="citation" data-cites="flora_2020">(<a href="#ref-flora_2020" role="doc-biblioref">Flora, 2020</a>)</span>.</p>
+</section>
+<section id="bifactor-model-reliability" class="level2">
+<h2 class="anchored" data-anchor-id="bifactor-model-reliability">Bifactor Model Reliability</h2>
+<p>Bifactor analysis <span class="citation" data-cites="reise_2012">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span> popularized model-based reliability by providing a superior framework to estimate the unique internal consistency of both a general, overarching factor and specific sub-scale factors simultaneously <span class="citation" data-cites="reise_2013">(<a href="#ref-reise_2013" role="doc-biblioref">Reise et al., 2013</a>)</span>. By allowing all items to load onto a general factor while specific factors exist in parallel, it enables calculating <span class="math inline">\(\omega\)</span>-hierarchical (<span class="math inline">\(\omega_H\)</span>) and <span class="math inline">\(\omega\)</span>-subscale (<span class="math inline">\(\omega_{HS}\)</span>)) coefficients, moving beyond simple sum-score reliability.</p>
+<p>Key characteristics of bifactor models that have supported its popularization include:</p>
+<ul>
+<li><strong>Superior Fit:</strong> Bifactor models frequently show better statistical fit for multidimensional data compared to traditional higher-order models, driving their adoption in psychology, personality, cognitive, and medical outcomes research. We should note here that superior fit has also been an area of criticism, with some critics arguing that bifactors have a best fit propensity, that is, they will provide a best fit to almost any data <span class="citation" data-cites="bader_2022">(<a href="#ref-bader_2022" role="doc-biblioref">Bader &amp; Moshagen, 2022</a>)</span></li>
+<li><strong>Precision in Reliability:</strong> They allow researchers to determine how much variance in a score is due to the general factor vs.&nbsp;specific subdomain factors. This partitioning of variance is a powerful element of the next characteristic.</li>
+<li><strong>Separating General and Specific Variance:</strong> Bifactor models allow for the calculation of reliability for a “general factor” while simultaneously accounting for, and measuring, the variance of specific, narrower group factors.</li>
+<li><strong>Validation Tool:</strong> It has become standard for evaluating the structure of complex constructs, facilitating the use of other model-based indices like Explained Common Variance (ECV) to determine if a set of items can be treated as essentially unidimensional <span class="citation" data-cites="reise_2018 rodriguez_2016a rodriguez_2016b">(<a href="#ref-reise_2018" role="doc-biblioref">Reise et al., 2018</a>; <a href="#ref-rodriguez_2016a" role="doc-biblioref">Rodriguez et al., 2016a</a>, <a href="#ref-rodriguez_2016b" role="doc-biblioref">2016b</a>)</span>.</li>
+</ul>
+<p>Keep in mind that a bifactor model is typically used to assess how multiple scales might share variance common to a general factor that influences all items, and how they share variance common to a group factor (sometimes called a specific factor). For example, in the analysis described below we hypothesize that items on the three scales (academic motivation, school connectedness, and academic press) not only measure each construct (group factor) but also measure a general factor we call school climate (see <span class="citation" data-cites="bates_2026">Bates et al. (<a href="#ref-bates_2026" role="doc-biblioref">2026</a>)</span>). The general factor and group factors are kept orthogonal in the estimation process (orthogonality means that the latent factors are uncorrelated with each other). Because they are orthogonal, each factor — both the general and each group factor — provides completely separate information about the construct through factor loadings.</p>
+<section id="omegah" class="level4">
+<h4 class="anchored" data-anchor-id="omegah">OmegaH</h4>
+<p>The following equation shows how <span class="math inline">\(\omega\)</span>-hierarchical is computed once a model has been fitted.</p>
+<p><span class="math display">\[
+\omega_H = \frac{(\sum \lambda_{general})^2}{(\sum \lambda_{general})^2 +
+(\sum \lambda_{AM})^2 + \sum \lambda_{SC})^2 + \sum \lambda_{AP})^2 + \sum (1 - h_i^2)}
+\]</span> The components of the equation are defined as follows:</p>
+<ul>
+<li><p>The numerator term <span class="math inline">\({(\sum \lambda_{general})^2}\)</span> is the sum of the general factor loadings squared. It represents the general score variance explained as a function of the item factor loadings.</p></li>
+<li><p>The denominator term <span class="math inline">\({(\sum\lambda_{general})^2 +
+(\sum \lambda_{AM})^2 + \sum \lambda_{SC})^2 + \sum \lambda_{AP})^2 +
+\sum (1 - h_i^2)}\)</span> is the sum of the general factor loadings squared, group factor loadings squared, and the sum of the error (1 - communality).</p></li>
+</ul>
+<p>Omega hierarchical measures the amount of variance in observed scores that is accounted for by the general factor after controlling for the variance explained by the group/specific factors. It also can be interpreted as the portion of true score variance solely due to the general construct. A value of 0.80, for instance, implies that 80% of the variance in the total scale score is accounted for by the general factor, and not the specific group factors or measurement error.</p>
+</section>
+<section id="omegahs" class="level4">
+<h4 class="anchored" data-anchor-id="omegahs">OmegaHS</h4>
+<p>The following equation shows how omega hierarchical subscale is computed once a model has been fitted.</p>
+<p><span class="math display">\[
+\omega_{HS} = \frac{(\sum_{i=1}^{k} \lambda_{\text{group}})^2}{(\sum_{i=1}^{k}  
+\lambda_{general})^2 + (\lambda_{\text{group}})^2 + \sum_{i=1}^{k} \sum (1 - h_i^2)}
+\]</span></p>
+<p>The components of the equation are defined as follows (note: this equation is for each group:</p>
+<ul>
+<li><p>The numerator term <span class="math inline">\({(\sum_{i=1}^{k} \lambda_{, \text{group}})^2}\)</span> is the sum of the group factor loadings squared. It represents the score variance for that group explained as a function of the item factor loadings.</p></li>
+<li><p>The denominator term <span class="math inline">\({(\sum \lambda_{general})^2 + (\sum \lambda_{group})^2 + \sum (1 - h_i^2)}\)</span> is the sum of the group factor loadings squared and the sum of the group error (1 - communality).</p></li>
+</ul>
+<p>Omega hierarchical subscale coefficients represent the proportion of subscale score variance attributable to a specific group factor, after removing variance explained by the general factor. It indicates if subscores have enough unique, reliable variance (typically (&gt;0.50) or (0.60)) to be useful beyond the total score.</p>
+</section>
+<section id="explained-common-variance" class="level4">
+<h4 class="anchored" data-anchor-id="explained-common-variance">Explained Common Variance</h4>
+<p>Another index in bifactor modeling — Explained Common Variance — is a key diagnostic statistic measuring the proportion of common variance explained by the general factor. It helps to determine if a scale is essentially unidimensional, with high ECV (generally &gt; .60–.70) suggesting that a single general factor is sufficient for interpretation, despite multidimensional structure. Stated another way, ECV provides a basis for deciding to score a scale using the general factor to create those scores, even in the presence of sub-scales <span class="citation" data-cites="reise_2013">(<a href="#ref-reise_2013" role="doc-biblioref">Reise et al., 2013</a>)</span>.</p>
+</section>
+</section>
+<section id="the-study" class="level2">
+<h2 class="anchored" data-anchor-id="the-study">The Study</h2>
+<p>In the remainder of the vignette, we will examining the reliability of three scales that are a part of the Community and Youth Collaborative Institute School Experience Surveys compendium <span class="citation" data-cites="anderson_2020">(<a href="#ref-anderson_2020" role="doc-biblioref">Anderson-Butcher et al., 2020</a>)</span>. The scales and items are:</p>
+<p><strong>Academic Motivation</strong></p>
+<ol type="1">
+<li>I have a positive attitude towards school</li>
+<li>I feel I have made the most of my school experiences so far</li>
+<li>I like the challenges of learning new things in school</li>
+<li>I am confident in my ability to manage my school work</li>
+<li>I feel my school experience is preparing me well for adulthood</li>
+</ol>
+<p><strong>School Connectedness</strong></p>
+<ol type="1">
+<li>I enjoy coming to school</li>
+<li>I am proud to be a student at my school</li>
+<li>I feel like I belong at my school</li>
+</ol>
+<p><strong>Academic Press</strong></p>
+<ol type="1">
+<li>Decisions at my school always focus on what is best for learning</li>
+<li>My teachers provide helpful feedback to students about their academic performance</li>
+<li>My teachers monitor whether students are learning on a regular basis</li>
+<li>My school values students’ learning</li>
+</ol>
+<p>The response scale for all items was <em>Strongly disagree</em>, <em>Disagree</em>, <em>Neither disagree or agree</em>, <em>Agree</em>, and <em>Strongly agree</em>.</p>
+<p>The data for the vignette came from 2347 middle and high school students. The data were collected as a part of a comprehensive school-wide needs assessment. We load the data file with the following commands. Note that we also create three individual scales for our <em>unidim</em> and <em>alpha</em> analyses.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"bifactor_12_item.csv"</span>, </span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>                 <span class="at">sep=</span><span class="st">","</span>)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>motivation <span class="ot">&lt;-</span> (data[<span class="fu">c</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>)])</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>connectedness <span class="ot">&lt;-</span> (data[<span class="fu">c</span>(<span class="dv">6</span><span class="sc">:</span><span class="dv">8</span>)])</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>press <span class="ot">&lt;-</span> (data[<span class="fu">c</span>(<span class="dv">9</span><span class="sc">:</span><span class="dv">12</span>)])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="load-packages-and-data-set" class="level2">
+<h2 class="anchored" data-anchor-id="load-packages-and-data-set">Load Packages and Data Set</h2>
+<p>We used the following packages for various analyses and reporting tasks:</p>
+<ul>
+<li>the <em>psych</em> package <span class="citation" data-cites="revelle_2025">(<a href="#ref-revelle_2025" role="doc-biblioref">Revelle, 2025</a>)</span></li>
+<li>the <em>lavaan</em> package <span class="citation" data-cites="rosseel_2012">(<a href="#ref-rosseel_2012" role="doc-biblioref">Rosseel, 2012</a>)</span></li>
+<li>the <em>BifactorIndicesCalculator</em> package <span class="citation" data-cites="dueber_2025">(<a href="#ref-dueber_2025" role="doc-biblioref">Dueber, 2025</a>)</span></li>
+<li>the <em>semTools</em> package <span class="citation" data-cites="semtools_2025">(<a href="#ref-semtools_2025" role="doc-biblioref">Jorgensen et al., 2025</a>)</span></li>
+<li>the <em>dplyr</em> package <span class="citation" data-cites="dplyr_2023">(<a href="#ref-dplyr_2023" role="doc-biblioref">Wickham et al., 2023</a>)</span></li>
+<li>the <em>tidyr</em> package <span class="citation" data-cites="tidyr_2024">(<a href="#ref-tidyr_2024" role="doc-biblioref">Wickham et al., 2024</a>)</span></li>
+<li>the <em>knitr</em> package <span class="citation" data-cites="knitr_2014">(<a href="#ref-knitr_2014" role="doc-biblioref">Xie, 2014</a>)</span></li>
+</ul>
+<p>We load the packages as follows:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lavaan)</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(BifactorIndicesCalculator)</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(semTools)</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr) </span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(knitr)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="reliability-for-a-single-scale" class="level2">
+<h2 class="anchored" data-anchor-id="reliability-for-a-single-scale">Reliability for a Single Scale</h2>
+<p>In this section, we take a look at both coefficient alpha and omega for each of our single scales. This is probably the most common application of reliability assessment. Before we compute alpha, we need to assess the key assumptions of unidimensionality and tau-equivalence for each scale.</p>
+<section id="assessing-assumptions-for-the-three-scales" class="level3">
+<h3 class="anchored" data-anchor-id="assessing-assumptions-for-the-three-scales">Assessing Assumptions for the Three Scales</h3>
+<p>For this analysis, we use a fairly new function in the <em>psych</em> package called the <em>unidim</em> function. <em>unidim</em> was designed to assess scale homogeneity and unidimensionality in a simple, compact format. In addition to presenting a unidimensionality index, it also computes a similar index for tau-equivalence fit and congeneric fit <span class="citation" data-cites="revelle_2025a">(<a href="#ref-revelle_2025a" role="doc-biblioref">Revelle &amp; Condon, 2025</a>)</span>.</p>
+<section id="academic-motivation-assumptions" class="level4">
+<h4 class="anchored" data-anchor-id="academic-motivation-assumptions">Academic Motivation Assumptions</h4>
+<p>We start first with a <em>unidim</em> assessment of the Academic Motivation scale:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">2</span>)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>uni_motive <span class="ot">&lt;-</span> <span class="fu">unidim</span>(motivation, <span class="at">cor =</span> <span class="st">"poly"</span>)</span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>uni_motive<span class="sc">$</span>uni</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       u      tau    rho_c    alpha     av.r median.r      CFI      ECV 
+   0.990    0.991    0.999    0.839    0.511    0.488    0.989    0.920 
+   F1/F2      MAP 
+   5.340    0.066 </code></pre>
+</div>
+</div>
+<p>There are three indices in this output of interest to us: <em>u</em>, <em>tau</em>, and <em>rho-c</em>. <em>u</em> is the primary index of unidimensionality. It has a score range of 0 - 1 where higher values correspond to higher degrees of unidimensionality. Our obtained value of .99 indicates that the academic motivation scale is acceptably unidimensional. Tau is a similar index measuring tau-equivalence. It, too, has a 0 - 1 range with higher values corresponding to more acceptable levels of tau- equivalence. Our obtained value of .99 indicates our scale is essentially tau-equivalent.</p>
+</section>
+<section id="school-connectedness-assumptions" class="level4">
+<h4 class="anchored" data-anchor-id="school-connectedness-assumptions">School Connectedness Assumptions</h4>
+<p>Next, we assess the Academic Motivation scale assumptions:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>uni_connect <span class="ot">&lt;-</span> <span class="fu">unidim</span>(connectedness, <span class="at">cor =</span> <span class="st">"poly"</span>)</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>uni_connect<span class="sc">$</span>uni</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       u      tau    rho_c    alpha     av.r median.r      CFI      ECV 
+   0.995    0.995    1.000    0.865    0.682    0.686    1.000    0.687 
+   F1/F2      MAP 
+   6.160    0.256 </code></pre>
+</div>
+</div>
+<p>We see from the results that the scale is both unidimensional and essentally tau-equivalent.</p>
+</section>
+<section id="academic-press-assumptions" class="level4">
+<h4 class="anchored" data-anchor-id="academic-press-assumptions">Academic Press Assumptions</h4>
+<p>Finally, we assess the Academic Press scale assumptions:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a>uni_press <span class="ot">&lt;-</span> <span class="fu">unidim</span>(press)</span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>uni_press<span class="sc">$</span>uni</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       u      tau    rho_c    alpha     av.r median.r      CFI      ECV 
+   0.993    0.994    0.999    0.835    0.559    0.567    0.982    0.916 
+   F1/F2      MAP 
+   5.011    0.120 </code></pre>
+</div>
+</div>
+<p>We see from the results that the scale is both unidimensional and essentally tau-equivalent.</p>
+</section>
+</section>
+<section id="coefficient-alpha-for-the-three-scales" class="level3">
+<h3 class="anchored" data-anchor-id="coefficient-alpha-for-the-three-scales">Coefficient Alpha for the Three Scales</h3>
+<p>Once we have concluded that our scales met the assumptions of unidimensionality and tau-equivalence, we proceed to estimate coefficient alphas for each scale. We use the <em>alpha</em> function in the <em>psych</em> package to compute the scale reliabilities.</p>
+<section id="acamdemic-motivation" class="level4">
+<h4 class="anchored" data-anchor-id="acamdemic-motivation">Acamdemic Motivation</h4>
+<p>First, we compute alpha for the academic motivation scale:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>alpha_mot <span class="ot">&lt;-</span> <span class="fu">alpha</span>(motivation)</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>alpha_mot<span class="sc">$</span>total<span class="sc">$</span>raw_alpha</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.807</code></pre>
+</div>
+</div>
+<p>Using an often-cited cutoff value of .70 as a guide, we interpret our obtained value = .807 as acceptable, and conclude that our items consistently measure our academic motivation construct. However, we should stress here that uncritically using cutoffs is not good practice. A better practice is to consider the context in which the scale score is to used. A scale designed to measure high-stakes constructs like depression or anxiety should have high reliability (say &gt;= .90), whereas a general purpose scale for use in a survey might tolerate a slightly lower reliability (say &gt;= .70). You, as the scale user, should be the determinant of acceptable reliability.</p>
+</section>
+<section id="school-connectedness" class="level4">
+<h4 class="anchored" data-anchor-id="school-connectedness">School Connectedness</h4>
+<p>Next, we compute alpha for the school connectedness scale:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>alpha_con <span class="ot">&lt;-</span> <span class="fu">alpha</span>(connectedness)</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>alpha_con<span class="sc">$</span>total<span class="sc">$</span>raw_alpha</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.831</code></pre>
+</div>
+</div>
+<p>Using the caveats discussed above, we interpret our obtained value = .831 as acceptable, and conclude that our items consistently measure our school connectedness construct.</p>
+</section>
+<section id="academic-press" class="level4">
+<h4 class="anchored" data-anchor-id="academic-press">Academic Press</h4>
+<p>Finally, we compute alpha for the academic press scale:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>alpha_pre <span class="ot">&lt;-</span> <span class="fu">alpha</span>(press)</span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>alpha_pre<span class="sc">$</span>total<span class="sc">$</span>raw_alpha</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.835</code></pre>
+</div>
+</div>
+<p>We see that our obtained value = .835 is acceptable, and conclude that our items consistently measure the academic press construct.</p>
+</section>
+</section>
+<section id="omega-for-the-three-scales" class="level3">
+<h3 class="anchored" data-anchor-id="omega-for-the-three-scales">Omega for the Three Scales</h3>
+<p>Next, we turn our attention to the index of model-based reliability - omega. Because computing omega requires that a model be fitted, we start with <em>lavaan</em> CFA model for each scale.</p>
+<section id="academic-motivation" class="level4">
+<h4 class="anchored" data-anchor-id="academic-motivation">Academic Motivation</h4>
+<p>Our <em>lavaan</em> syntax for CFA model for Academic Motivation scale is specified as follows:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>model.mot <span class="ot">&lt;-</span> <span class="st">'motivation =~ am.1 + am.2 + am.3 + am.4  + am.5'</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>mot.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> model.mot, </span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>               <span class="at">data =</span> data, </span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>               <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>               <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>               <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>After fitting the model, we need to examine various fit indexes to assess model plausibility. Following suggestions of <span class="citation" data-cites="flora_2020">Flora (<a href="#ref-flora_2020" role="doc-biblioref">2020</a>)</span> we focus on The root mean square error of approximation (RMSEA), comparative fit index (CFI), Tucker-Lewis fit index (TLI), and the standardized root mean square error (SRMR) coefficients. For the RMSEA, a cutoff value of &lt;= .08 suggests a plausible model. For the CFI and TFI a cutoff value of &gt;= .95 indicates better model fit. Finally, a SRMR cutoff value of &lt;= .08 suggests that the actual correlation matrix and the model-predicted correlation matrix has a reasonably close fit.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitmeasures</span>(mot.fit, <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"rmsea.scaled"</span>,</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.lower.scaled"</span>,</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.upper.scaled"</span>,</span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"tli.scaled"</span>,</span>
+<span id="cb16-6"><a href="#cb16-6" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.056                 0.041                 0.073 
+           cfi.scaled            tli.scaled                  srmr 
+                0.995                 0.990                 0.018 </code></pre>
+</div>
+</div>
+<p>Our obtained coefficients of RMSEA = .056, CFI = .995, TLI = .990, and SRMR = .018 indicate that this is an acceptable model. The implication is that we can interpret our obtained model-based omega coefficient shown below with faith that it based on a good model.</p>
+<p>We compute an omega reliability coefficient using the <em>BifctorIndicesCalculator</em> package:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">2</span>)</span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>motivation.fit <span class="ot">&lt;-</span> <span class="fu">bifactorIndices</span>(mot.fit)</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>motivation.fit<span class="sc">$</span>FactorLevelIndices<span class="sc">$</span>Omega</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.81</code></pre>
+</div>
+</div>
+<p>Our obtained omega value = .81 means that 81 percent of the variance in our Academic Motivation scale is estimated to be true score variance, while the remaining 19 percent is due to measurement error. Similar to interpreting coefficient alpha, interpreting when an omega coefficient indicates that a scale is reliable enough for applied use is somewhat of an art. There has been a suggestion that an omega value of .70 is a standard “rule of thumb” for an acceptable level of reliability (which would correspond to 30 percent error) but, again, use context is a critical determinant of acceptability.</p>
+</section>
+<section id="school-connectedness-1" class="level4">
+<h4 class="anchored" data-anchor-id="school-connectedness-1">School Connectedness</h4>
+<p>Fitting this model is interesting. In CFA, a model with only three items is “just-identified” which means, in practical terms, that it has zero degrees of freedom (df = 0). Thus, the model implies there are as many parameters to be estimated as there are data points (variances and covariances), which leads to a perfectly fitting model (e.g., RMSEA = 0; CFI = 1).</p>
+<p>Our <em>lavaan</em> syntax for the School Connectedness scale is specified below.</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>model.connect <span class="ot">&lt;-</span> <span class="st">'connectedness =~ sc.1 + sc.2 + sc.3'</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>connect.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> model.connect, </span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>               <span class="at">data =</span> data, </span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>               <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>               <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>               <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitmeasures</span>(connect.fit, <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"rmsea.scaled"</span>,</span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.lower.scaled"</span>,</span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.upper.scaled"</span>,</span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb21-5"><a href="#cb21-5" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"tli.scaled"</span>,</span>
+<span id="cb21-6"><a href="#cb21-6" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                    0                     0                     0 
+           cfi.scaled            tli.scaled                  srmr 
+                    1                     1                     0 </code></pre>
+</div>
+</div>
+<p>Our obtained coefficients of RMSEA = .00, CFI = 1, TLI = 1, and SRMR = 0 are functions of our just-identified model.</p>
+<p>Although fit indices are not produced in our model, other coefficients are estimated. An alternative to model assessment is to examine standardized factor loadings where a set of strong factor loadings (&gt;= .70) suggest a good fitting model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(connect.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"=~"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Item=</span>rhs, <span class="at">Beta=</span>std.all, <span class="at">SE=</span>se, <span class="at">Z=</span>z, <span class="st">'p-value'</span><span class="ot">=</span>pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Item Beta    SE   Z p.value
+1 sc.1 0.76 0.011  71       0
+2 sc.2 0.90 0.008 109       0
+3 sc.3 0.82 0.009  86       0</code></pre>
+</div>
+</div>
+<p>The factor loadings shown above suggest that each item has a substantive relationship with the latent factor of school connectedness. Item 2 (I am proud to be a student at my school) has a particularly strong relationship (= .901) with school connectedness.</p>
+<p>We compute an omega reliability coefficient for the scale:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>connected.fit <span class="ot">&lt;-</span> <span class="fu">bifactorIndices</span>(connect.fit)</span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>connected.fit<span class="sc">$</span>FactorLevelIndices<span class="sc">$</span>Omega</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.831</code></pre>
+</div>
+</div>
+<p>The Omega value of .83 here means that 83 percent of the variance in our School Connectedness scale is estimated to be true score variance, while the remaining 17 percent is due to measurement error.</p>
+</section>
+<section id="academic-press-1" class="level4">
+<h4 class="anchored" data-anchor-id="academic-press-1">Academic Press</h4>
+<p>Finally, our <em>lavaan</em> syntax for fitting that Academic Motivation scale is:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a>model.press <span class="ot">&lt;-</span> <span class="st">'motivation =~ ap.1 + ap.2 + ap.3 + ap.4'</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>press.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> model.press, </span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>               <span class="at">data =</span> data, </span>
+<span id="cb27-4"><a href="#cb27-4" aria-hidden="true" tabindex="-1"></a>               <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb27-5"><a href="#cb27-5" aria-hidden="true" tabindex="-1"></a>               <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb27-6"><a href="#cb27-6" aria-hidden="true" tabindex="-1"></a>               <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb28"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb28-1"><a href="#cb28-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitmeasures</span>(press.fit, <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"rmsea.scaled"</span>,</span>
+<span id="cb28-2"><a href="#cb28-2" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.lower.scaled"</span>,</span>
+<span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.upper.scaled"</span>,</span>
+<span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"tli.scaled"</span>,</span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.132                 0.109                 0.157 
+           cfi.scaled            tli.scaled                  srmr 
+                0.992                 0.976                 0.024 </code></pre>
+</div>
+</div>
+<p>Our obtained coefficients of RMSEA = .132, CFI = .992, TLI = .976, and SRMR = .028 present a mixed picture about this model’s fit. All of the indices except the RMSEA = .132 support a plausible model. However, technically a model is rejected if any major fit index falls outside the acceptable range. There has been a suggestion that with a model with only a few indicators, a high RMSEA is not necessarily discounting if the srmr and CFI values are both acceptable (as in our case).</p>
+<p>To further assess model plausibility, we examine our standardized factor loadings. High loadings would provide additional evidence the acceptability of our model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(press.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb30-2"><a href="#cb30-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"=~"</span>) <span class="sc">|&gt;</span> </span>
+<span id="cb30-3"><a href="#cb30-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Item=</span>rhs, <span class="at">Beta=</span>std.all, <span class="at">SE=</span>se, <span class="at">Z=</span>z, <span class="st">'p-value'</span><span class="ot">=</span>pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Item  Beta    SE    Z p.value
+1 ap.1 0.747 0.011 69.8       0
+2 ap.2 0.773 0.010 78.5       0
+3 ap.3 0.814 0.009 88.7       0
+4 ap.4 0.832 0.009 93.5       0</code></pre>
+</div>
+</div>
+<p>We see that our standardized factor loadings all exceed the cutoff &gt;= . 70. Because this additional evidence supports our model, we compute an omega for the scale.</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a>aca_press.fit <span class="ot">&lt;-</span> <span class="fu">bifactorIndices</span>(press.fit)</span>
+<span id="cb32-3"><a href="#cb32-3" aria-hidden="true" tabindex="-1"></a>aca_press.fit<span class="sc">$</span>FactorLevelIndices<span class="sc">$</span>Omega</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>[1] 0.834</code></pre>
+</div>
+</div>
+<p>Similar to school connectedness. the omega value of .83 means that 83 percent of the variance in our Academic Press scale is estimated to be true score variance, while the remaining 17 percent is due to measurement error.</p>
+</section>
+</section>
+<section id="summary-of-our-single-scale-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="summary-of-our-single-scale-analysis">Summary of Our Single Scale Analysis</h3>
+<p>In summary, after determining that necessary assumptions were met for each scale for alpha, we computed both alpha and omega reliabilities. They are summarized as follows:</p>
+<ul>
+<li>Academic Motivation
+<ul>
+<li>alpha = .801</li>
+<li>omega = .812</li>
+</ul></li>
+<li>School connectedness
+<ul>
+<li>alpha = .831</li>
+<li>omega = .831</li>
+</ul></li>
+<li>Academic Press
+<ul>
+<li>alpha = .835</li>
+<li>omega = .834</li>
+</ul></li>
+</ul>
+<p>A couple of comments about these reliabilities coefficients are in order. First, the cynical alpha fan might say what is the big deal about omega. The coefficients for alpha and omega are equal or nearly equal. However, recall that both alpha and omega assume that the scale is unidimensional and alpha adds the further assumption of tau-equivalence. Our <em>unidim</em> analysis found that all three of the scales met both assumptions. Given that, it is no surprise that our coefficients are very similar <span class="citation" data-cites="savalei_2019">(<a href="#ref-savalei_2019" role="doc-biblioref">Savalei &amp; Reise, 2019</a>)</span>.</p>
+<p>Also, another reason for this similarity is that these scales have evolved over time, items have been modified in a series of applied studies, the upshot being that we would expect mature scales to have similar reliabilities. The same might not be true for newly developed scales or for scales used in substantively different populations.</p>
+<p>Finally, alpha and omega reliability coefficients are unlikely to be similar when the strict assumptions of tau-equivalence is not met. In the case where these is a violation of tau-equivalence, omega is the preferred measure of reliability <span class="citation" data-cites="flora_2020 savalei_2019">(<a href="#ref-flora_2020" role="doc-biblioref">Flora, 2020</a>; <a href="#ref-savalei_2019" role="doc-biblioref">Savalei &amp; Reise, 2019</a>)</span>.</p>
+</section>
+</section>
+<section id="reliability-for-bifactor-models" class="level2">
+<h2 class="anchored" data-anchor-id="reliability-for-bifactor-models">Reliability for Bifactor Models</h2>
+<p>When dealing with scales that might be related (that is, they might be measuring a construct in common), a lesson learned from bifactor modeling research is that the situation where a general factor is present is common in many cases (this cuts across discipline such as psychology, medical outcomes, education, personality research, etc.). Guided by this research, we hypothesized that a general factor — we call it school climate — is common to our Academic Motivation, School Connectedness, and Academic Motivation scales <span class="citation" data-cites="bates_2026">(<a href="#ref-bates_2026" role="doc-biblioref">Bates et al., 2026</a>)</span>.</p>
+<p>We start by examining the bivariate correlations between the scale scores. High correlations would suggest that the scales do, in fact, measure something in common.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">2</span>)</span>
+<span id="cb34-2"><a href="#cb34-2" aria-hidden="true" tabindex="-1"></a><span class="fu">cor</span>(scores)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>                 motivation_score connect_score press_score
+motivation_score             1.00          0.74        0.63
+connect_score                0.74          1.00        0.60
+press_score                  0.63          0.60        1.00</code></pre>
+</div>
+</div>
+<p>We see that the scale correlations are quite high. The highest correlation ( = .74) is between academic motivation and school connectedness. The lowest correlation (= .60) is between academic press and school connectedness. The high correlations indicate that the scales do measure something in common, and that a bifactor analysis would be an appropriate way to model our data.</p>
+<p>We use the following <em>lavaan</em> syntax to specify our bifactor model:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb36"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb36-1"><a href="#cb36-1" aria-hidden="true" tabindex="-1"></a>model.bi <span class="ot">&lt;-</span> <span class="st">'general =~ am.1 + am.2 + am.3 + am.4  + am.5 +</span></span>
+<span id="cb36-2"><a href="#cb36-2" aria-hidden="true" tabindex="-1"></a><span class="st">                        sc.1 + sc.2 + sc.3 + </span></span>
+<span id="cb36-3"><a href="#cb36-3" aria-hidden="true" tabindex="-1"></a><span class="st">                        ap.1 + ap.2 + ap.3 + ap.4 </span></span>
+<span id="cb36-4"><a href="#cb36-4" aria-hidden="true" tabindex="-1"></a><span class="st">              motivation =~ am.1 + am.2 + am.3 + am.4  + am.5 </span></span>
+<span id="cb36-5"><a href="#cb36-5" aria-hidden="true" tabindex="-1"></a><span class="st">              connectedness =~ sc.1 + sc.2 + sc.3</span></span>
+<span id="cb36-6"><a href="#cb36-6" aria-hidden="true" tabindex="-1"></a><span class="st">              press =~ ap.1 + ap.2 + ap.3 + ap.4'</span></span>
+<span id="cb36-7"><a href="#cb36-7" aria-hidden="true" tabindex="-1"></a><span class="do">## Fit Model</span></span>
+<span id="cb36-8"><a href="#cb36-8" aria-hidden="true" tabindex="-1"></a>bi.fit <span class="ot">&lt;-</span> <span class="fu">sem</span>(<span class="at">model =</span> model.bi, </span>
+<span id="cb36-9"><a href="#cb36-9" aria-hidden="true" tabindex="-1"></a>              <span class="at">data =</span> data,</span>
+<span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a>              <span class="at">orthogonal =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb36-11"><a href="#cb36-11" aria-hidden="true" tabindex="-1"></a>              <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb36-12"><a href="#cb36-12" aria-hidden="true" tabindex="-1"></a>              <span class="at">estimator =</span> <span class="st">"WLSMV"</span>,</span>
+<span id="cb36-13"><a href="#cb36-13" aria-hidden="true" tabindex="-1"></a>              <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb36-14"><a href="#cb36-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb36-15"><a href="#cb36-15" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb36-16"><a href="#cb36-16" aria-hidden="true" tabindex="-1"></a>bifactor_indices <span class="ot">&lt;-</span> <span class="fu">bifactorIndices</span>(bi.fit)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a><span class="fu">fitmeasures</span>(bi.fit, <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"rmsea.scaled"</span>,</span>
+<span id="cb37-2"><a href="#cb37-2" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.lower.scaled"</span>,</span>
+<span id="cb37-3"><a href="#cb37-3" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"rmsea.ci.upper.scaled"</span>,</span>
+<span id="cb37-4"><a href="#cb37-4" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"cfi.scaled"</span>, </span>
+<span id="cb37-5"><a href="#cb37-5" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"tli.scaled"</span>,</span>
+<span id="cb37-6"><a href="#cb37-6" aria-hidden="true" tabindex="-1"></a>                                      <span class="st">"srmr"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         rmsea.scaled rmsea.ci.lower.scaled rmsea.ci.upper.scaled 
+                0.086                 0.081                 0.091 
+           cfi.scaled            tli.scaled                  srmr 
+                0.978                 0.966                 0.030 </code></pre>
+</div>
+</div>
+<p>Our obtained coefficients of RMSEA = .86, CFI = .978, TLI = .966, and SRMR = .030 meet all of the cutoffs for model acceptability.</p>
+<p>The next step in a bifactor analysis is to carefully examine the factor loadings shown below. Recall that these loading are a product of orthogonality, that is, all factor loadings — general, academic motivation (AM), school connectedness (SC), and academic press (AP) — are estimates made after controlling for the effects of every other factor in the model.</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>     general motivation connectedness press
+am.1   0.832      0.096                    
+am.2   0.645      0.249                    
+am.3   0.659      0.252                    
+am.4   0.560      0.484                    
+am.5   0.751      0.015                    
+sc.1   0.801                     0.09      
+sc.2   0.802                    0.486      
+sc.3   0.745                    0.286      
+ap.1   0.696                          0.329
+ap.2   0.590                          0.499
+ap.3   0.552                          0.642
+ap.4   0.671                          0.473</code></pre>
+</div>
+</div>
+<p>First, we can see that loading on the general factor are fairly high for all items ranging from .55 (ap.3) to .83 (am.1). Using .50 as a cutoff, we consider all of these loadings to be substantive. We see that the loadings for academic motivation, after controlling for the effects of the general factor and the factors are quite low, with none exceeding .50, The same can be said for the school connectedness scale. One item academic press item (ap.3) exceeded the .50 cutoff (ap.3). This loading pattern indicates that there is a dominant general factor that we should further examine.</p>
+<p>We do that by looking at model level indices. We followed suggestions that two bifactor model coefficients and their cutoff values are useful in making the decision that a multidimensional bifactor model can be scored as unidimensional: an EVC ≥ .60 and an omegaH ≥ .70 <span class="citation" data-cites="reise_2013">(<a href="#ref-reise_2013" role="doc-biblioref">Reise et al., 2013</a>)</span>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>bifactor_indices<span class="sc">$</span>ModelLevelIndices</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   ECV.general            PUC  Omega.general OmegaH.general 
+         0.776          0.712          0.928          0.864 </code></pre>
+</div>
+</div>
+<p>Our obtained ECV.general was .77, indicating that 77% of the common variance among items was attributable to the general factor, with the remaining 23% attributable to group factors. The ECV coefficient measures factor strength with higher values corresponding to increased strength. Although there is no recommended cutoff for assessing factor strength via the ECV, our general factor accounted for just over three-quarters of the common variance which we interpreted as substantive.</p>
+<p>The omegaH.general coefficient represents the proportion of variance in total scale scores (true score variance) accounted for by the single general factor, after controlling for the variance explained by group factors and measurement error. A High (&gt; .75) omegaH value indicates that the total scale score reflects a single, dominant, stable, person-specific latent construct, and can be an indicator suggesting that subscales may not be needed for scoring <span class="citation" data-cites="reise_2013">(<a href="#ref-reise_2013" role="doc-biblioref">Reise et al., 2013</a>)</span>. Our omegaH = .863 indicates that the general factor accounts for 86% of the true score variance in our scores and, coupled with the ECV - .77, indicates that these 12 items can be reliably scored as measures of the school climate general construct.</p>
+<p>As indicted above, a strong general factor could suggest that subscale scoring might not be indicated. We can examine this in the factor level indices output shown below.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>bifactor_indices<span class="sc">$</span>FactorLevelIndices</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>              ECV_SS ECV_SG ECV_GS Omega OmegaH     H    FD
+general        0.776 0.7759  0.776 0.928 0.8639 0.929 0.952
+motivation     0.132 0.0490  0.868 0.827 0.0718 0.310 0.612
+connectedness  0.150 0.0432  0.850 0.845 0.0970 0.289 0.735
+press          0.385 0.1318  0.615 0.848 0.3150 0.591 0.825</code></pre>
+</div>
+</div>
+<p>In this output, we are primarily interested in the omegaH values for each subscale (these values are omegaHS coefficients although they are not labelled as such). You can see that once general factor factor variance has been partitioned out, subscale reliabilities are considerably smaller than their omega counterparts. This is particularly true for the academic motivation (= .07) and school connectedness (= .10). The academic press omegaHS value (= .32) does have a higher omegaHS value, but it is well below the suggested cutoff of .50 needed to justify using the subscale scores.</p>
+<section id="summary-of-our-bifactor-analysis" class="level3">
+<h3 class="anchored" data-anchor-id="summary-of-our-bifactor-analysis">Summary of Our Bifactor Analysis</h3>
+<p>These coefficient were key for interpreting our bifactor reliability analysis:</p>
+<ul>
+<li>ECV = .776</li>
+<li>omegaH = .864 for the General Factor</li>
+<li>omegaHS = .072 for Academic Motivation</li>
+<li>omegaHS = .097 for School Connectedness</li>
+<li>omegaHS = .315 for Academic Press</li>
+</ul>
+<p>Taken together, the obtained ECV = .776 and omegaH = .864 made a strong argument for treating the 12-item scale as unidimensional and scoring it as such (by using, for example, a sum score). The low omegaHS coefficients rule out the use of these individual scales in the context of the strong general factor. They are not measures that have acceptable reliability in this context.</p>
+</section>
+</section>
+<section id="recommendations" class="level2">
+<h2 class="anchored" data-anchor-id="recommendations">Recommendations</h2>
+<p>In conclusion, we recommend the following for social work measurement researchers when considering and reporting the reliability of a scale:</p>
+<ul>
+<li>Reporting alpha should be accompanied by a discussion about how the assumptions of tau-equivalence and unidimensionality were assessed (<em>unidim</em> is a perfect tool for that assessment). In the event that assumptions were not met, if a researcher proceeds to report and interpret alpha an effort should be to discuss why that alpha should be taken seriously.</li>
+<li>In the case of omega, we recommend that details about the fit of the model used to compute omega be reported (using RMSEA, CFI, TLI, srmr). An omega estimated from a poorly fitting model should be be cautiously reported with caveats noted.</li>
+<li>Researchers should avoid perfunctory interpretations about the strength of either alpha or omega. As we noted above, a cutoff values should be considered relative to the importance of a scale’s use. High stakes clinical scales, for example, should have high cutoffs for acceptability.</li>
+<li>In any measurement study, an effort should be made to tie results back into a validity-based argument for that scale.</li>
+</ul>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-allen_yen_2002" class="csl-entry" role="listitem">
+Allen, M. J., &amp; Yen, W. M. (2002). <em>Introduction to measurement theory</em>. Waveland Press.
+</div>
+<div id="ref-standards_2014" class="csl-entry" role="listitem">
+American Educational Research Association. (2014). <em>Standards for educational and psychological testing</em>. American Educational Research Association.
+</div>
+<div id="ref-anderson_2020" class="csl-entry" role="listitem">
+Anderson-Butcher, D., Amorose, A., Bates, S. M., Iachini, A. L., Ball, A., &amp; Henderson, T. (2020). Driving school improvement planning with community and youth collaborative institute school experience surveys (CAYCI-SES). <em>Children &amp; Schools</em>, <em>42</em>(1), 7–17.
+</div>
+<div id="ref-bader_2022" class="csl-entry" role="listitem">
+Bader, M., &amp; Moshagen, M. (2022). Assessing the fitting propensity of factor models. <em>Psychological Methods</em>, <em>27</em>(5), 811–829. <a href="https://doi.org/10.1037/met0000373">https://doi.org/10.1037/met0000373</a>
+</div>
+<div id="ref-bates_2026" class="csl-entry" role="listitem">
+Bates, S., Anderson-Butcher, D., Bean, J., &amp; Amorose, A. (2026). The dimensionality and reliability of the <span>CAYCI</span> school climate experience survey middle/high school student short form. <em>Journal of Psychoeducational Assessment</em>, <em>0</em>(0), 1–15. <a href="https://doi.org/10.1177/07342829261439205">https://doi.org/10.1177/07342829261439205</a>
+</div>
+<div id="ref-bowen_2008" class="csl-entry" role="listitem">
+Bowen, N. K. (2008). Validation. In Jr. Darity William A. (Ed.), <em>International encyclopedia of the social sciences</em> (2nd ed., Vol. 8, pp. 569–572). Macmillan Reference.
+</div>
+<div id="ref-cho_2015" class="csl-entry" role="listitem">
+Cho, E., &amp; Kim, S. (2015). Cronbach’s coefficient alpha: Well-known but poorly understood. <em>Organizational Research Methods</em>, <em>18</em>(2), 207–230. <a href="https://doi.org/10.1177/1094428114555994">https://doi.org/10.1177/1094428114555994</a>
+</div>
+<div id="ref-devellis_2006" class="csl-entry" role="listitem">
+DeVellis, R. F. (2006). Classical test theory. <em>Medical Care</em>, <em>44</em>(11), S50–S59. <a href="https://doi.org/10.1097/01.mlr.0000245426.10853.30">https://doi.org/10.1097/01.mlr.0000245426.10853.30</a>
+</div>
+<div id="ref-dueber_2025" class="csl-entry" role="listitem">
+Dueber, D. (2025). <em>BifactorIndicesCalculator: Bifactor indices calculator</em>. <a href="https://github.com/ddueber/bifactorindicescalculator">https://github.com/ddueber/bifactorindicescalculator</a>
+</div>
+<div id="ref-flora_2020" class="csl-entry" role="listitem">
+Flora, D. B. (2020). Your coefficient alpha is probably wrong, but which coefficient omega is right? A tutorial on using r to obtain better reliability estimates. <em>Advances in Methods and Practices in Psychological Science</em>, <em>3</em>(4), 484–501. <a href="https://doi.org/10.1177/2515245920951747">https://doi.org/10.1177/2515245920951747</a>
+</div>
+<div id="ref-green_2009" class="csl-entry" role="listitem">
+Green, S. B., &amp; Yang, Y. (2009). Commentary on <span>Coefficient</span> <span>Alpha</span>: <span>A</span> <span>Cautionary</span> <span>Tale</span>. <em>Psychometrika</em>, <em>74</em>(1), 121–135. <a href="https://doi.org/10.1007/s11336-008-9098-4">https://doi.org/10.1007/s11336-008-9098-4</a>
+</div>
+<div id="ref-hayes_2020" class="csl-entry" role="listitem">
+Hayes, A. F., &amp; Coutts, J. J. (2020). Use <span>Omega</span> rather than <span>Cronbach</span>’s <span>Alpha</span> for estimating reliability. But<span>…</span>. <em>Communication Methods and Measures</em>, <em>14</em>(1), 1–24. <a href="https://doi.org/10.1080/19312458.2020.1718629">https://doi.org/10.1080/19312458.2020.1718629</a>
+</div>
+<div id="ref-hoekstra_2019" class="csl-entry" role="listitem">
+Hoekstra, R., Vugteveen, J., Warrens, M. J., &amp; Kruyen, P. M. (2019). An empirical analysis of alleged misunderstandings of coefficient alpha. <em>International Journal of Social Research Methodology</em>, <em>22</em>(4), 351–364. <a href="https://doi.org/10.1080/13645579.2018.1547523">https://doi.org/10.1080/13645579.2018.1547523</a>
+</div>
+<div id="ref-semtools_2025" class="csl-entry" role="listitem">
+Jorgensen, T. D., Pornprasertmanit, S., Schoemann, A. M., &amp; Rosseel, Y. (2025). <em><code>semTools</code>: <span>U</span>seful tools for structural equation modeling</em>. <a href="https://CRAN.R-project.org/package=semTools">https://CRAN.R-project.org/package=semTools</a>
+</div>
+<div id="ref-lance_2006" class="csl-entry" role="listitem">
+Lance, C. E., Butts, M. M., &amp; Michels, L. C. (2006). The sources of four commonly reported cutoff criteria: What did they really say? <em>Organizational Research Methods</em>, <em>9</em>(2), 202–220. <a href="https://doi.org/10.1177/1094428105284919">https://doi.org/10.1177/1094428105284919</a>
+</div>
+<div id="ref-mcdonald_1999" class="csl-entry" role="listitem">
+McDonald, R. P. (1999). <em>Test theory: A unified approach</em>. Erlbaum.
+</div>
+<div id="ref-mcneish_2018" class="csl-entry" role="listitem">
+McNeish, D. (2018). Thanks coefficient alpha, we’ll take it from here. <em>Psychological Methods</em>, <em>23</em>(3), 412–433. <a href="https://doi.org/10.1037/met0000144">https://doi.org/10.1037/met0000144</a>
+</div>
+<div id="ref-nunnally_1994" class="csl-entry" role="listitem">
+Nunnally, J. C., &amp; Bernstein, I. H. (1994). <em>Psychometric theory</em> (3rd ed.). McGraw Hill.
+</div>
+<div id="ref-raykov_2019" class="csl-entry" role="listitem">
+Raykov, T., &amp; Marcoulides, G. A. (2019). Thanks coefficient alpha, we still need you! <em>Educational and Psychological Measurement</em>, <em>77</em>(5), 889–899. <a href="https://doi.org/10.1177/0013164417725127">https://doi.org/10.1177/0013164417725127</a>
+</div>
+<div id="ref-reise_2012" class="csl-entry" role="listitem">
+Reise, S. P. (2012). The rediscovery of bifactor measurement models. <em>Multivariate Behavioral Research</em>, <em>47</em>(5), 667–696. <a href="https://doi.org/10.1080/00273171.2012.715555">https://doi.org/10.1080/00273171.2012.715555</a>
+</div>
+<div id="ref-reise_2013" class="csl-entry" role="listitem">
+Reise, S. P., Bonifay, W. E., &amp; Haviland, M. G. (2013). Scoring and modeling psychological measures in the presence of multidimensionality. <em>Journal of Personality Assessment</em>, <em>95</em>(2), 129–140. <a href="https://doi.org/10.1080/00223891.2012.725437">https://doi.org/10.1080/00223891.2012.725437</a>
+</div>
+<div id="ref-reise_2018" class="csl-entry" role="listitem">
+Reise, S. P., Bonifay, W., &amp; Haviland, M. G. (2018). Bifactor modelling and the evaluation of scale scores. In P. Irwing, T. Booth, &amp; D. Hughes (Eds.), <em>The <span>Wiley</span> handbook of psychometric testing: <span>A</span> multidisciplinary reference on survey, scale and test development</em> (pp. 677–707). John Wiley &amp; Sons. <a href="https://doi.org/10.1002/9781118489772.ch22">https://doi.org/10.1002/9781118489772.ch22</a>
+</div>
+<div id="ref-revelle_2025" class="csl-entry" role="listitem">
+Revelle, W. (2025). <em>Psych: Procedures for psychological, psychometric, and personality research</em>. <a href="https://CRAN.R-project.org/package=psych">https://CRAN.R-project.org/package=psych</a>
+</div>
+<div id="ref-revelle_2019" class="csl-entry" role="listitem">
+Revelle, W., &amp; Condon, D. M. (2019). Reliability from <span class="math inline">\(\alpha\)</span> to <span class="math inline">\(\omega\)</span>: A tutorial. <em>Psychological Assessment</em>, <em>31</em>(12), 1395–1411. <a href="https://doi.org/10.1037/pas0000754">https://doi.org/10.1037/pas0000754</a>
+</div>
+<div id="ref-revelle_2025a" class="csl-entry" role="listitem">
+Revelle, W., &amp; Condon, D. M. (2025). Unidim: An index of scale homogeneity and unidimensionality. <em>Psychological Methods</em>. <a href="https://doi.org/10.1037/met0000729">https://doi.org/10.1037/met0000729</a>
+</div>
+<div id="ref-rodriguez_2016a" class="csl-entry" role="listitem">
+Rodriguez, A., Reise, S. P., &amp; Haviland, M. G. (2016a). Evaluating bifactor models: Calculating and interpreting statistical indices. <em>Psychological Methods</em>, <em>21</em>(2), 137–150. <a href="https://doi.org/10.1037/met0000045">https://doi.org/10.1037/met0000045</a>
+</div>
+<div id="ref-rodriguez_2016b" class="csl-entry" role="listitem">
+Rodriguez, A., Reise, S. P., &amp; Haviland, M. G. (2016b). Applying bifactor statistical indices in the evaluation of psychological measures. <em>Journal of Personality Assessment</em>, <em>98</em>(3), 223–237. <a href="https://doi.org/10.1080/00223891.2015.1089249">https://doi.org/10.1080/00223891.2015.1089249</a>
+</div>
+<div id="ref-rosseel_2012" class="csl-entry" role="listitem">
+Rosseel, Y. (2012). <span class="nocase">lavaan</span>: An <span>R</span> package for structural equation modeling. <em>Journal of Statistical Software</em>, <em>48</em>(2), 1–36. <a href="https://doi.org/10.18637/jss.v048.i02">https://doi.org/10.18637/jss.v048.i02</a>
+</div>
+<div id="ref-savalei_2019" class="csl-entry" role="listitem">
+Savalei, V., &amp; Reise, S. P. (2019). Don’t forget the model in your model-based reliability coefficients: A reply to McNeish (2018). <em>Collabra: Psychology</em>, <em>5</em>(1). <a href="https://doi.org/10.1525/collabra.228">https://doi.org/10.1525/collabra.228</a>
+</div>
+<div id="ref-sijtsma_2009" class="csl-entry" role="listitem">
+Sijtsma, K. (2009). On the use, the misuse, and the very limited usefulness of <span>C</span>ronbach’s alpha. <em>Psychometrika</em>, <em>74</em>(1), 107–120.
+</div>
+<div id="ref-watkins_2017" class="csl-entry" role="listitem">
+Watkins, M. W. (2017). The reliability of multidimensional neuropsychological measures: From alpha to omega. <em>The Clinical Neuropsychologist</em>, <em>31</em>(6-7), 1113–1124. <a href="https://doi.org/10.1080/13854046.2017.1317364">https://doi.org/10.1080/13854046.2017.1317364</a>
+</div>
+<div id="ref-dplyr_2023" class="csl-entry" role="listitem">
+Wickham, H., François, R., Henry, L., Müller, K., &amp; Vaughan, D. (2023). <em>Dyplr: A grammar of data manipulation</em>. <a href="https://doi.org/10.32614/CRAN.package.dplyr">https://doi.org/10.32614/CRAN.package.dplyr</a>
+</div>
+<div id="ref-tidyr_2024" class="csl-entry" role="listitem">
+Wickham, H., Vaughan, D., &amp; Girlich, M. (2024). <em>Tidyr: Tidy messy data</em>. <a href="https://doi.org/10.32614/CRAN.package.tidyr">https://doi.org/10.32614/CRAN.package.tidyr</a>
+</div>
+<div id="ref-knitr_2014" class="csl-entry" role="listitem">
+Xie, Y. (2014). Knitr: A comprehensive tool for reproducible research in <span>R</span>. In V. Stodden, F. Leisch, &amp; R. D. Peng (Eds.), <em>Implementing reproducible computational research</em>. Chapman; Hall/CRC.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Bifactor.html" class="pagination-link" aria-label="Bifactor Analysis">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Bifactor Analysis</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Models.html" class="pagination-link" aria-label="Measurement Models">
+        <span class="nav-page-text"><span class="chapter-title">Measurement Models</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

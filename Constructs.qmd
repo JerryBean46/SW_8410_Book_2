@@ -1,0 +1,130 @@
+---
+title: "Constructs, Literature Reveiw, and Item Generation"
+author: 
+  - name: Natasha K. Bowen
+---
+
+## Defining the Construct
+
+One of the most difficult tasks in scale development is generating a clear and 
+concise definition of the construct to be measured. First, let’s consider 
+examples of reasons researchers may find themselves engaging in scale 
+development. 
+
+  1.	The construct the researcher is interested in has not been studied, so no
+  scale exists.
+  2.	A scale exists but not for the population or setting the researcher is 
+  interested in.
+  3.	A scale exists for research but it is not appropriate for practice, or 
+  vice versa.
+  4.	A scale exists but it is not consistent with the researcher’s definition 
+  or theory for the construct.
+  5.	A scale exists but it performs poorly.
+  6.	The researcher wants to create a competing scale for an existing scale.
+  7.	A scale exists but its purpose is not compatible with the purpose of the 
+  researcher. 
+  8.	The researchers want to combine items in a secondary dataset and determine 
+  if it is defensible to treat them as a construct. 
+
+Each of these examples requires a different set of validation tasks. Some may 
+start at the beginning of the sequence we present, some start part way through 
+the process, and some may skip or repeat steps.
+
+In reality, researchers have some level of expertise and knowledge of the topic 
+area and the constructs they are interested in. To the extent that they have 
+been studying a a research topic and have identified a measurement gap, they 
+already have some level of familiarity with the literature and the construct of 
+interest. Despite that head start, however, it can still be difficult to define 
+a construct adequately.
+
+At this early stage of specifying a definition, researchers should clearly 
+articulate the population, setting, and purpose of their future scale. In other 
+words, starting the scale development process requires thinking hard about the 
+***ending*** of the scale development process: who will respond to the scale, 
+what will scores mean across the range of possible scores, and what decisions 
+will be made based on the scores obtained? 
+
+A good construct definition provides enough specificity to convey its major 
+unique and distinguishing characteristics and it major facets or dimensions. The 
+definition is specific enough to imply the nature of questions that will be used 
+to measure it. Of course, these characteristics of any definition are open to
+interpretation, but they are useful. A well-defined construct lays the 
+foundation for a rigorous, systematic validation process.
+
+Here is an example from the literature. In a 2024 study, @yamazumi_2026 
+developed and validated a scale called the Decent Work Scale for Nurses (DWS-N). 
+They specificed the scale was for hospital nurses (population and setting). The 
+authors discuss two existing decent work scales and note they are for general 
+working populations, not the specific conditions under which nurses work. In 
+addition, they do not adequately capture how nurses experience those conditions. 
+They also support their definition with theory. The general purpose of the scale 
+is to understand how nurses experience their work conditions and identify ways 
+to improve those conditions. In their first mention of the construct, they 
+describe decent work as: “the experiential realization of structural labour 
+conditions” (p.1). This description does not lend itself well to features of a 
+good construct definition above! However, the authors later provide a more 
+specific definition of decent work: 
+
+> . . . a state in which workers’ rights are protected, individuals receive 
+> equal treatment in an appropriate working environment, and opportunities for
+> self-actualization are achieved through fulfilling work (p.3)
+
+In conjunction with information on the intended population, setting, and 
+purpose, the definition conveys the major facets of the construct and hints at 
+the potential topics of items. For example, we would expect the scale to be 
+specific to the work settings of nurses, and to include items related both to 
+actual “structural labour conditions” and how those conditions are experienced 
+by nurses. 
+
+Here is an example of a construct definition from a another study:
+
+> Self-compassion, therefore, entails three basic components: 1) extending 
+> kindness and understanding to oneself rather than harsh self-criticism and 
+> judgment; 2) seeing one’s experiences as part of the larger human experience 
+> rather than as separating and isolating; and 3) holding one’s painful 
+> thoughts and feelings in balanced awareness rather than over-identifying with 
+> them.” [@neff_2003, p. 224]
+
+The authors do not specify the intended respondents of the scale but describe 
+focus groups with undergraduate students to explore their perceptions and 
+experiences with self-compassion, suggesting both the intended population and 
+setting. The authors indicate the purpose is to study “psychological outcomes 
+associated with different levels of self-compassion.” (p. 226)
+
+This definition conveys major facets of their conceptualization of 
+self-compassion and implies that the scale will include questions reflecting 
+each. The purpose given for the scale suggests their primary goal is to obtain 
+scores to use in research to understand self-compassion and its role in mental 
+health. 
+
+### Fairness of Scales and the Use of Scores 
+
+Authors of the first construct definition above specified a practice application 
+as the ultimate purpose of scores from their scale: to improve work conditions 
+for nursing. The more specific definition about workers’ rights, equal 
+treatment, and self-actualization implies the researchers’ concern with social justice in nursing settings. The purpose of the future scores from the scale is consistent with the Standards for Educational and Psychological testing 
+[@aera_2014], which devotes a chapter to defining fairness in testing and
+presenting 20 standards for fairness. 
+
+> Fairness is a fundamental validity issue and requires attention throughout all 
+> stages of test development and use. . . . fairness to all individual in the 
+> intended population of test-takers is an overriding, foundational concern 
+> [@aera_2014, p. 49].
+
+The authors discuss facets of fairness that apply to steps in the scale 
+development process, including accessibility related to language and disability; 
+fairness during testing; lack of statistical biase in scores and comparability 
+in the meaning of test scores across different groups (we will discuss this 
+topic as measurement invariance and differential functioning of items and 
+scales). These and other aspects of fairness during scale development are all 
+designed to ensure fairness in the use of scores for their intended purpose. 
+
+The articulated purpose of the second study was to study the phenomenon of 
+self-compassion and its relationship to mental health. Although the authors do 
+not specify the utility of gaining this knowledge, understanding the three 
+theory-based components of self-compassion would likely have future implications 
+for mental health therapy for undergraduate students.
+
+## The Literature Review
+
+## Item Generation

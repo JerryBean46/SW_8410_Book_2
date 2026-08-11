@@ -1,0 +1,301 @@
+---
+title: R, R Packages and Data File Preliminaries
+author: 
+  - name: Jerry Bean
+---
+
+## Introduction
+
+All of the analyses presented in the following chapters were developed and 
+executed in R [@R-base] using the RStudio Integrated Development Environment
+[@rstudio_2026]. The strengths of the R ecosystem are well-known and 
+include:
+
+  - Statistical and research superiority: R was and continues to be built and 
+  maintained by statisticians specifically for data analysis, modeling, and
+  hypothesis testing rather than general-purpose software development.
+  - The Comprehensive R Archive Network (CRAN) hosts cutting-edge academic and 
+  scientific libraries that often debut new statistical methods before other
+  languages. As of July 2026 there were over 24,000 packages available for 
+  download on the CRAN.
+  - R serves as the gold standard in fields like biostatistics, clinical trials,
+  epidemiology, and economics.It is also used extensively in educational testing
+  and psychologal research.
+  - R excels in data visualization and reporting. It makes avaliable three 
+  grahics systemss, each of which has its own strengths. For example, R 
+  features *ggplot2*, a premier grammar-of-graphics framework for creating 
+  precise, publication-quality graphics.
+  - R integrates seamlessly with dynamic reporting tools like *Quarto* and *R 
+  Markdown* to combine code, live outputs, and narrative text into reproducible 
+  documents (this book is written entirely in *Quarto*).
+  -  R is completely **free and open-source**, removing expensive commercial 
+  licensing barriers for students, researchers, and enterprises. It is backed by 
+  a collaborative global community that maintains extensive documentation, 
+  tutorials, and domain-specific peer support.
+  
+More specific to our needs, the R ecosystem has packages available for 
+psychometric analyses [@mair_2018]. In this book, we use a handful of specialzed 
+packages including:
+
+  - *psych*: This package offers core functions for personality, 
+  psychometric, and psychological research, including exploratory factor 
+  analysis and reliability analysis.
+  <https://cran.r-project.org/web/packages/psych/index.html>
+  - *lavaan*: This package is particularly useful for structural equation 
+  modeling (SEM) and confirmatory factor analysis (CFA). 
+  <https://cran.r-project.org/web/packages/lavaan/index.html>
+  - *mirt*: This package specializes in unidimensional and multidimensional item 
+  response theory (IRT) analyses.
+  <https://cran.r-project.org/web/packages/mirt/index.html>
+  
+Reference manuals and other details about the packages can be found at the links
+provided above.
+
+## Installing Packages
+
+Once you have decided which packages you need, the next step is to get them 
+installed in your R library. There are a couple of ways to do the installation.
+One way is to run the *install.packages* function in an R script. The syntax for 
+installing a few of the packages we will use in the class is shown below: 
+
+- install.packages("psych")           
+- install.packages("lavaan")         
+- install.packages("mirt")
+
+A second way to install a package is to use an *install package* function built
+into *RStudio*. Check the *RStudio help* function that descibes how to use this 
+process.
+
+Note that you only have to install a package once (unless you do an update to R 
+— often an update requires re-installing packages). After the initial 
+installation, a package is made available for use via the *library* function as 
+follows:
+
+```{r}
+#| echo: true
+#| warnings: false
+library(psych)
+library(mirt)
+library(lavaan)
+```
+
+Some packages provide messages about dependencies or masking of functions that 
+have the same name as functions in other packages. 
+
+Once a package is loaded in a session, various package functions can be called 
+as needed. We describe functions and arguments in some detail in the following 
+chapters.
+
+## Data Files
+
+Next, you will need to develop skills about getting your data in order for your 
+analysis. R is quite flexible when it comes to reading data files. Here we 
+illustrate various methods for reading those files. 
+
+### SPSS files
+
+SPSS is popular in social science research so it is likely you will need to load 
+an SPSS file at some point. R does not read SPSS files natively, so to use an 
+SPSS file you have to first load a 'helper' package. There are a few of these 
+packages available, here we will use the *Hmisc* package. It is loaded using the
+*library* function we discussed above. Note that we only need the *Hmisc* 
+package for SPSS files; the other illustrated file formats can be read by base R 
+file functions. Also note that the package can read SAS and Stata data 
+files. Details about using the package can be found at 
+<https://cran.r-project.org/web/packages/Hmisc/index.html>.
+
+```{r}
+#| echo: true
+#| warnings: false
+library(Hmisc)
+```
+
+The *Hmisc* package has the *spss.get* function we use to read the file. In this
+example, we use two arguments --- **file = "ESSP17forRnoMiss.sav** to designate 
+the file and **use.value.labels = FALSE** to suppress adding value labels to the 
+file. The **spss.file** is an object we create using the **<-** assignment 
+operator. This object is the data file we can use in subsequent analyses.
+
+The **head(spss.file)** function (it is an R function) and argument lists the 
+first few records of our **spss.file** object.
+
+```{r}
+#| echo: true
+spss.file <- spss.get(file = "ESSP17forRnoMiss.sav", 
+                      use.value.labels = FALSE)
+head(spss.file)
+```
+
+### Comma separated value (.csv) format files
+
+Comma separated data files are popular in the R world. They have some nice characteristics:
+
+* Format: Plain text, easy to read in any text editor.
+* Content: Just data, separated by commas (or other delimiters like tabs).
+* Features: No formatting, formulas, multiple sheets, or graphs.
+* Use Case: Importing/exporting data between different programs, large datasets.
+
+The following syntax will read a .csv file. The **read.csv** function is a part
+of base R so there is no need for a 'helper' package. Again, the 
+**file = "ESSP17forRnoMiss.csv"** argument designates the file name, 
+**the header = TRUE** argument indicates there is a header row with variable
+names, and the **sep = ","** argument indicates that columns are separated by
+commas (other characters can be used to separate columns, commas are popular 
+ergo the name). The **head(csv.file)** function lists the first few records
+of our **csv.file** object.
+
+```{r}
+#| echo: true
+csv.file <- read.csv(file = "ESSP17forRnoMiss.csv", 
+                     header = TRUE, 
+                     sep = ",")
+head(csv.file)
+```
+
+### Text (.dat) format files (aka tab-delimited)
+
+Another popular file format is the .dat format. It is a flexible format that can
+contain diverse types of data. The read.delim() function in R is a base R 
+function used to import data from delimited text files, particularly those that 
+are tab-separated. It is a wrapper around the more general read.table() 
+function, with default settings optimized for tab-delimited files.
+
+Key Features and Usage:
+
+* Tab Delimited Files: By default, read.delim() assumes your data fields are 
+separated by tabs (\t).
+* Header: It defaults to header = TRUE, meaning it expects the first row of your 
+file to contain the column names.
+* Decimal Separator: It defaults to using a period (.) as the decimal point for 
+numbers. If your file uses a comma (,) as the decimal separator, you would use 
+read.delim2() instead.
+* Data Frame Output: The imported data is returned as an R data frame.
+
+The arguments are the same as those used in the .csv example. The 
+**head(csv.file)** function lists the first few records of our **dat.file** 
+object.
+
+```{r}
+#| echo: true
+dat.file <- read.delim("ESSP17forRnoMiss.dat", 
+                       header = TRUE)
+head(dat.file)
+```
+
+### Text (.dat) format files without variable names (header = FALSE)
+
+Those of you using MPlus will be familiar with tab-delimited data files that do 
+not have names in the the header. If you use these files in R, you will have to
+attach names to variables (like you have to in MPlus). The following code does
+just that. First we read the file as usual. Next, we use the R **colnames**
+function to do the renaming per the names specified in the **C()** 
+(concatentaion) function. As usual, we check our work with the 
+**head(dat2.file)** function and argument.
+
+```{r}
+#| echo: true
+dat2.file <- read.delim("ESSP17forRnoMiss2.dat", 
+                       header = FALSE)
+colnames(dat2.file) <- c("SchCode", "C1", "C2", "C3", "C4", "C5", "C6", "C7",
+                          "c17", "C18", "C19", "C20", "C21", "C22", "Gender") 
+head(dat2.file)  
+```
+
+## Subsetting Data Files
+
+In measurement work, we are often interested in looking at sets of measures
+embedded in a larger data files. It is not uncommon to have a file containing
+5 or 6 (or 7 or 10) sets of items that form scales of interest. Given this 
+situation, we need to pull one or more of those item sets out of the larger
+data set. R provides for some flexible ways of doing that.
+
+### Option 1 - Select variables by columns
+
+Let's say we are interested in a scale composed of items C1 - C7. These items 
+are contiguous in the data file. First, we create an object we call
+**data** from our **read.csv** function (reading the .csv file). Next, we create
+a new object **scale** using the **(data[,2:8])** command. This command 
+says select columns 2 - 8 from the **data** object and assign those columns to 
+the **scale** object. Our **head(scale)** function will tell us if we are 
+successful. We are.
+
+```{r}
+#| echo: true
+data <- read.csv("ESSP17forRnoMiss.csv", header = TRUE, sep=",")
+scale <- (data[,2:8])
+head(scale)
+```
+
+### Option 2 - Select variables by column position
+
+In this example, we will select variables that are not contiguous in the data
+file. Say we are interested in a scale composed of items C2 - C4 and C19 - C21.
+We use the same logic discussed above the only difference being is that we
+have to specify the actual columns in the **c()** function. We use the 
+**head(scale2)** function to see if we are successful. Again, we are.
+
+```{r}
+#| echo: true
+scale2 <- (data[c(3,4,5,11,12,13)])
+head(scale2)
+```
+
+### Option 3 - Select variables by variable name 
+
+In this example, again we will select variables that are not contiguous in the 
+data file. Say we are interested in a scale composed of items C1, C3, C7, C19, 
+and C21. We use the same logic discussed above the only difference being is that 
+we use actual columns names in the **c()** function. We use the 
+**head(scale3)** function to see if we are successful. Yep, we are.
+
+```{r}
+#| echo: true
+scale3 <- (data[,c("C1", "C3", "C7", "C19", "C21")])
+head(scale3)
+```
+
+## A Note on Assignment Operators, Functions, and Arguments
+
+When you work in R, you will inevitabley create objects. Loosely speaking, 
+objects are prducts of assignment statements using an assignment operator (
+almost always it is the **<-** operator). For example, in this statement:
+
+<p style="text-align:center; font-weight:bold;">csv.file <- read.csv(file = ESSP17forRnoMiss.csv , header = TRUE, sep = , )</p>
+                   
+  - **csv.file** is a new object we can call in other functions
+  - **<-** is the assignment operator that links the two sides; it is a right to
+left operator which means that the **csv.file** object has the attributes
+designated in the arguments section.
+  - **read.csv** is a function designed to read **.csv** files
+  - the **file =**, **header =**, and **sep = ** are arguments that can be used
+in the **read.csv** function. 
+
+As you will see throught this book, this basic syntax is fundamental to the
+flexible use of R. It takes a little time to get used to the **<-** operator; 
+you will likely be used to using an **=** (equal) sign for assignemnts. In R, 
+the **=** sign mainly used in assignment statements within functions, e.g., 
+**header = TRUE** in the above example.
+
+## Final Thoughts
+
+One of the things you will discover as you work with R is that some of the 
+things GUI oriented programs like SPSS and Stata do for you will not necessarily
+happen in R. Often you have to do some tasks yourself. Like any new skill, the 
+more you practice with R and RStudio, the more proficient you will become.
+
+For a fairly accessible resource for using R, the book *R for Data Science (2nd edition)* [@wickham_2023] is highly recommended. It is completely free to read online <https://r4ds.hadley.nz/>, teaches modern tidyverse tools, and focuses on 
+practical skills like data import, cleaning, and visualization. For those of 
+you who are more adventuresome, you can download code and files for the book and 
+compile a copy on your own computer. The link for the book code and files is
+<https://github.com/hadley/r4ds/>.
+
+Also, a good desktop companion for use when you have R questions is a a book 
+called *R in Action* [@kabacoff_2022]. It is quite extensive. Unfortunately,
+it is not free but it is well worth the price if you plan to be serious about 
+using R.
+
+## References
+
+
+
+ 

@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jerry Bean">
+
+<title>R, R Packages and Data File Preliminaries – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Constructs.html" rel="next">
+<link href="./Introduction.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Prelims.html"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#installing-packages" id="toc-installing-packages" class="nav-link" data-scroll-target="#installing-packages">Installing Packages</a></li>
+  <li><a href="#data-files" id="toc-data-files" class="nav-link" data-scroll-target="#data-files">Data Files</a>
+  <ul class="collapse">
+  <li><a href="#spss-files" id="toc-spss-files" class="nav-link" data-scroll-target="#spss-files">SPSS files</a></li>
+  <li><a href="#comma-separated-value-.csv-format-files" id="toc-comma-separated-value-.csv-format-files" class="nav-link" data-scroll-target="#comma-separated-value-.csv-format-files">Comma separated value (.csv) format files</a></li>
+  <li><a href="#text-.dat-format-files-aka-tab-delimited" id="toc-text-.dat-format-files-aka-tab-delimited" class="nav-link" data-scroll-target="#text-.dat-format-files-aka-tab-delimited">Text (.dat) format files (aka tab-delimited)</a></li>
+  <li><a href="#text-.dat-format-files-without-variable-names-header-false" id="toc-text-.dat-format-files-without-variable-names-header-false" class="nav-link" data-scroll-target="#text-.dat-format-files-without-variable-names-header-false">Text (.dat) format files without variable names (header = FALSE)</a></li>
+  </ul></li>
+  <li><a href="#subsetting-data-files" id="toc-subsetting-data-files" class="nav-link" data-scroll-target="#subsetting-data-files">Subsetting Data Files</a>
+  <ul class="collapse">
+  <li><a href="#option-1---select-variables-by-columns" id="toc-option-1---select-variables-by-columns" class="nav-link" data-scroll-target="#option-1---select-variables-by-columns">Option 1 - Select variables by columns</a></li>
+  <li><a href="#option-2---select-variables-by-column-position" id="toc-option-2---select-variables-by-column-position" class="nav-link" data-scroll-target="#option-2---select-variables-by-column-position">Option 2 - Select variables by column position</a></li>
+  <li><a href="#option-3---select-variables-by-variable-name" id="toc-option-3---select-variables-by-variable-name" class="nav-link" data-scroll-target="#option-3---select-variables-by-variable-name">Option 3 - Select variables by variable name</a></li>
+  </ul></li>
+  <li><a href="#a-note-on-assignment-operators-functions-and-arguments" id="toc-a-note-on-assignment-operators-functions-and-arguments" class="nav-link" data-scroll-target="#a-note-on-assignment-operators-functions-and-arguments">A Note on Assignment Operators, Functions, and Arguments</a></li>
+  <li><a href="#final-thoughts" id="toc-final-thoughts" class="nav-link" data-scroll-target="#final-thoughts">Final Thoughts</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Jerry Bean </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>All of the analyses presented in the following chapters were developed and executed in R <span class="citation" data-cites="R-base">(<a href="#ref-R-base" role="doc-biblioref">R Core Team, 2026</a>)</span> using the RStudio Integrated Development Environment <span class="citation" data-cites="rstudio_2026">(<a href="#ref-rstudio_2026" role="doc-biblioref">RStudio Team, 2026</a>)</span>. The strengths of the R ecosystem are well-known and include:</p>
+<ul>
+<li>Statistical and research superiority: R was and continues to be built and maintained by statisticians specifically for data analysis, modeling, and hypothesis testing rather than general-purpose software development.</li>
+<li>The Comprehensive R Archive Network (CRAN) hosts cutting-edge academic and scientific libraries that often debut new statistical methods before other languages. As of July 2026 there were over 24,000 packages available for download on the CRAN.</li>
+<li>R serves as the gold standard in fields like biostatistics, clinical trials, epidemiology, and economics.It is also used extensively in educational testing and psychologal research.</li>
+<li>R excels in data visualization and reporting. It makes avaliable three grahics systemss, each of which has its own strengths. For example, R features <em>ggplot2</em>, a premier grammar-of-graphics framework for creating precise, publication-quality graphics.</li>
+<li>R integrates seamlessly with dynamic reporting tools like <em>Quarto</em> and <em>R Markdown</em> to combine code, live outputs, and narrative text into reproducible documents (this book is written entirely in <em>Quarto</em>).</li>
+<li>R is completely <strong>free and open-source</strong>, removing expensive commercial licensing barriers for students, researchers, and enterprises. It is backed by a collaborative global community that maintains extensive documentation, tutorials, and domain-specific peer support.</li>
+</ul>
+<p>More specific to our needs, the R ecosystem has packages available for psychometric analyses <span class="citation" data-cites="mair_2018">(<a href="#ref-mair_2018" role="doc-biblioref">Mair, 2018</a>)</span>. In this book, we use a handful of specialzed packages including:</p>
+<ul>
+<li><em>psych</em>: This package offers core functions for personality, psychometric, and psychological research, including exploratory factor analysis and reliability analysis. <a href="https://cran.r-project.org/web/packages/psych/index.html" class="uri">https://cran.r-project.org/web/packages/psych/index.html</a></li>
+<li><em>lavaan</em>: This package is particularly useful for structural equation modeling (SEM) and confirmatory factor analysis (CFA). <a href="https://cran.r-project.org/web/packages/lavaan/index.html" class="uri">https://cran.r-project.org/web/packages/lavaan/index.html</a></li>
+<li><em>mirt</em>: This package specializes in unidimensional and multidimensional item response theory (IRT) analyses. <a href="https://cran.r-project.org/web/packages/mirt/index.html" class="uri">https://cran.r-project.org/web/packages/mirt/index.html</a></li>
+</ul>
+<p>Reference manuals and other details about the packages can be found at the links provided above.</p>
+</section>
+<section id="installing-packages" class="level2">
+<h2 class="anchored" data-anchor-id="installing-packages">Installing Packages</h2>
+<p>Once you have decided which packages you need, the next step is to get them installed in your R library. There are a couple of ways to do the installation. One way is to run the <em>install.packages</em> function in an R script. The syntax for installing a few of the packages we will use in the class is shown below:</p>
+<ul>
+<li>install.packages(“psych”)<br>
+</li>
+<li>install.packages(“lavaan”)<br>
+</li>
+<li>install.packages(“mirt”)</li>
+</ul>
+<p>A second way to install a package is to use an <em>install package</em> function built into <em>RStudio</em>. Check the <em>RStudio help</em> function that descibes how to use this process.</p>
+<p>Note that you only have to install a package once (unless you do an update to R — often an update requires re-installing packages). After the initial installation, a package is made available for use via the <em>library</em> function as follows:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(psych)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mirt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Loading required package: stats4</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Loading required package: lattice</code></pre>
+</div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lavaan)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>This is lavaan 0.6-21
+lavaan is FREE software! Please report any bugs.</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>
+Attaching package: 'lavaan'</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>The following object is masked from 'package:psych':
+
+    cor2cov</code></pre>
+</div>
+</div>
+<p>Some packages provide messages about dependencies or masking of functions that have the same name as functions in other packages.</p>
+<p>Once a package is loaded in a session, various package functions can be called as needed. We describe functions and arguments in some detail in the following chapters.</p>
+</section>
+<section id="data-files" class="level2">
+<h2 class="anchored" data-anchor-id="data-files">Data Files</h2>
+<p>Next, you will need to develop skills about getting your data in order for your analysis. R is quite flexible when it comes to reading data files. Here we illustrate various methods for reading those files.</p>
+<section id="spss-files" class="level3">
+<h3 class="anchored" data-anchor-id="spss-files">SPSS files</h3>
+<p>SPSS is popular in social science research so it is likely you will need to load an SPSS file at some point. R does not read SPSS files natively, so to use an SPSS file you have to first load a ‘helper’ package. There are a few of these packages available, here we will use the <em>Hmisc</em> package. It is loaded using the <em>library</em> function we discussed above. Note that we only need the <em>Hmisc</em> package for SPSS files; the other illustrated file formats can be read by base R file functions. Also note that the package can read SAS and Stata data files. Details about using the package can be found at <a href="https://cran.r-project.org/web/packages/Hmisc/index.html" class="uri">https://cran.r-project.org/web/packages/Hmisc/index.html</a>.</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(Hmisc)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>
+Attaching package: 'Hmisc'</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>The following object is masked from 'package:psych':
+
+    describe</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
+<pre><code>The following objects are masked from 'package:base':
+
+    format.pval, units</code></pre>
+</div>
+</div>
+<p>The <em>Hmisc</em> package has the <em>spss.get</em> function we use to read the file. In this example, we use two arguments — <strong>file = “ESSP17forRnoMiss.sav</strong> to designate the file and <strong>use.value.labels = FALSE</strong> to suppress adding value labels to the file. The <strong>spss.file</strong> is an object we create using the <strong>&lt;-</strong> assignment operator. This object is the data file we can use in subsequent analyses.</p>
+<p>The <strong>head(spss.file)</strong> function (it is an R function) and argument lists the first few records of our <strong>spss.file</strong> object.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>spss.file <span class="ot">&lt;-</span> <span class="fu">spss.get</span>(<span class="at">file =</span> <span class="st">"ESSP17forRnoMiss.sav"</span>, </span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>                      <span class="at">use.value.labels =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(spss.file)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  SchCode C1 C2 C3 C4 C5 C6 C7 C17 C18 C19 C20 C21 C22 Gender
+1       6  1  1  1  1  1  1  1   1   1   1   1   1   1      1
+2       5  2  2  3  1  2  3  2   2   1   2   2   1   2      1
+3       8  2  4  1  1  2  2  2   1   1   3   2   1   4      1
+4      12  2  4  4  2  4  4  2   4   1   4   2   4   2      0
+5      13  1  2  3  4  2  3  3   3   1   1   1   1   4      1
+6      12  4  3  3  4  1  2  3   3   1   2   3   4   3      1</code></pre>
+</div>
+</div>
+</section>
+<section id="comma-separated-value-.csv-format-files" class="level3">
+<h3 class="anchored" data-anchor-id="comma-separated-value-.csv-format-files">Comma separated value (.csv) format files</h3>
+<p>Comma separated data files are popular in the R world. They have some nice characteristics:</p>
+<ul>
+<li>Format: Plain text, easy to read in any text editor.</li>
+<li>Content: Just data, separated by commas (or other delimiters like tabs).</li>
+<li>Features: No formatting, formulas, multiple sheets, or graphs.</li>
+<li>Use Case: Importing/exporting data between different programs, large datasets.</li>
+</ul>
+<p>The following syntax will read a .csv file. The <strong>read.csv</strong> function is a part of base R so there is no need for a ‘helper’ package. Again, the <strong>file = “ESSP17forRnoMiss.csv”</strong> argument designates the file name, <strong>the header = TRUE</strong> argument indicates there is a header row with variable names, and the <strong>sep = “,”</strong> argument indicates that columns are separated by commas (other characters can be used to separate columns, commas are popular ergo the name). The <strong>head(csv.file)</strong> function lists the first few records of our <strong>csv.file</strong> object.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>csv.file <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"ESSP17forRnoMiss.csv"</span>, </span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>                     <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>                     <span class="at">sep =</span> <span class="st">","</span>)</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(csv.file)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  SchCode C1 C2 C3 C4 C5 C6 C7 C17 C18 C19 C20 C21 C22 Gender
+1       6  1  1  1  1  1  1  1   1   1   1   1   1   1      1
+2       5  2  2  3  1  2  3  2   2   1   2   2   1   2      1
+3       8  2  4  1  1  2  2  2   1   1   3   2   1   4      1
+4      12  2  4  4  2  4  4  2   4   1   4   2   4   2      0
+5      13  1  2  3  4  2  3  3   3   1   1   1   1   4      1
+6      12  4  3  3  4  1  2  3   3   1   2   3   4   3      1</code></pre>
+</div>
+</div>
+</section>
+<section id="text-.dat-format-files-aka-tab-delimited" class="level3">
+<h3 class="anchored" data-anchor-id="text-.dat-format-files-aka-tab-delimited">Text (.dat) format files (aka tab-delimited)</h3>
+<p>Another popular file format is the .dat format. It is a flexible format that can contain diverse types of data. The read.delim() function in R is a base R function used to import data from delimited text files, particularly those that are tab-separated. It is a wrapper around the more general read.table() function, with default settings optimized for tab-delimited files.</p>
+<p>Key Features and Usage:</p>
+<ul>
+<li>Tab Delimited Files: By default, read.delim() assumes your data fields are separated by tabs (.</li>
+<li>Header: It defaults to header = TRUE, meaning it expects the first row of your file to contain the column names.</li>
+<li>Decimal Separator: It defaults to using a period (.) as the decimal point for numbers. If your file uses a comma (,) as the decimal separator, you would use read.delim2() instead.</li>
+<li>Data Frame Output: The imported data is returned as an R data frame.</li>
+</ul>
+<p>The arguments are the same as those used in the .csv example. The <strong>head(csv.file)</strong> function lists the first few records of our <strong>dat.file</strong> object.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>dat.file <span class="ot">&lt;-</span> <span class="fu">read.delim</span>(<span class="st">"ESSP17forRnoMiss.dat"</span>, </span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>                       <span class="at">header =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(dat.file)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  SchCode C1 C2 C3 C4 C5 C6 C7 C17 C18 C19 C20 C21 C22 Gender
+1       6  1  1  1  1  1  1  1   1   1   1   1   1   1      1
+2       5  2  2  3  1  2  3  2   2   1   2   2   1   2      1
+3       8  2  4  1  1  2  2  2   1   1   3   2   1   4      1
+4      12  2  4  4  2  4  4  2   4   1   4   2   4   2      0
+5      13  1  2  3  4  2  3  3   3   1   1   1   1   4      1
+6      12  4  3  3  4  1  2  3   3   1   2   3   4   3      1</code></pre>
+</div>
+</div>
+</section>
+<section id="text-.dat-format-files-without-variable-names-header-false" class="level3">
+<h3 class="anchored" data-anchor-id="text-.dat-format-files-without-variable-names-header-false">Text (.dat) format files without variable names (header = FALSE)</h3>
+<p>Those of you using MPlus will be familiar with tab-delimited data files that do not have names in the the header. If you use these files in R, you will have to attach names to variables (like you have to in MPlus). The following code does just that. First we read the file as usual. Next, we use the R <strong>colnames</strong> function to do the renaming per the names specified in the <strong>C()</strong> (concatentaion) function. As usual, we check our work with the <strong>head(dat2.file)</strong> function and argument.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a>dat2.file <span class="ot">&lt;-</span> <span class="fu">read.delim</span>(<span class="st">"ESSP17forRnoMiss2.dat"</span>, </span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>                       <span class="at">header =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a><span class="fu">colnames</span>(dat2.file) <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"SchCode"</span>, <span class="st">"C1"</span>, <span class="st">"C2"</span>, <span class="st">"C3"</span>, <span class="st">"C4"</span>, <span class="st">"C5"</span>, <span class="st">"C6"</span>, <span class="st">"C7"</span>,</span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>                          <span class="st">"c17"</span>, <span class="st">"C18"</span>, <span class="st">"C19"</span>, <span class="st">"C20"</span>, <span class="st">"C21"</span>, <span class="st">"C22"</span>, <span class="st">"Gender"</span>) </span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(dat2.file)  </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  SchCode C1 C2 C3 C4 C5 C6 C7 c17 C18 C19 C20 C21 C22 Gender
+1       6  1  1  1  1  1  1  1   1   1   1   1   1   1      1
+2       5  2  2  3  1  2  3  2   2   1   2   2   1   2      1
+3       8  2  4  1  1  2  2  2   1   1   3   2   1   4      1
+4      12  2  4  4  2  4  4  2   4   1   4   2   4   2      0
+5      13  1  2  3  4  2  3  3   3   1   1   1   1   4      1
+6      12  4  3  3  4  1  2  3   3   1   2   3   4   3      1</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="subsetting-data-files" class="level2">
+<h2 class="anchored" data-anchor-id="subsetting-data-files">Subsetting Data Files</h2>
+<p>In measurement work, we are often interested in looking at sets of measures embedded in a larger data files. It is not uncommon to have a file containing 5 or 6 (or 7 or 10) sets of items that form scales of interest. Given this situation, we need to pull one or more of those item sets out of the larger data set. R provides for some flexible ways of doing that.</p>
+<section id="option-1---select-variables-by-columns" class="level3">
+<h3 class="anchored" data-anchor-id="option-1---select-variables-by-columns">Option 1 - Select variables by columns</h3>
+<p>Let’s say we are interested in a scale composed of items C1 - C7. These items are contiguous in the data file. First, we create an object we call <strong>data</strong> from our <strong>read.csv</strong> function (reading the .csv file). Next, we create a new object <strong>scale</strong> using the <strong>(data[,2:8])</strong> command. This command says select columns 2 - 8 from the <strong>data</strong> object and assign those columns to the <strong>scale</strong> object. Our <strong>head(scale)</strong> function will tell us if we are successful. We are.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"ESSP17forRnoMiss.csv"</span>, <span class="at">header =</span> <span class="cn">TRUE</span>, <span class="at">sep=</span><span class="st">","</span>)</span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>scale <span class="ot">&lt;-</span> (data[,<span class="dv">2</span><span class="sc">:</span><span class="dv">8</span>])</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(scale)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  C1 C2 C3 C4 C5 C6 C7
+1  1  1  1  1  1  1  1
+2  2  2  3  1  2  3  2
+3  2  4  1  1  2  2  2
+4  2  4  4  2  4  4  2
+5  1  2  3  4  2  3  3
+6  4  3  3  4  1  2  3</code></pre>
+</div>
+</div>
+</section>
+<section id="option-2---select-variables-by-column-position" class="level3">
+<h3 class="anchored" data-anchor-id="option-2---select-variables-by-column-position">Option 2 - Select variables by column position</h3>
+<p>In this example, we will select variables that are not contiguous in the data file. Say we are interested in a scale composed of items C2 - C4 and C19 - C21. We use the same logic discussed above the only difference being is that we have to specify the actual columns in the <strong>c()</strong> function. We use the <strong>head(scale2)</strong> function to see if we are successful. Again, we are.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a>scale2 <span class="ot">&lt;-</span> (data[<span class="fu">c</span>(<span class="dv">3</span>,<span class="dv">4</span>,<span class="dv">5</span>,<span class="dv">11</span>,<span class="dv">12</span>,<span class="dv">13</span>)])</span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(scale2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  C2 C3 C4 C19 C20 C21
+1  1  1  1   1   1   1
+2  2  3  1   2   2   1
+3  4  1  1   3   2   1
+4  4  4  2   4   2   4
+5  2  3  4   1   1   1
+6  3  3  4   2   3   4</code></pre>
+</div>
+</div>
+</section>
+<section id="option-3---select-variables-by-variable-name" class="level3">
+<h3 class="anchored" data-anchor-id="option-3---select-variables-by-variable-name">Option 3 - Select variables by variable name</h3>
+<p>In this example, again we will select variables that are not contiguous in the data file. Say we are interested in a scale composed of items C1, C3, C7, C19, and C21. We use the same logic discussed above the only difference being is that we use actual columns names in the <strong>c()</strong> function. We use the <strong>head(scale3)</strong> function to see if we are successful. Yep, we are.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>scale3 <span class="ot">&lt;-</span> (data[,<span class="fu">c</span>(<span class="st">"C1"</span>, <span class="st">"C3"</span>, <span class="st">"C7"</span>, <span class="st">"C19"</span>, <span class="st">"C21"</span>)])</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(scale3)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  C1 C3 C7 C19 C21
+1  1  1  1   1   1
+2  2  3  2   2   1
+3  2  1  2   3   1
+4  2  4  2   4   4
+5  1  3  3   1   1
+6  4  3  3   2   4</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="a-note-on-assignment-operators-functions-and-arguments" class="level2">
+<h2 class="anchored" data-anchor-id="a-note-on-assignment-operators-functions-and-arguments">A Note on Assignment Operators, Functions, and Arguments</h2>
+<p>When you work in R, you will inevitabley create objects. Loosely speaking, objects are prducts of assignment statements using an assignment operator ( almost always it is the <strong>&lt;-</strong> operator). For example, in this statement:</p>
+<p style="text-align:center; font-weight:bold;">
+csv.file &lt;- read.csv(file = ESSP17forRnoMiss.csv , header = TRUE, sep = , )
+</p>
+<ul>
+<li><strong>csv.file</strong> is a new object we can call in other functions</li>
+<li><strong>&lt;-</strong> is the assignment operator that links the two sides; it is a right to left operator which means that the <strong>csv.file</strong> object has the attributes designated in the arguments section.</li>
+<li><strong>read.csv</strong> is a function designed to read <strong>.csv</strong> files</li>
+<li>the <strong>file =</strong>, <strong>header =</strong>, and <strong>sep = </strong> are arguments that can be used in the <strong>read.csv</strong> function.</li>
+</ul>
+<p>As you will see throught this book, this basic syntax is fundamental to the flexible use of R. It takes a little time to get used to the <strong>&lt;-</strong> operator; you will likely be used to using an <strong>=</strong> (equal) sign for assignemnts. In R, the <strong>=</strong> sign mainly used in assignment statements within functions, e.g., <strong>header = TRUE</strong> in the above example.</p>
+</section>
+<section id="final-thoughts" class="level2">
+<h2 class="anchored" data-anchor-id="final-thoughts">Final Thoughts</h2>
+<p>One of the things you will discover as you work with R is that some of the things GUI oriented programs like SPSS and Stata do for you will not necessarily happen in R. Often you have to do some tasks yourself. Like any new skill, the more you practice with R and RStudio, the more proficient you will become.</p>
+<p>For a fairly accessible resource for using R, the book <em>R for Data Science (2nd edition)</em> <span class="citation" data-cites="wickham_2023">(<a href="#ref-wickham_2023" role="doc-biblioref">Wickham et al., 2023</a>)</span> is highly recommended. It is completely free to read online <a href="https://r4ds.hadley.nz/" class="uri">https://r4ds.hadley.nz/</a>, teaches modern tidyverse tools, and focuses on practical skills like data import, cleaning, and visualization. For those of you who are more adventuresome, you can download code and files for the book and compile a copy on your own computer. The link for the book code and files is <a href="https://github.com/hadley/r4ds/" class="uri">https://github.com/hadley/r4ds/</a>.</p>
+<p>Also, a good desktop companion for use when you have R questions is a a book called <em>R in Action</em> <span class="citation" data-cites="kabacoff_2022">(<a href="#ref-kabacoff_2022" role="doc-biblioref">Kabacoff, 2022</a>)</span>. It is quite extensive. Unfortunately, it is not free but it is well worth the price if you plan to be serious about using R.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-kabacoff_2022" class="csl-entry" role="listitem">
+Kabacoff, R. I. (2022). <em>R in action: Data analysis and graphics with r and tidyverse</em> (3rd ed.). Manning Publications.
+</div>
+<div id="ref-mair_2018" class="csl-entry" role="listitem">
+Mair, P. (2018). <em>Modern psychometrics with <span>R</span></em>. Springer.
+</div>
+<div id="ref-R-base" class="csl-entry" role="listitem">
+R Core Team. (2026). <em>R: A language and environment for statistical computing</em>. R Foundation for Statistical Computing. <a href="https://www.R-project.org/">https://www.R-project.org/</a>
+</div>
+<div id="ref-rstudio_2026" class="csl-entry" role="listitem">
+RStudio Team. (2026). <em>RStudio: Integrated development environment for <span>R</span></em>. Posit Software, PBC. <a href="http://www.posit.co/">http://www.posit.co/</a>
+</div>
+<div id="ref-wickham_2023" class="csl-entry" role="listitem">
+Wickham, H., Çetinkaya-Rundel, M., &amp; Grolemund, G. (2023). <em>R for data science: Import, tidy, transform, visualize, and model data</em> (2nd ed.). O’Reilly Media. <a href="https://r4ds.hadley.nz/">https://r4ds.hadley.nz/</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Introduction.html" class="pagination-link" aria-label="Introduction">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Introduction</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Constructs.html" class="pagination-link" aria-label="Constructs, Literature Reveiw, and Item Generation">
+        <span class="nav-page-text"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

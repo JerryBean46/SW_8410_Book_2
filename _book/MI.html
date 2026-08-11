@@ -1,0 +1,2537 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Natasha K. Bowen">
+
+<title>Measurement Invariance – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./IRT1.html" rel="next">
+<link href="./CFA2.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./MI.html"><span class="chapter-title">Measurement Invariance</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a>
+  <ul class="collapse">
+  <li><a href="#levels-of-measurement-invariance-for-ordinal-data" id="toc-levels-of-measurement-invariance-for-ordinal-data" class="nav-link" data-scroll-target="#levels-of-measurement-invariance-for-ordinal-data">Levels of Measurement Invariance for Ordinal Data</a></li>
+  </ul></li>
+  <li><a href="#the-measurement-invariance-testing-process" id="toc-the-measurement-invariance-testing-process" class="nav-link" data-scroll-target="#the-measurement-invariance-testing-process">The Measurement Invariance Testing Process</a>
+  <ul class="collapse">
+  <li><a href="#load-packages-and-data-file" id="toc-load-packages-and-data-file" class="nav-link" data-scroll-target="#load-packages-and-data-file">Load Packages and Data File</a></li>
+  <li><a href="#create-a-table-to-display-results" id="toc-create-a-table-to-display-results" class="nav-link" data-scroll-target="#create-a-table-to-display-results">Create a Table to Display results</a></li>
+  </ul></li>
+  <li><a href="#step-1-select-variables" id="toc-step-1-select-variables" class="nav-link" data-scroll-target="#step-1-select-variables">Step 1: Select Variables</a></li>
+  <li><a href="#step-2-specify-the-model-and-analysis-procedures" id="toc-step-2-specify-the-model-and-analysis-procedures" class="nav-link" data-scroll-target="#step-2-specify-the-model-and-analysis-procedures">Step 2: Specify the Model and Analysis Procedures</a></li>
+  <li><a href="#step-3-run-the-model-separately-in-each-group-to-establish-good-fit-and-configural-invariance" id="toc-step-3-run-the-model-separately-in-each-group-to-establish-good-fit-and-configural-invariance" class="nav-link" data-scroll-target="#step-3-run-the-model-separately-in-each-group-to-establish-good-fit-and-configural-invariance">Step 3: Run the Model Separately in Each Group to Establish <br> Good Fit and Configural Invariance</a></li>
+  <li><a href="#step-4-test-threshold-invariance-if-full-invariance-is-not-obtained-test-partial-invariance" id="toc-step-4-test-threshold-invariance-if-full-invariance-is-not-obtained-test-partial-invariance" class="nav-link" data-scroll-target="#step-4-test-threshold-invariance-if-full-invariance-is-not-obtained-test-partial-invariance">Step 4: Test Threshold Invariance; If Full Invariance is Not <br> Obtained, Test Partial Invariance</a></li>
+  <li><a href="#step-5-test-scalar-invariance-if-full-invariance-is-not-obtained-test-partial-invariance" id="toc-step-5-test-scalar-invariance-if-full-invariance-is-not-obtained-test-partial-invariance" class="nav-link" data-scroll-target="#step-5-test-scalar-invariance-if-full-invariance-is-not-obtained-test-partial-invariance">Step 5: Test Scalar Invariance; If Full Invariance is Not <br> Obtained, Test Partial Invariance</a>
+  <ul class="collapse">
+  <li><a href="#partial-invariance-testing-of-the-gad-loadings" id="toc-partial-invariance-testing-of-the-gad-loadings" class="nav-link" data-scroll-target="#partial-invariance-testing-of-the-gad-loadings">Partial Invariance Testing of the GAD Loadings</a></li>
+  <li><a href="#partial-invariance-model-1" id="toc-partial-invariance-model-1" class="nav-link" data-scroll-target="#partial-invariance-model-1">Partial Invariance Model 1</a></li>
+  <li><a href="#partial-invariance-model-2" id="toc-partial-invariance-model-2" class="nav-link" data-scroll-target="#partial-invariance-model-2">Partial Invariance Model 2</a></li>
+  </ul></li>
+  <li><a href="#step-6-consider-next-steps" id="toc-step-6-consider-next-steps" class="nav-link" data-scroll-target="#step-6-consider-next-steps">Step 6: Consider Next Steps</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Measurement Invariance</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Natasha K. Bowen </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>Measurement invariance is an extension of CFA that examines the extent to which a scale performs equivalently across two or more groups. In building a validity argument for the use of scores from a measure, we must provide evidence that scores obtained mean the same thing across different respondent groups. “Meaning the same thing” means that members of different groups who experience or possess the same level of the measured latent construct have the same scores on the measure (and vice versa). When scores across groups do not reflect the same level of a latent variable, comparisons of scores and how they relate to scores on other constructs may be inaccurate, misleading, and harmful. Therefore, invariance testing is essential.</p>
+<p>Scales that are <em>invariant</em> or <em>equivalent</em> across groups have the same factor structure and statistically similar factor loadings and thresholds. The opposite of <em>invariance</em> is the awkward term <em>non-invariance</em>.</p>
+<section id="levels-of-measurement-invariance-for-ordinal-data" class="level3">
+<h3 class="anchored" data-anchor-id="levels-of-measurement-invariance-for-ordinal-data">Levels of Measurement Invariance for Ordinal Data</h3>
+<p>From <span class="citation" data-cites="dimitrov_2010">Dimitrov (<a href="#ref-dimitrov_2010" role="doc-biblioref">2010</a>)</span> we have the following definitions of four levels of invariance for ordinal data:</p>
+<ol type="1">
+<li>Configural Invariance: The same number of factors and indicators and the same pattern of loadings apply across respondent groups.</li>
+<li>Metric or Weak Invariance: In addition to configural invariance, the groups have invariant factor loadings.</li>
+<li>Scalar or Strong Invariance: In addition to configural and metric invariance, the groups have invariant thresholds.</li>
+<li>Strict or Uniqueness Invariance: In addition to configural, metric, and scalar invariance, the residual variances of items or scale factors are invariant. Strict invariance does NOT have to be demonstrated to claim measurement invariance.</li>
+</ol>
+<p>Recent guidelines have suggested testing threshold invariance after configural invariance <span class="citation" data-cites="svetina_2020">(<a href="#ref-svetina_2020" role="doc-biblioref">Svetina et al., 2020</a>)</span> instead of metric invariance, which has been a more traditional second step in the process <span class="citation" data-cites="dimitrov_2010 vandenberg_2000">(<a href="#ref-dimitrov_2010" role="doc-biblioref">Dimitrov, 2010</a>; <a href="#ref-vandenberg_2000" role="doc-biblioref">Vandenberg &amp; Lance, 2000</a>)</span>. With this approach, threshold invariance would replace metric invariance in the second step of the process. Regardless of whether loadings or thresholds are tested by themselves in the second step, they are tested together in the scalar test. There is consensus that for most social science purposes, scalar invariance is adequate for comparing scores across groups. However, recommendations for all aspects of testing measurement invariance continue to emerge, from steps and fit indices, to acceptable levels of non-invariance, power, and estimation procedures.</p>
+<p>Another distinction is made between <em>full</em> and <em>partial</em> invariance. Full invariance occurs when all measurement parameters are invariant across groups. Partial invariance means that some parameters are invariant across groups, but not all. Small numbers of non-invariant parameters may be acceptable, but there is no consensus on what the limit should be. The threat to valid scores may depend on factors beyond the percentage of non-invariant parameters, for example, the magnitude of the non-invariance and the importance of the non-invariant parameters to the construct being measured.</p>
+</section>
+</section>
+<section id="the-measurement-invariance-testing-process" class="level2">
+<h2 class="anchored" data-anchor-id="the-measurement-invariance-testing-process">The Measurement Invariance Testing Process</h2>
+<p>We will follow a sequence of invariance testing recommended in a 2020 article in the Journal <em>Structural Equation Modeling</em> <span class="citation" data-cites="svetina_2020">(<a href="#ref-svetina_2020" role="doc-biblioref">Svetina et al., 2020</a>)</span>. We will start with configural invariance (same factor pattern across groups), proceed to threshold invariance (thresholds constrained), and then scalar invariance (thresholds and loadings constrained).</p>
+<p>There are two analysis matrices in a 2-group invariance analysis, the polychoric correlation matrix of observed variables for each group. This situation leads to additional identification requirements that can be tedious to specify with syntax. Lavaan has syntax shortcuts that simplify the task. Note that the task of testing invariance is simplest when (a) only two groups are being compared, and (b) when only one factor is tested at a time.</p>
+<ul>
+<li>Step 1: Select Variables and Know Your Data</li>
+<li>Step 2: Specify the Model and Analysis Procedures</li>
+<li>Step 3: Run the Model Separately in Each Group to Establish Good Fit and Configural Invariance</li>
+<li>Step 4: Test Threshold Invariance; If Full Invariance is Not Obtained, Test Partial Invariance</li>
+<li>Step 5: Test Scalar Invariance; If Full Invariance is Not Obtained, Test Partial Invariance</li>
+<li>Step 6: Consider Next Steps</li>
+</ul>
+<section id="load-packages-and-data-file" class="level3">
+<h3 class="anchored" data-anchor-id="load-packages-and-data-file">Load Packages and Data File</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lavaan)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(semTools)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Next, we read in our comma-separated data file using the <strong>read.csv</strong> function. The <strong>file = “GADforMI.csv”</strong> argument designates the data file to use, the <strong>“header = TRUE”</strong> argument indicates that item names are in the first row, and the <strong>sep = “,”</strong> argument indicates that data values are separated by a comma. We are creating a datafile object called <em>GADdata</em> that will be referred to in later syntax. The <strong>head(GADdata)</strong> function displays the first six rows of the data file so we can confirm the data are being read correctly.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>GADdata <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"GADforMI.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>           <span class="at">header =</span> <span class="cn">TRUE</span>, <span class="at">sep=</span><span class="st">","</span>)</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="fu">head</span>(GADdata)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  GAD1 GAD2 GAD3 GAD4 GAD5 GAD6 GAD7 gender age agegroup
+1    1    0    0    0    3    2    2   male  74        1
+2    0    0    0    0    0    1    0   male  55        1
+3    0    0    0    0    0    0    0   male  42        1
+4    0    0    0    0    0    1    1   male  56        1
+5    0    0    0    0    0    1    0   male  80        1
+6    0    0    0    0    1    1    0   male  72        1</code></pre>
+</div>
+</div>
+<p>We can see that the dataset includes the seven GAD items (GAD1-GAD7), a gender variable and a continuous age variable.</p>
+</section>
+<section id="create-a-table-to-display-results" class="level3">
+<h3 class="anchored" data-anchor-id="create-a-table-to-display-results">Create a Table to Display results</h3>
+<p>An additional preliminary task is creating a table to display the information we will want to compare across models. This comparison table is a useful option provided by R. We request an empty table with 5 rows and 6 columns and will fill the rows with results as we go. The column names are the fit indices to be compared, and the row names are the models we will be testing. (There are three required models to test, so a minimum of 3 rows; we added two additional rows just in case we encounter partial invariance.)</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>all.results<span class="ot">&lt;-</span><span class="fu">matrix</span>(<span class="cn">NA</span>, <span class="at">ncol =</span> <span class="dv">8</span>, <span class="at">nrow=</span><span class="dv">5</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>column.names<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="st">"chisq.scaled"</span>,<span class="st">"df"</span>,<span class="st">"pvalue"</span>, </span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>                <span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>, <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>                <span class="st">"cfi.scaled"</span>, <span class="st">"tli.scaled"</span> )</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>row.names<span class="ot">&lt;-</span><span class="fu">c</span>(<span class="st">"baseline"</span>, <span class="st">"threshold"</span>, <span class="st">"scalar"</span>, <span class="st">"partial1"</span>, <span class="st">"partial2"</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a><span class="fu">colnames</span>(all.results)<span class="ot">&lt;-</span>column.names</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="fu">rownames</span>(all.results)<span class="ot">&lt;-</span>row.names</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+</section>
+<section id="step-1-select-variables" class="level2">
+<h2 class="anchored" data-anchor-id="step-1-select-variables">Step 1: Select Variables</h2>
+<p>The datafile includes the following GAD variables and response options. We examined the items in the CFA chapters, so this is just a reminder of the items and response options.</p>
+<p>Over the last 2 weeks, how often have you been bothered by the following problems?</p>
+<ol type="1">
+<li>Feeling nervous, anxious or on edge</li>
+<li>Not being able to stop or control worrying</li>
+<li>Worrying too much about different things</li>
+<li>Trouble relaxing</li>
+<li>Being so restless that it is hard to sit still</li>
+<li>Becoming easily annoyed or irritable</li>
+<li>Feeling afraid as if something awful might happen</li>
+</ol>
+<p>Response options are: <em>Not at all</em> (0), <em>Several days</em> (1), <em>More than half the days</em> (2), and <em>Nearly every day</em> (3).</p>
+</section>
+<section id="step-2-specify-the-model-and-analysis-procedures" class="level2">
+<h2 class="anchored" data-anchor-id="step-2-specify-the-model-and-analysis-procedures">Step 2: Specify the Model and Analysis Procedures</h2>
+<p>Below, we specify the scale we will be testing for invariance across gender. We are starting with the final GAD model obtained in the CFA 2 vignette. That model included a correlation between the error terms for GAD2 and GAD3 in order to achieve acceptable fit.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>GADscale <span class="ot">&lt;-</span> <span class="st">'ANX =~ GAD1 + GAD2 + GAD3 + GAD4 + GAD5 +GAD6 + GAD7</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="st">GAD2 ~~ GAD3 '</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="step-3-run-the-model-separately-in-each-group-to-establish-good-fit-and-configural-invariance" class="level2">
+<h2 class="anchored" data-anchor-id="step-3-run-the-model-separately-in-each-group-to-establish-good-fit-and-configural-invariance">Step 3: Run the Model Separately in Each Group to Establish <br> Good Fit and Configural Invariance</h2>
+<p>The syntax below refers to the <strong>GADscale</strong> object just created, the data file, and the ordinal nature of our data. We create an object called <strong>baseline</strong>, in which the scale is analyzed separately for each group, that is, with no constraints across groups. The <strong>measEq.syntax</strong> function indicates this is a measurement invariance test; <strong>configural.model</strong> indicates which level of invariance to be tested. As usual, we indicate the scale (GADscale), the datafile (GADdata), and that the data are ordinal. Technical information about how the residuals part of the model is estimated is given with the <strong>parameterization</strong> command; we are using the default <strong>delta</strong>.</p>
+<p><strong>ID.fac</strong> tells R to identify the GAD factor by standardizing its variance (instead of fixing a factor loading to 1.0). Using this method allows us to examine all factor loadings across groups. In addition to the factor identification issue we are familiar with, invariance testing across groups requires other identification settings. <strong>ID.cat = “Wu.Estabrook.2016”</strong> is a <em>lavaan</em> syntax shortcut. By referring to this 2016 article by Wu and Estabrook <span class="citation" data-cites="wu_2016">(<a href="#ref-wu_2016" role="doc-biblioref">Wu &amp; Estabrook, 2016</a>)</span>, in conjunction with the <strong>group.equal</strong> argument below, we let R know how to establish the identification of the model. In the syntax below, we also tell R that “gender” is the grouping variable. (male, female). The last line indicates that we want to evaluate configural invariance at this step.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>baseline <span class="ot">&lt;-</span> <span class="fu">measEq.syntax</span>(<span class="at">configural.model =</span> GADscale,</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>                          <span class="at">data =</span> GADdata, </span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>                          <span class="at">parameterization =</span> <span class="st">"delta"</span>,</span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ID.fac =</span> <span class="st">"std.lv"</span>,</span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ID.cat =</span> <span class="st">"Wu.Estabrook.2016"</span>,</span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group =</span> <span class="st">"gender"</span>,</span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group.equal =</span> <span class="st">"configural"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p><em>lavaan</em> needs the results of the baseline model analysis in a string format for later comparisons to other models. The following syntax converts the baseline model results into the necessary format. We do not see any output from this syntax, but the results are stored in the <strong>model.baseline</strong> object for later use.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>model.baseline <span class="ot">&lt;-</span> <span class="fu">as.character</span>(baseline)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Now we run/fit the baseline model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a>fit.baseline <span class="ot">&lt;-</span> <span class="fu">cfa</span>(model.baseline, </span>
+<span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>                    <span class="at">data =</span> GADdata, </span>
+<span id="cb8-3"><a href="#cb8-3" aria-hidden="true" tabindex="-1"></a>                    <span class="at">group =</span> <span class="st">"gender"</span>, </span>
+<span id="cb8-4"><a href="#cb8-4" aria-hidden="true" tabindex="-1"></a>                    <span class="at">ordered =</span> <span class="cn">TRUE</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We obtain the baseline model’s output. Our goal at this step is to have male and female models with acceptable fit and the same factor pattern.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit.baseline)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 25 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        58
+
+  Number of observations per group:                   
+    male                                          1309
+    female                                        1969
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               125.092     287.572
+  Degrees of freedom                                26          26
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.438
+  Shift parameter                                            2.076
+    simple second-order correction                                
+  Test statistic for each group:
+    male                                       126.414     126.414
+    female                                     161.158     161.158
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+
+Group 1 [male]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.836    0.013   64.010    0.000
+    GAD2    (l.2_)    0.884    0.012   76.791    0.000
+    GAD3    (l.3_)    0.846    0.013   66.324    0.000
+    GAD4    (l.4_)    0.869    0.012   72.681    0.000
+    GAD5    (l.5_)    0.697    0.022   31.937    0.000
+    GAD6    (l.6_)    0.697    0.019   36.647    0.000
+    GAD7    (l.7_)    0.836    0.015   55.878    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.099    0.014    7.167    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.000                           
+   .GAD2    (n.2.)    0.000                           
+   .GAD3    (n.3.)    0.000                           
+   .GAD4    (n.4.)    0.000                           
+   .GAD5    (n.5.)    0.000                           
+   .GAD6    (n.6.)    0.000                           
+   .GAD7    (n.7.)    0.000                           
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.130    0.035    3.729    0.000
+    GAD1| (GAD1.2)    1.160    0.045   26.005    0.000
+    GAD1| (GAD1.3)    1.552    0.055   28.206    0.000
+    GAD2| (GAD2.1)    0.394    0.036   11.050    0.000
+    GAD2| (GAD2.2)    1.218    0.046   26.586    0.000
+    GAD2| (GAD2.3)    1.703    0.061   28.017    0.000
+    GAD3| (GAD3.1)    0.101    0.035    2.901    0.004
+    GAD3| (GAD3.2)    1.078    0.043   25.032    0.000
+    GAD3| (GAD3.3)    1.578    0.056   28.212    0.000
+    GAD4| (GAD4.1)   -0.041    0.035   -1.188    0.235
+    GAD4| (GAD4.2)    0.888    0.040   22.149    0.000
+    GAD4| (GAD4.3)    1.497    0.053   28.136    0.000
+    GAD5| (GAD5.1)    0.557    0.037   15.186    0.000
+    GAD5| (GAD5.2)    1.457    0.052   28.038    0.000
+    GAD5| (GAD5.3)    1.931    0.072   26.769    0.000
+    GAD6| (GAD6.1)   -0.116    0.035   -3.343    0.001
+    GAD6| (GAD6.2)    1.142    0.044   25.801    0.000
+    GAD6| (GAD6.3)    1.754    0.063   27.832    0.000
+    GAD7| (GAD7.1)    0.553    0.037   15.078    0.000
+    GAD7| (GAD7.2)    1.364    0.049   27.648    0.000
+    GAD7| (GAD7.3)    1.800    0.065   27.615    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.300                           
+   .GAD2              0.219                           
+   .GAD3              0.285                           
+   .GAD4              0.245                           
+   .GAD5              0.514                           
+   .GAD6              0.514                           
+   .GAD7              0.301                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.000                           
+    GAD2              1.000                           
+    GAD3              1.000                           
+    GAD4              1.000                           
+    GAD5              1.000                           
+    GAD6              1.000                           
+    GAD7              1.000                           
+
+
+Group 2 [female]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.843    0.010   86.116    0.000
+    GAD2    (l.2_)    0.863    0.010   89.157    0.000
+    GAD3    (l.3_)    0.832    0.010   79.734    0.000
+    GAD4    (l.4_)    0.849    0.010   88.876    0.000
+    GAD5    (l.5_)    0.755    0.015   51.566    0.000
+    GAD6    (l.6_)    0.729    0.014   53.166    0.000
+    GAD7    (l.7_)    0.804    0.012   68.682    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.115    0.012    9.321    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.000                           
+   .GAD2    (n.2.)    0.000                           
+   .GAD3    (n.3.)    0.000                           
+   .GAD4    (n.4.)    0.000                           
+   .GAD5    (n.5.)    0.000                           
+   .GAD6    (n.6.)    0.000                           
+   .GAD7    (n.7.)    0.000                           
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)   -0.273    0.029   -9.518    0.000
+    GAD1| (GAD1.2)    0.806    0.032   25.291    0.000
+    GAD1| (GAD1.3)    1.278    0.038   33.227    0.000
+    GAD2| (GAD2.1)    0.142    0.028    5.022    0.000
+    GAD2| (GAD2.2)    1.059    0.035   30.403    0.000
+    GAD2| (GAD2.3)    1.568    0.045   34.601    0.000
+    GAD3| (GAD3.1)   -0.098    0.028   -3.446    0.001
+    GAD3| (GAD3.2)    0.858    0.032   26.493    0.000
+    GAD3| (GAD3.3)    1.345    0.040   33.777    0.000
+    GAD4| (GAD4.1)   -0.323    0.029  -11.222    0.000
+    GAD4| (GAD4.2)    0.670    0.031   21.839    0.000
+    GAD4| (GAD4.3)    1.231    0.038   32.745    0.000
+    GAD5| (GAD5.1)    0.430    0.029   14.708    0.000
+    GAD5| (GAD5.2)    1.148    0.036   31.734    0.000
+    GAD5| (GAD5.3)    1.672    0.049   34.461    0.000
+    GAD6| (GAD6.1)   -0.105    0.028   -3.717    0.000
+    GAD6| (GAD6.2)    1.009    0.034   29.546    0.000
+    GAD6| (GAD6.3)    1.613    0.047   34.579    0.000
+    GAD7| (GAD7.1)    0.254    0.029    8.890    0.000
+    GAD7| (GAD7.2)    1.191    0.037   32.286    0.000
+    GAD7| (GAD7.3)    1.609    0.047   34.584    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.290                           
+   .GAD2              0.255                           
+   .GAD3              0.308                           
+   .GAD4              0.279                           
+   .GAD5              0.431                           
+   .GAD6              0.469                           
+   .GAD7              0.354                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.000                           
+    GAD2              1.000                           
+    GAD3              1.000                           
+    GAD4              1.000                           
+    GAD5              1.000                           
+    GAD6              1.000                           
+    GAD7              1.000                           </code></pre>
+</div>
+</div>
+<p>The summary output starts with information about the model, including the number of observations and the estimator used. Then we see chi-square fit information for the overall model. (Remember, the <em>scaled</em> “Test Statistic” is the chi-square we use with ordinal data.) R also gives us the chi-square statistic for each group. The model appears to fit the data better for males because their chi-square (126.414) is lower than the value for females (161.158). The two values add up to the overal chi-square of 287.572.</p>
+<p>Output for an invariance model will have a section for each group (males and females in our analysis). When reviewing parameter estimates after each step in the measurement invariance sequence, it is essential to confirm that equality constraints have been applied as expected. For the configural model, we expect factor loadings and thresholds to be different across the two groups. A quick look at the output shows the first two loadings for males are .836 and .884. The corresponding values for females are .843 and .863, so it is clear loadings for the two groups were treated as we expected. The same is true for the thresholds; the three thresholds for GAD1 are .130, 1.160, and 1.552 for males, and -0.273, .806, and 1.278 for females. The output reveals that item (error) variances and the correlation between GAD2 and GAD3 are also different for the two groups.</p>
+<p>We can also confirm that, as requested, all loadings were estimated and the factor variance was fixed at 1.0. In the <em>Variance</em> section, the estimate for ANX (factor 1) is 1.00. The parameter also has a label: p.1_ (for phi 1).</p>
+<p>Reviewing the actual estimates, we can confirm that loadings for each group are adequate and residual variances (under ANX in the <em>Variances</em> section) are close to or under .50 (not required but good to see).</p>
+<p>To obtain fit indices for the model, we will tell R to fill in the first row of the comparison table we are building, and then present the table. The <strong>fitmeasures</strong> part of the syntax below extracts the fit indices; <em>digits=3</em> rounds the results to three decimal places. The next syntax chunk displays the table. Note, that <strong>options(scipen =999)</strong> is a separate command that tells R to avoid using scientific notation in the output, which makes p values easier to read. This is a global option that is helpful as we get into output involving p values.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">scipen =</span> <span class="dv">999</span>)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>all.results[<span class="dv">1</span>,]<span class="ot">&lt;-</span><span class="fu">round</span>(<span class="fu">data.matrix</span>(<span class="fu">fitmeasures</span>(fit.baseline,</span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>                <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>,<span class="st">"df"</span>,<span class="st">"pvalue"</span>, </span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>                <span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>                <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>                <span class="st">"cfi.scaled"</span>, <span class="st">"tli.scaled"</span>))),</span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>                 <span class="at">digits=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Examine the table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>all.results</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          chisq.scaled df pvalue rmsea.scaled rmsea.ci.lower.scaled
+baseline       287.572 26     NA        0.078                  0.07
+threshold           NA NA     NA           NA                    NA
+scalar              NA NA     NA           NA                    NA
+partial1            NA NA     NA           NA                    NA
+partial2            NA NA     NA           NA                    NA
+          rmsea.ci.upper.scaled cfi.scaled tli.scaled
+baseline                  0.087      0.993      0.988
+threshold                    NA         NA         NA
+scalar                       NA         NA         NA
+partial1                     NA         NA         NA
+partial2                     NA         NA         NA</code></pre>
+</div>
+</div>
+<p>The first row of the comparison table now contains the scaled fit statistics for the configural (baseline) model. Note that although the model was run separately for each group, the fit measures apply to the two-group model as a whole. The RMSEA point estimate and upper confidence bound are above our criterion of .06, but the CFI and TLI are well above our criterion of .95 <span class="citation" data-cites="west_2023">(<a href="#ref-west_2023" role="doc-biblioref">West et al., 2023</a>)</span>. Also, we deemed the baseline model adequate for the combined group in the CFA 2 vignette based in part on consistently low correlation residuals. Therefore we will move on to the test of threshold invariance.</p>
+</section>
+<section id="step-4-test-threshold-invariance-if-full-invariance-is-not-obtained-test-partial-invariance" class="level2">
+<h2 class="anchored" data-anchor-id="step-4-test-threshold-invariance-if-full-invariance-is-not-obtained-test-partial-invariance">Step 4: Test Threshold Invariance; If Full Invariance is Not <br> Obtained, Test Partial Invariance</h2>
+<p>We change the model name to “thresholds” and add a <strong>group.equal</strong> line to the end of the syntax.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a>thresholds <span class="ot">&lt;-</span> <span class="fu">measEq.syntax</span>(<span class="at">configural.model =</span> GADscale,</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>                            <span class="at">data =</span> GADdata,</span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>                            <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>                            <span class="at">parameterization =</span> <span class="st">"delta"</span>,</span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>                            <span class="at">ID.fac =</span> <span class="st">"std.lv"</span>,</span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>                            <span class="at">ID.cat =</span> <span class="st">"Wu.Estabrook.2016"</span>,</span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>                            <span class="at">group =</span> <span class="st">"gender"</span>,</span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>                            <span class="at">group.equal =</span> <span class="fu">c</span>(<span class="st">"thresholds"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>model.thresholds <span class="ot">&lt;-</span> <span class="fu">as.character</span>(thresholds)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We run the model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>fit.thresholds <span class="ot">&lt;-</span> <span class="fu">cfa</span>(model.thresholds, </span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>                      <span class="at">data =</span> GADdata, </span>
+<span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>                      <span class="at">group =</span> <span class="st">"gender"</span>, </span>
+<span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>                      <span class="at">ordered =</span> <span class="cn">TRUE</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We request the output.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit.thresholds)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 72 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        72
+  Number of equality constraints                    21
+
+  Number of observations per group:                   
+    male                                          1309
+    female                                        1969
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               128.302     302.050
+  Degrees of freedom                                33          33
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.429
+  Shift parameter                                            2.632
+    simple second-order correction                                
+  Test statistic for each group:
+    male                                       134.249     134.249
+    female                                     167.801     167.801
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+
+Group 1 [male]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.836    0.013   64.010    0.000
+    GAD2    (l.2_)    0.884    0.012   76.791    0.000
+    GAD3    (l.3_)    0.846    0.013   66.324    0.000
+    GAD4    (l.4_)    0.869    0.012   72.681    0.000
+    GAD5    (l.5_)    0.697    0.022   31.937    0.000
+    GAD6    (l.6_)    0.697    0.019   36.647    0.000
+    GAD7    (l.7_)    0.836    0.015   55.878    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.099    0.014    7.167    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.000                           
+   .GAD2    (n.2.)    0.000                           
+   .GAD3    (n.3.)    0.000                           
+   .GAD4    (n.4.)    0.000                           
+   .GAD5    (n.5.)    0.000                           
+   .GAD6    (n.6.)    0.000                           
+   .GAD7    (n.7.)    0.000                           
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.133    0.035    3.821    0.000
+    GAD1| (GAD1.2)    1.144    0.042   27.383    0.000
+    GAD1| (GAD1.3)    1.569    0.053   29.741    0.000
+    GAD2| (GAD2.1)    0.392    0.036   11.005    0.000
+    GAD2| (GAD2.2)    1.225    0.043   28.640    0.000
+    GAD2| (GAD2.3)    1.696    0.057   29.573    0.000
+    GAD3| (GAD3.1)    0.101    0.035    2.902    0.004
+    GAD3| (GAD3.2)    1.078    0.040   26.805    0.000
+    GAD3| (GAD3.3)    1.577    0.053   29.796    0.000
+    GAD4| (GAD4.1)   -0.047    0.035   -1.346    0.178
+    GAD4| (GAD4.2)    0.908    0.037   24.425    0.000
+    GAD4| (GAD4.3)    1.475    0.050   29.556    0.000
+    GAD5| (GAD5.1)    0.564    0.037   15.391    0.000
+    GAD5| (GAD5.2)    1.420    0.048   29.369    0.000
+    GAD5| (GAD5.3)    1.974    0.069   28.796    0.000
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000
+    GAD6| (GAD6.3)    1.772    0.058   30.369    0.000
+    GAD7| (GAD7.1)    0.549    0.037   14.970    0.000
+    GAD7| (GAD7.2)    1.383    0.046   29.814    0.000
+    GAD7| (GAD7.3)    1.778    0.061   29.201    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.300                           
+   .GAD2              0.219                           
+   .GAD3              0.285                           
+   .GAD4              0.245                           
+   .GAD5              0.514                           
+   .GAD6              0.514                           
+   .GAD7              0.301                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.000                           
+    GAD2              1.000                           
+    GAD3              1.000                           
+    GAD4              1.000                           
+    GAD5              1.000                           
+    GAD6              1.000                           
+    GAD7              1.000                           
+
+
+Group 2 [female]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.783    0.039   20.079    0.000
+    GAD2    (l.2_)    0.787    0.045   17.493    0.000
+    GAD3    (l.3_)    0.852    0.043   19.625    0.000
+    GAD4    (l.4_)    0.828    0.039   21.182    0.000
+    GAD5    (l.5_)    0.868    0.058   14.853    0.000
+    GAD6    (l.6_)    0.804    0.040   20.028    0.000
+    GAD7    (l.7_)    0.724    0.046   15.793    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.107    0.014    7.626    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.388    0.040    9.655    0.000
+   .GAD2    (n.2.)    0.262    0.047    5.576    0.000
+   .GAD3    (n.3.)    0.200    0.043    4.620    0.000
+   .GAD4    (n.4.)    0.265    0.040    6.623    0.000
+   .GAD5    (n.5.)    0.076    0.065    1.161    0.246
+   .GAD6    (n.6.)    0.005    0.045    0.115    0.909
+   .GAD7    (n.7.)    0.318    0.051    6.269    0.000
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.133    0.035    3.821    0.000
+    GAD1| (GAD1.2)    1.144    0.042   27.383    0.000
+    GAD1| (GAD1.3)    1.569    0.053   29.741    0.000
+    GAD2| (GAD2.1)    0.392    0.036   11.005    0.000
+    GAD2| (GAD2.2)    1.225    0.043   28.640    0.000
+    GAD2| (GAD2.3)    1.696    0.057   29.573    0.000
+    GAD3| (GAD3.1)    0.101    0.035    2.902    0.004
+    GAD3| (GAD3.2)    1.078    0.040   26.805    0.000
+    GAD3| (GAD3.3)    1.577    0.053   29.796    0.000
+    GAD4| (GAD4.1)   -0.047    0.035   -1.346    0.178
+    GAD4| (GAD4.2)    0.908    0.037   24.425    0.000
+    GAD4| (GAD4.3)    1.475    0.050   29.556    0.000
+    GAD5| (GAD5.1)    0.564    0.037   15.391    0.000
+    GAD5| (GAD5.2)    1.420    0.048   29.369    0.000
+    GAD5| (GAD5.3)    1.974    0.069   28.796    0.000
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000
+    GAD6| (GAD6.3)    1.772    0.058   30.369    0.000
+    GAD7| (GAD7.1)    0.549    0.037   14.970    0.000
+    GAD7| (GAD7.2)    1.383    0.046   29.814    0.000
+    GAD7| (GAD7.3)    1.778    0.061   29.201    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.251                           
+   .GAD2              0.213                           
+   .GAD3              0.323                           
+   .GAD4              0.266                           
+   .GAD5              0.570                           
+   .GAD6              0.570                           
+   .GAD7              0.288                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.075    0.049   21.968    0.000
+    GAD2              1.096    0.058   18.835    0.000
+    GAD3              0.977    0.045   21.745    0.000
+    GAD4              1.025    0.044   23.391    0.000
+    GAD5              0.869    0.052   16.678    0.000
+    GAD6              0.907    0.038   24.078    0.000
+    GAD7              1.110    0.064   17.216    0.000</code></pre>
+</div>
+</div>
+<p>We review the threshold model’s output and confirm it matches our cross-group specifications. Loadings, residual variances, and the correlation between GAD2 and GAD3 should all be freely estimated across groups. Thresholds for the two groups should be same. We can also see that the degrees of freedom of the model has increased because of the additional constraints.</p>
+<p>(You might notice that the increase in degrees of freedom does not match the number of threshold constraints, which is 21. This situation is due to the fact that when thresholds are constrained, it is possible to free certain other parameters that were constrained in the baseline model. Specifically, while intercepts and scales were fixed at 0 and 1 respectively across the two groups in the baseline model, both are freely estimated <em>in Group 2 (females)</em> in the Threshold model. These variations are part of the Wu and Estabrook <span class="citation" data-cites="wu_2016">(<a href="#ref-wu_2016" role="doc-biblioref">Wu &amp; Estabrook, 2016</a>)</span> method of identifying invariance models such that all loadings and thresholds can be estimated and compared.)</p>
+<p>Below, we add the threshold model’s fit information to row 2 of the comparison table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">scipen =</span> <span class="dv">999</span>)</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>all.results[<span class="dv">2</span>,]<span class="ot">&lt;-</span><span class="fu">round</span>(<span class="fu">data.matrix</span>(<span class="fu">fitmeasures</span>(fit.thresholds,</span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>                      <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>,<span class="st">"df"</span>,<span class="st">"pvalue"</span>, </span>
+<span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"cfi.scaled"</span>, <span class="st">"tli.scaled"</span>))),</span>
+<span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a>                       <span class="at">digits=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We view the results in the fit comparison table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a>all.results</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          chisq.scaled df pvalue rmsea.scaled rmsea.ci.lower.scaled
+baseline       287.572 26     NA        0.078                 0.070
+threshold      302.050 33     NA        0.071                 0.063
+scalar              NA NA     NA           NA                    NA
+partial1            NA NA     NA           NA                    NA
+partial2            NA NA     NA           NA                    NA
+          rmsea.ci.upper.scaled cfi.scaled tli.scaled
+baseline                  0.087      0.993      0.988
+threshold                 0.078      0.993      0.990
+scalar                       NA         NA         NA
+partial1                     NA         NA         NA
+partial2                     NA         NA         NA</code></pre>
+</div>
+</div>
+<p>We can now see the fit indices for the baseline and threshold models, but to compare them statistically we need to conduct a likelihood ratio test. Because we would like to demonstrate invariance in the loadings across gender, we hope for a non-significant result.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb22"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestLRT</span>(fit.baseline, fit.thresholds)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Scaled Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan-&gt;lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+               Df AIC BIC  Chisq Chisq diff RMSEA Df diff Pr(&gt;Chisq)
+fit.baseline   26         125.09                                    
+fit.thresholds 33         128.30     8.7672     0       7     0.2698</code></pre>
+</div>
+</div>
+<p>LRT test output includes the degrees of freedom for each model on the left (26 for the baseline model and 33 for the threshold model). It then presents the <em>standard</em> chi-square values for the two models (as seen in the fit information at the top of the model output above). Above the output, R notes that those standard values were the appropriate values to use for the difference test, not the robust/scaled values appropriate for simply evaluating fit. R assures us the resulting chi-square difference value <em>is</em> the appropriate difference test statistic. The good news is that the chi-square difference value is not significant, <strong>(Pr(&gt;Chisq) = 0.2698)</strong>, so we have evidence of threshold invariance. We can argue that true latent levels of Anxiety in both males and females map similarly onto response options for the seven GAD items. This finding is an important element of our argument for the validity of GAD scores. We can proceed to testing scalar invariance.</p>
+</section>
+<section id="step-5-test-scalar-invariance-if-full-invariance-is-not-obtained-test-partial-invariance" class="level2">
+<h2 class="anchored" data-anchor-id="step-5-test-scalar-invariance-if-full-invariance-is-not-obtained-test-partial-invariance">Step 5: Test Scalar Invariance; If Full Invariance is Not <br> Obtained, Test Partial Invariance</h2>
+<p>In this step, we will determine if adding equality constraints on item loadings causes a significant decline in fit. We call the new model <strong>scalar</strong> and change the <strong>group.equal</strong> line to indicate loadings are now also constrained to be equal across groups.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb24"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a>scalar <span class="ot">&lt;-</span> <span class="fu">measEq.syntax</span>(<span class="at">configural.model =</span> GADscale,</span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>                         <span class="at">data =</span> GADdata,</span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>                         <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>                         <span class="at">parameterization =</span> <span class="st">"delta"</span>,</span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>                         <span class="at">ID.fac =</span> <span class="st">"std.lv"</span>,</span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>                         <span class="at">ID.cat =</span> <span class="st">"Wu.Estabrook.2016"</span>,</span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a>                         <span class="at">group =</span> <span class="st">"gender"</span>,</span>
+<span id="cb24-8"><a href="#cb24-8" aria-hidden="true" tabindex="-1"></a>                         <span class="at">group.equal =</span> <span class="fu">c</span>(<span class="st">"thresholds"</span>, <span class="st">"loadings"</span>)) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a>model.scalar <span class="ot">&lt;-</span> <span class="fu">as.character</span>(scalar)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a>fit.scalar <span class="ot">&lt;-</span> <span class="fu">cfa</span>(model.scalar, </span>
+<span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a>                  <span class="at">data =</span> GADdata, </span>
+<span id="cb26-3"><a href="#cb26-3" aria-hidden="true" tabindex="-1"></a>                  <span class="at">group =</span> <span class="st">"gender"</span>, </span>
+<span id="cb26-4"><a href="#cb26-4" aria-hidden="true" tabindex="-1"></a>                  <span class="at">ordered =</span> <span class="cn">TRUE</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We review the output to confirm the two-group modeling specifications are as expected. All thresholds and loadings should be the same for the two groups.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit.scalar)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 42 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        73
+  Number of equality constraints                    28
+
+  Number of observations per group:                   
+    male                                          1309
+    female                                        1969
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               157.098     303.043
+  Degrees of freedom                                39          39
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.527
+  Shift parameter                                            4.809
+    simple second-order correction                                
+  Test statistic for each group:
+    male                                       145.467     145.467
+    female                                     157.577     157.577
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+
+Group 1 [male]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.834    0.012   68.013    0.000
+    GAD2    (l.2_)    0.879    0.011   81.577    0.000
+    GAD3    (l.3_)    0.846    0.012   71.811    0.000
+    GAD4    (l.4_)    0.866    0.011   77.345    0.000
+    GAD5    (l.5_)    0.708    0.020   35.036    0.000
+    GAD6    (l.6_)    0.710    0.017   41.356    0.000
+    GAD7    (l.7_)    0.831    0.014   59.124    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.102    0.013    7.666    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.000                           
+   .GAD2    (n.2.)    0.000                           
+   .GAD3    (n.3.)    0.000                           
+   .GAD4    (n.4.)    0.000                           
+   .GAD5    (n.5.)    0.000                           
+   .GAD6    (n.6.)    0.000                           
+   .GAD7    (n.7.)    0.000                           
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.110    0.034    3.229    0.001
+    GAD1| (GAD1.2)    1.159    0.040   28.680    0.000
+    GAD1| (GAD1.3)    1.601    0.049   32.573    0.000
+    GAD2| (GAD2.1)    0.359    0.034   10.479    0.000
+    GAD2| (GAD2.2)    1.248    0.042   29.763    0.000
+    GAD2| (GAD2.3)    1.752    0.053   32.768    0.000
+    GAD3| (GAD3.1)    0.104    0.034    3.085    0.002
+    GAD3| (GAD3.2)    1.076    0.039   27.557    0.000
+    GAD3| (GAD3.3)    1.571    0.049   31.806    0.000
+    GAD4| (GAD4.1)   -0.062    0.034   -1.817    0.069
+    GAD4| (GAD4.2)    0.915    0.037   24.967    0.000
+    GAD4| (GAD4.3)    1.499    0.047   31.667    0.000
+    GAD5| (GAD5.1)    0.620    0.037   16.798    0.000
+    GAD5| (GAD5.2)    1.370    0.044   31.465    0.000
+    GAD5| (GAD5.3)    1.856    0.055   33.488    0.000
+    GAD6| (GAD6.1)   -0.064    0.035   -1.862    0.063
+    GAD6| (GAD6.2)    1.090    0.039   27.601    0.000
+    GAD6| (GAD6.3)    1.688    0.053   31.609    0.000
+    GAD7| (GAD7.1)    0.510    0.036   14.075    0.000
+    GAD7| (GAD7.2)    1.414    0.044   32.089    0.000
+    GAD7| (GAD7.3)    1.847    0.054   34.027    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.305                           
+   .GAD2              0.227                           
+   .GAD3              0.284                           
+   .GAD4              0.249                           
+   .GAD5              0.499                           
+   .GAD6              0.496                           
+   .GAD7              0.310                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.000                           
+    GAD2              1.000                           
+    GAD3              1.000                           
+    GAD4              1.000                           
+    GAD5              1.000                           
+    GAD6              1.000                           
+    GAD7              1.000                           
+
+
+Group 2 [female]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.834    0.012   68.013    0.000
+    GAD2    (l.2_)    0.879    0.011   81.577    0.000
+    GAD3    (l.3_)    0.846    0.012   71.811    0.000
+    GAD4    (l.4_)    0.866    0.011   77.345    0.000
+    GAD5    (l.5_)    0.708    0.020   35.036    0.000
+    GAD6    (l.6_)    0.710    0.017   41.356    0.000
+    GAD7    (l.7_)    0.831    0.014   59.124    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.115    0.015    7.758    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.366    0.041    8.866    0.000
+   .GAD2    (n.2.)    0.193    0.044    4.391    0.000
+   .GAD3    (n.3.)    0.206    0.042    4.904    0.000
+   .GAD4    (n.4.)    0.251    0.041    6.162    0.000
+   .GAD5    (n.5.)    0.251    0.052    4.860    0.000
+   .GAD6    (n.6.)    0.072    0.042    1.692    0.091
+   .GAD7    (n.7.)    0.222    0.048    4.581    0.000
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.110    0.034    3.229    0.001
+    GAD1| (GAD1.2)    1.159    0.040   28.680    0.000
+    GAD1| (GAD1.3)    1.601    0.049   32.573    0.000
+    GAD2| (GAD2.1)    0.359    0.034   10.479    0.000
+    GAD2| (GAD2.2)    1.248    0.042   29.763    0.000
+    GAD2| (GAD2.3)    1.752    0.053   32.768    0.000
+    GAD3| (GAD3.1)    0.104    0.034    3.085    0.002
+    GAD3| (GAD3.2)    1.076    0.039   27.557    0.000
+    GAD3| (GAD3.3)    1.571    0.049   31.806    0.000
+    GAD4| (GAD4.1)   -0.062    0.034   -1.817    0.069
+    GAD4| (GAD4.2)    0.915    0.037   24.967    0.000
+    GAD4| (GAD4.3)    1.499    0.047   31.667    0.000
+    GAD5| (GAD5.1)    0.620    0.037   16.798    0.000
+    GAD5| (GAD5.2)    1.370    0.044   31.465    0.000
+    GAD5| (GAD5.3)    1.856    0.055   33.488    0.000
+    GAD6| (GAD6.1)   -0.064    0.035   -1.862    0.063
+    GAD6| (GAD6.2)    1.090    0.039   27.601    0.000
+    GAD6| (GAD6.3)    1.688    0.053   31.609    0.000
+    GAD7| (GAD7.1)    0.510    0.036   14.075    0.000
+    GAD7| (GAD7.2)    1.414    0.044   32.089    0.000
+    GAD7| (GAD7.3)    1.847    0.054   34.027    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    0.993    0.080   12.412    0.000
+   .GAD1              0.279                           
+   .GAD2              0.257                           
+   .GAD3              0.316                           
+   .GAD4              0.285                           
+   .GAD5              0.389                           
+   .GAD6              0.460                           
+   .GAD7              0.367                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.016    0.036   28.459    0.000
+    GAD2              0.988    0.035   28.205    0.000
+    GAD3              0.987    0.034   28.662    0.000
+    GAD4              0.985    0.035   28.494    0.000
+    GAD5              1.062    0.041   26.014    0.000
+    GAD6              1.021    0.035   28.957    0.000
+    GAD7              0.975    0.035   28.085    0.000</code></pre>
+</div>
+</div>
+<p>We add the scalar model’s fit indices to the comparison table and then display the table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>all.results[<span class="dv">3</span>,]<span class="ot">&lt;-</span><span class="fu">round</span>(<span class="fu">data.matrix</span>(<span class="fu">fitmeasures</span>(fit.scalar,</span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a>                       <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>,<span class="st">"df"</span>,<span class="st">"pvalue"</span>, </span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"cfi.scaled"</span>, <span class="st">"tli.scaled"</span>))),</span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a>                       <span class="at">digits=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We examine the comparison fit information. It does not appear that chi-square has changed very much, the RMSEA appears better, and the CFI and TLI have not changed much.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb30"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb30-1"><a href="#cb30-1" aria-hidden="true" tabindex="-1"></a>all.results</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          chisq.scaled df pvalue rmsea.scaled rmsea.ci.lower.scaled
+baseline       287.572 26     NA        0.078                 0.070
+threshold      302.050 33     NA        0.071                 0.063
+scalar         303.043 39     NA        0.064                 0.058
+partial1            NA NA     NA           NA                    NA
+partial2            NA NA     NA           NA                    NA
+          rmsea.ci.upper.scaled cfi.scaled tli.scaled
+baseline                  0.087      0.993      0.988
+threshold                 0.078      0.993      0.990
+scalar                    0.071      0.993      0.992
+partial1                     NA         NA         NA
+partial2                     NA         NA         NA</code></pre>
+</div>
+</div>
+<p>We run the likelihood ratio test to determine if the change in fit is statistically significant. The comparison is between the thresholds-only model and the scalar model with thresholds and loadings constrained.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb32"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestLRT</span>(fit.thresholds, fit.scalar)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Scaled Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan-&gt;lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+               Df AIC BIC Chisq Chisq diff    RMSEA Df diff  Pr(&gt;Chisq)    
+fit.thresholds 33         128.3                                            
+fit.scalar     39         157.1     33.321 0.048146       6 0.000009095 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
+</div>
+</div>
+<p>The LRT results indicate that adding loading constraints significantly increased chi-square. The p value (<strong>Pr(&gt;Chisq)</strong>) of the statistic is much smaller than .05. We cannot tell from these results how many loadings or which loadings were non-invariant. We will have to systematically explore partial invariance to determine the magnitude and nature of the non-invariance.</p>
+<section id="partial-invariance-testing-of-the-gad-loadings" class="level3">
+<h3 class="anchored" data-anchor-id="partial-invariance-testing-of-the-gad-loadings">Partial Invariance Testing of the GAD Loadings</h3>
+<p>We will proceed through three steps. The first is to get modification indices using a test appropriate for measurement invariance testing according to Lavaan. (Note that the modification index method demonstrated in Svetina et al.&nbsp; <span class="citation" data-cites="svetina_2020">(<a href="#ref-svetina_2020" role="doc-biblioref">Svetina et al., 2020</a>)</span> is not the one recommended by <em>lavaan</em>). The second step is to obtain a table that helps us interpret the modification indices. The third step will be to run a new model that relaxes the constraint for the loading with the largest modification index.</p>
+<section id="partial-invariance-step-1" class="level4">
+<h4 class="anchored" data-anchor-id="partial-invariance-step-1">Partial Invariance Step 1</h4>
+<p>Get a list of parameters that are contributing to the decline in fit. We name the most recent model (fit.scalar) and use the <strong>lavTestScore</strong> function to get modification indices.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb34"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb34-1"><a href="#cb34-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestScore</span>(fit.scalar)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: lavaan-&gt;lavTestScore():  
+   se is not `standard'; not implemented yet; falling back to ordinary score 
+   test</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>$test
+
+total score test:
+
+   test     X2 df p.value
+1 score 31.919 28   0.278
+
+$uni
+
+univariate score tests:
+
+     lhs op   rhs     X2 df p.value
+1   .p1. == .p53.  1.810  1   0.178
+2   .p2. == .p54.  3.980  1   0.046
+3   .p3. == .p55.  0.056  1   0.814
+4   .p4. == .p56.  0.950  1   0.330
+5   .p5. == .p57. 10.563  1   0.001
+6   .p6. == .p58. 10.771  1   0.001
+7   .p7. == .p59.  5.183  1   0.023
+8   .p8. == .p60.  1.258  1   0.262
+9   .p9. == .p61.  0.001  1   0.978
+10 .p10. == .p62.  1.705  1   0.192
+11 .p11. == .p63.  3.825  1   0.050
+12 .p12. == .p64.  0.976  1   0.323
+13 .p13. == .p65.  1.406  1   0.236
+14 .p14. == .p66.  0.047  1   0.829
+15 .p15. == .p67.  0.005  1   0.946
+16 .p16. == .p68.  0.029  1   0.866
+17 .p17. == .p69.  1.458  1   0.227
+18 .p18. == .p70.  1.130  1   0.288
+19 .p19. == .p71.  0.004  1   0.947
+20 .p20. == .p72. 12.007  1   0.001
+21 .p21. == .p73.  5.950  1   0.015
+22 .p22. == .p74.  1.994  1   0.158
+23 .p23. == .p75. 10.744  1   0.001
+24 .p24. == .p76.  3.411  1   0.065
+25 .p25. == .p77.  2.399  1   0.121
+26 .p26. == .p78.  5.594  1   0.018
+27 .p27. == .p79.  2.456  1   0.117
+28 .p28. == .p80.  1.051  1   0.305</code></pre>
+</div>
+</div>
+<p><em>lavaan</em> gives us a table that shows the expected change in chi-square for relaxing one loading constraint at a time. <strong>lhs</strong> stands for the variable on the left side of a relationship; <strong>op</strong> stands for the operator (e.g., <strong>“=~”</strong> for loadings); and <strong>rhs</strong> stands for the variable on the right side of a relationship. The last two columns give the change in df (which will always be 1 because we will be adding just one parameter), and the p value of the proposed change. The 4th column (X<sup>2</sup>) is the expected <em>change</em> in chi-square if we relax the parameter. Any change in chi-score greater that 3.84 is significant at p &lt; .05. Any change less than 3.84 will not be helpful.</p>
+<p>If we scroll through the three screens of the table, we can see that there are four modification indices over 10.0. Freeing one of those parameters would reduce the chi-square difference between the threshold and scalar models by about 10 points. Note that parameters p5 and p57 represent the same loading; one is for the male group and the other is for females. This is all great information but we don’t know, for example, which parameters “.p5.” and “.p57.” are!</p>
+</section>
+<section id="partial-invariance-step-2" class="level4">
+<h4 class="anchored" data-anchor-id="partial-invariance-step-2">Partial Invariance Step 2</h4>
+<p>We obtain another table that links parameter labels in the <strong>lavTestScore</strong> output to our variable names. First we will make an object (we’ll call it <strong>param</strong> for parameters) that lists all the parameters in the model by their numbers and variable names.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb37"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb37-1"><a href="#cb37-1" aria-hidden="true" tabindex="-1"></a>param <span class="ot">&lt;-</span><span class="fu">parTable</span>(fit.scalar)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We could look at the full list of parameters in the model; instead we’ll extract just loadings by referring to the operator “=~”. There are 14 entries in the resulting table, seven loadings for males and seven for females.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb38"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="fu">subset</span>(param, op <span class="sc">==</span> <span class="st">"=~"</span>,)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   id lhs op  rhs user block group free ustart exo      label plabel start
+1   1 ANX =~ GAD1    1     1     1    1     NA   0 lambda.1_1   .p1. 0.835
+2   2 ANX =~ GAD2    1     1     1    2     NA   0 lambda.2_1   .p2. 0.922
+3   3 ANX =~ GAD3    1     1     1    3     NA   0 lambda.3_1   .p3. 0.889
+4   4 ANX =~ GAD4    1     1     1    4     NA   0 lambda.4_1   .p4. 0.843
+5   5 ANX =~ GAD5    1     1     1    5     NA   0 lambda.5_1   .p5. 0.668
+6   6 ANX =~ GAD6    1     1     1    6     NA   0 lambda.6_1   .p6. 0.672
+7   7 ANX =~ GAD7    1     1     1    7     NA   0 lambda.7_1   .p7. 0.826
+53 53 ANX =~ GAD1    1     2     2   30     NA   0 lambda.1_1  .p53. 1.000
+54 54 ANX =~ GAD2    1     2     2   31     NA   0 lambda.2_1  .p54. 1.059
+55 55 ANX =~ GAD3    1     2     2   32     NA   0 lambda.3_1  .p55. 1.038
+56 56 ANX =~ GAD4    1     2     2   33     NA   0 lambda.4_1  .p56. 0.985
+57 57 ANX =~ GAD5    1     2     2   34     NA   0 lambda.5_1  .p57. 0.862
+58 58 ANX =~ GAD6    1     2     2   35     NA   0 lambda.6_1  .p58. 0.863
+59 59 ANX =~ GAD7    1     2     2   36     NA   0 lambda.7_1  .p59. 0.938
+     est    se
+1  0.834 0.012
+2  0.879 0.011
+3  0.846 0.012
+4  0.866 0.011
+5  0.708 0.020
+6  0.710 0.017
+7  0.831 0.014
+53 0.834 0.012
+54 0.879 0.011
+55 0.846 0.012
+56 0.866 0.011
+57 0.708 0.020
+58 0.710 0.017
+59 0.831 0.014</code></pre>
+</div>
+</div>
+<p>From the first table above, we are most interested in parameters p5, p6, p20, and 23. From the first few columns of the second table, we can see that parameters p5 and p6 are loadings. P20 and p23 are not in the loadings subset table, so they are not relevant to our threshold vs.&nbsp;scalar model comparison.</p>
+<p>NOTE: If we wanted parameter information only thresholds, we could ask for that subset of the parameter table using this syntax: <strong>param[param$op == “|”, ]</strong></p>
+<p><em>Partial Invariance Step 3</em>. we can see that parameters 5 (p5)and 57 (p57) are the loadings for GAD5 for males and females, respectively. Parameters 6 and 58 are the loadings for GAD6 for the respective groups. To be systematic, we will start with GAD6 because it has the largest modification index (even though the two are virtually the same). We will retest the scalar model with no equality constraint on GAD6 (this could also be phrased as “we will <em>release</em> or <em>relax</em> the equality constraint between the groups.”)</p>
+</section>
+</section>
+<section id="partial-invariance-model-1" class="level3">
+<h3 class="anchored" data-anchor-id="partial-invariance-model-1">Partial Invariance Model 1</h3>
+<p>The syntax for testing partial invariance of the GAD5 loading is below. We have renamed the model to partial1 and added a <em>group.partial</em> argument on the last line to indicate that we want to relax the loading constraint for GAD5.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb40"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a>partial1 <span class="ot">&lt;-</span> <span class="fu">measEq.syntax</span>(<span class="at">configural.model =</span> GADscale,</span>
+<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a>                          <span class="at">data =</span> GADdata,</span>
+<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a>                          <span class="at">parameterization =</span> <span class="st">"delta"</span>,</span>
+<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ID.fac =</span> <span class="st">"std.lv"</span>,</span>
+<span id="cb40-6"><a href="#cb40-6" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ID.cat =</span> <span class="st">"Wu.Estabrook.2016"</span>,</span>
+<span id="cb40-7"><a href="#cb40-7" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group =</span> <span class="st">"gender"</span>,</span>
+<span id="cb40-8"><a href="#cb40-8" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group.equal =</span> <span class="fu">c</span>(<span class="st">"loadings"</span>, <span class="st">"thresholds"</span>),</span>
+<span id="cb40-9"><a href="#cb40-9" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group.partial =</span> <span class="st">"ANX =~ GAD6"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb41"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb41-1"><a href="#cb41-1" aria-hidden="true" tabindex="-1"></a>model.partial1 <span class="ot">&lt;-</span> <span class="fu">as.character</span>(partial1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb42"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb42-1"><a href="#cb42-1" aria-hidden="true" tabindex="-1"></a>fit.partial1 <span class="ot">&lt;-</span> <span class="fu">cfa</span>(model.partial1, </span>
+<span id="cb42-2"><a href="#cb42-2" aria-hidden="true" tabindex="-1"></a>                    <span class="at">data =</span> GADdata, </span>
+<span id="cb42-3"><a href="#cb42-3" aria-hidden="true" tabindex="-1"></a>                    <span class="at">group =</span> <span class="st">"gender"</span>, </span>
+<span id="cb42-4"><a href="#cb42-4" aria-hidden="true" tabindex="-1"></a>                    <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb42-5"><a href="#cb42-5" aria-hidden="true" tabindex="-1"></a>                    <span class="at">parameterization =</span> <span class="st">"delta"</span>) </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We review the model output carefully to be sure the partial invariant specifications are correct. All loadings and thresholds should be the same across groups except for the loading for GAD6.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb43"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb43-1"><a href="#cb43-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit.partial1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 51 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        73
+  Number of equality constraints                    27
+
+  Number of observations per group:                   
+    male                                          1309
+    female                                        1969
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               146.317     299.467
+  Degrees of freedom                                38          38
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.495
+  Shift parameter                                            4.021
+    simple second-order correction                                
+  Test statistic for each group:
+    male                                       141.414     141.414
+    female                                     158.054     158.054
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+
+Group 1 [male]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.835    0.012   67.923    0.000
+    GAD2    (l.2_)    0.881    0.011   81.528    0.000
+    GAD3    (l.3_)    0.848    0.012   71.765    0.000
+    GAD4    (l.4_)    0.868    0.011   77.104    0.000
+    GAD5    (l.5_)    0.710    0.020   35.081    0.000
+    GAD6    (l.6_)    0.697    0.019   36.656    0.000
+    GAD7    (l.7_)    0.832    0.014   59.020    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.099    0.013    7.428    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.000                           
+   .GAD2    (n.2.)    0.000                           
+   .GAD3    (n.3.)    0.000                           
+   .GAD4    (n.4.)    0.000                           
+   .GAD5    (n.5.)    0.000                           
+   .GAD6    (n.6.)    0.000                           
+   .GAD7    (n.7.)    0.000                           
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.122    0.034    3.564    0.000
+    GAD1| (GAD1.2)    1.151    0.040   28.492    0.000
+    GAD1| (GAD1.3)    1.584    0.049   32.210    0.000
+    GAD2| (GAD2.1)    0.369    0.034   10.736    0.000
+    GAD2| (GAD2.2)    1.241    0.042   29.619    0.000
+    GAD2| (GAD2.3)    1.736    0.054   32.420    0.000
+    GAD3| (GAD3.1)    0.115    0.034    3.390    0.001
+    GAD3| (GAD3.2)    1.069    0.039   27.399    0.000
+    GAD3| (GAD3.3)    1.555    0.050   31.415    0.000
+    GAD4| (GAD4.1)   -0.050    0.034   -1.475    0.140
+    GAD4| (GAD4.2)    0.910    0.037   24.823    0.000
+    GAD4| (GAD4.3)    1.481    0.048   31.077    0.000
+    GAD5| (GAD5.1)    0.629    0.037   16.914    0.000
+    GAD5| (GAD5.2)    1.362    0.043   31.444    0.000
+    GAD5| (GAD5.3)    1.838    0.055   33.283    0.000
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000
+    GAD6| (GAD6.3)    1.772    0.058   30.369    0.000
+    GAD7| (GAD7.1)    0.519    0.036   14.302    0.000
+    GAD7| (GAD7.2)    1.407    0.044   31.948    0.000
+    GAD7| (GAD7.3)    1.831    0.054   33.673    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.303                           
+   .GAD2              0.224                           
+   .GAD3              0.281                           
+   .GAD4              0.247                           
+   .GAD5              0.497                           
+   .GAD6              0.515                           
+   .GAD7              0.308                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.000                           
+    GAD2              1.000                           
+    GAD3              1.000                           
+    GAD4              1.000                           
+    GAD5              1.000                           
+    GAD6              1.000                           
+    GAD7              1.000                           
+
+
+Group 2 [female]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.835    0.012   67.923    0.000
+    GAD2    (l.2_)    0.881    0.011   81.528    0.000
+    GAD3    (l.3_)    0.848    0.012   71.765    0.000
+    GAD4    (l.4_)    0.868    0.011   77.104    0.000
+    GAD5    (l.5_)    0.710    0.020   35.081    0.000
+    GAD6    (l.6_)    0.834    0.042   19.706    0.000
+    GAD7    (l.7_)    0.832    0.014   59.020    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.111    0.014    7.800    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.378    0.041    9.248    0.000
+   .GAD2    (n.2.)    0.213    0.044    4.895    0.000
+   .GAD3    (n.3.)    0.220    0.042    5.297    0.000
+   .GAD4    (n.4.)    0.262    0.040    6.499    0.000
+   .GAD5    (n.5.)    0.274    0.052    5.270    0.000
+   .GAD6    (n.6.)    0.005    0.045    0.115    0.909
+   .GAD7    (n.7.)    0.246    0.048    5.113    0.000
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.122    0.034    3.564    0.000
+    GAD1| (GAD1.2)    1.151    0.040   28.492    0.000
+    GAD1| (GAD1.3)    1.584    0.049   32.210    0.000
+    GAD2| (GAD2.1)    0.369    0.034   10.736    0.000
+    GAD2| (GAD2.2)    1.241    0.042   29.619    0.000
+    GAD2| (GAD2.3)    1.736    0.054   32.420    0.000
+    GAD3| (GAD3.1)    0.115    0.034    3.390    0.001
+    GAD3| (GAD3.2)    1.069    0.039   27.399    0.000
+    GAD3| (GAD3.3)    1.555    0.050   31.415    0.000
+    GAD4| (GAD4.1)   -0.050    0.034   -1.475    0.140
+    GAD4| (GAD4.2)    0.910    0.037   24.823    0.000
+    GAD4| (GAD4.3)    1.481    0.048   31.077    0.000
+    GAD5| (GAD5.1)    0.629    0.037   16.914    0.000
+    GAD5| (GAD5.2)    1.362    0.043   31.444    0.000
+    GAD5| (GAD5.3)    1.838    0.055   33.283    0.000
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000
+    GAD6| (GAD6.3)    1.772    0.058   30.369    0.000
+    GAD7| (GAD7.1)    0.519    0.036   14.302    0.000
+    GAD7| (GAD7.2)    1.407    0.044   31.948    0.000
+    GAD7| (GAD7.3)    1.831    0.054   33.673    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    0.930    0.078   11.913    0.000
+   .GAD1              0.264                           
+   .GAD2              0.244                           
+   .GAD3              0.301                           
+   .GAD4              0.270                           
+   .GAD5              0.368                           
+   .GAD6              0.570                           
+   .GAD7              0.346                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.047    0.038   27.563    0.000
+    GAD2              1.018    0.037   27.208    0.000
+    GAD3              1.016    0.037   27.657    0.000
+    GAD4              1.015    0.037   27.524    0.000
+    GAD5              1.094    0.044   24.836    0.000
+    GAD6              0.907    0.038   24.078    0.000
+    GAD7              1.005    0.037   27.279    0.000</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb45"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb45-1"><a href="#cb45-1" aria-hidden="true" tabindex="-1"></a>all.results[<span class="dv">4</span>,]<span class="ot">&lt;-</span><span class="fu">round</span>(<span class="fu">data.matrix</span>(<span class="fu">fitmeasures</span>(fit.partial1,</span>
+<span id="cb45-2"><a href="#cb45-2" aria-hidden="true" tabindex="-1"></a>                       <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>,<span class="st">"df"</span>,<span class="st">"pvalue"</span>, </span>
+<span id="cb45-3"><a href="#cb45-3" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.scaled"</span>, <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb45-4"><a href="#cb45-4" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb45-5"><a href="#cb45-5" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"cfi.scaled"</span>, <span class="st">"tli.scaled"</span>))),</span>
+<span id="cb45-6"><a href="#cb45-6" aria-hidden="true" tabindex="-1"></a>                       <span class="at">digits=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb46"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb46-1"><a href="#cb46-1" aria-hidden="true" tabindex="-1"></a>all.results</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          chisq.scaled df pvalue rmsea.scaled rmsea.ci.lower.scaled
+baseline       287.572 26     NA        0.078                 0.070
+threshold      302.050 33     NA        0.071                 0.063
+scalar         303.043 39     NA        0.064                 0.058
+partial1       299.467 38     NA        0.065                 0.058
+partial2            NA NA     NA           NA                    NA
+          rmsea.ci.upper.scaled cfi.scaled tli.scaled
+baseline                  0.087      0.993      0.988
+threshold                 0.078      0.993      0.990
+scalar                    0.071      0.993      0.992
+partial1                  0.072      0.993      0.992
+partial2                     NA         NA         NA</code></pre>
+</div>
+</div>
+<p>The table indicates that fit changed very little with the relaxation of the constraint. Note at this point, when we are relaxing constraints, we expect that the fit of the scalar model will go up. We are hoping fit improves enough so the comparison of the new scalar model to the threshold model becomes non-significant. If it does, we have identified the source of non-invariance and can retain this partially-invariance model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb48"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb48-1"><a href="#cb48-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestLRT</span>(fit.thresholds, fit.partial1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Scaled Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan-&gt;lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+               Df AIC BIC  Chisq Chisq diff    RMSEA Df diff Pr(&gt;Chisq)    
+fit.thresholds 33         128.30                                           
+fit.partial1   38         146.32     22.996 0.039851       5  0.0003381 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1</code></pre>
+</div>
+</div>
+<p>Unfortunately, freeing the factor loading for GAD6 did not solve the non-invariance problem between the partial scalar and threshold models. Therefore, we repeat the steps taken earlier to identify a possible source of the non-invariance. Modification indices will be at least slightly different for every new model, so we need a new version of the indices. We quickly see that the loading for GAD5 remains the next best option; its modification index is 14.012 points.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb50"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb50-1"><a href="#cb50-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestScore</span>(fit.partial1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: lavaan-&gt;lavTestScore():  
+   se is not `standard'; not implemented yet; falling back to ordinary score 
+   test</code></pre>
+</div>
+<div class="cell-output cell-output-stdout">
+<pre><code>$test
+
+total score test:
+
+   test     X2 df p.value
+1 score 21.212 27   0.776
+
+$uni
+
+univariate score tests:
+
+     lhs op   rhs     X2 df p.value
+1   .p1. == .p53.  0.411  1   0.522
+2   .p2. == .p54.  2.079  1   0.149
+3   .p3. == .p55.  0.816  1   0.366
+4   .p4. == .p56.  0.062  1   0.803
+5   .p5. == .p57. 14.012  1   0.000
+6   .p7. == .p59.  3.080  1   0.079
+7   .p8. == .p60.  0.195  1   0.659
+8   .p9. == .p61.  0.091  1   0.762
+9  .p10. == .p62.  0.735  1   0.391
+10 .p11. == .p63.  2.055  1   0.152
+11 .p12. == .p64.  0.587  1   0.444
+12 .p13. == .p65.  0.642  1   0.423
+13 .p14. == .p66.  0.713  1   0.399
+14 .p15. == .p67.  0.094  1   0.759
+15 .p16. == .p68.  0.360  1   0.549
+16 .p17. == .p69.  0.294  1   0.588
+17 .p18. == .p70.  0.701  1   0.402
+18 .p19. == .p71.  0.187  1   0.666
+19 .p20. == .p72. 15.414  1   0.000
+20 .p21. == .p73.  6.950  1   0.008
+21 .p22. == .p74.  3.042  1   0.081
+22 .p23. == .p75.  0.316  1   0.574
+23 .p24. == .p76.  0.316  1   0.574
+24 .p25. == .p77.  0.316  1   0.574
+25 .p26. == .p78.  3.479  1   0.062
+26 .p27. == .p79.  1.779  1   0.182
+27 .p28. == .p80.  0.446  1   0.504</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb53"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb53-1"><a href="#cb53-1" aria-hidden="true" tabindex="-1"></a>param2 <span class="ot">&lt;-</span><span class="fu">parTable</span>(fit.partial1)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Extract loading parameters from the parameter table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb54"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb54-1"><a href="#cb54-1" aria-hidden="true" tabindex="-1"></a><span class="fu">subset</span>(param2, op <span class="sc">==</span> <span class="st">"=~"</span>,)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   id lhs op  rhs user block group free ustart exo         label plabel start
+1   1 ANX =~ GAD1    1     1     1    1     NA   0    lambda.1_1   .p1. 0.835
+2   2 ANX =~ GAD2    1     1     1    2     NA   0    lambda.2_1   .p2. 0.922
+3   3 ANX =~ GAD3    1     1     1    3     NA   0    lambda.3_1   .p3. 0.889
+4   4 ANX =~ GAD4    1     1     1    4     NA   0    lambda.4_1   .p4. 0.843
+5   5 ANX =~ GAD5    1     1     1    5     NA   0    lambda.5_1   .p5. 0.668
+6   6 ANX =~ GAD6    1     1     1    6     NA   0 lambda.6_1.g1   .p6. 0.672
+7   7 ANX =~ GAD7    1     1     1    7     NA   0    lambda.7_1   .p7. 0.826
+53 53 ANX =~ GAD1    1     2     2   30     NA   0    lambda.1_1  .p53. 1.000
+54 54 ANX =~ GAD2    1     2     2   31     NA   0    lambda.2_1  .p54. 1.059
+55 55 ANX =~ GAD3    1     2     2   32     NA   0    lambda.3_1  .p55. 1.038
+56 56 ANX =~ GAD4    1     2     2   33     NA   0    lambda.4_1  .p56. 0.985
+57 57 ANX =~ GAD5    1     2     2   34     NA   0    lambda.5_1  .p57. 0.862
+58 58 ANX =~ GAD6    1     2     2   35     NA   0 lambda.6_1.g2  .p58. 0.863
+59 59 ANX =~ GAD7    1     2     2   36     NA   0    lambda.7_1  .p59. 0.938
+     est    se
+1  0.835 0.012
+2  0.881 0.011
+3  0.848 0.012
+4  0.868 0.011
+5  0.710 0.020
+6  0.697 0.019
+7  0.832 0.014
+53 0.835 0.012
+54 0.881 0.011
+55 0.848 0.012
+56 0.868 0.011
+57 0.710 0.020
+58 0.834 0.042
+59 0.832 0.014</code></pre>
+</div>
+</div>
+<p>After confirming that the loading for GAD6 on Anxiety is still p5, we specify a second partial invariance model with the loadings for GAD5 and GAD6 freely estimated across the two groups. We have renamed the model “partial2” and changed the specification of the <strong>group.partial function</strong>.</p>
+</section>
+<section id="partial-invariance-model-2" class="level3">
+<h3 class="anchored" data-anchor-id="partial-invariance-model-2">Partial Invariance Model 2</h3>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb56"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb56-1"><a href="#cb56-1" aria-hidden="true" tabindex="-1"></a>partial2 <span class="ot">&lt;-</span> <span class="fu">measEq.syntax</span>(<span class="at">configural.model =</span> GADscale,</span>
+<span id="cb56-2"><a href="#cb56-2" aria-hidden="true" tabindex="-1"></a>                          <span class="at">data =</span> GADdata,</span>
+<span id="cb56-3"><a href="#cb56-3" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb56-4"><a href="#cb56-4" aria-hidden="true" tabindex="-1"></a>                          <span class="at">parameterization =</span> <span class="st">"delta"</span>,</span>
+<span id="cb56-5"><a href="#cb56-5" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ID.fac =</span> <span class="st">"std.lv"</span>,</span>
+<span id="cb56-6"><a href="#cb56-6" aria-hidden="true" tabindex="-1"></a>                          <span class="at">ID.cat =</span> <span class="st">"Wu.Estabrook.2016"</span>,</span>
+<span id="cb56-7"><a href="#cb56-7" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group =</span> <span class="st">"gender"</span>,</span>
+<span id="cb56-8"><a href="#cb56-8" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group.equal =</span> <span class="fu">c</span>(<span class="st">"loadings"</span>, <span class="st">"thresholds"</span>),</span>
+<span id="cb56-9"><a href="#cb56-9" aria-hidden="true" tabindex="-1"></a>                          <span class="at">group.partial =</span> <span class="fu">c</span>(<span class="st">"ANX =~ GAD6"</span>, <span class="st">"ANX =~ GAD5"</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb57"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb57-1"><a href="#cb57-1" aria-hidden="true" tabindex="-1"></a>model.partial2 <span class="ot">&lt;-</span> <span class="fu">as.character</span>(partial2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb58"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb58-1"><a href="#cb58-1" aria-hidden="true" tabindex="-1"></a>fit.partial2 <span class="ot">&lt;-</span> <span class="fu">cfa</span>(model.partial2, </span>
+<span id="cb58-2"><a href="#cb58-2" aria-hidden="true" tabindex="-1"></a>                    <span class="at">data =</span> GADdata, </span>
+<span id="cb58-3"><a href="#cb58-3" aria-hidden="true" tabindex="-1"></a>                    <span class="at">group =</span> <span class="st">"gender"</span>, </span>
+<span id="cb58-4"><a href="#cb58-4" aria-hidden="true" tabindex="-1"></a>                    <span class="at">ordered =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb58-5"><a href="#cb58-5" aria-hidden="true" tabindex="-1"></a>                    <span class="at">parameterization =</span> <span class="st">"delta"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb59"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb59-1"><a href="#cb59-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(fit.partial2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 62 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        73
+  Number of equality constraints                    26
+
+  Number of observations per group:                   
+    male                                          1309
+    female                                        1969
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               132.302     285.929
+  Degrees of freedom                                37          37
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.468
+  Shift parameter                                            3.361
+    simple second-order correction                                
+  Test statistic for each group:
+    male                                       128.746     128.746
+    female                                     157.183     157.183
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+
+Group 1 [male]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.836    0.012   67.869    0.000
+    GAD2    (l.2_)    0.882    0.011   81.542    0.000
+    GAD3    (l.3_)    0.850    0.012   71.785    0.000
+    GAD4    (l.4_)    0.869    0.011   76.928    0.000
+    GAD5    (l.5_)    0.697    0.022   31.933    0.000
+    GAD6    (l.6_)    0.697    0.019   36.636    0.000
+    GAD7    (l.7_)    0.833    0.014   59.016    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.096    0.013    7.227    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.000                           
+   .GAD2    (n.2.)    0.000                           
+   .GAD3    (n.3.)    0.000                           
+   .GAD4    (n.4.)    0.000                           
+   .GAD5    (n.5.)    0.000                           
+   .GAD6    (n.6.)    0.000                           
+   .GAD7    (n.7.)    0.000                           
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.133    0.034    3.886    0.000
+    GAD1| (GAD1.2)    1.144    0.040   28.312    0.000
+    GAD1| (GAD1.3)    1.569    0.049   31.881    0.000
+    GAD2| (GAD2.1)    0.377    0.034   11.024    0.000
+    GAD2| (GAD2.2)    1.235    0.042   29.498    0.000
+    GAD2| (GAD2.3)    1.722    0.054   32.122    0.000
+    GAD3| (GAD3.1)    0.125    0.034    3.681    0.000
+    GAD3| (GAD3.2)    1.063    0.039   27.266    0.000
+    GAD3| (GAD3.3)    1.540    0.049   31.140    0.000
+    GAD4| (GAD4.1)   -0.040    0.034   -1.174    0.241
+    GAD4| (GAD4.2)    0.905    0.037   24.690    0.000
+    GAD4| (GAD4.3)    1.466    0.048   30.639    0.000
+    GAD5| (GAD5.1)    0.564    0.037   15.391    0.000
+    GAD5| (GAD5.2)    1.420    0.048   29.369    0.000
+    GAD5| (GAD5.3)    1.974    0.069   28.796    0.000
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000
+    GAD6| (GAD6.3)    1.772    0.058   30.368    0.000
+    GAD7| (GAD7.1)    0.527    0.036   14.561    0.000
+    GAD7| (GAD7.2)    1.400    0.044   31.796    0.000
+    GAD7| (GAD7.3)    1.816    0.054   33.419    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    1.000                           
+   .GAD1              0.301                           
+   .GAD2              0.221                           
+   .GAD3              0.278                           
+   .GAD4              0.244                           
+   .GAD5              0.514                           
+   .GAD6              0.515                           
+   .GAD7              0.306                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.000                           
+    GAD2              1.000                           
+    GAD3              1.000                           
+    GAD4              1.000                           
+    GAD5              1.000                           
+    GAD6              1.000                           
+    GAD7              1.000                           
+
+
+Group 2 [female]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+  ANX =~                                              
+    GAD1    (l.1_)    0.836    0.012   67.869    0.000
+    GAD2    (l.2_)    0.882    0.011   81.542    0.000
+    GAD3    (l.3_)    0.850    0.012   71.785    0.000
+    GAD4    (l.4_)    0.869    0.011   76.928    0.000
+    GAD5    (l.5_)    0.927    0.062   14.943    0.000
+    GAD6    (l.6_)    0.859    0.045   19.209    0.000
+    GAD7    (l.7_)    0.833    0.014   59.016    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+ .GAD2 ~~                                             
+   .GAD3    (t.3_)    0.107    0.014    7.839    0.000
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+   .GAD1    (n.1.)    0.388    0.040    9.618    0.000
+   .GAD2    (n.2.)    0.231    0.043    5.391    0.000
+   .GAD3    (n.3.)    0.233    0.041    5.675    0.000
+   .GAD4    (n.4.)    0.271    0.040    6.809    0.000
+   .GAD5    (n.5.)    0.076    0.065    1.161    0.246
+   .GAD6    (n.6.)    0.005    0.045    0.115    0.909
+   .GAD7    (n.7.)    0.267    0.047    5.633    0.000
+    ANX     (a.1.)    0.000                           
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1| (GAD1.1)    0.133    0.034    3.886    0.000
+    GAD1| (GAD1.2)    1.144    0.040   28.312    0.000
+    GAD1| (GAD1.3)    1.569    0.049   31.881    0.000
+    GAD2| (GAD2.1)    0.377    0.034   11.024    0.000
+    GAD2| (GAD2.2)    1.235    0.042   29.498    0.000
+    GAD2| (GAD2.3)    1.722    0.054   32.122    0.000
+    GAD3| (GAD3.1)    0.125    0.034    3.681    0.000
+    GAD3| (GAD3.2)    1.063    0.039   27.266    0.000
+    GAD3| (GAD3.3)    1.540    0.049   31.140    0.000
+    GAD4| (GAD4.1)   -0.040    0.034   -1.174    0.241
+    GAD4| (GAD4.2)    0.905    0.037   24.690    0.000
+    GAD4| (GAD4.3)    1.466    0.048   30.639    0.000
+    GAD5| (GAD5.1)    0.564    0.037   15.391    0.000
+    GAD5| (GAD5.2)    1.420    0.048   29.369    0.000
+    GAD5| (GAD5.3)    1.974    0.069   28.796    0.000
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000
+    GAD6| (GAD6.3)    1.772    0.058   30.368    0.000
+    GAD7| (GAD7.1)    0.527    0.036   14.561    0.000
+    GAD7| (GAD7.2)    1.400    0.044   31.796    0.000
+    GAD7| (GAD7.3)    1.816    0.054   33.419    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    ANX     (p.1_)    0.877    0.075   11.706    0.000
+   .GAD1              0.251                           
+   .GAD2              0.232                           
+   .GAD3              0.287                           
+   .GAD4              0.258                           
+   .GAD5              0.570                           
+   .GAD6              0.570                           
+   .GAD7              0.329                           
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)
+    GAD1              1.076    0.039   27.261    0.000
+    GAD2              1.045    0.039   26.840    0.000
+    GAD3              1.043    0.038   27.295    0.000
+    GAD4              1.043    0.039   27.069    0.000
+    GAD5              0.869    0.052   16.678    0.000
+    GAD6              0.907    0.038   24.078    0.000
+    GAD7              1.033    0.038   26.870    0.000</code></pre>
+</div>
+</div>
+<p>We confirm that the factor loadings for GAD5 and GAD6 are different for males and females. All other loadings and all thresholds are the same across groups.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb61"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb61-1"><a href="#cb61-1" aria-hidden="true" tabindex="-1"></a>all.results[<span class="dv">5</span>,]<span class="ot">&lt;-</span><span class="fu">round</span>(<span class="fu">data.matrix</span>(<span class="fu">fitmeasures</span>(fit.partial2,</span>
+<span id="cb61-2"><a href="#cb61-2" aria-hidden="true" tabindex="-1"></a>                       <span class="at">fit.measures =</span> <span class="fu">c</span>(<span class="st">"chisq.scaled"</span>,<span class="st">"df"</span>,<span class="st">"pvalue"</span>, </span>
+<span id="cb61-3"><a href="#cb61-3" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.scaled"</span>,</span>
+<span id="cb61-4"><a href="#cb61-4" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.ci.lower.scaled"</span>, </span>
+<span id="cb61-5"><a href="#cb61-5" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"rmsea.ci.upper.scaled"</span>, </span>
+<span id="cb61-6"><a href="#cb61-6" aria-hidden="true" tabindex="-1"></a>                      <span class="st">"cfi.scaled"</span>, <span class="st">"tli.scaled"</span>))),</span>
+<span id="cb61-7"><a href="#cb61-7" aria-hidden="true" tabindex="-1"></a>                       <span class="at">digits=</span><span class="dv">3</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb62"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb62-1"><a href="#cb62-1" aria-hidden="true" tabindex="-1"></a>all.results</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>          chisq.scaled df pvalue rmsea.scaled rmsea.ci.lower.scaled
+baseline       287.572 26     NA        0.078                 0.070
+threshold      302.050 33     NA        0.071                 0.063
+scalar         303.043 39     NA        0.064                 0.058
+partial1       299.467 38     NA        0.065                 0.058
+partial2       285.929 37     NA        0.064                 0.057
+          rmsea.ci.upper.scaled cfi.scaled tli.scaled
+baseline                  0.087      0.993      0.988
+threshold                 0.078      0.993      0.990
+scalar                    0.071      0.993      0.992
+partial1                  0.072      0.993      0.992
+partial2                  0.071      0.993      0.992</code></pre>
+</div>
+</div>
+<p>We now have filled all 5 rows of the fit comparison table. Chi-square stayed within about 18 points of itself across all the models. Chi-square for the final model was actually slightly lower than for the baseline model. The RMSEA of the final model and its upper confidence bound are better than they were in the baseline model, but still over our pre-specified criterion. CFI and TLI values are high. The big question: “How does the fit of this model compare to the threshold model?</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb64"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb64-1"><a href="#cb64-1" aria-hidden="true" tabindex="-1"></a><span class="fu">lavTestLRT</span>(fit.thresholds, fit.partial2)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>
+Scaled Chi-Squared Difference Test (method = "satorra.2000")
+
+lavaan-&gt;lavTestLRT():  
+   lavaan NOTE: The "Chisq" column contains standard test statistics, not the 
+   robust test that should be reported per model. A robust difference test is 
+   a function of two standard (not robust) statistics.
+
+               Df AIC BIC Chisq Chisq diff RMSEA Df diff Pr(&gt;Chisq)
+fit.thresholds 33         128.3                                    
+fit.partial2   37         132.3     5.8074     0       4      0.214</code></pre>
+</div>
+</div>
+<p>The fit of the partial2 model With two non-invariant loadings freed is no longer significantly worse than the fit of the threshold model. We can stop with this model. To keep our focus on the unstandardized estimates relevant to invariance testing, we have not been asking for standardized estimates. We can run the summary model statement again with syntax asking for standardized estimates; we’ll also so ask for full fit output because it includes information not in the comparison table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb66"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb66-1"><a href="#cb66-1" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(<span class="at">object =</span> fit.partial2,</span>
+<span id="cb66-2"><a href="#cb66-2" aria-hidden="true" tabindex="-1"></a>        <span class="at">fit.measures=</span> <span class="cn">TRUE</span>,</span>
+<span id="cb66-3"><a href="#cb66-3" aria-hidden="true" tabindex="-1"></a>        <span class="at">standardized =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>lavaan 0.6-21 ended normally after 62 iterations
+
+  Estimator                                       DWLS
+  Optimization method                           NLMINB
+  Number of model parameters                        73
+  Number of equality constraints                    26
+
+  Number of observations per group:                   
+    male                                          1309
+    female                                        1969
+
+Model Test User Model:
+                                              Standard      Scaled
+  Test Statistic                               132.302     285.929
+  Degrees of freedom                                37          37
+  P-value (Unknown)                                 NA       0.000
+  Scaling correction factor                                  0.468
+  Shift parameter                                            3.361
+    simple second-order correction                                
+  Test statistic for each group:
+    male                                       128.746     128.746
+    female                                     157.183     157.183
+
+Model Test Baseline Model:
+
+  Test statistic                             67359.884   36060.981
+  Degrees of freedom                                42          42
+  P-value                                           NA       0.000
+  Scaling correction factor                                  1.869
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.999       0.993
+  Tucker-Lewis Index (TLI)                       0.998       0.992
+                                                                  
+  Robust Comparative Fit Index (CFI)                            NA
+  Robust Tucker-Lewis Index (TLI)                               NA
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.040       0.064
+  90 Percent confidence interval - lower         0.032       0.057
+  90 Percent confidence interval - upper         0.047       0.071
+  P-value H_0: RMSEA &lt;= 0.050                    0.990       0.000
+  P-value H_0: RMSEA &gt;= 0.080                    0.000       0.000
+                                                                  
+  Robust RMSEA                                                  NA
+  90 Percent confidence interval - lower                        NA
+  90 Percent confidence interval - upper                        NA
+  P-value H_0: Robust RMSEA &lt;= 0.050                            NA
+  P-value H_0: Robust RMSEA &gt;= 0.080                            NA
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.031       0.031
+
+Parameter Estimates:
+
+  Parameterization                               Delta
+  Standard errors                           Robust.sem
+  Information                                 Expected
+  Information saturated (h1) model        Unstructured
+
+
+Group 1 [male]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+  ANX =~                                                                
+    GAD1    (l.1_)    0.836    0.012   67.869    0.000    0.836    0.836
+    GAD2    (l.2_)    0.882    0.011   81.542    0.000    0.882    0.882
+    GAD3    (l.3_)    0.850    0.012   71.785    0.000    0.850    0.850
+    GAD4    (l.4_)    0.869    0.011   76.928    0.000    0.869    0.869
+    GAD5    (l.5_)    0.697    0.022   31.933    0.000    0.697    0.697
+    GAD6    (l.6_)    0.697    0.019   36.636    0.000    0.697    0.697
+    GAD7    (l.7_)    0.833    0.014   59.016    0.000    0.833    0.833
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+ .GAD2 ~~                                                               
+   .GAD3    (t.3_)    0.096    0.013    7.227    0.000    0.096    0.388
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+   .GAD1    (n.1.)    0.000                               0.000    0.000
+   .GAD2    (n.2.)    0.000                               0.000    0.000
+   .GAD3    (n.3.)    0.000                               0.000    0.000
+   .GAD4    (n.4.)    0.000                               0.000    0.000
+   .GAD5    (n.5.)    0.000                               0.000    0.000
+   .GAD6    (n.6.)    0.000                               0.000    0.000
+   .GAD7    (n.7.)    0.000                               0.000    0.000
+    ANX     (a.1.)    0.000                               0.000    0.000
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    GAD1| (GAD1.1)    0.133    0.034    3.886    0.000    0.133    0.133
+    GAD1| (GAD1.2)    1.144    0.040   28.312    0.000    1.144    1.144
+    GAD1| (GAD1.3)    1.569    0.049   31.881    0.000    1.569    1.569
+    GAD2| (GAD2.1)    0.377    0.034   11.024    0.000    0.377    0.377
+    GAD2| (GAD2.2)    1.235    0.042   29.498    0.000    1.235    1.235
+    GAD2| (GAD2.3)    1.722    0.054   32.122    0.000    1.722    1.722
+    GAD3| (GAD3.1)    0.125    0.034    3.681    0.000    0.125    0.125
+    GAD3| (GAD3.2)    1.063    0.039   27.266    0.000    1.063    1.063
+    GAD3| (GAD3.3)    1.540    0.049   31.140    0.000    1.540    1.540
+    GAD4| (GAD4.1)   -0.040    0.034   -1.174    0.241   -0.040   -0.040
+    GAD4| (GAD4.2)    0.905    0.037   24.690    0.000    0.905    0.905
+    GAD4| (GAD4.3)    1.466    0.048   30.639    0.000    1.466    1.466
+    GAD5| (GAD5.1)    0.564    0.037   15.391    0.000    0.564    0.564
+    GAD5| (GAD5.2)    1.420    0.048   29.369    0.000    1.420    1.420
+    GAD5| (GAD5.3)    1.974    0.069   28.796    0.000    1.974    1.974
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001   -0.113   -0.113
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000    1.128    1.128
+    GAD6| (GAD6.3)    1.772    0.058   30.368    0.000    1.772    1.772
+    GAD7| (GAD7.1)    0.527    0.036   14.561    0.000    0.527    0.527
+    GAD7| (GAD7.2)    1.400    0.044   31.796    0.000    1.400    1.400
+    GAD7| (GAD7.3)    1.816    0.054   33.419    0.000    1.816    1.816
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    ANX     (p.1_)    1.000                               1.000    1.000
+   .GAD1              0.301                               0.301    0.301
+   .GAD2              0.221                               0.221    0.221
+   .GAD3              0.278                               0.278    0.278
+   .GAD4              0.244                               0.244    0.244
+   .GAD5              0.514                               0.514    0.514
+   .GAD6              0.515                               0.515    0.515
+   .GAD7              0.306                               0.306    0.306
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    GAD1              1.000                               1.000    1.000
+    GAD2              1.000                               1.000    1.000
+    GAD3              1.000                               1.000    1.000
+    GAD4              1.000                               1.000    1.000
+    GAD5              1.000                               1.000    1.000
+    GAD6              1.000                               1.000    1.000
+    GAD7              1.000                               1.000    1.000
+
+
+Group 2 [female]:
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+  ANX =~                                                                
+    GAD1    (l.1_)    0.836    0.012   67.869    0.000    0.783    0.843
+    GAD2    (l.2_)    0.882    0.011   81.542    0.000    0.826    0.864
+    GAD3    (l.3_)    0.850    0.012   71.785    0.000    0.796    0.830
+    GAD4    (l.4_)    0.869    0.011   76.928    0.000    0.814    0.849
+    GAD5    (l.5_)    0.927    0.062   14.943    0.000    0.868    0.755
+    GAD6    (l.6_)    0.859    0.045   19.209    0.000    0.804    0.729
+    GAD7    (l.7_)    0.833    0.014   59.016    0.000    0.780    0.806
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+ .GAD2 ~~                                                               
+   .GAD3    (t.3_)    0.107    0.014    7.839    0.000    0.107    0.413
+
+Intercepts:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+   .GAD1    (n.1.)    0.388    0.040    9.618    0.000    0.388    0.417
+   .GAD2    (n.2.)    0.231    0.043    5.391    0.000    0.231    0.242
+   .GAD3    (n.3.)    0.233    0.041    5.675    0.000    0.233    0.243
+   .GAD4    (n.4.)    0.271    0.040    6.809    0.000    0.271    0.282
+   .GAD5    (n.5.)    0.076    0.065    1.161    0.246    0.076    0.066
+   .GAD6    (n.6.)    0.005    0.045    0.115    0.909    0.005    0.005
+   .GAD7    (n.7.)    0.267    0.047    5.633    0.000    0.267    0.276
+    ANX     (a.1.)    0.000                               0.000    0.000
+
+Thresholds:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    GAD1| (GAD1.1)    0.133    0.034    3.886    0.000    0.133    0.143
+    GAD1| (GAD1.2)    1.144    0.040   28.312    0.000    1.144    1.231
+    GAD1| (GAD1.3)    1.569    0.049   31.881    0.000    1.569    1.688
+    GAD2| (GAD2.1)    0.377    0.034   11.024    0.000    0.377    0.394
+    GAD2| (GAD2.2)    1.235    0.042   29.498    0.000    1.235    1.292
+    GAD2| (GAD2.3)    1.722    0.054   32.122    0.000    1.722    1.800
+    GAD3| (GAD3.1)    0.125    0.034    3.681    0.000    0.125    0.130
+    GAD3| (GAD3.2)    1.063    0.039   27.266    0.000    1.063    1.109
+    GAD3| (GAD3.3)    1.540    0.049   31.140    0.000    1.540    1.606
+    GAD4| (GAD4.1)   -0.040    0.034   -1.174    0.241   -0.040   -0.042
+    GAD4| (GAD4.2)    0.905    0.037   24.690    0.000    0.905    0.943
+    GAD4| (GAD4.3)    1.466    0.048   30.639    0.000    1.466    1.528
+    GAD5| (GAD5.1)    0.564    0.037   15.391    0.000    0.564    0.490
+    GAD5| (GAD5.2)    1.420    0.048   29.369    0.000    1.420    1.234
+    GAD5| (GAD5.3)    1.974    0.069   28.796    0.000    1.974    1.716
+    GAD6| (GAD6.1)   -0.113    0.035   -3.270    0.001   -0.113   -0.103
+    GAD6| (GAD6.2)    1.128    0.042   27.105    0.000    1.128    1.023
+    GAD6| (GAD6.3)    1.772    0.058   30.368    0.000    1.772    1.607
+    GAD7| (GAD7.1)    0.527    0.036   14.561    0.000    0.527    0.545
+    GAD7| (GAD7.2)    1.400    0.044   31.796    0.000    1.400    1.447
+    GAD7| (GAD7.3)    1.816    0.054   33.419    0.000    1.816    1.877
+
+Variances:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    ANX     (p.1_)    0.877    0.075   11.706    0.000    1.000    1.000
+   .GAD1              0.251                               0.251    0.290
+   .GAD2              0.232                               0.232    0.254
+   .GAD3              0.287                               0.287    0.312
+   .GAD4              0.258                               0.258    0.280
+   .GAD5              0.570                               0.570    0.431
+   .GAD6              0.570                               0.570    0.468
+   .GAD7              0.329                               0.329    0.351
+
+Scales y*:
+                   Estimate  Std.Err  z-value  P(&gt;|z|)   Std.lv  Std.all
+    GAD1              1.076    0.039   27.261    0.000    1.076    1.000
+    GAD2              1.045    0.039   26.840    0.000    1.045    1.000
+    GAD3              1.043    0.038   27.295    0.000    1.043    1.000
+    GAD4              1.043    0.039   27.069    0.000    1.043    1.000
+    GAD5              0.869    0.052   16.678    0.000    0.869    1.000
+    GAD6              0.907    0.038   24.078    0.000    0.907    1.000
+    GAD7              1.033    0.038   26.870    0.000    1.033    1.000</code></pre>
+</div>
+</div>
+</section>
+</section>
+<section id="step-6-consider-next-steps" class="level2">
+<h2 class="anchored" data-anchor-id="step-6-consider-next-steps">Step 6: Consider Next Steps</h2>
+<p>We have a lot to think about with our results for the GAD 7 scale. Is the fit dequate? Are the parameter estimates adequate? Is the level of non-invariance acceptable? The chi-square fit index of the final model is 285.929 with 37 degrees of freedom and a p &lt; .001. The RMSEA point estimate is slightly above our cutoff of .06, and the upper bound of the confidence interval is .071. However, the CFI, TLI, and SRMR are all excellent. We or other researchers could make an argument either way about the adequacy of fit.</p>
+<p>Reading the values in the Std.all column, we see that the standardized loadings are strong in both groups. The majority of standardized item residuals for both groups are well below .50, with only two just over .50 in the male group. The GAD factor has significant variance, and, with a value of close to .40 in both groups, the error correlation between GAD2 and GAD3 is clearly appropriate. In summary, the parameter estimates of the model are good.</p>
+<p>The non-invariance of two factor loadings is not desirable. With few clear guidelines in the literature about how much non-invariance is acceptable, it is up to researchers to make the argument for or against the validity of scores from scales with non-invariant parameters. There are three general options: (a) ignore the non-invariance; (b) model the non-invariance (i.e., keep the loadings free when using the scale), and (c) decide the meaning of scales scores from the two groups is too different to analyze the groups together in future studies. Using one admittedly arbitrary 20% cutoff for unacceptable non-invariance <span class="citation" data-cites="dimitrov_2010">(<a href="#ref-dimitrov_2010" role="doc-biblioref">Dimitrov, 2010</a>)</span>, we could argue that 2 out of 28 (~7%) non-invariant parameters is acceptable. Looking again at the standardized loadings, we might find justification for proceeding with the partially invariant model. In both groups, the loadings for GAD5 and GAD6 appear to be the lowest of the seven loadings. In addition to this similar pattern in the relative contribution of the two items to the meaning of the GAD scale, the difference in magnitude of the two loadings for males and females (.697 vs.&nbsp;.755 for GAD5, and .697 vs.&nbsp;729) does not appear excessively large, We might argue that the non-invariance is not severe enough to prevent us from analyzing scores from males and females together in the future.</p>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-dimitrov_2010" class="csl-entry" role="listitem">
+Dimitrov, D. M. (2010). Testing for factorial invariance in the context of construct validation [Journal Article]. <em>Measurement and Evaluation in Counseling and Development</em>, <em>43</em>(2), 121–149. <a href="https://doi.org/10.1177/0748175610373459">https://doi.org/10.1177/0748175610373459</a>
+</div>
+<div id="ref-svetina_2020" class="csl-entry" role="listitem">
+Svetina, D., Rutkowski, L., &amp; Rutkowski, D. (2020). Multiple-group invariance with categorical outcomes using updated guidelines: An illustration using m&lt;i&gt;plus&lt;/i&gt; and the lavaan/semTools packages [Journal Article]. <em>Structural Equation Modeling: A Multidisciplinary Journal</em>, <em>27</em>(1), 111–130. <a href="https://doi.org/10.1080/10705511.2019.1602776">https://doi.org/10.1080/10705511.2019.1602776</a>
+</div>
+<div id="ref-vandenberg_2000" class="csl-entry" role="listitem">
+Vandenberg, R. J., &amp; Lance, C. E. (2000). A review and synthesis of the measurement invariance literature: Suggestions, practices, and recommendations for organizational research [Journal Article]. <em>Organizational Research Methods</em>, <em>3</em>(1), 4–69. <a href="https://doi.org/10.1177/109442810031002">https://doi.org/10.1177/109442810031002</a>
+</div>
+<div id="ref-west_2023" class="csl-entry" role="listitem">
+West, S. G., Wu, W., McNeish, D., &amp; Savord, A. (2023). Model fit in structural equation modeling [Book Section]. In R. H. Hoyle (Ed.), <em>Handbook of structural equation modeling</em> (2nd ed., pp. 184–205). Guilford Press.
+</div>
+<div id="ref-wu_2016" class="csl-entry" role="listitem">
+Wu, H., &amp; Estabrook, R. (2016). Identification of confirmatory factor analysis models of different levels of invariance for ordered categorical outcomes [Journal Article]. <em>Psychometrika</em>, <em>81</em>(4), 1014–1045.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./CFA2.html" class="pagination-link" aria-label="Confirmatory Factor Analysis - Model Improvement">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./IRT1.html" class="pagination-link" aria-label="Item Response Theory - Dichotomous Responses">
+        <span class="nav-page-text"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,520 @@
+---
+title: Confirmatory Factor Analysis - Model Improvement
+author: 
+  - name: Natasha K. Bowen
+---
+
+## Comparing and Improving CFA Models 
+
+In the CFA 1 vignette we provided an example of a 2-factor CFA model of the 
+GAD-7 and PHQ-9 scales. Although we argued the model had adequate fit, it did 
+not meet all our pre-specified fit criteria; specifically, the scaled chi-square 
+estimate was statistically significant; and the scaled RMSEA point estimate was 
+.067 with a confidence interval of .064 to .070, above our pre-specified cutoff 
+of < .06. The scaled CFI and TLI, and the SRMR value met our criteria. 
+Consistent with an argument for good fit we saw only one correlation over .10 in 
+the residual matrix (.137 for the correlation between PHQ_8 and GAD_5). We noted 
+that the correlation between the two factors was quite high (.907), so we ran a 
+1-factor model for comparison. The 1-factor model also had mixed fit results; 
+some of which *looked* worse than those for the 2-factor model. The RMSEA values 
+became higher, for example, and instead of one residual correlation above .10, 
+there were four.
+
+In this vignette we examine two CFA modeling strategies. First, we will compare 
+the fit of the 1- and 2-factor models statistically using a chi-square 
+difference test. This analysis will lead to the selection of one of the models. 
+Second, we will examine *modification indices* to see if and how the fit of the 
+selected model can be improved to meet more of our criteria.
+
+Two additional resources for this vignette are *Guidelines for Assessing Model 
+Quality* and *Requesting* and *Using Modification Indices*.
+
+## The CFA Process
+
+We walked through six common analysis steps in the CFA 1 vignette. The primary 
+focus of this vignette is Step 4. 
+
+  * Step 1: Select Variables and Know Your Data
+  * Step 2: Specify the Model and Analysis Procedures
+  * Step 3: Run the Model and Assess Model Fit
+  * Step 4. Address Causes of Inadequate Fit if Appropriate
+  * Step 5: If Fit Criteria are Met, Interpret Parameter Estimates
+  * Step 6: Consider Next Steps
+
+## Load Packages and Data File
+
+First we will repeat the Preliminaries to prepare for the new analyses.
+
+### Load Packages
+
+In this analysis we will use the **lavaan** package [@rosseel_2012] for the 
+analysis.
+  
+```{r}
+#| echo: TRUE
+#| warning: FALSE  
+#| message: FALSE
+library(lavaan)
+```
+
+Next, we read in our comma-separated data file using the **read.csv** function. 
+The **file = "GADPHQnoMV.csv"** argument designates the data file to use, the 
+**"header = TRUE"** argument indicates that item names are in the first row, and 
+the **sep = ","** argument indicates that data values are separated by a comma. 
+
+### Load Data File
+
+```{r}
+#| echo: TRUE
+GADPHQ <- read.csv(file = "GADPHQnoMV.csv", 
+                 header = TRUE, 
+                 sep = ",")
+```
+
+## Step 1: Select Variables and Know Your Data
+
+Because we examined the data in the CFA 1 vignette, all we will do here is take 
+a quick look at the first six rows of the data file. We can see that the data 
+file contains 19 variables. The first 16 variables are the GAD and PHQ items. 
+The last three variables are gender, age, and ID, which we will not be using in 
+the analyses. 
+
+```{r}
+#| echo: TRUE
+head(GADPHQ)
+```
+
+## Step 2: Specify the Model and Analysis Procedures
+
+First, we create an object containing only the first 16 variables in the 
+GADPHQ data file. The syntax illustrates a more simple way to designate the 
+variables of interest. Rather than naming all the variables it gives the column 
+numbers of the variables to be used. We call the new object MH (for mental 
+health). The MH object will be the data frame that we refer to for the CFA 
+analyses.
+
+```{r}
+#| echo: TRUE
+MH <- GADPHQ[,1:16]
+```
+
+Note that we started with a .csv datafile called *GADPHQnoMV.csv*. When we read 
+the .csv file into R, we shortened the name to *GADPHQ*. We then created a data 
+frame from *GADPHQ* called *MH*. *MH* contains just the 16 factor indicators 
+from GADPHQ that we want to analyze. Going forward we refer to *MH* anytime we 
+need to specify a data file in our syntax.
+
+We are going to compare the fit of the 1-factor and 2-factor models from the CFA 
+1 vignette statistically to determine which to retain. The 1-factor model's fit 
+statistics and residuals "looked" a little worse than the 2-factor model's 
+values, but we cannot claim they are worse without a *statistical* comparison. 
+We create two model objects named MH1 (the 1-factor model) and MH2 (the 2-factor 
+model). 
+
+The 1-factor model: 
+
+```{r}
+#| echo: TRUE
+MH1 <- '
+  MH1 =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + 
+              GAD_7 + PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + 
+              PHQ_6 + PHQ_7 + PHQ_8 + PHQ_9'
+```
+
+The 2-factor model:
+
+```{r}
+#| echo: TRUE
+MH2 <- '
+  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7
+  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + 
+  PHQ_8 + PHQ_9
+  GAD ~~ PHQ '
+```
+
+## Step 3: Run the Model and Assess Model Fit
+
+We run the two models to create objects that contain the results of the 
+analyses. We name the objects **runMH1** and **runMH2**.
+
+```{r}
+#| echo: TRUE
+runMH1 = cfa(model = MH1, 
+              data = GADPHQ, 
+              estimator = "WLSMV",
+              ordered = TRUE,
+              mimic = "MPlus")
+
+runMH2 = cfa(model = MH2, 
+             data = GADPHQ, 
+             estimator = "WLSMV",
+             ordered = TRUE,
+             mimic = "MPlus")
+```
+
+Because we are doing a chi-square difference test, for now we'll look just for 
+the chi-square statistics for the two models. With the WLSMV estimator, we use 
+the *scaled* chi-square test statistic. The scaled statistic is appropriate with 
+the WLSMV estimator (according to some SEM experts, but not all). The output 
+below is pulled from the full output obtained with this syntax:
+
+```{r}
+#| echo: true
+fitMeasures(runMH1, c("chisq.scaled", "df.scaled", "pvalue.scaled"))
+fitMeasures(runMH2, c("chisq.scaled", "df.scaled", "pvalue.scaled"))
+```
+
+We are reminded of how high and undesirable the values were for both models! 
+Although the magnitude of chi-square can be high in models with many degrees of 
+freedom and large sample sizes, values in the thousands are never welcome. We 
+know from the CFA 1 vignette that fit indices were mixed for both models. We 
+have two questions, (a) which model currently has the best fit, and (b) can that 
+model be improved with acceptable modifications. 
+
+## Step 4. Address Causes of Inadequate Fit if Appropriate (It's appropriate!)
+
+### 4A. Choosing the Better Model: Difference Testing Based on Chi-square
+
+Before we proceed to the comparison, we need to review some basics about 
+comparing models. The type of testing we will be doing applies to *nested* 
+models. A model is nested in another if it contains the same parameters as the 
+other model *except* one or more of the other's parameters are *not* estimated 
+in the nested model. Many potential paths in a CFA are not estimated. In a 
+2-factor model, for example, an item usually loads on only one factor; its 
+loading on the other is fixed at 0 (simply by not be drawn in the path diagram 
+or specified in syntax). A nested model has at least one fewer freely estimated 
+parameter than the model in which it is nested; therefore, it also has at least 
+one more degree of freedom. A nested model will always have more degrees of 
+freedom than the model in which it is nested. 
+
+  * Adding a path --> Uses one degree of freedom
+  * Fixing a path --> Adds one degree of freedom
+  * When the number of free parameters goes up --> The number of degrees of 
+  freedom goes down
+ 
+*Parsimony* refers to how simple or complex a model is based on the number of 
+paths that are freely estimated. The principle of parsimony is that a simpler 
+model (one with fewer freely estimated parameters and more degrees of freedom) 
+is preferred over a more complex model. The more paths that are freely estimated 
+in a model, the better the fit will be. But theoretical parsimony is no less 
+important in evaluating a model.
+
+The chi-square measure of fit for a nested model will virtually always be worse 
+(higher) than the chi-square for the model it is nested in. So why do we do a 
+chi-square comparison? The difference test comparison question is not *whether* 
+chi-square goes up when fewer paths are estimated; the question is, is the 
+increase in chi-square statistically significant. If it isn't, the more 
+parsimonious nested model can be retained.
+
+The 2-factor model has 103 degrees of freedom. The 1-factor model has 104 
+degrees of freedom, so it is possible the 1-factor model is nested in the 
+2-factor model. We also have to meet the criterion that model 1 has a *subset* 
+of the parameters to be estimated in model 2. Looking at the diagrams below, it 
+is not apparent at first how model 1 could be nested in model 2, however, it is. 
+In path diagram 2, there is a correlation between the two latent factors, GAD 
+and PHQ. As specified, that path will be freely estimated in the analysis. 
+Fixing the path to 1.0, however, makes the two factors perfectly correlated. 
+Even if diagrammed as two factors, it would  essentially be a 1-factor model. 
+So, model 1 has a subset of the parameters estimated in model 2; it has 
+everything *except* a freely estimated correlation between the two factors. We 
+can conduct a chi-square difference test to determine if we can retain the more parsimonious model 1 or not.
+
+![Path Diagram 1: 1-Factor CFA Model for GAD-7 and PHQ-9](OnefactorMH.png)
+
+![Path Diagram 2: 2-Factor CFA Model for GAD-7 and PHQ-9](TwoFactorMH.png) 
+
+If we were using the Maximum Likelihood estimator (for continuous and normal 
+data), we could do a simple calculation of the change in chi-square per change 
+in degrees of freedom and compare it to known value for significant change. 
+(For example, any increase in chi-square greater than 3.84 points for a change 
+of 1 degree of freedom is statistically significant.) However, because we are 
+using the WLSMV estimator, we will use the **lavTestLRT** function from 
+*lavaan*, which is designed to handle this situation appropriately. LRT stands 
+for Likelihood Ratio Test. 
+
+Now we can run the LRT test. The syntax is simple:
+
+```{r}
+#| echo: TRUE
+as.data.frame(lavTestLRT(runMH1, runMH2))
+```
+
+LRT test output includes the degrees of freedom for each model on the left (103 
+for the 2-factor model and 104 for the 1-factor model). It then presents the 
+*standard* chi-square values for the two models. Above the output, R warns that 
+those standard values were not used for the difference test. The program does 
+not present the scaled values that were actually used. However, the resulting 
+chi-square difference value is the appropriate difference test statistic. The 
+chi-square difference between the two models is 292.1 with a *p* value so small 
+it is presented in scientific notation. Compared to the 2-factor model, the 
+1-factor model has much worse fit. All of the steps up to here lead to the 
+conclusion that although the 2-factor model is less parsimonious, its fit is far 
+better. It is the model to retain. Now we will proceed to examine whether the 
+fit of the 2-factor model can be improved. The chi-square difference between the 
+two models is 746.9 with 1 degree of freedom, and a p-value of 0.000. The 
+increase in chi-square is statistically significant, so we reject the more 
+parsimonious model 1 and retain model 2 as the better fitting model. 
+
+### 4B. Improving the Fit of the 2-Factor Model Using Modification Indices (MIs)
+
+Our question now is: Is it possible to improve the fit of the 2-factor model 
+with acceptable modifications? 
+
+Despite the “confirmatory” nature of SEM, researchers are usually willing to 
+consider minor modifications to their models based on results of initial 
+analyses. The most common way of improving a CFA is adding a path between two 
+variables. The more direct and indirect ways two variables are connected in a 
+model, the better their observed covariance can be reproduced. In CFA, 
+additional paths might include a new inter-factor correlation, a secondary 
+loading of a variable on a second factor, or a correlation between the 
+measurement error terms of two indicators. This last type of modification is the 
+most common in CFA. 
+
+Modification index output lists individual paths that could be added to a model 
+to reduce chi-square. The information provided includes estimates of how much 
+the additional path would reduce chi-square and the magnitude of the the new 
+path's estimate. MIs do NOT indicate what changes are statistically or 
+theoretically appropriate, and as a rule researchers do not want to make 
+modifications. Therefore, MIs are to be chosen carefully and used sparingly.
+
+There is clear consensus in the SEM literature that the following are best 
+practices when considering MIs [@maccallum_1992]. The guidelines apply to all 
+types of SEMs, not just CFAs. 
+
+  1.	Do not make modifications if pre-specified fit criteria have been met. 
+  2.	Any modification of a model must be theoretically justifiable and 
+statistically sensible. (The justification should be provided when reporting on 
+the SEM analysis.)
+  3.	Modifications must be made one at a time; do not continue making 
+modifications after adequate fit is achieved.
+  4.	Modifications should be minor (e.g., they should not change major 
+hypotheses of a study) and they should not have a major impact on estimates of 
+other parameters in the model.
+
+The cutoff for a statistically significant change in a standard chi-square for 
+one additional path (a change of 1 degree of freedom) is 3.84. The cutoff is 
+based on known characteristics of the chi-square distribution. Reductions in 
+chi-square will also improve other fit indices because it is part of their 
+derivation. Below we’ll examine and interpret elements of output from a MI 
+report from R. The interpretation of scaled chi-squares, their differences 
+across models, and critical values uses a different formula. Fortunately, 
+*lavaan* will do the calculations for us.
+
+We will return to the original 2-factor model with the first loading of each 
+factor fixed at 1.0. As a reminder, the fit statistics for this model were mixed 
+as shown from output obtained with the syntax below. There was also one residual
+correlation over .10 (.137 for the correlation between PHQ_8 and GAD_5). 
+
+```{r}
+#| echo: TRUE
+fitMeasures(runMH2, c("chisq.scaled", "df.scaled", "pvalue.scaled", 
+                      "rmsea.scaled", "rmsea.ci.lower.scaled",
+                      "rmsea.ci.upper.scaled", "cfi.scaled", 
+                      "tli.scaled", "srmr"))
+```
+                
+To obtain MIs in *lavaan*, we use the **modindices** function. The syntax is 
+simple. **runMH2,** specifies the object with analysis output for the 2-factor 
+model should be used; **minimum = 30,** specified that we only want MIs that 
+reduce chi-square by 30 or more points, and **sort=TRUE** asks for the indices 
+to be listed in descending order. By default, the output would include all paths 
+that would improve chi-square by 3.84 points or more (the cutoff for statistical significance for a change of one degree of freedom). With a starting chi-square 
+of 1573.1, however, a 3.84 reduction would not be helpful. It is also possible 
+to ask for any number of the biggest MIs, for example **maximum.number = 5** 
+will lead to the 5 highest MIs regardless of their values.
+
+```{r}
+#| echo: TRUE
+modindices(runMH2, minimum = 30, sort = TRUE,  )
+```
+
+The table indicates there are eight modifications that could reduce chi-square 
+by 30 or more points. The paths being recommended are presented in the format of 
+the model specification syntax: e.g., **GAD_2	~~	GAD_3**. The column heading 
+**lhs** refers to the variable on the “left-hand side” of the relationship; 
+**rhs** stands for the variable on the right-hand side. **op** stands for 
+**operator**; in the case of CFA, the operators are **=~** for a factor measured 
+by an indicator, and **~~** for a correlation between factors or between the 
+error terms of indicators and **mi** is the actual modification index —-- the 
+expected change in chi-square if the path were added. *lavaan* also indicates 
+the expected parameter change, **epc**. In the original model the suggested 
+paths were all fixed at 0 (because they were not specified), So the **epc** 
+simply indicates what the path estimate would be if included in the model. The 
+**epc** column lists unstandardized estimates. The next three columns list 
+three different versions of standardized expected estimates. We will use the 
+**sepc.all** column, which contains fully standardized values. 
+
+The first MI refers to a correlation between GAD_2 AND GAD_3. According to the 
+table, adding the correlation to the model would reduce chi-square by 127 points. Unfortunately, the 127 points refers to a reduction in the *standard* chi-square 
+of the model, not the scale chi-square. Adding the path *will* lead to a 
+significant reduction in chi-square, but the change is not likely to be 127 
+points. The actual parameter change from adding the path is also likely to 
+differ from the .527 in the table. However, it *is* true that adding the 
+parameter will reduce chi square significantly. If we decide to free the 
+parameter and rerun the model, output from the new analysis will provide the 
+appropriate information about the change in scaled chi-square and the path 
+estimate. 
+
+Indicators of latent variables are endogenous variables, which means the actual 
+variables themselves cannot be correlated with each other. The suggested 
+correlation is between the *variances of error terms of the two indicators*. 
+Error terms represent variance in indicators that is not explained by their 
+factors. Correlated error variances indicate that there is some common cause of 
+the two variables' unexplained variance. Their scores, for example, could in 
+part be explained by an overarching mental health phenomenon that is distinct 
+from anxiety or depression. 
+
+Can we justify adding the correlation to the 2-factor model? The GAD survey asks respondents to indicate the frequency of seven anxiety symptoms over the past 
+two weeks. GAD_2 and GAD_3 are the following two items:
+
+  * GAD_2: Inability to stop or control worrying
+  * GAD_3: Worrying too much about different things
+
+The items clearly demonstrate another possible cause of a correlation between 
+their error terms; they both contain the word *worrying.* Perhaps the word 
+*worrying* causes a reaction in respondents that is not fully explained by their 
+anxiety; or perhaps the word is interpreted in unintended ways by some 
+respondents. The statistics do not provide substantive insights into error 
+variance, however, the similarity in wording across the two items is a good 
+example of a generally accepted rationale for allowing the modification. 
+
+Let's see what happens if we make the modification. First, we'll make a new 
+model object with the additional path. The last line of the syntax below adds 
+the correlation. We have changed the name of the model to MH2a to avoid overwriting 
+the original model 2 object (MH2). 
+
+```{r}
+#| echo: TRUE
+MH2a <- '
+  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7
+  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + PHQ_8 + PHQ_9
+  GAD ~~ PHQ
+  GAD_2 ~~ GAD_3 '
+```
+
+Then we run the new model. 
+
+```{r}
+#| echo: TRUE
+runMH2a = cfa(model = MH2a, 
+          data = GADPHQ, 
+          estimator = "WLSMV",
+          ordered = TRUE,
+          mimic = "MPlus")
+```
+
+The selected output below shows that the scaled chi-square has dropped 221 
+points, from 1573.6 to 1352.2. The fully standardized correlation estimate is 
+.417. Neither of the obtained values match what the MI table told us, but the 
+scaled chi-square and correlation values below are correct. 
+
+```{r}
+#| echo: TRUE
+fitMeasures(runMH2a, c("chisq.scaled", "df.scaled", "pvalue.scaled"))
+```
+
+We can check the other fit indices we are using to see if we now have met more 
+of our criteria. 
+
+```{r}
+#| echo: TRUE
+fitMeasures(runMH2a, c("rmsea.scaled", "rmsea.ci.lower.scaled", 
+                       "rmsea.ci.upper.scaled", "cfi.scaled", 
+                       "tli.scaled", "srmr"))
+```
+
+Indeed the new fit indices are superior to the those shown earlier for the 
+original model without the correlated error. The RMSEA point estimate has 
+dropped from .067 to .062 and its upper CI is now .065 instead of .070. CFI 
+increased from .978 to .981; TLI has increased from .974 to .978. And the SRMR 
+has dropped from .039 to .037. A look at the residuals (not shown) reveals that 
+there is still one residual over .10, but it has dropped from .137 to .132. We
+can say we are satisfied with this model. 
+
+We have decided to retain the above model with just one modification. But out of
+curiosity, we will examine the set of modification indices generated from this 
+new model and consider if any of them can be justified.  
+
+```{r}
+#| echo: TRUE
+modindices(runMH2a, minimum = 30, sort = TRUE,  )
+```
+
+After adding a correlated error between GAD_2 and GAD_3, there are four 
+remaining MIs over 30. For demonstration purposes, we'll consider whether or not 
+each suggestion could be justified.
+
+The highest MI is for a correlated error between PHQ3 and PHQ4. The items on the 
+scale are: 
+
+  * PHQ3: Trouble falling or staying asleep, or sleeping too much
+  * PHQ4: Feeling tired or having little energy
+    
+We could also make an argument for allowing this parameter to be freely 
+estimated because they tap into related concepts. Whatever factors might bias 
+responses to one of the items might also cause error in the other.
+
+The second suggestion is for a correlated error between GAD_5 and PHQ_8. The two 
+items are: 
+
+  * GAD_5: Being restless
+  * PHQ_8: Moving or speaking so slowly that other people could have noticed? 
+  Or the opposite—being so fidgety or restless that you have been moving around 
+  a lot more than usual
+
+Despite the vocabulary similarity that could justify this correlation, it is 
+statistically and theoretically undesirable to correlate error terms across 
+factors. We would not choose to make this modification. 
+
+The third MI is for a correlation between PHQ_1 and PHQ_2. The items are: 
+
+  * PHQ_1 Little interest or pleasure in doing things
+  * PHQ_2 Feeling down, depressed, or hopeless
+    
+These two items tap into a common affective aspect of depression symptomatology, 
+so an argument *could* be made for correlating them. On the other hand, interest 
+and sadness are not the same thing. In addition, referring to the broader 
+similarity could apply to multiple other pairs of items on the scale. It would 
+be better to avoid the modification and its broad justification.
+
+The last MI suggests allowing a correlated error between PHQ_7 and PHQ_8. The 
+two items are: 
+
+  * PHQ_7: Trouble concentrating on things, such as reading the newspaper or 
+  watching television 
+  * PHQ_8: Moving or speaking so slowly that other people could have noticed? 
+  Or the opposite—being so fidgety or restless that you have been moving around 
+  a lot more than usual
+
+This MI provides an example of modification that would be logically difficult to justify. It should not be considered as a viable option. 
+
+## Conclusion
+
+The many decision-points in the CFA processes we have reviewed underscore how 
+researchers need to respect methodological guidelines and apply theoretical 
+wisdom in scale development. Building the validity argument requires careful 
+attention to both. It is the researchers' responsibility to follow best 
+practices, fully report procedures and decisions made, and accept that sometimes
+measurement models aren't perfect. 
+
+```{r}
+MH2b <- '
+  GAD =~ GAD_1 + GAD_2 + GAD_3 + GAD_4 + GAD_5 + GAD_6 + GAD_7
+  PHQ =~ PHQ_1 + PHQ_2 + PHQ_3 + PHQ_4 + PHQ_5 + PHQ_6 + PHQ_7 + PHQ_8 + PHQ_9
+  GAD ~~ PHQ
+  GAD_2 ~~ GAD_3 
+  PHQ_3 ~~ PHQ_4'
+
+runMH2b = cfa(model = MH2b, 
+          data = GADPHQ, 
+          estimator = "WLSMV",
+          ordered = TRUE,
+          mimic = "MPlus")
+```
+
+```{r}
+modindices(runMH2b, minimum = 30, sort = TRUE,  )
+
+```
+
+

@@ -1,0 +1,1424 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jerry Bean">
+
+<title>Measurement Models – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./CFA_IRT.html" rel="next">
+<link href="./Reliability.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Models.html"><span class="chapter-title">Measurement Models</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#models" id="toc-models" class="nav-link" data-scroll-target="#models">Models</a>
+  <ul class="collapse">
+  <li><a href="#one-factor-model" id="toc-one-factor-model" class="nav-link" data-scroll-target="#one-factor-model">One-factor Model</a></li>
+  <li><a href="#correlated-factors-model" id="toc-correlated-factors-model" class="nav-link" data-scroll-target="#correlated-factors-model">Correlated-factors Model</a></li>
+  <li><a href="#second-order-model" id="toc-second-order-model" class="nav-link" data-scroll-target="#second-order-model">Second-order Model</a></li>
+  <li><a href="#bifactor-model" id="toc-bifactor-model" class="nav-link" data-scroll-target="#bifactor-model">Bifactor Model</a></li>
+  </ul></li>
+  <li><a href="#packages" id="toc-packages" class="nav-link" data-scroll-target="#packages">Packages</a></li>
+  <li><a href="#data" id="toc-data" class="nav-link" data-scroll-target="#data">Data</a>
+  <ul class="collapse">
+  <li><a href="#data-description" id="toc-data-description" class="nav-link" data-scroll-target="#data-description">Data Description</a></li>
+  <li><a href="#assessing-multivariate-normality" id="toc-assessing-multivariate-normality" class="nav-link" data-scroll-target="#assessing-multivariate-normality">Assessing Multivariate Normality</a></li>
+  </ul></li>
+  <li><a href="#model-fit" id="toc-model-fit" class="nav-link" data-scroll-target="#model-fit">Model Fit</a>
+  <ul class="collapse">
+  <li><a href="#one-factor-model-1" id="toc-one-factor-model-1" class="nav-link" data-scroll-target="#one-factor-model-1">One-factor Model</a></li>
+  <li><a href="#correlated-factors-model-1" id="toc-correlated-factors-model-1" class="nav-link" data-scroll-target="#correlated-factors-model-1">Correlated-factors Model</a></li>
+  <li><a href="#second-order-model-1" id="toc-second-order-model-1" class="nav-link" data-scroll-target="#second-order-model-1">Second-Order Model</a></li>
+  <li><a href="#bifactor-model-1" id="toc-bifactor-model-1" class="nav-link" data-scroll-target="#bifactor-model-1">Bifactor Model</a></li>
+  </ul></li>
+  <li><a href="#comparing-models" id="toc-comparing-models" class="nav-link" data-scroll-target="#comparing-models">Comparing Models</a>
+  <ul class="collapse">
+  <li><a href="#one-factor-and-bifactor-model-comparison" id="toc-one-factor-and-bifactor-model-comparison" class="nav-link" data-scroll-target="#one-factor-and-bifactor-model-comparison">One-factor and Bifactor Model Comparison</a></li>
+  <li><a href="#correlated-factors-and-bifactor-comparison" id="toc-correlated-factors-and-bifactor-comparison" class="nav-link" data-scroll-target="#correlated-factors-and-bifactor-comparison">Correlated-factors and Bifactor Comparison</a></li>
+  </ul></li>
+  <li><a href="#when-to-use-a-cfa-model" id="toc-when-to-use-a-cfa-model" class="nav-link" data-scroll-target="#when-to-use-a-cfa-model">When to Use a CFA Model</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Measurement Models</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Jerry Bean </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>In this chapter we take a look at various confirmatory factor analysis measurement (CFA) models. As we discussed in prior chapters, CFA is powerful latent variable technique that is quite flexible and useful in examining the relationship between measured variables (e.g., responses to scale items) and one or more latent variables.</p>
+</section>
+<section id="models" class="level2">
+<h2 class="anchored" data-anchor-id="models">Models</h2>
+<p>Generally, there are four measurement models available for our consideration: a one-factor model, a correlated-factors model, a second-order factor model, and a bifactor model <span class="citation" data-cites="cimino_2020 reise_2012">(<a href="#ref-cimino_2020" role="doc-biblioref">Cimino et al., 2020</a>; <a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span>. A path diagram for each model is shown in Figure 1 below.</p>
+<div class="quarto-layout-panel" data-layout-nrow="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="one-factor.png" class="img-fluid figure-img" style="width:85.0%"></p>
+<figcaption>One-factor</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="correlated-factors.png" class="img-fluid figure-img" style="width:80.0%"></p>
+<figcaption>Correlated-factors</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="second-order.png" class="img-fluid figure-img" style="width:93.0%"></p>
+<figcaption>Second-order</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="bifactor.png" class="img-fluid figure-img" style="width:110.0%"></p>
+<figcaption>Bifactor</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<p>Figure 1. Measurement Models</p>
+<section id="one-factor-model" class="level3">
+<h3 class="anchored" data-anchor-id="one-factor-model">One-factor Model</h3>
+<p>A one-factor model (aka general factor or unidimensional model) is a basic measurement model where each item is specified to load on a single factor. In this model, the assumption is that the factor accounts for the shared variance among three or more observed indicators (e.g., test items, clinical scales or survey questions). The item-factor relationship is shown in the one-factor path diagram where arrows run from the factor (G) to each item. Estimated factor loadings measure the strength of the relationship between each item and the factor.</p>
+<p>Key characteristics of a one-factor model include:</p>
+<ul>
+<li>The model assumes the construct being measured is one-dimensional. All items are designed to measure the same factor.</li>
+<li>Each item loads onto only one factor.</li>
+<li>Once the influence of the single factor is accounted for, the error terms (unique variances) of the items are completely uncorrelated with one another.</li>
+</ul>
+</section>
+<section id="correlated-factors-model" class="level3">
+<h3 class="anchored" data-anchor-id="correlated-factors-model">Correlated-factors Model</h3>
+<p>A correlated-factors model is applicable in situations where two or more factors are measured and the goal is to assess these multiple distinct but related factors without considering a higher-order overarching factor. The model is illustrated in the correlated-factor path diagram. In this example, there are three factors (BP, D, A) with each measured by a set of items (Note that items measure only one factor). The two headed arrows linking factors indicate that the factors are correlated.</p>
+<p>Key characteristics of a correlated factors model include:</p>
+<ul>
+<li>Each factor should include several items, with no items significantly loading across factors.</li>
+<li>Each factor represents a unique construct and factors are allowed to correlate.</li>
+</ul>
+</section>
+<section id="second-order-model" class="level3">
+<h3 class="anchored" data-anchor-id="second-order-model">Second-order Model</h3>
+<p>A second-order factor model may be called for when the first order factors are highly correlated and thus share variance that can be accounted for by a higher order factor <span class="citation" data-cites="chen_2006">(<a href="#ref-chen_2006" role="doc-biblioref">Chen et al., 2006</a>)</span>. This model is useful in situations where the measurement goal is to evaluate an over-arching factor and multiple sub-factors. This model is illustrated in the second-order path diagram. Again, the item-factor relationship is indicated by arrows running from first-order factors to items. However, in this model, there is a second-order factor (G) that has arrows linking that factor and the first-order factors. These paths are technically regression coefficients (in CFA they are still referred to as loadings) that express the magnitude of the relationship between first-order factors and the second-order factor. If they are standardized, the loading coefficient squared measures the proportion of variance in a first-order factor accounted for or explained by the second-order factor.</p>
+<p>Key characteristics of a second-order model include:</p>
+<ul>
+<li>The model has an hierarchical structure consisting of two levels of factors
+<ul>
+<li>First-order factors that directly influence items</li>
+<li>Second-order factor(s) represent higher level constructs that directly influence first-order factors</li>
+</ul></li>
+<li>The second-order factor does not connect to items. Instead, its influence on items is fully mediated by first-order factors.</li>
+<li>Because the second-order factor rarely explains 100% of the variance in first-order factors, each first-order factor has its own residual or error variance.</li>
+</ul>
+</section>
+<section id="bifactor-model" class="level3">
+<h3 class="anchored" data-anchor-id="bifactor-model">Bifactor Model</h3>
+<p>A bifactor model is a somewhat specialized measurement model designed to partition the variance of items into two distinct sources: a general factor that influences all items and multiple group (specific) factors that influence subsets of items <span class="citation" data-cites="reise_2012">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span>. The model is illustrated in the bifactor path diagram. On the left side of the model, all items are influenced by the general factors as indicated by the item-general factor arrows. On the right side of the model, each item is influenced by one (and only one) group factor as indicated by item-group arrows.</p>
+<p>Key characteristics of a bifactor model include:</p>
+<ul>
+<li>In model estimation, a defining restriction is that all factors — general and group — are constrained to be uncorrelated (orthogonal). This features allows the partitioning of item variance into two independent sources that are quite useful in model interpretation.</li>
+<li>In a bifactor model, each item has exactly two loadings — one for the general factor and one for its designated group factor. Items are not allowed to load on more than one group factor.</li>
+<li>The model, then, systematically decomposes the total variance of every item into three non-overlapping components:
+<ul>
+<li>Variance explained by the general factor</li>
+<li>Variance explained by the group factor</li>
+<li>Variance that is unique to the item/measurement error</li>
+</ul></li>
+</ul>
+</section>
+</section>
+<section id="packages" class="level2">
+<h2 class="anchored" data-anchor-id="packages">Packages</h2>
+<p>We use the <em>lavaan</em> package <span class="citation" data-cites="rosseel_2012">(<a href="#ref-rosseel_2012" role="doc-biblioref">Rosseel, 2012</a>)</span> for the analysis of all models. Because our items use a seven-point response scale we treat them as continuous <span class="citation" data-cites="rhemtulla_2012">(<a href="#ref-rhemtulla_2012" role="doc-biblioref">Rhemtulla et al., 2012</a>)</span> and use the MLR estimator in our analysis. This maximum likelihood estimator is robust to violations of normality, which we test using the <em>MVN</em> package <span class="citation" data-cites="korkmaz_2014">(<a href="#ref-korkmaz_2014" role="doc-biblioref">Korkmaz et al., 2014</a>)</span>, and has the following strengths:</p>
+<ul>
+<li>It can deal with non-normal data
+<ul>
+<li>Standard errors and standard χ² test statistics can be wrong if data are skewed or kurtotic.</li>
+<li>MLR uses a Huber-White sandwich estimator and a Yuan-Bentler correction to fix standard errors and test statistics without requiring normal distributions.</li>
+</ul></li>
+<li>It can deal with missing values
+<ul>
+<li>MLR works natively with Full Information Maximum Likelihood (FIML). It estimates models accurately using all available cases instead of dropping rows with missing values via listwise deletion.</li>
+</ul></li>
+<li>It provides robust fit indices
+<ul>
+<li>It automatically outputs scaled fit indices (such as robust CFI, TLI, and RMSEA) that reflect data non-normality.</li>
+</ul></li>
+</ul>
+<p>Finally, we use the <em>tidyr</em> <span class="citation" data-cites="tidyr_2024">(<a href="#ref-tidyr_2024" role="doc-biblioref">Wickham et al., 2024</a>)</span>, and <em>dplyr</em> <span class="citation" data-cites="dplyr_2023">(<a href="#ref-dplyr_2023" role="doc-biblioref">Wickham et al., 2023</a>)</span> packages to parse <em>lavaan</em> output and format tables. We load the packages using the <strong>library</strong> function as follows:</p>
+<div class="cell" data-warnings="false">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(lavaan)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyr)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(MVN)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="data" class="level2">
+<h2 class="anchored" data-anchor-id="data">Data</h2>
+<p>The data we use are responses to items in the <em>Brief Psychiatric Rating Scale - Children (BPRS-C)</em> which was created to provide a concise profile of childhood behavioral and emotional symptomatology <span class="citation" data-cites="lachar_2001 overall_1982">(<a href="#ref-lachar_2001" role="doc-biblioref">Lachar et al., 2001</a>; <a href="#ref-overall_1982" role="doc-biblioref">Overall &amp; Pfefferbaum, 1982</a>)</span>. We use the following scales and items:</p>
+<p><strong>Behavior problems (BP)</strong></p>
+<ol type="1">
+<li>Uncooperativeness</li>
+<li>Hostility</li>
+<li>Manipulativeness</li>
+</ol>
+<p><strong>Depression (D)</strong></p>
+<ol type="1">
+<li>Depressive mood</li>
+<li>Feeling of inferiority</li>
+<li>Suicidal ideation</li>
+</ol>
+<p><strong>Anxiety (A)</strong></p>
+<ol type="1">
+<li>Tension</li>
+<li>Anxiety</li>
+<li>Sleep difficulties</li>
+</ol>
+<p>Items on the BPRS are assessed by a clinician using a 7-point severity scale (1-7) with 1 indicating “problem is not present” to 7 indicating “problem is extremely severe.” A value of 4 indicates moderate severity.</p>
+<p>We read our file using the <strong>read.csv</strong> function (with the standard arguments) and create a <strong>data</strong> object that we call in all remaining analyses.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"bprs_c_3.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>                 <span class="at">sep=</span><span class="st">","</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<section id="data-description" class="level3">
+<h3 class="anchored" data-anchor-id="data-description">Data Description</h3>
+<p>First, it is helpful use the <strong>apply</strong> function to do a quick look at response frequencies. This examination will tell us if we have sufficient numbers of responses in each category to continue with the analysis. The arguments for this are as follows: <strong>X = data</strong> designates the data file, <strong>MARGIN = 2</strong> indicates we want a column summary, and <strong>FUN = table</strong> indicates we want results to be displayed in a table.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">apply</span>(<span class="at">X =</span> data, </span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>      <span class="at">MARGIN =</span> <span class="dv">2</span>, </span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>      <span class="at">FUN =</span> table)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  bp.1 bp.2 bp.3 d.1 d.2  d.3 a.1 a.2  a.3
+1   88  141  110 286 248 1411 306 343 1017
+2  163  235  188 382 266  357 333 288  382
+3  363  429  393 596 477  299 532 494  379
+4  606  593  566 640 606  161 603 554  325
+5  543  497  513 314 427   93 375 409  158
+6  488  384  413 162 291   63 188 244  109
+7  158  130  226  29  94   25  72  77   39</code></pre>
+</div>
+</div>
+<p>In the above output, we see the number of respondents who chose each of the seven response options. The distributions vary somewhat across the variables. For example, item d.3 (Suicide ideation) has a large number of responses in response option 1 (problem is not present) and tails of fairly quickly in the remaining response options. The same pattern can be seen for item a.3 (Sleep difficulties). In the other items, the bulk of responses are in response option 4 which corresponds to a moderate severity level.</p>
+<p>Next we examine univariate statistics for the nine variables using the <strong>descriptives</strong> function from the <em>MVN</em> package.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">descriptives</span>(<span class="at">data =</span> data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        n     Mean  Std.Dev Median Min Max 25th 75th        Skew Kurtosis
+bp.1 2409 4.431714 1.480075      4   1   7    3    6 -0.30179290 2.539526
+bp.2 2409 4.138232 1.551305      4   1   7    3    5 -0.16093936 2.361216
+bp.3 2409 4.381071 1.576427      4   1   7    3    6 -0.20383427 2.381641
+d.1  2409 3.380241 1.440356      3   1   7    2    4  0.12244159 2.456020
+d.2  2409 3.808219 1.594399      4   1   7    3    5 -0.04807456 2.301799
+d.3  2409 1.944375 1.414294      1   1   7    1    3  1.56347108 4.761255
+a.1  2409 3.523039 1.557984      4   1   7    2    5  0.10872290 2.372547
+a.2  2409 3.596928 1.632775      4   1   7    2    5  0.02876591 2.197868
+a.3  2409 2.463678 1.619938      2   1   7    1    4  0.88415779 2.813000</code></pre>
+</div>
+</div>
+<p>We first look over the sample size, means, standard deviations, and minimum and maximum values for each variable to make sure they are what we expect. Since our data do not have missing values, the sample size is a consistent 2409 cases. The Min and Max values indicate there were no data entry problems (at least outside these values). The means and standard deviations appear to be plausible. The low means for item d.3 (= 1.94) and item a.3 (= 2.46) reflect the frequencies we saw in the <em>apply</em> analysis. The skew values for these items (d.3 = 1.56, a.3 = .88) suggest that they are positively skewed although not to a unacceptable extent. All-in-all our data description indicate that things are in order.</p>
+</section>
+<section id="assessing-multivariate-normality" class="level3">
+<h3 class="anchored" data-anchor-id="assessing-multivariate-normality">Assessing Multivariate Normality</h3>
+<p>As noted, we use the <em>MVN</em> package to test for multivariate normality. Specifically, we use the <em>mardia</em> function which tests both skewness and kurtosis to assess multivariate normality in a multivariate data set. The threshold values using this test are evaluated based on p-values rather than direct score limits as follows:</p>
+<ul>
+<li>Multivariate Skewness p-value must be &gt; 0.05.</li>
+<li>Multivariate Kurtosis p-value must be &gt; 0.05.</li>
+<li>Failing either threshold means we reject the null hypothesis and conclude the data are not multivariate normal.</li>
+</ul>
+<p>We call the <strong>mardia</strong> function:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mardia</span>(data)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>             Test  Statistic       p.value     Method
+1 Mardia Skewness 1895.34160 2.233250e-291 asymptotic
+2 Mardia Kurtosis   29.47543 5.946649e-191 asymptotic</code></pre>
+</div>
+</div>
+<p>In the above output, we see that both tests are statistically significant (&lt; 0.05) indicating that our data fails the multivariate normality test. This finding directly influences our decision about what estimator we should use to assess our models (see discussion below).</p>
+</section>
+</section>
+<section id="model-fit" class="level2">
+<h2 class="anchored" data-anchor-id="model-fit">Model Fit</h2>
+<p>Next we fit each of the models and assess fit using a standard set of fit indices <span class="citation" data-cites="browne_1992 hu_1999 marsh_2004 maydeu_2017 kline_2011">(<a href="#ref-browne_1992" role="doc-biblioref">Browne &amp; Cudeck, 1992</a>; <a href="#ref-hu_1999" role="doc-biblioref">Hu &amp; Bentler, 1999</a>; <a href="#ref-kline_2011" role="doc-biblioref">Kline, 2011</a>; <a href="#ref-marsh_2004" role="doc-biblioref">Marsh et al., 2004</a>; <a href="#ref-maydeu_2017" role="doc-biblioref">Maydeu-Olivares, 2017</a>)</span>:</p>
+<ul>
+<li><em>Chi-square, Degrees of freedom (df), and p-value</em>
+<ul>
+<li>When interpreting the probability (p-value) of chi-square the goal typically is to reject the null hypothesis and retain the research hypothesis. In CFA, the logic is reversed, we hope hope to retain the null hypothesis (that the obtained and estimated correlation matrices are close in value). Because chi-square is sensitive to sample size, in many cases with large sample it is virtually impossible to retain the null.</li>
+</ul></li>
+<li><em>Root mean square error of approximation (RMSEA)</em>
+<ul>
+<li>The RMSEA is a badness-of-fit measure in CFA. It is calculated using the model chi-square, the model degrees of freedom df, and the sample size N. Lower values mean a better fit.</li>
+<li>Although there is some variability in recommended cut-offs, these are values we use:
+<ul>
+<li>Less than or equal to 0.05: Indicates a close fit or excellent fit to the data.</li>
+<li>0.06 to 0.08: Indicates a reasonable/moderate error of approximation and an acceptable fit.</li>
+<li>0.08 to 0.10: Indicates a mediocre fit.</li>
+<li>Greater than 0.10: Indicates a poor fit; the model should typically be rejected</li>
+</ul></li>
+</ul></li>
+<li><em>Comparative Fit Index (CFI)</em>
+<ul>
+<li>The CFI is calculated by comparing the discrepancy of a target model (our model) to a baseline independence model (null model).
+<ul>
+<li>A CFI ≥ 0.95 is the Widely accepted threshold for a good or excellent model fit</li>
+</ul></li>
+</ul></li>
+<li><em>Standardized Root Mean Square Residual (SRMR)</em>
+<ul>
+<li>The standardized root mean square residual is calculated as the square root of the average of the squared standardized differences between observed and model-implied correlations.
+<ul>
+<li>Good Fit: An SRMR value of (0.05&nbsp;or lower reflects a small average discrepancy between the data and the model.</li>
+<li>Acceptable Fit: Values up to (0.08&nbsp;are generally deemed acceptable in structural equation modeling.</li>
+<li>Poor Fit: Values greater than (0.10&nbsp;imply a noticeable lack of fit.</li>
+</ul></li>
+</ul></li>
+</ul>
+<p>We use the scaled version of chi-square, RMSEA, and CFI estimates. These MLR scaled versions are corrected metrics for non-normal data and missing values. As discussed above, We determined that our data did not meet multivariate normality assumptions per our Mardia test, so these scaled versions are appropriate.</p>
+<section id="one-factor-model-1" class="level3">
+<h3 class="anchored" data-anchor-id="one-factor-model-1">One-factor Model</h3>
+<p>The <em>lavaan</em> syntax for the one-factor model is shown below. In the first section, we create a <em>lavaan</em> object called <strong>model.one</strong>. This syntax tells <em>lavaan</em> that we are designating a factor (latent variable) called <strong>one</strong> using all of the items. In <em>lavaan</em> this expression is referred to as a latent variable definition and uses the <strong>=~</strong> operator to make the assignment. In words the expression reads: latent variable <strong>one</strong> is measured by <strong>bp.1 + bp.2 + bp.3 + d.1 + d.2 + d.3 + a.1 + a.2 + a.3.</strong></p>
+<p>In the second section, we create the object <strong>one.fit</strong> using the <strong>CFA</strong> function. The arguments we use for this function are:</p>
+<ul>
+<li><strong>model = model.one</strong> tells <em>lavaan</em> to use the model we specified in the first section</li>
+<li><strong>data = data</strong> links the <strong>data</strong> object we created</li>
+<li><strong>ordered = FALSE</strong> tells <em>lavaan</em> not to treat our variables as ordered categorical variable (this is necessary for our MLR estimator)</li>
+<li><strong>estimator = “MLR”</strong> tells <em>lavaan</em> to use the MLR estimator function</li>
+<li><strong>std.lv = TRUE</strong> indicates that <em>lavaan</em> should fix the variance (and standard deviation) of the latent factor to 1.0.</li>
+</ul>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>one.model <span class="ot">&lt;-</span> <span class="st">'one =~ bp.1 + bp.2  + bp.3 +</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="st">                     d.1 + d.2 + d.3 + </span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a><span class="st">                     a.1 + a.2 + a.3'</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>one.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> one.model, </span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>               <span class="at">data =</span> data, </span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>               <span class="at">ordered =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>               <span class="at">estimator =</span> <span class="st">"MLR"</span>,</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>               <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>                   chisq.scaled df.scaled pvalue.scaled rmsea.scaled cfi.scaled
+One Factor             2687.354        27             0        0.202      0.575
+Correlated Factors           NA        NA            NA           NA         NA
+Second Order                 NA        NA            NA           NA         NA
+Bifactor                     NA        NA            NA           NA         NA
+                    srmr
+One Factor         0.117
+Correlated Factors    NA
+Second Order          NA
+Bifactor              NA</code></pre>
+</div>
+</div>
+<p>Model fit indexes are shown for our one-factor model in the above table (note: this is a running table that we add to after each model test). We see that our chi-square p-value is statistically significant which is expected given our large sample size. The RMSEA index (.202), CFI index (.575), and SRMR (.117) all exceed recommended cutoff. Given these results, we conclude that our one-factor model is not plausible.</p>
+<p>Output from <em>lavaan</em> is typically quite lengthy and includes a range of parameter estimates. To focus reporting estimates, it is helpful to parse the output and select the parameters of interest. We do that with the following syntax. First, we ask for parameter estimates using the <strong>parameterEstimates</strong> function. The <strong>object = one.fit</strong> argument links the object we created above and the <strong>standardized = TRUE</strong> asks for standardized estimates. The <strong>%&gt;%</strong> function (pipe)is quite helpful. It passes results from the <strong>parameterEstimates</strong> function to the <strong>filter</strong> function, and the <strong>op == “=~”</strong> argument asks for factor loadings in the output. That output is then passed via another <strong>%&gt;%</strong> to the <strong>select</strong> function. The arguments in this function simply select and rename columns using more familiar terms.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> one.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"=~"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Factor =</span> lhs, op, <span class="at">Item =</span> rhs, <span class="at">Std.all =</span> std.all, <span class="at">SE =</span> se, <span class="at">Z =</span> z, </span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>         <span class="st">'p-value'</span> <span class="ot">=</span> pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Factor op Item Std.all    SE      Z p.value
+1    one =~ bp.1   0.568 0.064 13.146       0
+2    one =~ bp.2   0.614 0.061 15.550       0
+3    one =~ bp.3   0.537 0.057 14.920       0
+4    one =~  d.1   0.644 0.033 28.516       0
+5    one =~  d.2   0.592 0.035 26.668       0
+6    one =~  d.3   0.518 0.036 20.134       0
+7    one =~  a.1   0.643 0.047 21.259       0
+8    one =~  a.2   0.636 0.055 19.038       0
+9    one =~  a.3   0.518 0.042 19.790       0</code></pre>
+</div>
+</div>
+<p>This table is the output from the above syntax. The heart of the table is listed in the <strong>Std.all</strong> column. Because we standardized both the factor and items, these coefficients can be interpreted as a correlation between an item and the <strong>one</strong> factor. Although there is some variability in recommendations about what value constitutes acceptability, generally we want a item-factor correlation &gt; .70. This correlation corresponds to a proportion of variance accounted for in an item explained by a factor (see R2 values next). Our obtained one-factor loadings fall into a fair to moderate range.</p>
+<p>The <strong>SE</strong> value in the table is the standard error of a factor loading. It is a measure of the precision of the estimated parameter where smaller SEs indicate higher precision. The <strong>Z</strong> value is the estimated factor loading divided by its SE. It indicates how many standard deviation units the estimated loading is from zero. Finally, the <strong>p.value</strong> is the probability of getting a factor loading as large as our obtained values, assuming that the true population loading is zero. A <strong>p-value &lt; .05</strong> indicates that a loading is statistically significant. For the one-factor model, our <strong>SEs</strong> are small, our <strong>Z</strong> values are large, and all <strong>p.values</strong> indicate that our loadings are statistically significant.</p>
+<p>We use a slightly modified version of our above factor loading syntax to obtain R2 estimates. In this syntax, we add the <strong>rsquare = TRUE</strong> argument to the <strong>parameterEstimates</strong> function, filter that output using the <strong>op == “r2”</strong> syntax with the <strong>filter</strong> function, and use the <strong>select</strong> function to select item and R2 estimates.</p>
+<div class="cell" data-exho="true">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> one.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">rsquare =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"r2"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Item =</span> lhs, <span class="at">R2 =</span> est)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Item    R2
+1 bp.1 0.323
+2 bp.2 0.377
+3 bp.3 0.288
+4  d.1 0.414
+5  d.2 0.350
+6  d.3 0.268
+7  a.1 0.414
+8  a.2 0.404
+9  a.3 0.269</code></pre>
+</div>
+</div>
+<p>The amount of variance explained in each item is shown in the above table. The R2 values range from .268 (item d.3) to .414 (for items d.1 and a.1). We consider these values to be modest (for reference, a generally acceptable factor loading of .70 indicates that the variance explained in that item is 49 percent). We should also note that these R2 values also are referred to as communaliities (<span class="math inline">\(h^2\)</span>) with unique and error variance referred to as 1 - <span class="math inline">\(h^2\)</span>.</p>
+</section>
+<section id="correlated-factors-model-1" class="level3">
+<h3 class="anchored" data-anchor-id="correlated-factors-model-1">Correlated-factors Model</h3>
+<p>The <em>lavaan</em> syntax for the correlated-factor model is shown next. In the first section, we create a <em>lavaan</em> object called <strong>cor.model</strong>. This syntax tells <em>lavaan</em> that we are designating three factors called <strong>beh_probs</strong>, <strong>depression</strong>, and <strong>anxiety</strong> where each factor is a function of the items used to represent it.</p>
+<p>In the second section, we create the object <strong>cor.fit</strong> using the <strong>CFA</strong> function and use the same arguments we used for our one-factor model.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>cor.model <span class="ot">&lt;-</span> <span class="st">'beh_probs =~ bp.1 + bp.2  + bp.3</span></span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a><span class="st">              depression =~ d.1 + d.2 + d.3</span></span>
+<span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a><span class="st">              anxiety =~ a.1 + a.2 + a.3'</span></span>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>cor.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> cor.model, </span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>               <span class="at">data =</span> data,</span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>               <span class="at">ordered =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>               <span class="at">estimator =</span> <span class="st">"MLR"</span>,</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>               <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>                   chisq.scaled df.scaled pvalue.scaled rmsea.scaled cfi.scaled
+One Factor             2687.354        27             0        0.202      0.575
+Correlated Factors      171.705        24             0        0.051      0.976
+Second Order                 NA        NA            NA           NA         NA
+Bifactor                     NA        NA            NA           NA         NA
+                    srmr
+One Factor         0.117
+Correlated Factors 0.035
+Second Order          NA
+Bifactor              NA</code></pre>
+</div>
+</div>
+<p>Model fit indexes are shown for our correlated-factor model in the above table. We see that our chi-square p-value is statistically significant, again which is expected given our large sample size. The RMSEA index (.051) and CFI index (.971), and the SRMR index (.035) are all acceptable. We conclude that the correlated factors model is plausible.</p>
+<p>Next, we call for parameter estimates with the following syntax:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb17"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> cor.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb17-2"><a href="#cb17-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"=~"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb17-3"><a href="#cb17-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Factor =</span> lhs, op, <span class="at">Item =</span> rhs, <span class="at">Std.all =</span> std.all, <span class="at">SE =</span> se, <span class="at">Z =</span> z,</span>
+<span id="cb17-4"><a href="#cb17-4" aria-hidden="true" tabindex="-1"></a>         <span class="st">'p-value'</span> <span class="ot">=</span> pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>      Factor op Item Std.all    SE      Z p.value
+1  beh_probs =~ bp.1   0.860 0.026 48.241       0
+2  beh_probs =~ bp.2   0.845 0.027 48.591       0
+3  beh_probs =~ bp.3   0.677 0.030 35.807       0
+4 depression =~  d.1   0.794 0.028 40.871       0
+5 depression =~  d.2   0.679 0.032 34.314       0
+6 depression =~  d.3   0.602 0.034 25.311       0
+7    anxiety =~  a.1   0.820 0.027 46.483       0
+8    anxiety =~  a.2   0.840 0.029 47.288       0
+9    anxiety =~  a.3   0.541 0.036 24.518       0</code></pre>
+</div>
+</div>
+<p>In the above table, again we first focus on the <strong>Std.all</strong> column. In the correlated factors model, these coefficients can be interpreted as a correlation between an item and the factor it represents. For example, items bp.1 (.860), bp.2 (.845), and bp.3 (.677) have substantive relationships with the <strong>beh_prob</strong> factor they measure. Again although there is some variability in recommendations about what value constitutes acceptability, generally we want a item-factor correlation &gt; .70 (although in this case we would be happy with loadings that are, say, &gt; .60). Using this cutoff, the anxiety - a.3 loading is one that might require further thought. All of our loadings have small SEs and are statistically significant.</p>
+<p>Next, We call for R2 estimates using our standard syntax:</p>
+<div class="cell" data-exho="true">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> cor.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">rsquare =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"r2"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Item =</span> lhs, <span class="at">R2 =</span> est)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>  Item    R2
+1 bp.1 0.740
+2 bp.2 0.714
+3 bp.3 0.458
+4  d.1 0.630
+5  d.2 0.461
+6  d.3 0.362
+7  a.1 0.673
+8  a.2 0.705
+9  a.3 0.293</code></pre>
+</div>
+</div>
+<p>Our R2 estimates improve somewhat under the correlated-factors model. The values range from .293 (item a.3) to .740 (item bp.1). These R2 estimates suggest that items vary in how much variance is accounted for by the group factors (we actually saw that in the loadings).</p>
+<p>Finally, for the correlated-factors model we are interested in just how correlated that factors are. The syntax for extracting factor correlations from <em>lavaan</em> output is shown below. Most of this syntax has been discussed above. The key difference here is in the <strong>filter</strong> function syntax. The arguments here ask that the output be filtered where the <strong>op == “<sub></sub>”</strong> argument indicates we want correlations (the <strong><sub></sub></strong> is the correlation assignment operator) and <strong>lhs != rhs</strong> says to only do item pairs where they are not the same by using the comparison operator <strong>!=</strong> (<strong>lhs</strong> refers to “left hand side” and *rhs**” refers to “right hand side” items).</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb21"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb21-1"><a href="#cb21-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> cor.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb21-2"><a href="#cb21-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"~~"</span> <span class="sc">&amp;</span> lhs <span class="sc">!=</span> rhs) <span class="sc">%&gt;%</span> </span>
+<span id="cb21-3"><a href="#cb21-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Factor_1 =</span> lhs, op, <span class="at">Factor_2 =</span> rhs, <span class="at">Cor =</span> std.all, <span class="at">SE =</span> se, <span class="at">Z =</span> z, </span>
+<span id="cb21-4"><a href="#cb21-4" aria-hidden="true" tabindex="-1"></a>         <span class="st">'p-value'</span> <span class="ot">=</span> pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>    Factor_1 op   Factor_2   Cor    SE      Z p.value
+1  beh_probs ~~ depression 0.464 0.024 19.689       0
+2  beh_probs ~~    anxiety 0.372 0.024 15.190       0
+3 depression ~~    anxiety 0.614 0.022 28.011       0</code></pre>
+</div>
+</div>
+<p>The three item-tem pair correlations are shown above (<strong>Cor</strong>). The smallest relationship is between <em>beh_probs</em> and <em>anxiety</em> (.372). The largest relationship is between <em>depression</em> and <em>anxiety</em> (.614). These findings indicate the items are correlated from a moderate to large degree.</p>
+</section>
+<section id="second-order-model-1" class="level3">
+<h3 class="anchored" data-anchor-id="second-order-model-1">Second-Order Model</h3>
+<p>The <em>lavaan</em> syntax for the second-order model is shown below. As usual, in the first section we create a <em>lavaan</em> object called <strong>sec.model</strong>. This syntax tells <em>lavaan</em> that we are designating three called <strong>beh_probs</strong>, <strong>depression</strong>, and <strong>anxiety</strong> where each factor is a function of the items used to represent it. Further, we add a <strong>general</strong> factor which is a function of the first three factors.</p>
+<p>In the second section, we create the object <strong>sec.fit</strong> using the <strong>CFA</strong> function and the same arguments we used for our one-factor and correlated-factors models.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb23"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a>sec.model <span class="ot">&lt;-</span> <span class="st">'beh_probs =~ bp.1 + bp.2  + bp.3</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a><span class="st">              depression =~ d.1 + d.2 + d.3</span></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a><span class="st">              anxiety =~ a.1 + a.2 + a.3</span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a><span class="st">              general =~ beh_probs + depression + anxiety'</span></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>sec.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> sec.model, </span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a>               <span class="at">data =</span> data,</span>
+<span id="cb23-7"><a href="#cb23-7" aria-hidden="true" tabindex="-1"></a>               <span class="at">ordered =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb23-8"><a href="#cb23-8" aria-hidden="true" tabindex="-1"></a>               <span class="at">estimator =</span> <span class="st">"MLR"</span>,</span>
+<span id="cb23-9"><a href="#cb23-9" aria-hidden="true" tabindex="-1"></a>               <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>                   chisq.scaled df.scaled pvalue.scaled rmsea.scaled cfi.scaled
+One Factor             2687.354        27             0        0.202      0.575
+Correlated Factors      171.705        24             0        0.051      0.976
+Second Order            171.705        24             0        0.051      0.976
+Bifactor                     NA        NA            NA           NA         NA
+                    srmr
+One Factor         0.117
+Correlated Factors 0.035
+Second Order       0.035
+Bifactor              NA</code></pre>
+</div>
+</div>
+<p>Fit measures for our second-order model are shown above. It is interesting to note that our second-order indices are exactly the same as those we found for the correlated factors model. The reason for this is that for three factors (and only three factors), a correlated factor model and a second-order model fit to the same data are mathematically equivalent. Although the degrees of freedom for each model is the same (df.scaled = 24), each is derived from a slightly different configuration of parameter estimates. Recall that the number of degrees of freedom (df) is defined as <span class="math display">\[\small\text{df} = \frac{p(p + 1)}{2} - r\]</span> where the first term is the number of unique variances and covariances in our sample covariance matrix, and the second term refers to the number of freely estimated parameters in our model.</p>
+<p>Since we use that same data set for both models, the number of unique variances and covariances is <span class="math display">\[\small\text{df} = \frac{9(9 + 1)}{2} = 45\]</span> For our correlated-factors model, there are 21 freely estimated parameters: 9 factor loadings, 3 factor correlations, and 9 error terms. For our second-model model, there also are 21 freely estimated parameters: 9 factor loadings, 3 regression coefficients linking the second-order factor to the three first-order factors, and 9 error terms. Thus, our degrees of freedom for both models is <span class="math display">\[\small\text{df} = \frac{9(9 + 1)}{2} - 21 = 24\]</span></p>
+<p>Given that the indices are identical to the correlated-factors model, we arrive at the same conclusion we made for that model, the second-order model appears to be a plausible model</p>
+<p>We use the standard syntax to call for parameter estimates:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb25"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb25-1"><a href="#cb25-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> sec.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb25-2"><a href="#cb25-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"=~"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb25-3"><a href="#cb25-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Factor =</span> lhs, <span class="at">Item =</span> rhs, <span class="at">Std.all =</span> std.all, <span class="at">SE =</span> se, <span class="at">Z =</span> z,</span>
+<span id="cb25-4"><a href="#cb25-4" aria-hidden="true" tabindex="-1"></a>         <span class="st">'p-value'</span> <span class="ot">=</span> pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       Factor       Item Std.all    SE      Z p.value
+1   beh_probs       bp.1   0.860 0.031 34.891       0
+2   beh_probs       bp.2   0.845 0.027 40.705       0
+3   beh_probs       bp.3   0.677 0.028 32.659       0
+4  depression        d.1   0.794 0.069  8.045       0
+5  depression        d.2   0.679 0.063  8.330       0
+6  depression        d.3   0.602 0.051  7.982       0
+7     anxiety        a.1   0.820 0.037 24.786       0
+8     anxiety        a.2   0.840 0.042 23.080       0
+9     anxiety        a.3   0.541 0.031 20.397       0
+10    general  beh_probs   0.530 0.042 15.013       0
+11    general depression   0.876 0.278  6.516       0
+12    general    anxiety   0.701 0.072 13.745       0</code></pre>
+</div>
+</div>
+<p>The factor loadings are the same loadings we saw in the correlated-factors model. We can intepret them the same way — they represent the correlation between an item and the factor it measures. New information in this table is that the values that represent the direct influence of the general factor on each of the first-order factors are referred to as regression coefficients in this model. In a standardized model these coefficients estimate the standard deviation change in a first-order factor per one standard deviation increase in the second-order factor. In our model, the general factor - depression factor path (.876) shows the strongest relationship which can be interpreted as for every standard deviation increase n the general factor, there is a .876 increase in the depression factor. The other regression can be similarly interpreted. Finally, it is worth noting that the three regression coefficients are statistically significant.</p>
+<p>We are also interested in the R2 values for the model. We use the standard syntax to generate those values.</p>
+<div class="cell" data-exho="true">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> sec.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>, <span class="at">rsquare =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span></span>
+<span id="cb27-2"><a href="#cb27-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"r2"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb27-3"><a href="#cb27-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Item =</span> lhs, <span class="at">R2 =</span> est)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>         Item    R2
+1        bp.1 0.740
+2        bp.2 0.714
+3        bp.3 0.458
+4         d.1 0.630
+5         d.2 0.461
+6         d.3 0.362
+7         a.1 0.673
+8         a.2 0.705
+9         a.3 0.293
+10  beh_probs 0.281
+11 depression 0.767
+12    anxiety 0.492</code></pre>
+</div>
+</div>
+<p>In the above table, the item R2 values are interpreted in the same way they were interpreted in the correlated-factors section section (they are the same values). What is different here is how we interpret the squared regression coefficients. Squaring each of the standardized regression coefficients gives you the R2 that represents the exact proportion of variance in the first-order factor that is explained or accounted for by the second-order factor. For example,about 77% percent of the variance in depression is account for by the general factor. On the other hand, only 28% of the variance in behavior problems (beh_probs) is accounted for by the general factor.</p>
+</section>
+<section id="bifactor-model-1" class="level3">
+<h3 class="anchored" data-anchor-id="bifactor-model-1">Bifactor Model</h3>
+<p>Finally, the <em>lavaan</em> syntax for the bifactor model is shown below. In the first section, we create a <em>lavaan</em> object called <strong>bi.model</strong>. This syntax is a little more complicated in that we need to have each of our items load on two factors — a <strong>general</strong> factor and a <strong>group</strong> factor to which the item belongs (<strong>beh_probs</strong>, <strong>depression</strong>, and <strong>anxiety</strong>). See the bifactor path diagram for a good visual about how this works.</p>
+<p>In the second section, we create the object <strong>bi.fit</strong> using the <strong>CFA</strong> function and the same arguments we used for our one-factor, correlated-factors and second-order models. For the <strong>bifactor</strong> analysis, however, we add the <strong>orthogonal = TRUE</strong> argument which indicates that all factors in model should be uncorrelated.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a>bi.model <span class="ot">&lt;-</span> <span class="st">'general =~ bp.1 + bp.2  + bp.3 +</span></span>
+<span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="st">                        d.1 + d.2 + d.3 + </span></span>
+<span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a><span class="st">                        a.1 + a.2 + a.3 </span></span>
+<span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a><span class="st">              beh_probs =~ bp.1 + bp.2  + bp.3</span></span>
+<span id="cb29-5"><a href="#cb29-5" aria-hidden="true" tabindex="-1"></a><span class="st">              depression =~ d.1 + d.2 + d.3</span></span>
+<span id="cb29-6"><a href="#cb29-6" aria-hidden="true" tabindex="-1"></a><span class="st">              anxiety =~ a.1 + a.2 + a.3'</span></span>
+<span id="cb29-7"><a href="#cb29-7" aria-hidden="true" tabindex="-1"></a>bi.fit <span class="ot">&lt;-</span> <span class="fu">cfa</span>(<span class="at">model =</span> bi.model, </span>
+<span id="cb29-8"><a href="#cb29-8" aria-hidden="true" tabindex="-1"></a>              <span class="at">data =</span> data,</span>
+<span id="cb29-9"><a href="#cb29-9" aria-hidden="true" tabindex="-1"></a>              <span class="at">orthogonal =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb29-10"><a href="#cb29-10" aria-hidden="true" tabindex="-1"></a>              <span class="at">ordered =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb29-11"><a href="#cb29-11" aria-hidden="true" tabindex="-1"></a>              <span class="at">estimator =</span> <span class="st">"MLR"</span>,</span>
+<span id="cb29-12"><a href="#cb29-12" aria-hidden="true" tabindex="-1"></a>              <span class="at">std.lv =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>                   chisq.scaled df.scaled pvalue.scaled rmsea.scaled cfi.scaled
+One Factor             2687.354        27             0        0.202      0.575
+Correlated Factors      171.705        24             0        0.051      0.976
+Second Order            171.705        24             0        0.051      0.976
+Bifactor                 67.340        18             0        0.034      0.992
+                    srmr
+One Factor         0.117
+Correlated Factors 0.035
+Second Order       0.035
+Bifactor           0.017</code></pre>
+</div>
+</div>
+<p>Model fit indices are shown for our bifactor model in the above table. We see that our chi-square p-value is statistically significant, again which is expected given our large sample size. The RMSEA index (.034) and CFI index (.992), and the SRMR index (.017) are all acceptable. We conclude that the bifactor model is plausible.</p>
+<p>We use the standard syntax to call for bifactor parameter estimates:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb31"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb31-1"><a href="#cb31-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Extract all parameters and filter for factor loadings</span></span>
+<span id="cb31-2"><a href="#cb31-2" aria-hidden="true" tabindex="-1"></a><span class="fu">parameterEstimates</span>(<span class="at">object =</span> bi.fit, <span class="at">standardized =</span> <span class="cn">TRUE</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb31-3"><a href="#cb31-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(op <span class="sc">==</span> <span class="st">"=~"</span>) <span class="sc">%&gt;%</span> </span>
+<span id="cb31-4"><a href="#cb31-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="at">Factor =</span> lhs, op, <span class="at">Item =</span> rhs, <span class="at">Std.all =</span> std.all, <span class="at">SE =</span> se, <span class="at">Z =</span> z,</span>
+<span id="cb31-5"><a href="#cb31-5" aria-hidden="true" tabindex="-1"></a>         <span class="st">'p-value'</span><span class="ot">=</span>pvalue)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       Factor op Item Std.all    SE      Z p.value
+1     general =~ bp.1   0.399 0.039 15.277   0.000
+2     general =~ bp.2   0.479 0.039 19.182   0.000
+3     general =~ bp.3   0.410 0.039 16.519   0.000
+4     general =~  d.1   0.685 0.041 24.067   0.000
+5     general =~  d.2   0.624 0.045 22.018   0.000
+6     general =~  d.3   0.548 0.044 17.774   0.000
+7     general =~  a.1   0.552 0.043 19.935   0.000
+8     general =~  a.2   0.572 0.039 23.719   0.000
+9     general =~  a.3   0.489 0.043 18.512   0.000
+10  beh_probs =~ bp.1   0.809 0.032 37.773   0.000
+11  beh_probs =~ bp.2   0.666 0.035 29.835   0.000
+12  beh_probs =~ bp.3   0.532 0.034 24.619   0.000
+13 depression =~  d.1   0.587 0.182  4.657   0.000
+14 depression =~  d.2   0.187 0.114  2.603   0.009
+15 depression =~  d.3   0.205 0.103  2.823   0.005
+16    anxiety =~  a.1   0.621 0.061 15.797   0.000
+17    anxiety =~  a.2   0.614 0.061 16.531   0.000
+18    anxiety =~  a.3   0.260 0.051  8.251   0.000</code></pre>
+</div>
+</div>
+<p>Interpreting the above loadings is also a little more involved than it was in prior models. We focus first on the <strong>general-item</strong> loadings. These parameters represent the relationship between an item and the general factor that has had the item-group factor partialled out through the orthogonaliztion of factors. They are standardized estimates that can be interpreted as a correlation between and item and the general factor.</p>
+<p>The factor loadings for each group factor are estimated in a similar fashion, that is, they represent relationships from which the general factor and other factors have been partialled out. They are also standardized and. thus, represent the correlation between an item and its factor.</p>
+<p>It is often of interest to examine how items load on the general factor and the group factor it is intended to measure. For example, see that the behavior problems loadings on the general factor (bp.1 = .366, bp.2 = .479, and bp.3 = .410) are consistently lower than their loadings on the the beh_probs factor. Although the difference are modest, this does suggest that the items are better indicators of the group factor than they are of the group factor. Two of the depression items show interesting patterns. They appear to be poor measures of the depression factor (d.2 = .187, d.3 = .205) but measure the general factor reasonably well (d.2 .614, d.3 = .548).</p>
+<p>Note: Assessing and interpreting a bifactor model is often quite involved. See the <em>Bifactor Chapter</em> for more details about the model and its use.</p>
+</section>
+</section>
+<section id="comparing-models" class="level2">
+<h2 class="anchored" data-anchor-id="comparing-models">Comparing Models</h2>
+<p>In applied measurement research, it is often of interest to compare models. In this section, we illustrate two model comparisons using the <strong>lavTestLRT</strong> function from the <em>lavaan</em> package. This function performs a Likelihood Ratio Test (LRT) and provides guidance about which of two models models provides a more statistically efficient explanation of the data (Note: This test is also referred to as a chi-square difference test).</p>
+<p>Basically, the LRT test calculates the difference in chi-square values and degrees of freedom of two CFA models to determine if the loss of fit in a more restricted model is statistically significant. The test requires that the models are nested to be valid.</p>
+<p>In the two tests that follow, the one-factor model and the correlated factors model are compared to our bifactor model. These tests are possible because each of the models is nested in the bifactor model (<span class="citation" data-cites="reise_2012">Reise (<a href="#ref-reise_2012" role="doc-biblioref">2012</a>)</span>).</p>
+<section id="one-factor-and-bifactor-model-comparison" class="level3">
+<h3 class="anchored" data-anchor-id="one-factor-and-bifactor-model-comparison">One-factor and Bifactor Model Comparison</h3>
+<p>For this test, the one-factor model is the restricted (nested) model. The reason this is the case is that the one-factor model restricts the group factors to zero or stated differently, it forces all items to load exclusively on a single general factor. The bifactor model relaxes this restriction by allowing items to load onto both a general factor and their respective group factors simultaneously. Because the bifactor model estimates additional parameters (the loadings on the group factors), the one-factor model is considered a more constrained or “restricted” version of the bifactor model.</p>
+<p>The syntax for the one-factor vs bifactor model comparison is shown below. The <strong>as.data.frame</strong> function parses the output and provides just the essential information we need. Next, the <strong>lavTestLRT(one.fit, bi.fit)</strong> syntax simply tells <em>lavaan</em> to compare the two models.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb33"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb33-1"><a href="#cb33-1" aria-hidden="true" tabindex="-1"></a><span class="fu">as.data.frame</span>(<span class="fu">lavTestLRT</span>(one.fit, bi.fit))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        Df      AIC      BIC      Chisq Chisq diff     RMSEA Df diff Pr(&gt;Chisq)
+bi.fit  18 72321.97 72478.22   80.09656         NA        NA      NA         NA
+one.fit 27 75242.27 75346.43 3018.39265   2965.906 0.3675769       9          0</code></pre>
+</div>
+</div>
+<p>The output for this model comparison is shown above. Interpreting the output is straightforward - if the difference between models is is statistically significant (<strong>p-value &lt; .05</strong>), it indicates the less restricted (more complex) model fits the data better than the restricted model. Our obtained p-value indicates that is the case for this comparison, thus we conclude that the bifactor model is the better fitting model.</p>
+</section>
+<section id="correlated-factors-and-bifactor-comparison" class="level3">
+<h3 class="anchored" data-anchor-id="correlated-factors-and-bifactor-comparison">Correlated-factors and Bifactor Comparison</h3>
+<p>In this comparison, the correlated-factors model is the restricted model, while the bifactor model is the less restricted model. The correlated-factors model is considered restricted because it imposes a structural constraint by forcing<br>
+group factors to account for all of the covariances among the indicators, without allowing for a general overarching factor. The bifactor model is less restricted because it estimates parameters for both a general factor and the group factors simultaneously.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb35"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb35-1"><a href="#cb35-1" aria-hidden="true" tabindex="-1"></a><span class="fu">as.data.frame</span>(<span class="fu">anova</span>(cor.fit, bi.fit))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        Df      AIC      BIC     Chisq Chisq diff     RMSEA Df diff
+bi.fit  18 72321.97 72478.22  80.09656         NA        NA      NA
+cor.fit 24 72431.80 72553.33 201.92757    107.267 0.0892043       6
+          Pr(&gt;Chisq)
+bi.fit            NA
+cor.fit 7.608666e-21</code></pre>
+</div>
+</div>
+<p>The output for this model comparison is shown above. Again, interpreting the output is straightforward - if the difference between models is is statistically significant (<strong>p-value &lt; .05</strong>), it indicates the less restricted (more complex) model fits the data better than the restricted model. Our obtained p-value indicates that is the case for this comparison, thus we conclude that the bifactor model is the better fitting model.</p>
+<p>Note: A second-order - bifactor model comparison is identical to the correlated-factors-bifactor comparison.</p>
+</section>
+</section>
+<section id="when-to-use-a-cfa-model" class="level2">
+<h2 class="anchored" data-anchor-id="when-to-use-a-cfa-model">When to Use a CFA Model</h2>
+<p>In this section, we make some brief comments about how you might choose a particular model for a study.</p>
+<ol type="1">
+<li><p>One-Factor (Unidimensional) Model: This model is useful When your theory suggests that all observed variables (items) measure a single, cohesive latent construct. This situation is quite common in applied social work measurement studies. For example, a school social work measurement researcher might be interested in the construct school climate and would develop and test a set of items that measure climate.</p></li>
+<li><p>Correlated-factors Model: You might choose this model when your intent is to measure multiple distinct but related subscales and you want to model the covariance between them freely without forcing a hierarchy. To continue with the school social work measurement example, a researcher might be interested in assessing the correlation between school connectedness, academic rigor, and teacher support in a school needs assessment survey.</p></li>
+<li><p>Second-order Model: This model is useful When you have multiple distinct first-order subscales that are so highly correlated they suggest a single, overarching construct is driving those relationships. In this model, the covariance among the lower-order factors is fully explained by the higher-order factor. In our running example, we might find that our school connectedness, academic rigor, and teacher support factors are all so highly correlated that we need to test for a second-order, call it school climate, that is driving the first-order factor correlations.</p></li>
+<li><p>Bifactor Model: Finally, the bifactor model is very useful when you want to test a model where all items load onto one general construct and also load on group factors at the same time. As we noted, the general factor and the group factors are set to be statistically independent, allowing you to see how much unique item variance the group explains beyond the general factor. To continue our example, we could use a bifactor model to test the viability of model that includes a general factor we could call school climate and the three group factors called school connectedness, academic rigor, and teacher support eaxh of which explains variance over and above the group factor.</p></li>
+</ol>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-browne_1992" class="csl-entry" role="listitem">
+Browne, M. W., &amp; Cudeck, R. (1992). Alternative ways of assessing model fit. <em>Sociological Methods &amp; Research</em>, <em>21</em>(2), 230–258.
+</div>
+<div id="ref-chen_2006" class="csl-entry" role="listitem">
+Chen, F. F., West, S. G., &amp; Sousa, K. H. (2006). A comparison of bifactor and second-order models of quality of life. <em>Multivariate Behavioral Research</em>, <em>41</em>(2), 189–225. <a href="https://doi.org/10.1207/s15327906mbr4102_5">https://doi.org/10.1207/s15327906mbr4102_5</a>
+</div>
+<div id="ref-cimino_2020" class="csl-entry" role="listitem">
+Cimino, A. N., Killian, M. O., Von Ende, A. K., &amp; Segal, E. A. (2020). Measurement models in social work research: A data-based illustration of four confirmatory factor models and their conceptual application. <em>The British Journal of Social Work</em>, <em>50</em>(1), 282–301. <a href="https://doi.org/10.1093/bjsw/bcz164">https://doi.org/10.1093/bjsw/bcz164</a>
+</div>
+<div id="ref-hu_1999" class="csl-entry" role="listitem">
+Hu, L., &amp; Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance structure analysis: Conventional criteria versus new alternatives. <em>Structural Equation Modeling: A Multidisciplinary Journal</em>, <em>6</em>(1), 1–55. <a href="https://doi.org/10.1080/10705519909540118">https://doi.org/10.1080/10705519909540118</a>
+</div>
+<div id="ref-kline_2011" class="csl-entry" role="listitem">
+Kline, R. B. (2011). <em>Principles and practice of structural equation modeling</em> (3rd ed.). Guilford Press.
+</div>
+<div id="ref-korkmaz_2014" class="csl-entry" role="listitem">
+Korkmaz, S., Goksuluk, D., &amp; Zararsiz, G. (2014). MVN: An r package for assessing multivariate normality. <em>The R Journal</em>, <em>6</em>(2), 151–162. <a href="https://journal.r-project.org/articles/RJ-2014-031/RJ-2014-031.pdf">https://journal.r-project.org/articles/RJ-2014-031/RJ-2014-031.pdf</a>
+</div>
+<div id="ref-lachar_2001" class="csl-entry" role="listitem">
+Lachar, D., Randle, S. L., Harper, R. A., Scott-Gurnell, K. C., Lewis, K. R., Santos, C. W., Saunders, A. E., Pearson, D. A., Loveland, K. A., &amp; Morgan, S. T. (2001). The brief psychiatric rating scale for children (BPRS-c): Validity and reliability of an anchored version. <em>Journal of the American Academy of Child &amp; Adolescent Psychiatry</em>, <em>40</em>(3), 333–340. <a href="https://doi.org/10.1097/00004583-200103000-00013">https://doi.org/10.1097/00004583-200103000-00013</a>
+</div>
+<div id="ref-marsh_2004" class="csl-entry" role="listitem">
+Marsh, H. W., Hau, K., &amp; Wen, Z. (2004). In search of golden rules: Comment on hypothesis-testing approaches to setting cutoff values for fit indexes and dangers in overgeneralizing hu and bentler’s (1999) findings. <em>Structural Equation Modeling: A Multidisciplinary Journal</em>, <em>11</em>(3), 320–341. <a href="https://doi.org/10.1207/s15328007sem1103_2">https://doi.org/10.1207/s15328007sem1103_2</a>
+</div>
+<div id="ref-maydeu_2017" class="csl-entry" role="listitem">
+Maydeu-Olivares, A. (2017). Assessing the size of model misfit in structural equation models. <em>Psychometrika</em>, <em>82</em>(3), 533–558. <a href="https://doi.org/10.1007/s11336-016-9552-7">https://doi.org/10.1007/s11336-016-9552-7</a>
+</div>
+<div id="ref-overall_1982" class="csl-entry" role="listitem">
+Overall, J. E., &amp; Pfefferbaum, B. (1982). The brief psychiatric rating scale for children [Journal Article]. <em>Psychopharmacology Bulletin</em>, <em>18</em>(2), 10–16.
+</div>
+<div id="ref-reise_2012" class="csl-entry" role="listitem">
+Reise, S. P. (2012). The rediscovery of bifactor measurement models. <em>Multivariate Behavioral Research</em>, <em>47</em>(5), 667–696. <a href="https://doi.org/10.1080/00273171.2012.715555">https://doi.org/10.1080/00273171.2012.715555</a>
+</div>
+<div id="ref-rhemtulla_2012" class="csl-entry" role="listitem">
+Rhemtulla, M., Brosseau-Liard, P. É., &amp; Savalei, V. (2012). When can categorical variables be treated as continuous? <span>A</span> comparison of robust continuous and categorical <span>SEM</span> estimation methods under suboptimal conditions. <em>Psychological Methods</em>, <em>17</em>(3), 354–373. <a href="https://doi.org/10.1037/a0029315">https://doi.org/10.1037/a0029315</a>
+</div>
+<div id="ref-rosseel_2012" class="csl-entry" role="listitem">
+Rosseel, Y. (2012). <span class="nocase">lavaan</span>: An <span>R</span> package for structural equation modeling. <em>Journal of Statistical Software</em>, <em>48</em>(2), 1–36. <a href="https://doi.org/10.18637/jss.v048.i02">https://doi.org/10.18637/jss.v048.i02</a>
+</div>
+<div id="ref-dplyr_2023" class="csl-entry" role="listitem">
+Wickham, H., François, R., Henry, L., Müller, K., &amp; Vaughan, D. (2023). <em>Dyplr: A grammar of data manipulation</em>. <a href="https://doi.org/10.32614/CRAN.package.dplyr">https://doi.org/10.32614/CRAN.package.dplyr</a>
+</div>
+<div id="ref-tidyr_2024" class="csl-entry" role="listitem">
+Wickham, H., Vaughan, D., &amp; Girlich, M. (2024). <em>Tidyr: Tidy messy data</em>. <a href="https://doi.org/10.32614/CRAN.package.tidyr">https://doi.org/10.32614/CRAN.package.tidyr</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./Reliability.html" class="pagination-link" aria-label="Reliability">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Reliability</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./CFA_IRT.html" class="pagination-link" aria-label="CFA and IRT --- Complementary Approaches">
+        <span class="nav-page-text"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

@@ -1,0 +1,607 @@
+---
+title: Differential Item Functioning and Differential Test Functioning 
+author: 
+  - name: Jerry Bean
+---
+
+## Introduction
+
+A compelling argument can be made about the need for social work measurement 
+researchers to focus on assessing how items and scales used in practice measure 
+constructs equivalently in different populations [@nugent_2017; 
+@unick_stone_2010]. Social work researchers who use scales to build statistical 
+models or practitioners who use scales to identity clinically relevant disorders 
+need to ensure that these and other measurement tasks use items and scales that 
+are free from possible bias or undesirable differential functioning. Given the 
+diversity of social work populations and the stakes of the data-informed 
+decisions practitioners must make in assessments, planning, and evaluation at 
+all levels of practice, ensuring measurement equivalence is imperative 
+[@nugent_2017].
+
+Differential functioning refers to the condition where factors other than the 
+construct of interest influences responses to an item in a scale. Measures do 
+not display differential functioning (e.g., are invariant) if it is safely 
+assumed that respondents with the same standing on the construct (latent 
+variable) of interest respond to items in the same way. If any item contains construct-irrelevant variance due to, say, group membership, then a statistical 
+test using this item is confounded by the group membership differential 
+functioning and conclusions based on the test would be inaccurate 
+[@li_zumbo_2009]. Further, item differential functioning can accumulate to the 
+scale level [@chalmers_2016], the consequence of which is that the scale is 
+confounded by differential functioning and statistical tests (e.g., a test 
+comparing group means) will contain artifacts related to group membership that 
+compromise conclusions made about true group differences.
+
+On a more fundamental level, item and scale differential functioning compromise
+measurement validity. The most recent Standards for Educational and 
+Psychological Testing [@aera_standards_2014] stresses that validity refers to 
+the degree to which evidence supports the interpretation of scores for proposed 
+uses of tests and scales. Differential item functioning is a key element in the 
+discussion relating to validity evidence based on the internal structure of a 
+test or scale (p. 16) and in the discussion about test and scale fairness as a 
+lack of measurement bias (pp. 51-52). In sum, the Standards clearly stress the 
+importance of assessing differential item and test or scale functioning in 
+developing evidence for validity.
+
+## Key Concepts in an IRT DIF/DTF Analysis
+
+There are three important concepts that underpin our two-stage approach to 
+assessing differential item functioning (DIF) and differential test functioning 
+(DTF): anchor items, likelihood ratio tests, and effect sizes[@nugent_2017; @meade_wright_2012].
+
+### Anchor Items
+
+Anchor items are items that are assumed to be fair, meaning they 
+do not show differential item functioning between groups. They act as a common, 
+unbiased reference point across groups, allowing for the detection of DIF in the remaining, non-anchor items. They play a pivotal role in a DIF analysis as 
+follows:
+
+- The scores on anchor items are used to put all respondents on the same trait 
+scale (let's call it ability), regardless of which group they belong to (this is 
+called setting the metric)
+- Anchor items allow us to control for ability — by looking at a respondent's 
+performance on the anchor items, you can estimate their true ability level
+- Anchor items then help us in the identification of DIF — after controlling for 
+ability using the anchor items, you can then see if another item is answered 
+differently by people with the same ability level from different groups. If they 
+do answer differently, that item is likely showing DIF. (Note: this is the logic 
+of likelihood ratio tests).
+
+The importance of carefully identifying accurate anchor items cannot be 
+overstated. Without a stable anchor item set, it is impossible to tell if a 
+difference in scores is due to a real difference in ability or because the scale 
+itself is biased against one group.
+
+### Likelihood Ratio Tests
+
+Likelihood ratio tests (LRTs) are a staple for assessing DIF/DTF in the IRT 
+context. To understand the likelihood 
+ratio test for DIF, think of it as comparing two statistical models to see which 
+one better explains your data. A likelihood ratio test compares the fit of two 
+nested models — a **compact** or **reduced** model which restricts item 
+parameters to be equal for groups being compared vs. a **full** or **augmented** 
+model where item parameters are allowed to vary in the groups of interest. The 
+likelihoods of each model are computed and the ratio of those likelihoods is 
+compared. The likelihood statistic (often represented as *G*^2^) is computed. 
+Under the null hypothesis (no DIF), the *G*^2^ test statistic approximately 
+follows a *X*^2^ distribution and generates a p-value. If the p-value is 
+significant (say, less than .05), it suggests that the augmented model (allowing 
+for DIF) provides a significantly better fit than the compact model (assuming no 
+DIF). In this instance you would reject the null hypothesis of no DIF, and 
+conclude there is item DIF. Conversely, if the p-value is not significant, you 
+would fail to reject the null hypothesis and would conclude there is no 
+significant DIF.
+
+### Effect Sizes
+
+The prior likelihood ratio tests use a traditional p-value interpretation to 
+flag DIF for an item. The logic behind this interpretation is similar to the use 
+of a p-value in a traditional null hypothesis statistical test situation where a relationship is deemed to be statistically significant if a p-value falls below 
+some specified threshold. There are well-known criticisms of this logic not 
+least of which is that it characterizes a statistical relationship as a simple 
+dichotomy — as statistically significant or not statistically significant.
+
+Effect sizes evolved to address this dichotomous line of reasoning by 
+characterizing statistical relationships as lying on a continuum, that is, 
+relationships that could be characterized by measures of size or magnitude 
+[@cohen_1992]. Meade made the case that both DIF and DTF should be thought as 
+lying on a continuum and developed a set of functions and procedures to express 
+those relationships [@meade_2010].
+
+## The Analysis
+
+We used a structured approach to our analysis based on a recommended two-stage 
+process [@tay_2015]. The two stages in the process are:
+
+- **Exploratory Stage:** In this stage, we use a standard DIF detection method — 
+the likelihood ratio test — with a free baseline approach. In this step, item 
+parameters (e.g., discrimination and difficulty) are estimated for two groups 
+(in our case white and other race) while treating all items as potentially DIF 
+items. This analysis identifies a preliminary set of items that appear to be 
+functioning differently.It is sometimes referred to as an all-others-as-anchors 
+stage.
+- **Confirmatory/Anchored Stage:** This is a more accurate assessment of possible 
+item DIF. In this stage, items identified as non-DIF in the first stage are used 
+as anchor items. This anchor set provides a clean, unbiased reference point for 
+estimating the latent trait for both groups. Using this refined latent trait 
+estimate, the DIF analysis is re-run, providing a more reliable detection of 
+which items truly exhibit DIF.
+
+This two-stage DIF process improves DIF detection in the following ways:
+
+- **Reduces Type 1 Error:** A traditional, single-step anchor-based DIF analysis 
+can suffer from inflated Type 1 error rates (finding item DIF when there is no 
+DIF or false positives). The two-stage approach minimizes the risk of Type 1 
+error by ensuring that a more purified anchor set is used in the second stage.
+- **Increases Power:** By using a higher quality anchor set, the two-stage 
+process increases statistical power, meaning it is better able to detect true 
+DIF effects (finding item DIF when there is DIF).
+- **Provides a More Robust Anchor Set:** The two-stage method provides a 
+systematic, data-driven way to select a robust anchor set, unlike methods that 
+rely on expert judgment or simple use all items as anchors. There is evidence 
+that using a single, highly discriminating anchor item can enhance the power of 
+DIF detection (as in this study).
+- **Addresses Differential Test Functioning (DTF):** The two-stage process can 
+also be extended to assess differential test (or scale) functioning. DTF is the 
+cumulative effect of item DIF on the total test or scale score. This is a 
+particular strength of IRT DIF-DTF methods.
+
+The steps in the process are as follows: (The annotated R code necessary to run 
+the steps that we use in the analysis is available in @meade_2020).
+
+1.  Stage 1
+
+- Compute a baseline model
+- Compute an all-other-as-anchors model
+
+2.  Stage 2
+
+- Compute a new baseline model using new anchor items
+- Conduct a final invariance test
+
+3.  Effect sizes
+
+- Compute effect sizes
+- Examine item and scale plots
+
+### The Scale
+
+The Academic Motivation Scale (AMS) is composed of six questions presented to 
+respondents as follows:
+
+1.  I have a positive attitude towards school
+2.  I feel I have made the most of my school experiences so far
+3.  I like the challenges of learning new things in school
+4.  I am confident in my ability to manage my schoolwork
+5.  I feel my school experience is preparing me well for adulthood
+6.  I have enjoyed my school experiences so far.
+
+The ordinal response scale for each item is *Strongly disagree* (1), *Disagree* 
+(2), *Neither agree or disagree* (3), *Agree* (4), and *Strongly agree* (5). The 
+summary scale score is a total of the six items resulting in a 6 to 30 scale 
+score range with higher scores corresponding to higher levels of perceived 
+academic motivation.
+
+The data used in this study came from 3,221 seventh grade students in seventeen 
+school districts in a large mid-western US urban county. The data were collected 
+as a part of a coordinated, county-wide effort to identify academic, social, and 
+emotional needs of seventh grade students and data collection processes followed 
+consent procedures prescribed in each district.
+
+In this vignette, we examined possible AMS differential functioning for race. 
+Since there is evidence that perceptions of academic motivation may vary by race, 
+any academic motivation measurement strategy should seek to understand how items 
+and the scale may not be equivalent across racial groups [@bean_2022].
+
+### Preliminaries: Load Package(s) and Data File(s)
+
+We use the *mirt* package [@chalmers_2012], the *psych* package [@revelle_2025], 
+and the *lessR* package [@lessR_2021] for the analysis. We use the *library* 
+function to load the packages.
+
+```{r}
+#| echo: TRUE
+#| warning: FALSE
+#| message: FALSE
+library(psych)
+library(lessR)
+library(mirt)
+```
+
+```{r}
+#| echo: false
+get.dif.items <- function(f.data, p.val=.05, parms){
+  r.warnings = ""
+  keep.vars <- c("AIC", "X2", "df", "p") # just keep these variables
+  f.data <- f.data[keep.vars]
+  f.data$p = round(f.data$p,3)
+  if(missing(f.data)) return('Missing model output out.list')
+  f.data$sig <- ifelse(f.data$p < p.val,'dif','no_dif')
+  if(!missing(parms)){
+    if(nrow(f.data) == nrow(parms)){
+      f.data <- cbind(f.data,parms)
+    }else{
+      r.warnings = "There number of item parameters doesn't match the number of 
+      items "
+      r.warnings = paste(r.warnings,"given to get.dif.items. Item parameters 
+                         omitted.")
+    }
+  }
+  dif.items <- subset(f.data, sig == 'dif')
+  no.dif.items <- subset(f.data, sig == 'no_dif')
+  if(!missing(parms) && nrow(f.data) == nrow(parms)){
+    if(nrow(no.dif.items)>1){
+      no.dif.items <- no.dif.items[order(-no.dif.items$a1),]
+    }
+  }
+  r.list <- list(dif_items = dif.items, no_dif = no.dif.items, 
+                 warnings = r.warnings)
+  return(r.list)
+}
+```
+
+In the analysis, we use two separate data files---one for white students and one 
+for other race students. The syntax for creating the files needed for the 
+analysis is as follows:
+
+- First, we create a **white** object by reading in the **white.csv** file (you 
+have seen this syntax before)
+- Next, we create an **other** object by reading in the **other_race.csv** file
+- The **whiteN \<- 2220** and **otherN \<- 1001** commands set the sample sizes
+- The **group** object is created as a vector of labels using the **rep** 
+function. It says to create a **Reference** label 2220 times and to create a 
+**Focal** label 1001 times
+- Finally, the **dat** object is created by using the **rbind** function to 
+stack the **white** and **other** data sets on top of each other
+
+```{r}
+#| echo: TRUE
+white <- read.csv(file = "white.csv", 
+                  header = TRUE, 
+                  sep=",")
+
+other <- read.csv(file = "other_race.csv", 
+                  header = TRUE, 
+                  sep=",")
+
+WhiteN <- 2220
+OtherN <- 1001
+
+group <- c(rep('Reference', times = WhiteN), 
+           rep('Focal', times = OtherN))
+
+dat <- rbind(white, other)
+```
+
+### Stage 1
+
+Once our data sets are in order, we commence with the analysis process.
+
+#### Baseline Model
+
+We start by computing the baseline model using the **multipleGroup** function in
+*mirt*. The arguments we use are:
+
+- **data = dat** indicates we are using the multiple group data set we created 
+above
+- **model = 1** indicates we are a fitting a one factor model
+- **group = group** indicates we are using the group labels we specified above
+- **invariance = c(colnames(dat), 'free_means', 'free_var')** is a little more complicated. The **colnames(dat)** indicates we are using all the items in the 
+data set. The **free_means** and **free_var** arguments indicate that the mean 
+and variance should be freely estimated in the focal group and that the 
+reference group mean should be set to 0 and the reference group mean should be 
+set to 1.
+
+We designate the object created by the function as **model.constrained** and 
+pass it to the **coef(model.constrained, simplify = TRUE)\[\[1\]\]\[\[1\]\])** 
+to list the item parameters. Note that item parameters are set to be equal for 
+both group so only one set of constrained parameters is listed.
+
+```{r}
+#| echo: TRUE
+model.constrained <- multipleGroup(data = dat, 
+                                   model = 1, 
+                                   group = group, 
+                                   invariance = c(colnames(dat), 
+                                                  'free_means', 
+                                                  'free_var'),
+                                   verbose = FALSE)
+(constrained.parameters <- coef(model.constrained, 
+                               simplify = TRUE) [[1]][[1]])
+```
+
+#### All-Others-As-Anchors
+
+In this step, each item is tested by freeing its parameters and comparing it 
+with all of the other items which serve as anchor items (thus the 
+all-items-as-anchors name). For this analysis, we use the **DIF** function in 
+*mirt* with the following arguments;
+
+- **MGmodel = model.constrained** tells *mirt* to use the multiplGroup baseline 
+object
+- **which.par = = c('a1','d1','d2','d3','d4')** indicates we want all item 
+parameters tested for DIF
+- **scheme = 'drop'** means you start with a model where parameters are already 
+freely estimated across groups and then test for DIF by adding restrictions to 
+see which items show DIF
+- **seq_stat = .05** is a parameter that sets the significance level for the 
+sequential testing of DIF
+
+The **get.dif.items** function parses the DIF output and identifies and lists 
+both DIF items and non-DIF items that we will use in the next Stage.
+
+```{r}
+#| echo: TRUE
+dif.drop <- DIF(MGmodel = model.constrained, 
+                which.par = c('a1','d1','d2','d3','d4'), 
+                scheme = 'drop', 
+                seq_stat = .05)
+get.dif.items(f.data = dif.drop, 
+              p.val = .05)
+```
+
+The output from the **get.dif.items** listed above is straightforward. In the 
+first section we see that five items (Item.1, Item.2, Item.3, Item.5, Item.6) 
+were identified as DIF items (each item had a statistically significant 
+p-value). One item (Item.4) was flagged as the only non-DIF item (it had a 
+non-significant p-value).
+
+### Stage 2
+
+In this stage, we integrate the results from the all-others-as-anchors results.
+
+#### Specify a new Baseline Model Using Anchor Items
+
+The following commands are used to specify the new baseline model we will use 
+for the final invariance test. The importance of this model is that we will be 
+using non-DIF items (only one here - Item.4) as anchors.
+
+First, we create a new object called **itemnames \<- colnames(dat)** which 
+specifies that we will be using all of the items. 
+The **anc.items \<- itemnames\[c(4)\]** syntax creates another object that 
+specifies the items we will use as anchors (again, Item.4). Finally, the 
+**test.items \<- itemnames\[c(1,2,3,5,6)\]** syntax specifies the items we want 
+to test for DIF using the revised anchor items.
+
+Again, we use use the **multipleGroup** function. The arguments we use are:
+
+- **data = dat** indicates we are using the multiple group data set we created 
+above
+- **model = 1** indicates we are a fitting a one factor model
+- **group = group** indicates we are using the group labels we specified above
+- **invariance = c(anc.items, 'free_means', 'free_var')** is a little more 
+complicated. The **anc.items** indicates we are using just the anchor items to 
+test for invariance. The **free_means** and **free_var** arguments indicate that 
+the mean and variance should be freely estimated in the focal group and that the 
+reference group mean should be set to 0 and the reference group mean should be 
+set to 1.
+- **verbose = FALSE** means that *mirt* should suppress the iteration steps in 
+the output.
+
+```{r}
+#| echo: TRUE
+itemnames <- colnames(dat)
+anc.items <- itemnames[c(4)] 
+test.items <- itemnames[c(1,2,3,5,6)] 
+
+model_anchor <- multipleGroup(data = dat, 
+                              model = 1, 
+                              group = group,
+                              invariance = c(anc.items, 
+                                             'free_means', 
+                                             'free_var'),
+                              verbose = FALSE)
+```
+
+The output from this step is not that interesting so we do not need to show it 
+here. It is passed to the next round of DIF.
+
+#### Final Invariance Tests
+
+For this analysis, again we use the **DIF** function with the following 
+arguments;
+
+- **MGmodel = model_anchor** tells *mirt* to use the multipleGroup new baseline 
+object we computed in the prior step
+- **which.par = = c('a1','d1','d2','d3','d4')** indicates we want all item 
+parameters tested for DIF
+- **items2test** indicates that we want our five DIF items test again using the 
+new anchor item (Item.4)
+- **p.adjust = "BH"** indicates that our multiple p-value comparisons should be 
+corrected using the Benjamini-Hochberg multiple comparison test
+
+The **get.dif.items** function parses the DIF output and identifies and lists 
+our final DIF items and non-DIF items.
+
+```{r}
+#| echo: TRUE
+dif.anchor <- DIF(MGmodel = model_anchor, 
+                  which.par = c('a1','d1','d2','d3','d4'), 
+                  items2test = test.items, 
+                  p.adjust = "BH")
+get.dif.items(f.data = dif.anchor, 
+              p.val = .05)
+```
+
+The output from the **get.dif.items** listed above indicates that the five items 
+(Item.1, Item.2, Item.3, Item.5, Item.6) we detected as DIF items in the first 
+stage are 
+also DIF items in this stage using Item.4 as the anchor item.
+
+### Compute Effect Sizes
+
+A few comments about these measures are in order since they represent an 
+important feature of the Meade framework. The prior likelihood ratio tests use a traditional p-value interpretation to flag DIF for an item. The logic behind 
+this interpretation is similar to the use of a p-value in a traditional null 
+hypothesis statistical test situation where a relationship is deemed to be 
+statistically significant if a p-value falls below some specified threshold. 
+As we noted above, here are well-known criticisms of this logic not least of 
+which is that it characterizes a statistical relationship as a simple dichotomy 
+— as statistically significant or not statistically significant. Effect sizes 
+evolved to address this dichotomous line of reasoning by characterizing 
+statistical relationships as lying on a continuum, that is, relationships that 
+could be characterized by measures of size or magnitude. As noted above, Meade 
+made the case that both DIF and DTF should be thought as lying on a continuum 
+and developed a set of functions and procedures to express those relationships [@meade_2010].
+
+In the Meade framework, two types of continuous scale effect sizes are computed 
+— mean differences and standardized mean differences. Mean differences are just 
+that, differences between means expressed in the actual metric of the measures 
+involved. Standardized mean differences are mean differences divided by a 
+standard deviation and are, therefore, expressed in a z-score like metric. In 
+the Meade framework, standardized mean differences are similar to the popular 
+Cohen’s d effect size.
+
+Developing DIF/DTF effect sizes in the IRT modeling process proceeds as follows. 
+Once an acceptable GRM model has been fit, item parameters (a-parameters, 
+b-parameters) are then be used to estimate two sets of scores for respondents 
+that are optimal from the standpoint that they are weighted by the model 
+parameter values. The first set of scores are estimated θ scores which are 
+expressed in a standard normal metric. A second set of scores, called expected 
+scores, are transformations of the estimated θ scores. The importance of these 
+scores is that they are expressed in the original item (0 to 4 scale) and scale
+(0 to 24 scale) metrics. Group mean differences in expected scores are the basis 
+for effect sizes used in this step of the Meade framework.
+
+Focal group θ estimates play a pivotal role in developing expected scores for 
+group comparisons. These scores are the common metric used to compute both focal 
+group and reference group expected scores. Essentially, focal group item 
+parameters and reference group item parameters are used to estimate expected 
+scores using focal group estimated θ scores. The logic of the process is 
+straightforward; If items do not display DIF, expected scores for each group 
+will be close in value. Mean difference and standardized mean differences effect 
+sizes provide statistical examination of differential functioning and various 
+item and scale plots provide a visual indication of the extent to which 
+differential functioning is present.
+
+#### Item-Level Effect Sizes
+
+We start first by computing item-level effect sizes using the **empirical_ES** 
+function in *mirt*. The **mod = model_anchor** argument indicates we want to 
+use the **model_anchor** object we created in the final DIF run, the 
+**plot = FALSE** suppresses plotting and indicates we want to see actual effect 
+size values, and the **as.table = TRUE** argument indicates that we want effect 
+sizes displayed in a table.
+
+```{r}
+#| echo: TRUE
+empirical_ES(mod = model_anchor, 
+             plot = FALSE, 
+             as.table = TRUE) 
+```
+
+Meade [@meade_2010] provides a description and discussion about all the effect 
+sizes listed above. For our purposes, we focus on the **ESSD** (expected score standardized difference) which is, as we noted above, a standardized mean 
+difference effect size which can be interpreted as a Cohen's d coefficient. It 
+is expressed in standard deviation units and can, therefore, have a negative or 
+positive sign. For example, the ESSD = -.339 for item 3 can be interpreted as 
+other race students are .339 standard deviation units below white students with 
+equal estimated θ scores. Cohen provided a general framework for interpreting 
+the magnitude of standardized mean differences, e.g., “small” (\~.2), “medium” 
+(\~.5), and “large” (\~.8). Thus, all the DIF items had small effect sizes.
+
+#### Scale-level Effect Sizes
+
+Next We compute scale-level effect sizes again using the **empirical_ES** 
+function in *mirt*. The **mod = model_anchor** argument indicates we want to use 
+the **model_anchor** object we created in the final DIF run, the **DIF = FALSE** 
+argument indicates we want scale-level coefficients and the **plot = FALSE** 
+suppresses plotting.
+
+```{r}
+#| echo: TRUE
+empirical_ES(mod = model_anchor, 
+             DIF = FALSE, 
+             plot = FALSE) 
+```
+
+In this output, we are interested in the ETSSD (expected test score standardized difference) which also is defined as a Cohen’s d effect size. The ETSSD value of 
+-.073 indicates that, on the average, the other race group scores are .073 are 
+standard deviation units below white group scores. This is considered a small 
+effect size.
+
+### Plots
+
+A strength of IRT is the ability to visually examine item and scale 
+characteristics using various plots. These plots display how each item and the 
+total scale relate to the latent trait across trait values. Plots can be 
+extended to visualize both DIF and DTF as follows.
+
+#### Item-level Plots
+
+First, we examine DIF via the **empirical_ES** function using 
+**mod = model_anchor**, **plot = TRUE**, and **as.table = TRUE** arguments.
+
+```{r}
+#| echo: TRUE
+empirical_ES(mod = model_anchor, 
+             plot = TRUE, 
+             as.table = TRUE) 
+
+```
+
+In the above plots, group trace lines are displayed for each item. A way to 
+think about these trace lines is that there is no DIF if the lines completely 
+overlay each other (e.g., Item.4). The further apart the lines are, the more 
+there is DIF. The group trace lines in our plot do not substantially differ 
+(there are some small differences), thus the small ESSD values we saw in the 
+above output.
+
+#### scale-level plot
+
+Next, we examine DTF via the **empirical_ES** function using 
+**mod = model_anchor**, **plot = TRUE**, and **DIF = FALSE** arguments.
+
+```{r}
+#| echo: TRUE
+empirical_ES(mod = model_anchor, 
+             DIF = FALSE, 
+             plot = TRUE)
+```
+
+In the above plot, group trace lines are displayed for the scale. Again. a way 
+to think about these trace lines is that there is no DTF if the lines completely 
+overlay each other. The group trace lines in our plot do not substantially 
+differ, thus the small EESSD values we saw in the above output.
+
+## Conclusions
+
+The primary goal of this vignette was to describe an IRT-based DIF/DTF analysis
+of the Academic Motivation Scale. Our overall conclusion is that the AMS appears 
+to operate the similarly across race groups on both the item level and the scale
+level.
+
+In Stage 1, we computed likelihood ratio tests using an all-other-as-anchors 
+method. Five of the six items were identified as possible DIF items:
+
+- I have a positive attitude towards school
+- I feel I have made the most of my school experiences so far
+- I like the challenges of learning new things in school
+- I feel my school experience is preparing me well for adulthood
+- I have enjoyed my school experiences so far.
+
+One item --- I am confident in my ability to manage my schoolwork --- was 
+identified as a non_DIF item and was then used as an anchor item in the next 
+round of likelihood ratio tests. The five items identified in Stage 1 as DIF 
+items were also identified as DIF items in the second round of LRTs (Stage 2).
+
+Further, the standardized mean difference effect sizes were small. This finding 
+is important because it can be the case that small item differential functioning 
+can accumulate across items and have a pronounced impact on the differential 
+functioning of the scale composed of those items. We did not see evidence of 
+accumulated DIF in our DTF assessment.
+
+An important consequence of determining that the AMS appears to operate 
+similarly for our race groups is that we can have increased confidence that 
+results from statistical procedures are not confounded by DIF/DTF. For example, 
+say we use the scale in a school-wide needs assessment and decide to determine 
+if academic motivation differs for white and other race students by using a 
+t-test of the difference between means. Say we find a statistically significant
+difference between the groups indicating that other race students tend to have 
+higher academic motivation scores, on the average, than white students. Further, 
+we compute a standardized mean difference effect size and find that the 
+difference between groups is both statistically and practically significant. 
+Because of minimal gender DIF/DIF found in this study, we can conclude that the 
+academic motivation difference between race groups is a substantive difference, 
+not an artifact of DIF/DIF.
+
+## References

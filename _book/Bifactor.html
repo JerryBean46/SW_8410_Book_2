@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Jerry Bean">
+
+<title>Bifactor Analysis – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./Reliability.html" rel="next">
+<link href="./DIF_DTF.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./Bifactor.html"><span class="chapter-title">Bifactor Analysis</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Bifactor Analysis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#study-goal" id="toc-study-goal" class="nav-link" data-scroll-target="#study-goal">Study Goal</a>
+  <ul class="collapse">
+  <li><a href="#research-questions" id="toc-research-questions" class="nav-link" data-scroll-target="#research-questions">Research Questions</a></li>
+  </ul></li>
+  <li><a href="#load-packages-and-data-file" id="toc-load-packages-and-data-file" class="nav-link" data-scroll-target="#load-packages-and-data-file">Load Packages and Data File</a></li>
+  <li><a href="#analysis-strategy" id="toc-analysis-strategy" class="nav-link" data-scroll-target="#analysis-strategy">Analysis Strategy</a>
+  <ul class="collapse">
+  <li><a href="#model-fitting" id="toc-model-fitting" class="nav-link" data-scroll-target="#model-fitting">Model Fitting</a></li>
+  <li><a href="#bifactor-indices" id="toc-bifactor-indices" class="nav-link" data-scroll-target="#bifactor-indices">Bifactor Indices</a></li>
+  <li><a href="#omegah" id="toc-omegah" class="nav-link" data-scroll-target="#omegah">OmegaH</a></li>
+  <li><a href="#omegahs" id="toc-omegahs" class="nav-link" data-scroll-target="#omegahs">OmegaHS</a></li>
+  </ul></li>
+  <li><a href="#the-analysis" id="toc-the-analysis" class="nav-link" data-scroll-target="#the-analysis">The Analysis</a>
+  <ul class="collapse">
+  <li><a href="#one-factor-model" id="toc-one-factor-model" class="nav-link" data-scroll-target="#one-factor-model">One-Factor Model</a></li>
+  <li><a href="#bifactor-model" id="toc-bifactor-model" class="nav-link" data-scroll-target="#bifactor-model">Bifactor Model</a></li>
+  <li><a href="#list-and-compare-one-factor-and-bifactor-standardized-loadings" id="toc-list-and-compare-one-factor-and-bifactor-standardized-loadings" class="nav-link" data-scroll-target="#list-and-compare-one-factor-and-bifactor-standardized-loadings">List and Compare One Factor and BiFactor Standardized Loadings</a></li>
+  <li><a href="#examine-bifactor-indices" id="toc-examine-bifactor-indices" class="nav-link" data-scroll-target="#examine-bifactor-indices">Examine Bifactor Indices</a></li>
+  </ul></li>
+  <li><a href="#conclusions" id="toc-conclusions" class="nav-link" data-scroll-target="#conclusions">Conclusions</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-title">Bifactor Analysis</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Author</div>
+    <div class="quarto-title-meta-contents">
+             <p>Jerry Bean </p>
+          </div>
+  </div>
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2">
+<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
+<p>In this chapter, we introduce a powerful method — bifactor analysis — useful for assessing the dimensionality and reliability of measurement tools that have a complicated data structure. The main strength of a bifactor analysis lies in its ability to simultaneously model a general, over-arching factor along side multiple, independent group (aka specific or subscale) factors. Many measurement scales have a structure that can be successfully modeled using bifactor methods. For example, clinical scales frequently are designed to measure both levels of an overall construct and subscales designed to measure more specific dimensions of a potential disorder. For example, the popular Center for Epidemiogical Studies - Depression (CES-D) is a 20 item scale designed to assess a general factor of depression. In addition, the CES-D items are divided into four primary subscales that can also be scored and interpreted:</p>
+<ul>
+<li>Depressed Affect: Measures sad mood, crying, and feelings of loneliness, worthlessness, and fear.</li>
+<li>Somatic Complaints: Evaluates physical and behavioral symptoms such as poor appetite, restless sleep, and lack of energy.</li>
+<li>Positive Affect: Assesses the presence of positive feelings (e.g., happiness, hope, feeling just as good as others). These items are reverse-coded when calculating the total.</li>
+<li>Interpersonal Difficulties: Measures perceived social isolation and whether the respondent feels people are unfriendly or dislike them.</li>
+</ul>
+<p>A bifactor analysis of the CES-D would seek to determine if it is feasible to score the general depression factor and, also, to score each subscale <span class="citation" data-cites="fong_2016">(<a href="#ref-fong_2016" role="doc-biblioref">Fong et al., 2016</a>)</span>.</p>
+<p>Bifactor methods are popular in many applied fields including psychopathology, personality, academic testing, intelligence and cognitive testing, health care outcomes, and in the fields of psychometrics and test development <span class="citation" data-cites="bornovalova_2020 chen_2012 reise_2012">(<a href="#ref-bornovalova_2020" role="doc-biblioref">Bornovalova et al., 2020</a>; <a href="#ref-chen_2012" role="doc-biblioref">Chen et al., 2012</a>; <a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span>. More relevant to our interest, studies have illustrated the utility of bifactor modeling for assessing school climate <span class="citation" data-cites="galvez_2024">(<a href="#ref-galvez_2024" role="doc-biblioref">Gálvez-Nieto et al., 2024</a>)</span>, school engagement <span class="citation" data-cites="stefansson_2016">(<a href="#ref-stefansson_2016" role="doc-biblioref">Stefansson et al., 2016</a>)</span>, adolescent risks and needs assessment <span class="citation" data-cites="strand_2019">(<a href="#ref-strand_2019" role="doc-biblioref">Strand et al., 2019</a>)</span>, student psychological climate <span class="citation" data-cites="frazier_2015">(<a href="#ref-frazier_2015" role="doc-biblioref"><span class="nocase">Frazier et al.</span>, 2015</a>)</span> and child well-being <span class="citation" data-cites="savahl_2023">(<a href="#ref-savahl_2023" role="doc-biblioref">Savahl et al., 2023</a>)</span>.</p>
+<p>Finally, bifactor methods are not new — they have been around for 80 years or so — rather, they have been “rediscovered” and championed as a set of helpful tools to rethink and refine measurement scales <span class="citation" data-cites="reise_2012">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span>. The fact that a bifactor analysis can be developed either using a confirmatory factor analysis (CFA) framework or an item response theory (IRT) framework adds to their flexibility and popularity <span class="citation" data-cites="reise_2012 stucky_2015">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>; <a href="#ref-stucky_2015" role="doc-biblioref">Stucky &amp; Edelen, 2015</a>)</span>.</p>
+</section>
+<section id="study-goal" class="level2">
+<h2 class="anchored" data-anchor-id="study-goal">Study Goal</h2>
+<p>Our goal is to illustrate how a bifactor modeling approach can be helpful addressing an applied measurement problem. We will focus on three scales designed to be used in middle and high school needs assessment surveys and program evaluations. The scales measure the constructs of school connectedness, academic motivation, and academic press (aka academic expectations), all of which have been identified in the literature as indicators of a positive school climate <span class="citation" data-cites="bates_2026">(<a href="#ref-bates_2026" role="doc-biblioref">Bates et al., 2026</a>)</span>.</p>
+<p>The scales and items are listed as follows:</p>
+<p><strong>School Connectedness</strong></p>
+<ol type="1">
+<li>I feel close to people at my school</li>
+<li>I am happy to be at my school</li>
+<li>I feel like I am a part of my school</li>
+<li>I feel safe at my school</li>
+<li>In general, I am proud to be a student at my school</li>
+</ol>
+<p><strong>Academic Efficacy</strong></p>
+<ol type="1">
+<li>I have a positive attitude toward school</li>
+<li>I am performing to the best of my ability in school</li>
+<li>I feel I have made the most of my school experiences so far</li>
+<li>I like the challenges of learning new things in school</li>
+<li>I am confident in my ability to manage my school work</li>
+<li>I feel my school experience is preparing me well for adulthood</li>
+</ol>
+<p><strong>Academic Press</strong></p>
+<ol type="1">
+<li>My school sets high standards for academic performance for all students</li>
+<li>Students at my school respect others who get good grades</li>
+<li>Students at school try hard to improve their school work</li>
+<li>Students at school believe they can achieve the academic goals that have been set for them</li>
+<li>My time at school is organized to help me do my best in my classes</li>
+<li>Decisions at my school always focus on what is best for learning</li>
+</ol>
+<p>The response scale for all items is <em>Strongly disagree</em> (1), <em>Disagree</em> (2), <em>Can’t decide</em> (3), <em>Agree</em> (4), and <em>Strongly agree</em> (5).</p>
+<section id="research-questions" class="level3">
+<h3 class="anchored" data-anchor-id="research-questions">Research Questions</h3>
+<p>In this example, we plan to rethink the traditional way these scales have been analyzed and scored. Using bifactor modeling techniques, we explore three questions/hypotheses about the scales that may have implications for alternative views of scale scoring and use in practice:</p>
+<ol type="1">
+<li>Is there a <strong>general factor</strong> that runs across the scales? Because the scales are designed as measures of a school climate construct, our hypothesis is that there is a meaningful general factor underlying the scale set.</li>
+<li>Can we re-think our concept of the <strong>reliability</strong> of the scales? For example, does our assessment of scale reliability change when using <strong>model-based reliability coefficients</strong> vs.&nbsp;using the traditional <strong>coefficient alpha</strong> that has been used historically?</li>
+<li>Are there <strong>revised scoring implications</strong> for the scales? More specifically, does <strong>bifactor model-based reliability</strong> change how we approach the traditional scoring rules used for the scales?</li>
+</ol>
+</section>
+</section>
+<section id="load-packages-and-data-file" class="level2">
+<h2 class="anchored" data-anchor-id="load-packages-and-data-file">Load Packages and Data File</h2>
+<p>For this analysis we use IRT bifactor methods as implemented in the <em>mirt</em> package <span class="citation" data-cites="chalmers_2012">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>)</span>. In addition, we use the <em>BifactorIndicesCalculator</em> <span class="citation" data-cites="dueber_2025">(<a href="#ref-dueber_2025" role="doc-biblioref">Dueber, 2025</a>)</span> package which is designed to compute the various bifactor indices we discuss below. We load the packages with the following commands:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mirt)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(BifactorIndicesCalculator)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>The data for our example came from 918 middle and high school students. We read the data file as follows:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"bifactor.csv"</span>, </span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>                 <span class="at">sep=</span><span class="st">","</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</section>
+<section id="analysis-strategy" class="level2">
+<h2 class="anchored" data-anchor-id="analysis-strategy">Analysis Strategy</h2>
+<p>We structure our analysis strategy following recommendations by <span class="citation" data-cites="li_2025">Li &amp; Savalei (<a href="#ref-li_2025" role="doc-biblioref">2025</a>)</span>, <span class="citation" data-cites="reise_2018">Reise et al. (<a href="#ref-reise_2018" role="doc-biblioref">2018</a>)</span>, and <span class="citation" data-cites="rodriguez_2016a">Rodriguez et al. (<a href="#ref-rodriguez_2016a" role="doc-biblioref">2016a</a>)</span>.</p>
+<section id="model-fitting" class="level3">
+<h3 class="anchored" data-anchor-id="model-fitting">Model Fitting</h3>
+<p>As a first step in our analysis, we fit a <em>one-factor model</em> to all items. This model is a ‘baseline’ that gives us a sense about how all the items load on a general factor and how well that model fits the data. Factor loading results from this model are also used in model comparisons and in bifactor indices calculations.</p>
+<p>The second model we fit is a <em>restricted bifactor model</em>. This model specifies that the covariance among a set of item responses can be accounted for by a single general factor that reflects the common variance running among all items and a set of group factor (sometimes referred to as specific factors) that reflect additional variance attributed to each group factor. It is assumed that the general factors and group factors are all orthogonal (uncorrelated). This orthogonality allows for a partitioning of variance that is necessary in the computation of bifactor indices discussed below.</p>
+<p>Following suggestions of <span class="citation" data-cites="maydeu_2015">Maydeu-Olivares (<a href="#ref-maydeu_2015" role="doc-biblioref">2015</a>)</span>, we assess the overall fit of both models using two indices: root mean square error of approximation (RMSEA) and standardized root mean square residual (SRMR). The RMSEA is computed from the M2* limited information fit statistic for ordinal data <span class="citation" data-cites="cai_2013">(<a href="#ref-cai_2013" role="doc-biblioref">Cai &amp; Hansen, 2013</a>)</span> (it is like a chi-square). RMSEA values ≤ .08 are generally taken to indicate adequate fit, while values ≤ .05 indicate a close model fit. The SRMR is a measure of the difference between actual correlations of items and model-implied correlations with smaller values indicating closer model-data fit. SRMR values ≤. .05 generally suggest an adequately fitted model.</p>
+</section>
+<section id="bifactor-indices" class="level3">
+<h3 class="anchored" data-anchor-id="bifactor-indices">Bifactor Indices</h3>
+<p>Once a plausible bifactor model has been fit, a number of important indices are available to assist in informing our research questions <span class="citation" data-cites="reise_2012 rodriguez_2016a">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>; <a href="#ref-rodriguez_2016a" role="doc-biblioref">Rodriguez et al., 2016a</a>)</span>. We discuss them in some detail in the context of our research questions as follows:</p>
+<p><strong>Question 1. Is there a general factor that runs across the scales?</strong></p>
+<p><strong>Explained common variance (ECV):</strong> The ECV index expresses the percent of common variance explained by the general factor in a bifactor model; it is a unidimensionality index that is directly related to the strength of the general factor.</p>
+<p>The ECV equation is:</p>
+<p><span class="math display">\[
+\text{ECV} = \frac{\sum_{i=1}^{p} \lambda_{i, \text{general}}^2}{\sum_{i=1}^{p}
+\sum_{k=1}^{m} \lambda_{i, k}^2}
+\]</span></p>
+<p>where the numerator represents the total common variance attributable to the general factor and the denominator represents both general factor common variance and common variance attributable to group factors (in our case the three subscales). Thus, the ECV is expressed as the proportion of common variance attributable to the general factor with higher values indicating a stronger general factor.</p>
+<p><strong>Percent of Uncontaminated Correlations (PUC):</strong> The PUC index is used in conjunction with the ECV index to further assess dimensionality. The PUC measures the proportion of item-to-item correlations in a scale that are influenced by only one latent source (the general factor) without being “contaminated” by multidimensionality (group/specific factors). Higher values for the PUC indicate that a higher percentage of correlations are not contaminated by the correlations that measure both the general and group factors.</p>
+<p>The PUC equation is:</p>
+<p><span class="math display">\[
+PUC = 1 - \frac{\sum_{j=1}^{k} \frac{p_j (p_j - 1)}{2}}{\frac{p (p - 1)}{2}}
+\]</span> where <span class="math inline">\(p\)</span> is the total number of items in the scale, <span class="math inline">\(p_{j}\)</span> is the number of items that load on a specific group factor <span class="math inline">\(j\)</span>, <span class="math inline">\(k\)</span> is the total number of group factors, <span class="math inline">\(\frac{p(p-1)}{2}\)</span> represents the total number of unique item correlations, and <span class="math inline">\(\frac{p_{j}(p_{j}-1)}{2}\)</span> represents the number of correlations confounded (“contaminated”) by multidimensionality. Subtracting the right side value from 1 gives the proportion of uncontaminated correlations.</p>
+<p><strong>Average Relative Parameter Bias (APRB):</strong> The APRB helps determine how much the estimated general item factor loadings are influenced by the inclusions of group factors in a bifactor model compared to a simpler unidimensional model. It is computed by taking the difference between an item’s loading on the general factor in a bifactor model and the item’s loading on the unidimensional model, then dividing that difference by the general factor loading. The APRB is that difference averaged over all items.</p>
+<p>The ARPB equation is:</p>
+<p><span class="math display">\[
+ARPB = \frac{1}{k} \sum_{i=1}^{k} \left| \frac{\lambda_{i(uni)} - \lambda_{i(gen)}}{\lambda_{i(gen)}} \right|
+\]</span></p>
+<p>where <span class="math inline">\(\lambda _{i(uni)}\)</span> is the item’s loading in the unidimensional model, <span class="math inline">\(\lambda _{i(gen)}\)</span> is the general factor loading of that item in the bifactor model, and <span class="math inline">\(k\)</span> = total number of items.</p>
+<p><strong>2. Can we re-think our concept of the reliability of the scales?</strong></p>
+<p>Bifactor analysis <span class="citation" data-cites="reise_2012">(<a href="#ref-reise_2012" role="doc-biblioref">Reise, 2012</a>)</span> popularized model-based reliability by providing a framework to estimate the unique internal consistency of both the general factor and group factors simultaneously <span class="citation" data-cites="reise_2013">(<a href="#ref-reise_2013" role="doc-biblioref">Reise et al., 2013</a>)</span>. <em>OmegaH</em> and <em>OmegaHS</em> are reliability indices.</p>
+</section>
+<section id="omegah" class="level3">
+<h3 class="anchored" data-anchor-id="omegah">OmegaH</h3>
+<p>Omega hierarchical measures the amount of variance in observed scores that is accounted for by the general factor after controlling for the variance explained by the group/specific factors. It also can be interpreted as the portion of true score variance solely due to the general construct. A value of 0.80, for instance, implies that 80% of the variance in the total scale score is accounted for by the general factor, and not the specific group factors or measurement error.</p>
+<p>The following equation shows how <span class="math inline">\(\omega\)</span>-hierarchical is computed once a model has been fitted.</p>
+<p><span class="math display">\[
+\omega_H = \frac{(\sum \lambda_{general})^2}{(\sum \lambda_{general})^2 +
+(\sum \lambda_{SC})^2 + \sum \lambda_{AE})^2 + \sum \lambda_{AP})^2 + \sum (1 - h_i^2)}
+\]</span> The components of the equation are defined as follows:</p>
+<ul>
+<li><p>The numerator term <span class="math inline">\({(\sum \lambda_{general})^2}\)</span> is the sum of the general factor loadings squared. It represents the general score variance explained as a function of the item factor loadings.</p></li>
+<li><p>The denominator term <span class="math inline">\({(\sum\lambda_{general})^2 +
+(\sum \lambda_{SC})^2 + \sum \lambda_{AE})^2 + \sum \lambda_{AP})^2 +
+\sum (1 - h_i^2)}\)</span> is the sum of the general factor loadings squared, group factor loadings squared, and the sum of the error (1 - communality).</p></li>
+</ul>
+</section>
+<section id="omegahs" class="level3">
+<h3 class="anchored" data-anchor-id="omegahs">OmegaHS</h3>
+<p>Omega hierarchical subscale coefficients represent the proportion of subscale score variance attributable to a specific group factor, after removing variance explained by the general factor. It indicates if a subscore has enough unique, reliable variance to be useful beyond the total score.</p>
+<p>The following equation shows how omega hierarchical subscale is computed once a model has been fitted.</p>
+<p><span class="math display">\[
+\omega_{HS} = \frac{(\sum_{i=1}^{k} \lambda_{\text{group}})^2}{(\sum_{i=1}^{k}  
+\lambda_{general})^2 + (\lambda_{\text{group}})^2 + \sum_{i=1}^{k} \sum (1 - h_i^2)}
+\]</span></p>
+<p>The components of the equation are defined as follows (note: this equation is for each group):</p>
+<ul>
+<li><p>The numerator term <span class="math inline">\({(\sum_{i=1}^{k} \lambda_{, \text{group}})^2}\)</span> is the sum of the group factor loadings squared. It represents the score variance for that group explained as a function of the item factor loadings.</p></li>
+<li><p>The denominator term <span class="math inline">\({(\sum \lambda_{general})^2 + (\sum \lambda_{group})^2 + \sum (1 - h_i^2)}\)</span> is the sum of the group factor loadings squared and the sum of the group error (1 - communality).</p></li>
+</ul>
+</section>
+</section>
+<section id="the-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="the-analysis">The Analysis</h2>
+<p>The path diagram guiding our primary data analysis plan is shown in Figure 1. Individual measured items are listed in rectangles, whereas constructs (factors) are shown in ellipses. From a bifactor perspective, the important part of this illustration is that item responses are influenced by two sources –— a general construct and a group construct to which an item belongs. For example, a student’s response to Item Connect.1 (“I feel close to people at my school”) is influenced by both the general school climate construct and the group school connectedness construct as indicated by the two arrows coming into the School Connectedness (SC) Connect.1 rectangle.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="bifactor_model.png" class="img-fluid figure-img" style="width:75.0%"></p>
+<figcaption>Figue 1. Path Diagram for the Bifactor Model</figcaption>
+</figure>
+</div>
+<p>To test whether the items measure the group construct to which they were attached (e.g., academic motivation) as well as the general school climate construct, we examine and compare both a one-factor model (where each item loads on only one general factor) and a bifactor model (where each item loads on both the general factor and one group factor).</p>
+<section id="one-factor-model" class="level3">
+<h3 class="anchored" data-anchor-id="one-factor-model">One-Factor Model</h3>
+<p>We start our analysis by running a one-factor model using the following <em>mirt</em> syntax:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>uni.mod <span class="ot">&lt;-</span> <span class="fu">mirt</span>(<span class="at">data =</span> data, </span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>                <span class="at">model =</span> <span class="dv">1</span>, </span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>                <span class="at">verbose =</span> <span class="cn">FALSE</span>, </span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>                <span class="at">itemtype =</span> <span class="st">'graded'</span>, </span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>                <span class="at">SE =</span> <span class="cn">FALSE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>Next, we call for model fit indices:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">M2</span>(uni.mod, </span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>   <span class="at">type =</span> <span class="st">"M2*"</span>, </span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>   <span class="at">QMC =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       M2 df p RMSEA RMSEA_5 RMSEA_95 SRMSR   TLI   CFI
+stats 293 68 0  0.06   0.053    0.067 0.104 0.911 0.929</code></pre>
+</div>
+</div>
+<p>Our obtained coefficients of RMSEA = .060 and SRMSR = .104 present a mixed picture about this model. Although the RMSEA value is well within acceptable cutoff boundaries, the SRMSR value does not meet a recommended cutoff. However, technically a model is not acceptable if any major fit index falls outside the recommended range. Despite the fact that this is not a good fitting moel, it is important in the next few steps.</p>
+</section>
+<section id="bifactor-model" class="level3">
+<h3 class="anchored" data-anchor-id="bifactor-model">Bifactor Model</h3>
+<p>The following <em>mirt</em> syntax runs a bifactor model:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>specific <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">1</span>,<span class="dv">1</span>,</span>
+<span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a>              <span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,<span class="dv">2</span>,</span>
+<span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>              <span class="dv">3</span>,<span class="dv">3</span>,<span class="dv">3</span>,<span class="dv">3</span>,<span class="dv">3</span>,<span class="dv">3</span>)</span>
+<span id="cb6-4"><a href="#cb6-4" aria-hidden="true" tabindex="-1"></a>bi.mod <span class="ot">&lt;-</span> <span class="fu">bfactor</span>(<span class="at">data =</span> data, </span>
+<span id="cb6-5"><a href="#cb6-5" aria-hidden="true" tabindex="-1"></a>                  <span class="at">model =</span> specific, </span>
+<span id="cb6-6"><a href="#cb6-6" aria-hidden="true" tabindex="-1"></a>                  <span class="at">verbose =</span> <span class="cn">FALSE</span>, </span>
+<span id="cb6-7"><a href="#cb6-7" aria-hidden="true" tabindex="-1"></a>                  <span class="at">itemtype =</span> <span class="st">'graded'</span>, </span>
+<span id="cb6-8"><a href="#cb6-8" aria-hidden="true" tabindex="-1"></a>                  <span class="at">SE =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<p>We call for our bifactor model fit indices:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits=</span><span class="dv">3</span>)</span>
+<span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="fu">M2</span>(bi.mod, </span>
+<span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>   <span class="at">type =</span> <span class="st">"M2*"</span>, </span>
+<span id="cb7-4"><a href="#cb7-4" aria-hidden="true" tabindex="-1"></a>   <span class="at">QMC =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>       M2 df p RMSEA RMSEA_5 RMSEA_95 SRMSR   TLI  CFI
+stats 114 51 0 0.037   0.028    0.046 0.051 0.967 0.98</code></pre>
+</div>
+</div>
+<p>Our obtained coefficients of RMSEA = .037 and SRMSR = .051 both suggest that this is an acceptably fitting model.</p>
+</section>
+<section id="list-and-compare-one-factor-and-bifactor-standardized-loadings" class="level3">
+<h3 class="anchored" data-anchor-id="list-and-compare-one-factor-and-bifactor-standardized-loadings">List and Compare One Factor and BiFactor Standardized Loadings</h3>
+<p>In the next step in the process, one-factor and bifactor model comparisons can be substantively informed by an examination of factor loadings <span class="citation" data-cites="li_2025">(<a href="#ref-li_2025" role="doc-biblioref">Li &amp; Savalei, 2025</a>)</span>. Loadings provide granular insights into factor-item relations.</p>
+<section id="a-quick-aside-on-variance-partitionng-and-factor-orthogonality" class="level4">
+<h4 class="anchored" data-anchor-id="a-quick-aside-on-variance-partitionng-and-factor-orthogonality">A Quick Aside on Variance Partitionng and Factor Orthogonality</h4>
+<p>Before we start an examination of loadings, however, we should present a brief discussion about variance partitioning. This is a strength of bifactor modeling and is a product of the orthogonality of factors in a bifactor model. Orthogonality is the assumption that the general factor and the group factors are completely uncorrelated (statistically independent). This restriction allows the model to clearly separate and quantify how much unique variance in an item is driven by the general factor versus the item’s group factor.</p>
+<p>We illustrate this at the item level. For a standardized item <span class="math inline">\(i\)</span>, its total variance can be partitioned as follows:</p>
+<ol type="1">
+<li><em>General Factor Variance:</em> The proportion of variance explained by the overarching, construct-wide factor. This is calculated as the square of the standardized loading on the general factor (<span class="math inline">\(\lambda_{general}^2\)</span>).</li>
+<li><em>Specific Factor Variance:</em> The proportion of variance uniquely captured by the group (or subscale) to which the item belongs, controlling for the general factor. This is calculated as the square of the standardized loading on the group factor (<span class="math inline">\(\lambda_{group}^2\)</span>).</li>
+<li><em>Measurement Error:</em> The remaining variance not accounted for by any of the latent factors. This represents unreliability and unique item variance, calculated as <span class="math inline">\(1 - (\lambda_{general}^2 + \lambda_{group}^2)\)</span>.</li>
+</ol>
+<p>The formula for the total variance of an item as a sum of constituent parts is:</p>
+<p><span class="math display">\[
+\small \text{Total Variance} = \lambda_{general}^2 + \lambda_{group}^2 +
+(1 - \lambda_{general}^2 + \lambda_{group}^2) = 1.0
+\]</span></p>
+<p>To find out exactly what proportion of an item’s variance comes from the general factor, its associated group factor, and error, the above formula, when applied to the item Connect.1, is instructive (see factor loading output below):</p>
+<p><span class="math display">\[
+\small \text{Connect.1 Total Variance} = .629^2 + .435^2 + .415 = 1.0
+\]</span> Following through with the math, you get:</p>
+<p><span class="math display">\[
+\small \text{Connect.1 Total Variance} = .396 + .189 + .415 = 1.0
+\]</span> where .396 is the variance accounted for by the general factor, .189 is the variance accounted for by the group factor, and .415 is the remaining or error variance.</p>
+</section>
+<section id="factor-loadings" class="level4">
+<h4 class="anchored" data-anchor-id="factor-loadings">Factor Loadings</h4>
+<p>Factor loading estimates for the both models are shown below.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>combined_loadings <span class="ot">&lt;-</span> <span class="fu">round</span>(combined_loadings, <span class="dv">3</span>)</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a><span class="fu">print</span>(combined_loadings, <span class="at">zero.print =</span> <span class="st">"."</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>           One-Factor General Connectedness Efficacy Press
+Connect.1       0.721   0.629         0.435        .     .
+Connect.2       0.853   0.754         0.569        .     .
+Connect.3       0.808   0.717         0.450        .     .
+Connect.4       0.673   0.606         0.310        .     .
+Connect.5       0.860   0.790         0.446        .     .
+Efficacy.1      0.657   0.632             .    0.424     .
+Efficacy.2      0.542   0.514             .    0.591     .
+Efficacy.3      0.635   0.598             .    0.416     .
+Efficacy.4      0.549   0.521             .    0.485     .
+Efficacy.5      0.542   0.498             .    0.641     .
+Efficacy.6      0.786   0.818             .    0.135     .
+Press.1         0.694   0.669             .        . 0.367
+Press.2         0.615   0.524             .        . 0.509
+Press.3         0.679   0.554             .        . 0.724
+Press.4         0.692   0.573             .        . 0.662
+Press.5         0.747   0.744             .        . 0.246
+Press.6         0.732   0.720             .        . 0.355</code></pre>
+</div>
+</div>
+<p>Focusing first on the “One-factor” coefficients and using a cutoff of <span class="math inline">\(\geq\)</span> .50 <span class="citation" data-cites="li_2025">(<a href="#ref-li_2025" role="doc-biblioref">Li &amp; Savalei, 2025</a>)</span>, all items had a substantive relationship with the school climate construct. The item with the lowest loading (.542) was Efficacy.2 (“I am performing to the best of my ability in school”) and the item with the highest loading (.860) was Connect.5 (“In general, I am proud to be a student at my school”). All-in-all, despite the fact that the one-factor model was not a good fitting model, item factor loadings were acceptable.</p>
+<p>Turning to the “General” bifactor loadings, a similar picture obtains. Although the loadings were slightly smaller compared to the One-factor loadings, all but one for item Efficacy.5 (= .498) was <span class="math inline">\(\leq\)</span> .50. The largest general factor loading = .818) was for item Efficacy.6 (“I feel my school experience is preparing me for adulthood”).</p>
+<p>Next, after controlling for the general factor, the loadings on group factors were generally quite good (using a recommended minimal loading cutoff of <span class="math inline">\(\geq\)</span> .30). Keep in mind that these loadings represent residual variance, that is, variance shared after general factor variance has been accounted for. It is generally expected that group factors will smaller than general factor loadings, although in our case there are some exceptions (Efficacy.5, for example, has a general factor loading =.498 and a group factor loading = .641; Press.4 and Press.5 show a similar pattern). These high factor loadings indicate that the group constructs are plausible even after the effects of the general factor have been partialled out. There is one loading pattern that is an exception. Although the item Efficacy.6 group loading (=.135) is small, its loading on the general factor is the largest General factor loading (again = .818). This means that most of the variance accounted for in item Efficacy.6 can be attributed to the general factor and very little can be attributed to the group factor.</p>
+<p>After examining our factor loadings, our conclusion is that using a cutoff of .50, all items had a substantive relationship with the school climate construct (as indicated by both the One-factor and General factor loadings). Also, using a cutoff of &gt; .30, loadings on the group factors were acceptable for school connectedness, for motivation (except for Efficacy.6 as we discussed above), and for academic press (except for Press.5).</p>
+</section>
+</section>
+<section id="examine-bifactor-indices" class="level3">
+<h3 class="anchored" data-anchor-id="examine-bifactor-indices">Examine Bifactor Indices</h3>
+<p>Finally, we examine important bifactor indices that will help us answer our research questions.</p>
+<section id="model-level-indices" class="level4">
+<h4 class="anchored" data-anchor-id="model-level-indices">Model level Indices</h4>
+<p>Our first research question is:</p>
+<ol type="1">
+<li>Is there a <strong>general factor</strong> that runs across the scales?</li>
+</ol>
+<p>The three indices that help us answer the first question are ECV.G (explained common variance for the general factor), PUC (percent of uncontaminated correlations), and OmgeaH.G (OmegaH for the general factor). We use the following recommended cutoffs <span class="citation" data-cites="reise_2013">(<a href="#ref-reise_2013" role="doc-biblioref">Reise et al., 2013</a>)</span> to decide if the scale items are essentially unidimensional (the indices and their computational formulas are discussed above). These authors suggest that when the PUC is lower than .80, an ECV value &gt; .60 and an OmegaH value &gt; .70 can serve as cutoffs to decide if the general factor in a bifactor model can be treated as essentially unidimensional. Also, an ARPB index &lt; .10 can be factored into our dimensionality determination. Recall that the APRB is a measure of the average difference between general factor loadings and unidimensional factor loadings; it quantifies how much the loadings are biased if we ignore the group factors.</p>
+<p>Model level output from the <em>bifactorIndices</em> package are:</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits=</span><span class="dv">3</span>)</span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>bi.indices<span class="sc">$</span>ModelLevelIndices </span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   ECV.G      PUC  Omega.G OmegaH.G     ARPB 
+  0.6446   0.7059   0.9586   0.8177   0.0944 </code></pre>
+</div>
+</div>
+<p>The obtained values:</p>
+<ul>
+<li>ECV.G = .645 indicates that the general factor explains 65% of the common variance</li>
+<li>PUC = .706 indicates that 71 percent of the item correlations are uncontaminated by measuring both general and group factors</li>
+<li>OmegaH = .818 indicates that 82 percent of the variance in the total score is true score variance (attributable to the general latent variable)</li>
+<li>ARPB = .094 falls in the range of acceptable bias.</li>
+</ul>
+<p>Taken together and using recommended cutoff noted above, our obtained model level indices support the argument that our three scales measure a general factor in common (that it is unidimensional).</p>
+</section>
+<section id="factor-level-indices" class="level4">
+<h4 class="anchored" data-anchor-id="factor-level-indices">Factor Level Indices</h4>
+<p>Our second research question is:</p>
+<ol start="2" type="1">
+<li>Can we re-think our concept of the <strong>reliability</strong> of the scales? Does our view of scale reliability change when using model-based coefficients?</li>
+</ol>
+<p>We start the discussion of this question by reporting coefficient alpha (<span class="math inline">\(\alpha\)</span>) for each scale. Alpha is a traditional measure of internal consistency reliability and is the method used most often in applied uses of the scales.</p>
+<ul>
+<li>School Connectedness: <span class="math inline">\(\alpha\)</span> = .870</li>
+<li>Academic Efficacy: <span class="math inline">\(\alpha\)</span> = .823</li>
+<li>Academic Press: <span class="math inline">\(\alpha\)</span> = .861</li>
+</ul>
+<p>Recall that <span class="math inline">\(\alpha\)</span> is an index indicating how well a group of questions measures a single, overall concept. It can be interpreted as representing the proportion of variance in a scale that is attributable to true underlying differences between respondents, rather than random measurement error.</p>
+<p>For example, the obtained <span class="math inline">\(\alpha\)</span> = .87 for the school connectedness scale can be interpreted as indicating that 87% of the differences in student scores reflect actual differences in their true scores. The remaining 13% is due to random noise (e.g., guessing, fatigue, or poorly worded questions. Similarly, the obtained <span class="math inline">\(\alpha\)</span> = .82 for academic efficacy can be interpreted as indicating that 82% of the true score variance reflects student differences, whereas 18% is measurement error. Finally, the obtained <span class="math inline">\(\alpha\)</span> = .86 for academic press can be interpreted as indicating that 86% of the true score variance reflects student differences, whereas 14% is measurement error. Using a cutoff of .70 as representing an acceptable level of reliability, we conclude that items for each scale are internally consistent.</p>
+<p>We now turn our attention to the model-based reliability indices shown in the following output. To answer question 2, we focus on the OmegaH column using the following guide for rows: G is <span class="math inline">\(\omega_H\)</span> for the general factor; S1 is <span class="math inline">\(\omega_{HS}\)</span> for the school connectedness scale; S2 <span class="math inline">\(\omega_{HS}\)</span> for the academic efficacy scale; and S3 is <span class="math inline">\(\omega_{HS}\)</span> for the academic press scale.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>bi.indices<span class="sc">$</span>FactorLevelIndices</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>   ECV_SS ECV_SG ECV_GS Omega OmegaH     H    FD
+G   0.645 0.6446  0.645 0.959  0.818 0.933 0.936
+S1  0.290 0.0916  0.710 0.918  0.262 0.569 0.806
+S2  0.382 0.1238  0.618 0.892  0.322 0.665 0.828
+S3  0.388 0.1399  0.612 0.917  0.334 0.722 0.878</code></pre>
+</div>
+</div>
+<p>When interpreting these indices, keep in mind that they are a product of the orthogonality of the scales. Thus,</p>
+<ul>
+<li><em><span class="math inline">\(\omega_H\)</span></em> represents the proportion of variance in the total score that is attributable to the general factor alone.</li>
+<li>Each <em><span class="math inline">\(\omega_{HS}\)</span></em> represents the proportion of variance in a specific subscale score attributed solely to the targeted group factor, after controlling for the general factor.</li>
+</ul>
+<p>Starting first with <em><span class="math inline">\(\omega_H\)</span></em>, recall that it measures the amount of true score variance in observed scores that is accounted for by the general factor after controlling for the variance explained by the group/specific factors. Our obtained value of .818 indicates that 82% of the variance in the total scale score is accounted for by the general factor, and not the specific group factors or measurement error. Another way of interpreting our finding is to say that our <span class="math inline">\(\omega_H\)</span> index indicates that 82% of the reliable variance in the total score is due specifically to the general school climate factor, independent of the variance contributed by the specific subscale factors. This is a higher-is-better index where a recommended cutoff of <span class="math inline">\(\geq\)</span> .80 indicates that the general factor is a reliable factor (we discussed this above in Question 1).</p>
+<p>Next we examine each of the <span class="math inline">\(\omega_{HS}\)</span> coefficients for the group factors. These coefficients are residualized — each represents the proportion of reliable variance in the group score after the general factor variance has been partialed out. Because they are based on residuals, <span class="math inline">\(\omega_{HS}\)</span> values tend to be smaller and thus cutoff recommendations tend to be smaller. For example, a cutoff of <span class="math inline">\(\geq\)</span> .30 indicates that the group factor explains a meaningful amount of unique reliable variance and can be considered to have “added value”, whereas a value between .20 - .30 suggests that a group factor provides some localized information, but should be interpreted with caution, usually in conjunction with the general factor <span class="citation" data-cites="smits_2015">(<a href="#ref-smits_2015" role="doc-biblioref">Smits et al., 2015</a>)</span>. We need to add here that recommendations in the literature about subscale cutoffs is quite variable and appears to depend on the type of (or purpose for) use. Our cutoffs are at the low end of the recommendation spectrum.</p>
+<p>Two of our group factors have a value of <span class="math inline">\(\omega_{HS}\)</span> &gt; .30 — Academic Efficacy ( = .322) and Academic Press (= .334). This suggests that these scales have meaning over and above the general school climate construct. The coefficient for School Connectedness (= .262) falls into the “interpret with caution” category. All-in-all, these are positive findings. In many bifactor applications, <span class="math inline">\(\omega_{HS}\)</span> &lt; .20 values are common, which can create interpretation challenges.</p>
+<p>In addition, the coefficients in the Omega column of the above table are are model-based equivalents of coefficient alpha. Like alpha, they are “composite” reliability indices where composite means they measure the overall reliability of a set of items rather than the reliability of a single item.</p>
+<p>The coefficients for each scale are:</p>
+<ul>
+<li>School Connectedness: <span class="math inline">\(\alpha\)</span> = .870; <span class="math inline">\(\omega\)</span> = .910;</li>
+<li>Academic Efficacy: <span class="math inline">\(\alpha\)</span> = .823; <span class="math inline">\(\omega\)</span> = .892)</li>
+<li>Academic Press: <span class="math inline">\(\alpha\)</span> = .861; <span class="math inline">\(\omega\)</span> = .917</li>
+</ul>
+<p>You will note that the coefficients are ‘in the same ballpark’. The key difference between them is due to how they are computed. Alpha uses item and scale variances in its computation. Omega is based on a factor analytic approach, and uses factor loadings to estimate the variance components needed to estimate reliability. The general consensus is that because it is model-based, Omega provides a more accurate, robust, and realistic estimate.</p>
+<p>Finally, the answer to question 2 — Can we re-think our concept of the reliability of our scales? — is relatively straight-forward. If we focus on coefficient alpha (or Omega, for that matter), our conclusion is that because each of the reliability coefficients exceed a <span class="math inline">\(\geq\)</span> .70 cutoff, the individual scales can be considered as reliable. However, that picture changes if we look at reliability in the bifactor context. What we discover is that we have strong general factor that accounts for 82% of the observed total score variance that is true score variance. It is a reliable general factor. Once the true score variance attributed to the general factor is accounted for, individual group true score reliability is attenuated. We see that in the smaller <span class="math inline">\(\omega_{HS}\)</span> coefficients.</p>
+</section>
+<section id="item-level-indices" class="level4">
+<h4 class="anchored" data-anchor-id="item-level-indices">Item Level Indices</h4>
+<p>Finally, we use an an index — item-level explained common variance (I-ECV) — to identify items that are predominantly influenced by the general factor with little group factor influence <span class="citation" data-cites="stucky_2015">(<a href="#ref-stucky_2015" role="doc-biblioref">Stucky &amp; Edelen, 2015</a>)</span>. Specifically, the I-ECV measures the proportion of an item’s common variance explained by the general factor, relative to its group factor.</p>
+<p>The formula for the I-ECV is:</p>
+<p><span class="math display">\[\text{I-ECV}_j = \frac{\lambda_{Gj}^{2}}{\lambda_{Gj}^{2} + \sum_{s=1}^{m}\lambda_{sj}^{2}}\]</span></p>
+<p>where the numerator <span class="math inline">\(\lambda_{Gj}^{2}\)</span> is the item factor loading on the general factor squared, and the denominator $<em>{Gj}^{2} + </em>{s=1}<sup>{m}_{sj}</sup>{2} and <span class="math inline">\(\lambda_{Gj}^{2} + \sum_{s=1}^{m}\lambda_{sj}^{2}\)</span> is the item factor loading on the general factor plus the sum of squared factor loadings for the other items in the group.</p>
+<p>The I-ECV has a couple of uses. First, it flags items that appear to predominantly measure the general factor, but do not appear to be a measure of their group factor in any substantive way. Second, results from the I-ECV analysis can inform the construction of a shorter scale that can be used as a proxy for the full scale <span class="citation" data-cites="stucky_2015">(<a href="#ref-stucky_2015" role="doc-biblioref">Stucky &amp; Edelen, 2015</a>)</span>.</p>
+<div class="cell">
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">digits =</span> <span class="dv">3</span>)</span>
+<span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>bi.indices<span class="sc">$</span>ItemLevelIndices</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>            IECV RelParBias
+Connect.1  0.677    0.14617
+Connect.2  0.637    0.13245
+Connect.3  0.717    0.12763
+Connect.4  0.793    0.11049
+Connect.5  0.759    0.08845
+Efficacy.1 0.690    0.04039
+Efficacy.2 0.430    0.05420
+Efficacy.3 0.675    0.06116
+Efficacy.4 0.536    0.05420
+Efficacy.5 0.377    0.08856
+Efficacy.6 0.974    0.03811
+Press.1    0.768    0.03770
+Press.2    0.515    0.17346
+Press.3    0.370    0.22460
+Press.4    0.429    0.20744
+Press.5    0.902    0.00441
+Press.6    0.804    0.01608</code></pre>
+</div>
+</div>
+<p>Using a recommended cutoff value of .85 <span class="citation" data-cites="stucky_2015">(<a href="#ref-stucky_2015" role="doc-biblioref">Stucky &amp; Edelen, 2015</a>)</span>, two items have non-trivial I-ECV values: Efficacy.6 (= .974) and Press.5 (= .902). We saw evidence of these high I-EVC values in the group factor loadings for each item where Efficacy.6 = .135 and Press.5 = .246. Because of the dominance of the variance accounted for by the general factor in these items, they should probably be excluded from group scale scores.</p>
+<p>A second helpful item level index is the item relative parameter bias (I-RPB). The I-RPB compares an item’s loading on the general factor to its loading on the unidimensional model.</p>
+<p>The formula for the I-RPB is:</p>
+<p><span class="math display">\[ \text{I-RPB} = \frac{\lambda_{uni} - \lambda_{gen}}{\lambda_{gen}} \]</span> Where <span class="math inline">\(\lambda_{uni}\)</span> is the standardized factor loading in the unidimensional solution, and <span class="math inline">\(\lambda_{gen}\)</span> is the general factor loading in the bifactor solution. The I-RPB tells you the exact distortion for a specific item; if an item’s loading changes significantly when going from the bifactor model to the unidimensional model it has high bias.</p>
+<p>We can see the relationship between unidimensional and general factor loadings and the I-RPB. The loadings for Press.5 for the unidimensional model is .747 and is .744 on the general factor. Using the above equation, the I-RPB for this item is a very small .004. The difference between the Press.3 unidimensional loading of .692 and the general factor loading of .554 is quite large, resulting in a high I-RPB of .225. The suggested cutoff for an acceptable I-RPB is ≤ .15, which implies that the differences between loadings is slight meaning that the item can be safely used in a total, unidimensional score. A score &gt; .15 indicates that the multidimensionality implied by the bifactor model is too strong to ignore and forcing the item into a unidimensional score distorts the item’s true meaning. Items Press.2, Press.3, and Press.4 exceed the cutoff. Because the item’s variance is significantly tied to the specific subscale, researchers are justified in scoring and interpreting that subscale independently. If multiple items in the same domain display I-RPB values (&gt; .15), it indicates the subscale provides unique, actionable information that is clinically or practically meaningful, independent of the general factor.</p>
+<p>Lastly, our question 3 is:</p>
+<ol start="3" type="1">
+<li>Are there <strong>revised scoring implications</strong> for the scales?</li>
+</ol>
+<p>Ultimately, our interest in these scales is in the student scores they produce. We use these scores for a number of purposes: (1) in developing school-wide programs that address school climate (as measured by school connectedness, academic efficacy, and academic press, (2) in evaluating those programs using structured evaluation designs, and (3) in some instances, flagging students who might be in need of individualized attention for, say, problems with academic efficacy, and using that scale to track outcome progress over time.</p>
+<p>Historically, the scales have been scored as sum scores (or mean scores) using coefficient alpha as a justification for that scoring strategy. There has not been consideration given to the fact that the individual scales might measure a larger construct that also might be helpful in applied settings — evaluating a program designed to improve school-wide climate, for example.</p>
+<p>Based on our bifactor results, we make the following recommendations about scoring these scales:</p>
+<ul>
+<li><strong>School climate:</strong> We recommend that scale users compute a composite score for all items. Results indicate that the general factor is a strong factor and that, despite the multidimensionality in the data, a total composite score is viable.</li>
+<li><strong>School Connectedness:</strong> We noted above that the <span class="math inline">\(\omega_{HS}\)</span> = .262 puts it in the category “interpret with caution” category. However, we still think this scale has added value and could be used for specific planning and/or evaluation tasks in a school setting.</li>
+<li><strong>Academic Efficacy:</strong> A composite score for this scale is acceptable. One consideration has to do with the Efficacy.6 item. It has a low loading on the efficacy factor and a high loading on the general factor. Also, consistent with this loading pattern, the I-ECV a very high with nearly 97% of the variance in this item explained by the general factor. As we noted above, this item should probably be excluded from the scale’s scoring.</li>
+<li><strong>Academic Press:</strong> A composite score for this scale is acceptable. Again, consideration needs to be given to including Press.5 item. It has a low loading on the press factor and a high loading on the general factor. Also, the I-ECV is high with just over 90% of the variance in the item explained by the general factor. This item should probably be excluded from the scale’s scoring.</li>
+</ul>
+</section>
+</section>
+</section>
+<section id="conclusions" class="level2">
+<h2 class="anchored" data-anchor-id="conclusions">Conclusions</h2>
+<p>We hope this vignette provides an accessible example of how using bifactor modeling in assessing scales designed for use in school settings has benefits. Taking a broader view, we think bifactor methods are potentially highly useful to social work measurement researchers, primarily because it allows them to simultaneously measure a broad, underlying concept (like school climate) while capturing the unique variance of specific dimensions (like school connectedness, academic efficacy, or academic press).</p>
+<p>Some key benefit of bifactor modeling social work measurement include:</p>
+<ul>
+<li><strong>Clarifying Dimensionality:</strong> Many social work scales (e.g., life satisfaction, trauma symptoms, and social functioning) measure complex, multifaceted behaviors. A bifactor model explicitly tells a researcher whether a scale is better represented by one single composite score or by multiple, distinct subscale scores.</li>
+<li><strong>Isolating General vs.&nbsp;Specific Effects:</strong> Researchers can determine how much of a client’s response is driven by the general construct versus a specific subscale. In practical use, this distinction is critical for evaluating whether a targeted interventions impacts the broad condition or only specific areas.</li>
+<li><strong>Improving Precision:</strong> By parsing out general variance, researchers can see whether specific subscales provide any useful information beyond the general construct. If the general factor accounts for most of the variance, it guides the practitioner to rely on the total score rather than over-interpreting minor subscale differences.</li>
+<li><strong>Handling Multidimensionality:</strong> Social work instruments can be inadvertently multidimensional due to factors like varying item wording (e.g., positively vs.&nbsp;negatively framed statements). Bifactor modeling can account for this nuisance variance safely, preventing the incorrect assumption that an instrument is strictly unidimensional.</li>
+</ul>
+</section>
+<section id="references" class="level2">
+<h2 class="anchored" data-anchor-id="references">References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-bates_2026" class="csl-entry" role="listitem">
+Bates, S., Anderson-Butcher, D., Bean, J., &amp; Amorose, A. (2026). The dimensionality and reliability of the <span>CAYCI</span> school climate experience survey middle/high school student short form. <em>Journal of Psychoeducational Assessment</em>, <em>0</em>(0), 1–15. <a href="https://doi.org/10.1177/07342829261439205">https://doi.org/10.1177/07342829261439205</a>
+</div>
+<div id="ref-bornovalova_2020" class="csl-entry" role="listitem">
+Bornovalova, M. A., Choate, A. M., Fatimah, H., Petersen, K. J., &amp; Wiernik, B. M. (2020). Appropriate use of bifactor analysis in psychopathology research: Appreciating benefits and limitations. <em>Biological Psychiatry</em>, <em>88</em>(1), 18–27. <a href="https://doi.org/10.1016/j.biopsych.2020.01.013">https://doi.org/10.1016/j.biopsych.2020.01.013</a>
+</div>
+<div id="ref-cai_2013" class="csl-entry" role="listitem">
+Cai, L., &amp; Hansen, M. (2013). Limited-information goodness-of-fit testing of hierarchical item factor models. <em>British Journal of Mathematical and Statistical Psychology</em>, <em>66</em>(2), 245–276. <a href="https://doi.org/10.1111/j.2044-8317.2012.02050.x">https://doi.org/10.1111/j.2044-8317.2012.02050.x</a>
+</div>
+<div id="ref-chalmers_2012" class="csl-entry" role="listitem">
+Chalmers, R. P. (2012). <span class="nocase">mirt</span>: A multidimensional item response theory package for the <span>R</span> environment. <em>Journal of Statistical Software</em>, <em>48</em>(6), 1–29. <a href="https://doi.org/10.18637/jss.v048.i06">https://doi.org/10.18637/jss.v048.i06</a>
+</div>
+<div id="ref-chen_2012" class="csl-entry" role="listitem">
+Chen, F. F., Hayes, A., Carver, C. S., Laurenceau, J.-P., &amp; Zhang, Z. (2012). Modeling general and specific variance in multifaceted constructs: A comparison of the bifactor model to other approaches. <em>Journal of Personality</em>, <em>80</em>(1), 219–251. <a href="https://doi.org/10.1111/j.1467-6494.2011.00739.x">https://doi.org/10.1111/j.1467-6494.2011.00739.x</a>
+</div>
+<div id="ref-dueber_2025" class="csl-entry" role="listitem">
+Dueber, D. (2025). <em>BifactorIndicesCalculator: Bifactor indices calculator</em>. <a href="https://github.com/ddueber/bifactorindicescalculator">https://github.com/ddueber/bifactorindicescalculator</a>
+</div>
+<div id="ref-fong_2016" class="csl-entry" role="listitem">
+Fong, T. C. T., Chan, C. L. W., Ho, R. T. H., Chan, J. S. M., Chan, C. H. Y., &amp; Ng, S. M. (2016). Dimensionality of the center for epidemiologic studies depression scale: An exploratory bi-factor analytic study. <em>Quality of Life Research</em>, <em>25</em>(3), 731–737. <a href="https://doi.org/10.1007/s11136-015-1105-5">https://doi.org/10.1007/s11136-015-1105-5</a>
+</div>
+<div id="ref-frazier_2015" class="csl-entry" role="listitem">
+<span class="nocase">Frazier, S. L., Mehta, T. G., Atkins, M. S., Glisson, C. G., Green, P. D., Gibbons, R. D., et al.</span> (2015). The social context of urban classrooms: Measuring student psychological climate. <em>Journal of Early Adolescence</em>, <em>35</em>(5-6), 759–789. <a href="https://doi.org/10.1177/0272431615570056">https://doi.org/10.1177/0272431615570056</a>
+</div>
+<div id="ref-galvez_2024" class="csl-entry" role="listitem">
+Gálvez-Nieto, J. L., Trizano-Hermosilla, Í., &amp; Polanco-Levicán, K. (2024). Psychometric evaluation of the school climate and school identification measure—student on chilean students: A bifactor model approach. <em>Children</em>, <em>11</em>(1), 87. <a href="https://doi.org/10.3390/children11010087">https://doi.org/10.3390/children11010087</a>
+</div>
+<div id="ref-li_2025" class="csl-entry" role="listitem">
+Li, S., &amp; Savalei, V. (2025). Evaluating statistical fit of confirmatory bifactor models: <span>Updated</span> recommendations and a review of current practice. <em>Psychological Methods</em>, <em>Online First Publication</em>. <a href="https://doi.org/10.1037/met0000730">https://doi.org/10.1037/met0000730</a>
+</div>
+<div id="ref-maydeu_2015" class="csl-entry" role="listitem">
+Maydeu-Olivares, A. (2015). Evaluation fit in IRT models. In S. P. Resise &amp; D. A. Revicki (Eds.), <em>Handbook of item response theory: Applications to typical performance assessment</em> (pp. 111–127). Routledge.
+</div>
+<div id="ref-reise_2012" class="csl-entry" role="listitem">
+Reise, S. P. (2012). The rediscovery of bifactor measurement models. <em>Multivariate Behavioral Research</em>, <em>47</em>(5), 667–696. <a href="https://doi.org/10.1080/00273171.2012.715555">https://doi.org/10.1080/00273171.2012.715555</a>
+</div>
+<div id="ref-reise_2013" class="csl-entry" role="listitem">
+Reise, S. P., Bonifay, W. E., &amp; Haviland, M. G. (2013). Scoring and modeling psychological measures in the presence of multidimensionality. <em>Journal of Personality Assessment</em>, <em>95</em>(2), 129–140. <a href="https://doi.org/10.1080/00223891.2012.725437">https://doi.org/10.1080/00223891.2012.725437</a>
+</div>
+<div id="ref-reise_2018" class="csl-entry" role="listitem">
+Reise, S. P., Bonifay, W., &amp; Haviland, M. G. (2018). Bifactor modelling and the evaluation of scale scores. In P. Irwing, T. Booth, &amp; D. Hughes (Eds.), <em>The <span>Wiley</span> handbook of psychometric testing: <span>A</span> multidisciplinary reference on survey, scale and test development</em> (pp. 677–707). John Wiley &amp; Sons. <a href="https://doi.org/10.1002/9781118489772.ch22">https://doi.org/10.1002/9781118489772.ch22</a>
+</div>
+<div id="ref-rodriguez_2016a" class="csl-entry" role="listitem">
+Rodriguez, A., Reise, S. P., &amp; Haviland, M. G. (2016a). Evaluating bifactor models: Calculating and interpreting statistical indices. <em>Psychological Methods</em>, <em>21</em>(2), 137–150. <a href="https://doi.org/10.1037/met0000045">https://doi.org/10.1037/met0000045</a>
+</div>
+<div id="ref-savahl_2023" class="csl-entry" role="listitem">
+Savahl, S., Casas, F., &amp; Adams, S. (2023). Considering a bifactor model of children’s subjective well-being using a multinational sample. <em>Child Indicators Research</em>, <em>16</em>(5), 2253–2278. <a href="https://doi.org/10.1007/s12187-023-10058-6">https://doi.org/10.1007/s12187-023-10058-6</a>
+</div>
+<div id="ref-smits_2015" class="csl-entry" role="listitem">
+Smits, N., Timmerman, M. E., Braspenning, J. C. M., Pilkonis, P. A., &amp; Cuijpers, P. (2015). The <span>Dutch Symptom Checklist-90-Revised</span>: <span>Is</span> the use of the subscales justified? <em>European Journal of Psychological Assessment</em>, <em>31</em>(4), 248–256. <a href="https://doi.org/10.1027/1015-5759/a000233">https://doi.org/10.1027/1015-5759/a000233</a>
+</div>
+<div id="ref-stefansson_2016" class="csl-entry" role="listitem">
+Stefansson, K. K., Gestsdottir, S., Geldhof, G. J., Skulason, S., &amp; Lerner, R. M. (2016). A bifactor model of school engagement: Assessing general and specific aspects of behavioral, emotional, and cognitive engagement among adolescents. <em>International Journal of Behavioral Development</em>, <em>40</em>(5), 471–480. <a href="https://doi.org/10.1177/0165025415604056">https://doi.org/10.1177/0165025415604056</a>
+</div>
+<div id="ref-strand_2019" class="csl-entry" role="listitem">
+Strand, P. S., Gotch, C. M., French, B. F., &amp; Beaver, J. L. (2019). Factor structure and invariance of an adolescent risks and needs assessment. <em>Assessment</em>, <em>26</em>(6), 1105–1116. <a href="https://doi.org/10.1177/1073191117706201">https://doi.org/10.1177/1073191117706201</a>
+</div>
+<div id="ref-stucky_2015" class="csl-entry" role="listitem">
+Stucky, B. D., &amp; Edelen, M. O. (2015). Using hierarchical <span>IRT</span> models to create unidimensional measures from multidimensional data. In S. P. Reise &amp; D. A. Revicki (Eds.), <em>Handbook of item response modeling: Applications to typical performance assessment</em> (pp. 183–206). Routledge/Taylor &amp; Francis Group.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./DIF_DTF.html" class="pagination-link" aria-label="Differential Item Functioning and Differential Test Functioning">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./Reliability.html" class="pagination-link" aria-label="Reliability">
+        <span class="nav-page-text"><span class="chapter-title">Reliability</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Natasha K. Bowen and Jerry Bean</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
