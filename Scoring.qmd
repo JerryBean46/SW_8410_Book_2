@@ -31,8 +31,6 @@ Like many of the topics and issues in measurement, there has been significant
 debates about what type of scoring is most defensible and, most importantly, 
 useful. We briefly discuss some of these debates for context. 
 
-### Types of Scores
-
 We start first with the types of scores a researcher or practitioner might 
 consider using (note that we get into more detail about these scores later in 
 the chapter):
@@ -183,7 +181,7 @@ The data were coded using a SD = 1, D = 2, A = 3, and SA = 4
 schema. Thus, the sum score range is 12 - 48 with higher scores corresponding to 
 higher perceptions of a positive future orientation. 
 
-## Packages and the Data File
+### Packages and the Data File
 
 We load our packages as follows:
 
@@ -204,8 +202,6 @@ data <- read.csv(file = "future.csv",
                  header = TRUE, 
                  sep = ",")
 ```
-
-## Computing a Sum Score and Mean Score
 
 ### Sum Score
 
@@ -285,7 +281,7 @@ left. In fact, because we did a simple linear transformation of the sum_scores,
 the boxplot is a mirror image of our **future_sum boxplot**, the only difference 
 being the scale of measurement. 
 
-## Estimating a Factor Score Using *lavaan*
+### Estimating a Factor Score Using *lavaan*
 
 Now we switch to estimating factor scores for our respondents. We start with
 *lavaan* CFA factor scores. In order to make sure the estimation model is 
@@ -321,7 +317,7 @@ summary(cfa_score)
 boxplot(cfa_score, horizontal = TRUE)
 ```
 
-## Estimating a Factor Score Using *mirt*
+### Estimating a Factor Score Using *mirt*
 
 In the language of IRT, factor scores are referred to as *person scores*
 or *person parameters*. We use a latent trait scoring procedure called 
@@ -480,7 +476,7 @@ are barely discernible. Notice that the CIs start to get larger at about
 $\theta$ = 1.5 or so, indicating that score estimates in this area of $\theta$ 
 are less precise. 
 
-## Estimating Expected True Scores Using *mirt*
+### Estimating Expected True Scores Using *mirt*
 
 In simple terms, an estimated true score is the predicted total score a person 
 would get on a set of survey items or a test, based on their underlying 
