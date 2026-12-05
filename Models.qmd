@@ -1,7 +1,5 @@
 ---
 title: Measurement Models
-author: 
-  - name: Jerry Bean
 ---
 
 ## Introduction
@@ -16,7 +14,7 @@ scale items) and one or more latent variables.
 
 Generally, there are four measurement models available for our consideration: 
 a one-factor model, a correlated-factors model, a second-order factor model, 
-and a bifactor model [@cimino_2020; @reise_2012]. A path diagram for each model 
+and a bifactor model [@cimino_2020; @reise_2012]. A path diagram for each model
 is shown in Figure 1 below.
 
 ::: {layout-nrow=2}
@@ -73,7 +71,8 @@ correlate.
 A second-order factor model may be called for when the first order factors are
 highly correlated and thus share variance that can be accounted for by a higher
 order factor [@chen_2006]. This model is useful in situations where the 
-measurement goal is to evaluate an over-arching factor and multiple sub-factors. This model is illustrated in the second-order path diagram. Again, the 
+measurement goal is to evaluate an over-arching factor and multiple sub-factors. 
+This model is illustrated in the second-order path diagram. Again, the 
 item-factor relationship is indicated by arrows running from first-order factors 
 to items. However, in this model, there is a second-order factor (G) that has 
 arrows linking that factor and the first-order factors. These paths are 
@@ -371,14 +370,12 @@ parameter estimates. To focus reporting estimates, it is helpful to parse the
 output and select the parameters of interest. We do that with the following 
 syntax. First, we ask for parameter estimates using the **parameterEstimates** 
 function. The **object = one.fit** argument links the object we created above 
-and 
-the **standardized = TRUE** asks for standardized estimates. The **%>%** 
-function 
-(pipe)is quite helpful. It passes results from the **parameterEstimates** 
-function to the **filter** function, and the **op == "=~"** argument asks for 
-factor loadings in the output. That output is then passed via another **%>%**
-to the **select** function. The arguments in this function simply select and 
-rename columns using more familiar terms.
+and the **standardized = TRUE** asks for standardized estimates. The **%>%** 
+function (pipe)is quite helpful. It passes results from the 
+**parameterEstimates** function to the **filter** function, and the 
+**op == "=~"** argument asks for factor loadings in the output. That output is 
+then passed via another **%>%** to the **select** function. The arguments in 
+this function simply select and rename columns using more familiar terms.
 
 ```{r}
 #| echo: true
@@ -423,9 +420,7 @@ parameterEstimates(object = one.fit, standardized = TRUE, rsquare = TRUE) %>%
 
 The amount of variance explained in each item is shown in the above table. The
 R2 values range from .268 (item d.3) to .414 (for items d.1 and a.1). We 
-consider
-these values to be modest (for reference, a generally acceptable factor loading 
-of .70 indicates that the variance explained in that item is 49 percent). 
+consider these values to be modest (for reference, a generally acceptable factor loading of .70 indicates that the variance explained in that item is 49 percent). 
 We should also note that these R2 values also are referred to as communaliities 
 ($h^2$) with unique and error variance referred to as 1 - $h^2$.
 
@@ -721,11 +716,11 @@ referred to as a chi-square difference test).
 
 Basically, the LRT test calculates the difference in chi-square values and 
 degrees of freedom of two CFA models to determine if the loss of fit in a more 
-restricted model is statistically significant. The test requires that the models 
-are nested to be valid. 
+restricted model is statistically significant. The test requires that the
+models are nested to be valid. 
 
 In the two tests that follow, the one-factor model and the correlated factors 
-model are compared to our bifactor model. These tests are possible because each 
+model are compared to our bifactor model. These tests are possible because each
 of the models is nested in the bifactor model (@reise_2012).
 
 ### One-factor and Bifactor Model Comparison
@@ -734,7 +729,8 @@ For this test, the one-factor model is the restricted (nested) model. The
 reason this is the case is that the one-factor model restricts the group factors 
 to zero or stated differently, it forces all items to load exclusively on a 
 single general factor. The bifactor model relaxes this restriction by allowing 
-items to load onto both a general factor and their respective group factors simultaneously. Because the bifactor model estimates additional parameters (the 
+items to load onto both a general factor and their respective group factors 
+simultaneously. Because the bifactor model estimates additional parameters (the 
 loadings on the group factors), the one-factor model is considered a more 
 constrained or "restricted" version of the bifactor model.
 
@@ -782,21 +778,21 @@ Note: A second-order -  bifactor model comparison is identical to the correlated
 In this section, we make some brief comments about how you might choose a 
 particular model for a study. 
 
-1. One-Factor (Unidimensional) Model: This model is useful When your theory 
+1. *One-Factor (Unidimensional) Model:* This model is useful When your theory 
 suggests that all observed variables (items) measure a single, cohesive latent 
 construct. This situation is quite common in applied social work measurement 
 studies. For example, a school social work measurement researcher might be 
 interested in the construct school climate and would develop and test a set of 
 items that measure climate.
 
-2. Correlated-factors Model: You might choose this model when your intent is to 
+2. *Correlated-factors Model:* You might choose this model when your intent is to 
 measure multiple distinct but related subscales and you want to model the 
 covariance between them freely without forcing a hierarchy. To continue with the
 school social work measurement example, a researcher might be interested in 
 assessing the correlation between school connectedness, academic rigor, and 
 teacher support in a school needs assessment survey.
 
-3. Second-order Model: This model is useful When you have multiple distinct 
+3. *Second-order Model:* This model is useful When you have multiple distinct 
 first-order subscales that are so highly correlated they suggest a single, 
 overarching construct is driving those relationships. In this model, the 
 covariance among the lower-order factors is fully explained by the higher-order 
@@ -805,14 +801,14 @@ academic rigor, and teacher support factors are all so highly correlated that we
 need to test for a second-order, call it school climate, that is driving the 
 first-order factor correlations.
 
-4. Bifactor Model: Finally, the bifactor model is very useful when you want to 
+4. *Bifactor Model:* Finally, the bifactor model is very useful when you want to 
 test a model where all items load onto one general construct and also load 
 on group factors at the same time. As we noted, the general factor and the group 
 factors are set to be statistically independent, allowing you to see how much 
 unique item variance the group explains beyond the general factor. To continue 
 our example, we could use a bifactor model to test the viability of model that 
 includes a general factor we could call school climate and the three group 
-factors called school connectedness, academic rigor, and teacher support eaxh of 
+factors called school connectedness, academic rigor, and teacher support each of 
 which explains variance over and above the group factor.
 
 

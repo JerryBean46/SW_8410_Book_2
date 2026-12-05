@@ -1,0 +1,31 @@
+---
+title: "Additional Topics"
+---
+
+Finally, in this section we present some material that might be of 
+interest to a measurement researcher.
+
+- In the **Scoring Tests and Scales** chapter we discuss and provide examples
+of various approaches to scoring. 
+- In the **Measurement Models** chapter, we describe four models:
+one-factor, correlated factors, second-order factor, and bifactor. We use a
+real data set to illustrate how these models can be analyzed and
+interpreted within a CFA framework.
+- In the **Strucural Equation Modeling** chapter we expand on the brief
+SEM discussion we provided in the CFA model development chapter. We use 
+a real data set to illustrate how a model can be analyzed and
+interpreted within a SEM framework.
+- In the **Bifactor Analysis** chapter, we take a deeper dive into the strengths 
+of bifactor framework for the analysis of many types of social and behavioral 
+scales. Unfortunately, this framework is often overlooked in applied work. We 
+think it can be quite useful.
+- In the **Reliability** chapter, we also take a deeper dive into various 
+approaches to reliability. The strength of this chapter is describing how a
+researcher can assess model-based reliability with the Omega family of
+coefficients. Unfortunately, there has been an over-reliance on Cronbach's
+coefficient alpha, often without critical attention to assumptions.  
+- Finally, in the **CFA-IRT** chapter we describe how these measurement
+models can be used in concert to assess a scale. There has been an
+unfortunate tendency to pit these frameworks against each other and we
+think this chapter highlights just how they can be used in a complementary
+fashion.

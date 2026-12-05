@@ -1,0 +1,12 @@
+---
+title: "Foundations Section"
+---
+
+Good measurement starts with a commitment to use a strutured 
+process. We descibe that process in some detail and provide suggestions 
+about tools that are particularly helpful --- especially when you are 
+developing a measurement tool from scratch.
+
+We also have a chapter about the basics (very basics) of using R. In this
+chapter, we describe how to find and load pacakges and how to load a data
+set that needs your analysis attention.

@@ -1,14 +1,12 @@
 ---
-title: Classical Test Theory
-author: 
-  - name: Jerry Bean
+title: "Classical Test Theory In Action"
 ---
 
 ## Introduction
 
 Classical test theory (CTT) has a long history as a primary framework
 for developing and evaluating educational and psychological tests and
-scales [@devillis_2006; @crocker_algina_1986] and in social work measurement
+scales [@devellis_2006; @crocker_algina_1986] and in social work measurement
 [@unick_stone_2010]. Although it has lost ground to more modern
 approaches to measurement assessment (e.g., Item Response Theory), it
 still has relevance to many measurement tasks. CTT should be in the
@@ -117,7 +115,7 @@ statsdata <- (mcdata[,2:21])
 head(statsdata)
 ```
 
-## Score the Exam
+## Scoring the Exam
 
 The first step in the analysis is to score the exam. We see from the
 above output that answers in the file are in the original response
@@ -142,7 +140,7 @@ scored <- testscore$scored
 head(scored)
 ```
 
-## Conduct An Item Analysis
+## Conducting An Item Analysis
 
 In CTT there are two important item characteristics: difficulty and
 discrimination [@shultz_2021; @allen_yen_2002; @crocker_algina_1986]. Item 
@@ -231,7 +229,7 @@ correlation near zero suggests that the item doesn't differentiate well
 between high and low scorers, indicating a weak item. We see that one
 item (Q.16) was flagged as having a low pBis (pBis = .17).
 
-## Conduct A Distractor Analysis
+## Conducting A Distractor Analysis
 
 A distractor analysis is a process of evaluating how well the incorrect
 answer options (distractors) in multiple-choice questions function to
@@ -312,14 +310,14 @@ with higher scores (higher ability).
 The discrimination index is typically calculated by comparing the
 proportion of students in the high-scoring group (e.g., top 25%) who
 chose that distractor with the proportion of students in the low-scoring
-group (e.g., bottom 25%) who chose the same distractor. Negative Values
+group (e.g., bottom 25%) who chose the same distractor. Negative values
 indicate that the distractor is functioning as intended, attracting more
 low-performing students than high-performing students. The closer the
 value is to -1, the more effective the distractor is at distinguishing
 between the two groups. Values Near zero suggest that the distractor is
 not effectively discriminating between high and low performers, meaning
 it's equally likely to be chosen by both groups. It may be too easy to
-rule out or simply not plausible. Positive Values may signal a
+rule out or simply not plausible. Positive values may signal a
 problematic distractor, where high-performing students are selecting it
 more often than low-performing students. This could indicate a flaw in
 the item or that the distractor is, in fact, arguably correct. A strong
@@ -376,11 +374,11 @@ categories got it correct. The pbis value (= .27) was acceptable
 indicating that students who performed well on the test were likely to
 get the item correct.
 
-## Assess Reliability
+## Assessing Reliability
 
 The concept of reliability is a cornerstone of CTT. In fact, CTT was
 developed to understand and improve the reliability of psychological
-tests [@devillis_2006]. CTT's foundational equation, O = T + E (Observed
+tests [@devellis_2006]. CTT's foundational equation, O = T + E (Observed
 Score = True Score + Error), directly addresses the concept of
 reliability by aiming to minimize the error (E) component to get closer
 to the true score (T). A test is considered reliable if it consistently
@@ -492,7 +490,7 @@ attributed to measurement error. As noted above, a cutoff value of \>=
 acceptable reliability. Thus, from an alpha standpoint, we consider our
 test to be sufficiently reliable.
 
-## Compute a Standard Error of Measurement and Confidence Intervals
+## Computing a Standard Error of Measurement and Confidence Intervals
 
 The Standard Error of Measurement (SEM) indexes the amount of error in a
 test score. It represents the standard deviation of scores if a person
@@ -501,7 +499,7 @@ remains constant. A smaller SEM indicates greater precision in the
 measurement, suggesting that the observed score is a more accurate
 reflection of the individual's true ability.
 
-The formula for computing an *SEM* is $SEM_{\text{test}} = s \sqrt{1 - r_{xx}}$ 
+The formula for computing an *SEM* is $\small SEM_{\text{test}} = s \sqrt{1 - r_{xx}}$ 
 where s is the standard deviation of the total test score and r~xx~ is
 coefficient alpha. Using this formula, we compute SEM as follows.
 

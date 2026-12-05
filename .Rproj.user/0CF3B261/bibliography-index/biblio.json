@@ -4,12 +4,12 @@
             "DOI": "10.1097/01.mlr.0000245426.10853.30",
             "author": [
                 {
-                    "family": "DeVillis",
+                    "family": "DeVellis",
                     "given": "R. F."
                 }
             ],
             "container-title": "Medical Care",
-            "id": "devillis_2006",
+            "id": "devellis_2006",
             "issue": "11",
             "issued": {
                 "date-parts": [
@@ -317,7 +317,7 @@
                 }
             ],
             "container-title": "Multivariate Behavioral Research",
-            "id": "maydieu_joe_2014",
+            "id": "maydeu_joe_2014",
             "issue": "",
             "issued": {
                 "date-parts": [
@@ -435,7 +435,7 @@
         {
             "author": [
                 {
-                    "family": "Maydieu-Olivares",
+                    "family": "Maydeu-Olivares",
                     "given": "A"
                 }
             ],
@@ -451,7 +451,7 @@
                     "given": "D. A."
                 }
             ],
-            "id": "maydieu_2015",
+            "id": "maydeu_2015",
             "issued": {
                 "date-parts": [
                     [
@@ -521,33 +521,6 @@
             "title": "Limited information goodness-of-fit testing in multidimensional contingency tables",
             "type": "article-journal",
             "volume": "71"
-        },
-        {
-            "DOI": "10.1080/00273171.2014.911075",
-            "author": [
-                {
-                    "family": "Maydeu-Olivares",
-                    "given": "A."
-                },
-                {
-                    "family": "Joe",
-                    "given": "H."
-                }
-            ],
-            "container-title": "Multivariate Behavioral Research",
-            "id": "maydeu_joe_2014",
-            "issue": "",
-            "issued": {
-                "date-parts": [
-                    [
-                        2014
-                    ]
-                ]
-            },
-            "page": "305-328",
-            "title": "Assessing approximate fit in categorical data analysis",
-            "type": "article-journal",
-            "volume": "49"
         },
         {
             "DOI": "10.1080/10705519909540118",
@@ -775,30 +748,6 @@
             "type": "chapter"
         },
         {
-            "DOI": "10.18637/jss.v048.i06",
-            "author": [
-                {
-                    "family": "Chalmers",
-                    "given": "R. Philip"
-                }
-            ],
-            "container-title": "Journal of Statistical Software",
-            "id": "chalmers_2012",
-            "issue": "6",
-            "issued": {
-                "date-parts": [
-                    [
-                        2012
-                    ]
-                ]
-            },
-            "page": "1-29",
-            "title": "mirt: A multidimensional item response theory package for the R environment",
-            "title-short": "mirt",
-            "type": "article-journal",
-            "volume": "48"
-        },
-        {
             "author": [
                 {
                     "family": "Cai",
@@ -858,33 +807,6 @@
             "publisher": "Routledge",
             "title": "Evaluation fit in IRT models",
             "type": "chapter"
-        },
-        {
-            "DOI": "10.1080/00273171.2014.911075",
-            "author": [
-                {
-                    "family": "Maydeu-Olivares",
-                    "given": "A."
-                },
-                {
-                    "family": "Joe",
-                    "given": "H."
-                }
-            ],
-            "container-title": "Multivariate Behavioral Research",
-            "id": "maydeu_joe_2014",
-            "issue": "",
-            "issued": {
-                "date-parts": [
-                    [
-                        2014
-                    ]
-                ]
-            },
-            "page": "305-328",
-            "title": "Assessing approximate fit in categorical data analysis",
-            "type": "article-journal",
-            "volume": "49"
         },
         {
             "DOI": "10.1007/s12564-010-9082-4",
@@ -1193,31 +1115,6 @@
             "volume": "112"
         },
         {
-            "DOI": "10.1080/26939169.2021.1999871",
-            "author": [
-                {
-                    "family": "Gerbing",
-                    "given": "David W."
-                }
-            ],
-            "container-title": "Journal of Statistics and Data Science Education",
-            "id": "lessR_2021",
-            "issue": "3",
-            "issued": {
-                "date-parts": [
-                    [
-                        2021
-                    ]
-                ]
-            },
-            "page": "251-256",
-            "publisher": "Taylor & Francis",
-            "publisher-place": "New York",
-            "title": "Enhancement of the command-line environment for use in the introductory statistics course and beyond",
-            "type": "article-journal",
-            "volume": "29"
-        },
-        {
             "DOI": "10.1080/26408066.2021.1906813",
             "author": [
                 {
@@ -1358,8 +1255,8 @@
                 ]
             },
             "page": "1-9",
-            "title": "Best practices inexploratory factor analysis: Four recommendations for getting the most from your analysis",
-            "title-short": "Best practices inexploratory factor analysis",
+            "title": "Best practices in exploratory factor analysis: Four recommendations for getting the most from your analysis",
+            "title-short": "Best practices in exploratory factor analysis",
             "type": "article-journal",
             "volume": "10"
         },
@@ -1673,6 +1570,45 @@
         {
             "author": [
                 {
+                    "family": "Bowen",
+                    "given": "N. K."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "G. L."
+                },
+                {
+                    "family": "Woolley",
+                    "given": "M. E."
+                }
+            ],
+            "container-title": "Evidence-based practice manual: Research and outcome measures in health and human service",
+            "editor": [
+                {
+                    "family": "Roberts",
+                    "given": "A. R."
+                },
+                {
+                    "family": "Yeager",
+                    "given": "K. R."
+                }
+            ],
+            "id": "bowen_2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "publisher": "Oxford University Press",
+            "title": "Constructing and validating assessment tools for school-based practitioners: The elementary success profile",
+            "title-short": "Constructing and validating assessment tools for school-based practitioners",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
                     "family": "Brown",
                     "given": "Timothy A."
                 }
@@ -1884,39 +1820,6 @@
             "title": "Testing for factorial invariance in the context of construct validation",
             "type": "article-journal",
             "volume": "43"
-        },
-        {
-            "DOI": "10.1037/met0000045",
-            "author": [
-                {
-                    "family": "Rodriguez",
-                    "given": "Anthony"
-                },
-                {
-                    "family": "Reise",
-                    "given": "Steven P"
-                },
-                {
-                    "family": "Haviland",
-                    "given": "Mark G"
-                }
-            ],
-            "container-title": "Psychological Methods",
-            "id": "rodriguez_2016",
-            "issue": "2",
-            "issued": {
-                "date-parts": [
-                    [
-                        2016
-                    ]
-                ]
-            },
-            "page": "137-150",
-            "publisher": "American Psychological Association",
-            "title": "Evaluating bifactor models: Calculating and interpreting statistical indices.",
-            "title-short": "Evaluating bifactor models",
-            "type": "article-journal",
-            "volume": "21"
         },
         {
             "DOI": "10.1080/00273171.2012.715555",
@@ -2187,38 +2090,6 @@
             "title-short": "Evaluating statistical fit of confirmatory bifactor models",
             "type": "article-journal",
             "volume": "Online First Publication"
-        },
-        {
-            "author": [
-                {
-                    "family": "Maydeu-Olivares",
-                    "given": "A"
-                }
-            ],
-            "chapter-number": "6",
-            "container-title": "Handbook of item response theory: Applications to typical performance assessment",
-            "editor": [
-                {
-                    "family": "Resise",
-                    "given": "S. P."
-                },
-                {
-                    "family": "Revicki",
-                    "given": "D. A."
-                }
-            ],
-            "id": "maydeu_2015",
-            "issued": {
-                "date-parts": [
-                    [
-                        2015
-                    ]
-                ]
-            },
-            "page": "111-127",
-            "publisher": "Routledge",
-            "title": "Evaluation fit in IRT models",
-            "type": "chapter"
         },
         {
             "DOI": "10.1111/j.2044-8317.2012.02050.x",
@@ -2831,25 +2702,6 @@
             "volume": "25"
         },
         {
-            "author": [
-                {
-                    "literal": "American Educational Research Association"
-                }
-            ],
-            "id": "standards_2014",
-            "issued": {
-                "date-parts": [
-                    [
-                        2014
-                    ]
-                ]
-            },
-            "publisher": "American Educational Research Association",
-            "publisher-place": "Washington, DC",
-            "title": "Standards for educational and psychological testing",
-            "type": "book"
-        },
-        {
             "DOI": "10.1037/pas0000754",
             "URL": "https://pubmed.ncbi.nlm.nih.gov/31380696/",
             "author": [
@@ -3315,32 +3167,6 @@
             "volume": "23"
         },
         {
-            "ISBN": "978-0935302356",
-            "author": [
-                {
-                    "literal": "American Educational Research Association"
-                },
-                {
-                    "literal": "American Psychological Association"
-                },
-                {
-                    "literal": "National Council on Measurement in Education"
-                }
-            ],
-            "id": "aera_2014",
-            "issued": {
-                "date-parts": [
-                    [
-                        2014
-                    ]
-                ]
-            },
-            "publisher": "American Educational Research Association",
-            "publisher-place": "Washington, DC",
-            "title": "Standards for educational and psychological testing",
-            "type": "book"
-        },
-        {
             "DOI": "10.1187/cbe.15-08-0183",
             "URL": "https://www.lifescied.org/doi/10.1187/cbe.15-08-0183",
             "author": [
@@ -3484,42 +3310,6 @@
             "title-short": "The sources of four commonly reported cutoff criteria",
             "type": "article-journal",
             "volume": "9"
-        },
-        {
-            "DOI": "10.1177/07342829261439205",
-            "author": [
-                {
-                    "family": "Bates",
-                    "given": "Samantha"
-                },
-                {
-                    "family": "Anderson-Butcher",
-                    "given": "Dawn"
-                },
-                {
-                    "family": "Bean",
-                    "given": "Jerry"
-                },
-                {
-                    "family": "Amorose",
-                    "given": "Anthony"
-                }
-            ],
-            "container-title": "Journal of Psychoeducational Assessment",
-            "id": "bates_2026",
-            "issue": "0",
-            "issued": {
-                "date-parts": [
-                    [
-                        2026
-                    ]
-                ]
-            },
-            "note": "In press",
-            "page": "1-15",
-            "title": "The dimensionality and reliability of the CAYCI school climate experience survey middle/high school student short form",
-            "type": "article-journal",
-            "volume": "0"
         },
         {
             "ISBN": "978-0898599978",
@@ -3788,31 +3578,6 @@
             "title": "An intellectual history of parametric item response theory models in the twentieth century",
             "type": "article-journal",
             "volume": "1"
-        },
-        {
-            "DOI": "10.1097/01.mlr.0000245426.10853.30",
-            "URL": "https://psycnet.apa.org/record/2006-21384-004",
-            "author": [
-                {
-                    "family": "DeVellis",
-                    "given": "Robert F."
-                }
-            ],
-            "container-title": "Medical Care",
-            "id": "devellis_2006",
-            "issue": "11",
-            "issued": {
-                "date-parts": [
-                    [
-                        2006
-                    ]
-                ]
-            },
-            "page": "S50-S59",
-            "publisher": "Lippincott Williams & Wilkins",
-            "title": "Classical test theory",
-            "type": "article-journal",
-            "volume": "44"
         },
         {
             "DOI": "10.2333/bhmk.33.75",
@@ -4311,6 +4076,1072 @@
             "title": "R in action: Data analysis and graphics with r and tidyverse",
             "title-short": "R in action",
             "type": "book"
+        },
+        {
+            "DOI": "10.1177/25152459251314798",
+            "URL": "https://journals.sagepub.com/doi/abs/10.1177/25152459251314798",
+            "author": [
+                {
+                    "family": "Schroeders",
+                    "given": "Ulrich"
+                },
+                {
+                    "family": "Gnambs",
+                    "given": "Timo"
+                }
+            ],
+            "container-title": "Advances in Methods and Practices in Psychological Science",
+            "id": "schroeders_2025",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "title": "Sample-size planning in item-response theory: A tutorial",
+            "title-short": "Sample-size planning in item-response theory",
+            "type": "article-journal",
+            "volume": "8"
+        },
+        {
+            "DOI": "10.1007/s11336-022-09883-5",
+            "URL": "https://link.springer.com/article/10.1007/s11336-022-09883-5",
+            "author": [
+                {
+                    "family": "Zimmer",
+                    "given": "Felix"
+                },
+                {
+                    "family": "Draxler",
+                    "given": "Clemens"
+                },
+                {
+                    "family": "Debelak",
+                    "given": "Rudolf"
+                }
+            ],
+            "container-title": "Psychometrika",
+            "id": "zimmer_2022",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "page": "1357-1388",
+            "title": "Power analysis for the wald, LR, score, and gradient tests in a marginal maximum likelihood framework: Applications in IRT",
+            "title-short": "Power analysis for the wald, LR, score, and gradient tests in a marginal maximum likelihood framework",
+            "type": "article-journal",
+            "volume": "88"
+        },
+        {
+            "DOI": "10.1016/j.jclinepi.2021.05.013",
+            "URL": "https://pubmed.ncbi.nlm.nih.gov/34648941/",
+            "author": [
+                {
+                    "family": "Hu",
+                    "given": "Jinxiang"
+                },
+                {
+                    "family": "Thompson",
+                    "given": "Jeffrey A."
+                },
+                {
+                    "family": "Mudaranthakam",
+                    "given": "Dinesh Pal"
+                },
+                {
+                    "family": "Gajewski",
+                    "given": "Byron J."
+                }
+            ],
+            "container-title": "Journal of Clinical Epidemiology",
+            "id": "hu_2021",
+            "issued": {
+                "date-parts": [
+                    [
+                        2021
+                    ]
+                ]
+            },
+            "page": "134-141",
+            "title": "Estimating power for clinical trials with patient reported outcomes—using item response theory",
+            "type": "article-journal",
+            "volume": "138"
+        },
+        {
+            "DOI": "10.1080/00220973.2022.2153783",
+            "author": [
+                {
+                    "family": "Svetina Valdivia",
+                    "given": "Dubravka"
+                },
+                {
+                    "family": "Dai",
+                    "given": "Shenghai"
+                }
+            ],
+            "container-title": "The Journal of Experimental Education",
+            "id": "svetina_2023",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "page": "661-679",
+            "publisher": "Routledge",
+            "title": "Number of response categories and sample size requirements in polytomous IRT models",
+            "type": "article-journal",
+            "volume": "92"
+        },
+        {
+            "author": [
+                {
+                    "family": "DeMars",
+                    "given": "Christine"
+                }
+            ],
+            "id": "demars_2010",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "note": "ISBN 978-0-537703-3",
+            "publisher": "Oxford",
+            "publisher-place": "New York, NY",
+            "title": "Item response theory",
+            "type": "book"
+        },
+        {
+            "DOI": "10.3102/0013189X15584327",
+            "URL": "https://doi.org/10.3102/0013189X15584327",
+            "author": [
+                {
+                    "family": "Duckworth",
+                    "given": "Angela L."
+                },
+                {
+                    "family": "Yeager",
+                    "given": "David S."
+                }
+            ],
+            "container-title": "Educational Researcher",
+            "id": "duckworth_2015",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "page": "237-251",
+            "publisher": "SAGE Publications",
+            "title": "Measurement matters: Assessing personal qualities other than cognitive ability for educational purposes",
+            "title-short": "Measurement matters",
+            "type": "article-journal",
+            "volume": "44"
+        },
+        {
+            "author": [
+                {
+                    "family": "Durán",
+                    "given": "R. P."
+                }
+            ],
+            "chapter-number": "9",
+            "container-title": "Test validity",
+            "editor": [
+                {
+                    "family": "Wainer",
+                    "given": "H."
+                },
+                {
+                    "family": "Braun",
+                    "given": "H. I."
+                }
+            ],
+            "genre": "Book Section",
+            "id": "duran_1988",
+            "issued": {
+                "date-parts": [
+                    [
+                        1988
+                    ]
+                ]
+            },
+            "page": "105-127",
+            "publisher": "Lawrence Erlbaum Associates",
+            "title": "Validity and language skills assessment: Non-english background students",
+            "title-short": "Validity and language skills assessment",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
+                    "family": "Willingham",
+                    "given": "W. W."
+                }
+            ],
+            "chapter-number": "8",
+            "container-title": "Test validity",
+            "editor": [
+                {
+                    "family": "Wainer",
+                    "given": "H."
+                },
+                {
+                    "family": "Braun",
+                    "given": "H. I."
+                }
+            ],
+            "genre": "Book Section",
+            "id": "willingham_1988",
+            "issued": {
+                "date-parts": [
+                    [
+                        1988
+                    ]
+                ]
+            },
+            "page": "89-103",
+            "publisher": "Lawrence Erlbaum Associates",
+            "title": "Testing handicapped people–the validity issue",
+            "type": "chapter"
+        },
+        {
+            "DOI": "10.1126/science.103.2684.677",
+            "URL": "https://doi.org",
+            "author": [
+                {
+                    "family": "Stevens",
+                    "given": "Stanley Smith"
+                }
+            ],
+            "container-title": "Science",
+            "id": "stevens_1946",
+            "issue": "2684",
+            "issued": {
+                "date-parts": [
+                    [
+                        1946
+                    ]
+                ]
+            },
+            "page": "677-680",
+            "publisher": "American Association for the Advancement of Science",
+            "title": "On the theory of scales of measurement",
+            "type": "article-journal",
+            "volume": "103"
+        },
+        {
+            "DOI": "10.1016/0749-5978(91)90020-T",
+            "author": [
+                {
+                    "family": "Ajzen",
+                    "given": "Icek"
+                }
+            ],
+            "container-title": "Organizational Behavior and Human Decision Processes",
+            "id": "ajzen_1991",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1991
+                    ]
+                ]
+            },
+            "page": "179-211",
+            "publisher": "Elsevier",
+            "title": "The theory of planned behavior",
+            "type": "article-journal",
+            "volume": "50"
+        },
+        {
+            "DOI": "10.1007/s11336-024-09964-7",
+            "URL": "https://doi.org/10.1007/s11336-024-09964-7",
+            "author": [
+                {
+                    "family": "Sijtsma",
+                    "given": "Klaas"
+                },
+                {
+                    "family": "Ellis",
+                    "given": "Jules L."
+                },
+                {
+                    "family": "Borsboom",
+                    "given": "Denny"
+                }
+            ],
+            "container-title": "Psychometrika",
+            "id": "sijtsma_2024a",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "page": "84-117",
+            "title": "Recognize the value of the sum score, psychometrics’ greatest accomplishment",
+            "type": "article-journal",
+            "volume": "89"
+        },
+        {
+            "author": [
+                {
+                    "family": "Sijtsma",
+                    "given": "Klaas"
+                },
+                {
+                    "family": "Ellis",
+                    "given": "Jules L."
+                },
+                {
+                    "family": "Borsboom",
+                    "given": "Denny"
+                }
+            ],
+            "container-title": "Psychometrika",
+            "id": "sijtsma_2024b",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "page": "1175-1185",
+            "publisher": "Springer",
+            "title": "Rejoinder to McNeish and Mislevy: What Does Psychological Measurement Require?",
+            "title-short": "Rejoinder to McNeish and Mislevy",
+            "type": "article-journal",
+            "volume": "89"
+        },
+        {
+            "DOI": "10.3758/s13428-022-01849-w",
+            "URL": "https://doi.org/10.3758/s13428-022-01849-w",
+            "author": [
+                {
+                    "family": "Widaman",
+                    "given": "Keith F."
+                },
+                {
+                    "family": "Revelle",
+                    "given": "William"
+                }
+            ],
+            "container-title": "Behavior Research Methods",
+            "id": "widaman_2023",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "page": "788-806",
+            "title": "Thinking thrice about sum scores, and then some more about measurement and analysis",
+            "type": "article-journal",
+            "volume": "55"
+        },
+        {
+            "DOI": "10.1007/s11336-024-09988-z",
+            "author": [
+                {
+                    "family": "McNeish",
+                    "given": "Daniel"
+                }
+            ],
+            "container-title": "Psychometrika",
+            "id": "mcneish_2024",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "page": "1148-1169",
+            "publisher": "Springer",
+            "title": "Practical implications of sum scores being psychometrics’ greatest accomplishment",
+            "type": "article-journal",
+            "volume": "89"
+        },
+        {
+            "DOI": "10.1177/23727322221117144",
+            "author": [
+                {
+                    "family": "McNeish",
+                    "given": "Daniel"
+                }
+            ],
+            "container-title": "Policy Insights from the Behavioral and Brain Sciences",
+            "id": "mcneish_2022",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "page": "196-203",
+            "publisher": "SAGE Publications",
+            "title": "Limitations of the sum-and-alpha approach to measurement in behavioral research",
+            "type": "article-journal",
+            "volume": "9"
+        },
+        {
+            "DOI": "10.3758/s13428-020-01398-0",
+            "URL": "https://doi.org/10.3758/s13428-020-01398-0",
+            "author": [
+                {
+                    "family": "McNeish",
+                    "given": "Daniel"
+                },
+                {
+                    "family": "Wolf",
+                    "given": "Melissa Gordon"
+                }
+            ],
+            "container-title": "Behavior Research Methods",
+            "id": "mcneish_2020",
+            "issue": "6",
+            "issued": {
+                "date-parts": [
+                    [
+                        2020
+                    ]
+                ]
+            },
+            "page": "2287-2305",
+            "publisher": "Springer",
+            "title": "Thinking twice about sum scores",
+            "type": "article-journal",
+            "volume": "52"
+        },
+        {
+            "DOI": "10.1515/ijamh-2013-0333",
+            "author": [
+                {
+                    "family": "Johnson",
+                    "given": "Sarah R Lindstrom"
+                },
+                {
+                    "family": "Blum",
+                    "given": "Robert W"
+                },
+                {
+                    "family": "Cheng",
+                    "given": "Tina L"
+                }
+            ],
+            "container-title": "International Journal of Adolescent Medicine and Health",
+            "id": "johnson_2014",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2014
+                    ]
+                ]
+            },
+            "page": "459-468",
+            "title": "Future orientation: A construct with implications for adolescent health and wellbeing",
+            "title-short": "Future orientation",
+            "type": "article-journal",
+            "volume": "26"
+        },
+        {
+            "DOI": "10.1186/s41687-022-00464-9",
+            "author": [
+                {
+                    "family": "Chapman",
+                    "given": "Robert"
+                }
+            ],
+            "container-title": "Journal of Patient-Reported Outcomes",
+            "id": "chapman_2022",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "page": "59",
+            "publisher": "Springer",
+            "title": "Expected a posteriori scoring in PROMIS®",
+            "type": "article-journal",
+            "volume": "6"
+        },
+        {
+            "ISBN": "9781322327259",
+            "author": [
+                {
+                    "family": "Brown",
+                    "given": "Anna"
+                },
+                {
+                    "family": "Croudace",
+                    "given": "Timothy"
+                }
+            ],
+            "container-title": "Handbook of item response theory modeling: Applications to typical performance assessment",
+            "editor": [
+                {
+                    "family": "Reise",
+                    "given": "Steven P."
+                },
+                {
+                    "family": "Revicki",
+                    "given": "Dennis A."
+                }
+            ],
+            "id": "brown_2015",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "page": "307-333",
+            "publisher": "Routledge",
+            "publisher-place": "New York",
+            "title": "Scoring and estimating score precision using multidimensional IRT models",
+            "type": "chapter"
+        },
+        {
+            "DOI": "10.1037/1082-989x.6.4.430",
+            "author": [
+                {
+                    "family": "Grice",
+                    "given": "James W."
+                }
+            ],
+            "container-title": "Psychological Methods",
+            "id": "grice_2001",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2001
+                    ]
+                ]
+            },
+            "page": "430-450",
+            "publisher": "American Psychological Association",
+            "title": "Computing and evaluating factor scores",
+            "type": "article-journal",
+            "volume": "6"
+        },
+        {
+            "DOI": "10.3969/j.issn.1002-0829.2014.03.010",
+            "PMCID": "PMC4118016",
+            "PMID": "25114494",
+            "author": [
+                {
+                    "family": "Yang",
+                    "given": "Frances M."
+                },
+                {
+                    "family": "Kao",
+                    "given": "Solon T."
+                }
+            ],
+            "container-title": "Shanghai Archives of Psychiatry",
+            "id": "yang_2014",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        2014
+                    ]
+                ]
+            },
+            "page": "171-177",
+            "title": "Item response theory for measurement validity",
+            "type": "article-journal",
+            "volume": "26"
+        },
+        {
+            "DOI": "10.1037/1082-989X.7.1.19",
+            "author": [
+                {
+                    "family": "MacCallum",
+                    "given": "Robert C."
+                },
+                {
+                    "family": "Zhang",
+                    "given": "Shaobo"
+                },
+                {
+                    "family": "Preacher",
+                    "given": "Kristopher J."
+                },
+                {
+                    "family": "Rucker",
+                    "given": "Derek D."
+                }
+            ],
+            "container-title": "Psychological Methods",
+            "id": "maccallum_2002",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2002
+                    ]
+                ]
+            },
+            "page": "19-40",
+            "title": "On the practice of dichotomization of quantitative variables",
+            "type": "article-journal",
+            "volume": "7"
+        },
+        {
+            "URL": "https://casrai.org/guides/factor-scores-methods-and-when-not-to-use-them",
+            "author": [
+                {
+                    "literal": "CASRAI"
+                }
+            ],
+            "id": "casrai_2024",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "note": "Accessed: November 1, 2026",
+            "title": "Factor scores: Methods and when not to use them",
+            "title-short": "Factor scores",
+            "type": ""
+        },
+        {
+            "DOI": "10.1016/j.jsp.2018.10.003",
+            "author": [
+                {
+                    "family": "Xiao",
+                    "given": "Yunyu"
+                },
+                {
+                    "family": "Bowen",
+                    "given": "Natasha K."
+                },
+                {
+                    "family": "Lindsey",
+                    "given": "Michael A."
+                }
+            ],
+            "container-title": "Journal of School Psychology",
+            "id": "xiao_2018",
+            "issued": {
+                "date-parts": [
+                    [
+                        2018
+                    ]
+                ]
+            },
+            "page": "85-107",
+            "publisher": "Elsevier",
+            "title": "Racial/ethnic measurement invariance of the school success profile (SSP)’s future orientation scale",
+            "type": "article-journal",
+            "volume": "71"
+        },
+        {
+            "DOI": "10.1177/00131644251399588",
+            "URL": "https://doi.org/10.1177/00131644251399588",
+            "author": [
+                {
+                    "family": "Bogaert",
+                    "given": "Jasper"
+                },
+                {
+                    "family": "Loh",
+                    "given": "Wen Wei"
+                },
+                {
+                    "family": "Rosseel",
+                    "given": "Yves"
+                }
+            ],
+            "container-title": "Educational and Psychological Measurement",
+            "id": "bogaert_2026",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2026
+                    ]
+                ]
+            },
+            "title": "Consistent factor score regression: A better alternative for uncorrected factor score regression?",
+            "title-short": "Consistent factor score regression",
+            "type": "article-journal",
+            "volume": "86"
+        },
+        {
+            "URL": "https://assess.com/docs/Thompson_(2009)_-_Ability_estimation_with_IRT.pdf",
+            "author": [
+                {
+                    "family": "Thompson",
+                    "given": "Nathan A."
+                }
+            ],
+            "id": "thompson_2009",
+            "issued": {
+                "date-parts": [
+                    [
+                        2009
+                    ]
+                ]
+            },
+            "publisher": "Assessment Systems Corporation",
+            "title": "Ability estimation with item response theory",
+            "type": "report"
+        },
+        {
+            "DOI": "10.1177/014662168200600405",
+            "URL": "https://journals.sagepub.com/doi/10.1177/014662168200600405",
+            "author": [
+                {
+                    "family": "Bock",
+                    "given": "R. Darrell"
+                },
+                {
+                    "family": "Mislevy",
+                    "given": "Robert J."
+                }
+            ],
+            "container-title": "Applied Psychological Measurement",
+            "id": "bock_1982",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        1982
+                    ]
+                ]
+            },
+            "page": "431-444",
+            "title": "Adaptive EAP estimation of ability in a microcomputer environment",
+            "type": "article-journal",
+            "volume": "6"
+        },
+        {
+            "DOI": "10.3390/nursrep16070237",
+            "author": [
+                {
+                    "family": "Yamazumi",
+                    "given": "Y."
+                },
+                {
+                    "family": "Tanaka",
+                    "given": "S."
+                }
+            ],
+            "container-title": "Nursing Reports",
+            "id": "yamazumi_2026",
+            "issue": "7",
+            "issued": {
+                "date-parts": [
+                    [
+                        2026
+                    ]
+                ]
+            },
+            "page": "237",
+            "title": "Development and validation of a decent work scale for hospital nurses: An experiential perspective on working conditions",
+            "title-short": "Development and validation of a decent work scale for hospital nurses",
+            "type": "article-journal",
+            "volume": "16"
+        },
+        {
+            "ISBN": "978-1483391601",
+            "author": [
+                {
+                    "family": "Johnson",
+                    "given": "R. Burke"
+                },
+                {
+                    "family": "Christensen",
+                    "given": "Larry B."
+                }
+            ],
+            "edition": "6",
+            "id": "johnson_2017",
+            "issued": {
+                "date-parts": [
+                    [
+                        2017
+                    ]
+                ]
+            },
+            "publisher": "SAGE Publications",
+            "publisher-place": "Thousand Oaks, CA",
+            "title": "Educational research: Quantitative, qualitative, and mixed approaches",
+            "title-short": "Educational research",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "McCoach",
+                    "given": "D. B."
+                },
+                {
+                    "family": "Gable",
+                    "given": "R. K."
+                },
+                {
+                    "family": "Madura",
+                    "given": "J. P."
+                }
+            ],
+            "edition": "3",
+            "id": "mccoach_2013",
+            "issued": {
+                "date-parts": [
+                    [
+                        2013
+                    ]
+                ]
+            },
+            "publisher": "Springer",
+            "title": "Instrument development in the affective domain: School and corporate applications",
+            "title-short": "Instrument development in the affective domain",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Thompson",
+                    "given": "Nathan"
+                }
+            ],
+            "id": "thompson_2024",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "note": "Assessment Systems Corporation",
+            "publisher": "Assessment Systems Corporation; https://assess.com/what-is-item-response-theory/",
+            "title": "Item response theory (IRT): Intro, models, examples",
+            "title-short": "Item response theory (IRT)",
+            "type": ""
+        },
+        {
+            "URL": "https://assess.com/what-is-the-two-parameter-irt-2pl-model/",
+            "author": [
+                {
+                    "family": "Thompson",
+                    "given": "Nathan"
+                }
+            ],
+            "id": "thompson_2018",
+            "issued": {
+                "date-parts": [
+                    [
+                        2018,
+                        11,
+                        28
+                    ]
+                ]
+            },
+            "note": "Accessed: 2026-11-15",
+            "publisher": "Assessment Systems",
+            "title": "What is the two parameter IRT model (2PL)?",
+            "type": ""
+        },
+        {
+            "ISBN": "978-0-8058-5992-8",
+            "URL": "https://www.routledge.com/Handbook-of-Polytomous-Item-Response-Theory-Models/Nering-Ostini/p/book/9780805859928",
+            "editor": [
+                {
+                    "family": "Nering",
+                    "given": "Michael L."
+                },
+                {
+                    "family": "Ostini",
+                    "given": "Remo"
+                }
+            ],
+            "id": "nering_2010",
+            "issued": {
+                "date-parts": [
+                    [
+                        2010
+                    ]
+                ]
+            },
+            "publisher": "Routledge",
+            "publisher-place": "New York, NY",
+            "title": "Handbook of polytomous item response theory models",
+            "type": "book"
+        },
+        {
+            "ISBN": "9780482276725",
+            "author": [
+                {
+                    "family": "Baker",
+                    "given": "Frank"
+                },
+                {
+                    "family": "Kim",
+                    "given": "Seock-Ho"
+                }
+            ],
+            "edition": "2nd",
+            "id": "baker_2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "publisher": "CRC Press",
+            "publisher-place": "Boca Raton, FL",
+            "title": "Item response theory: Parameter estimation techniques",
+            "title-short": "Item response theory",
+            "type": "book"
+        },
+        {
+            "DOI": "10.1007/BF02293801",
+            "author": [
+                {
+                    "family": "Bock",
+                    "given": "R. Darrell"
+                },
+                {
+                    "family": "Aitkin",
+                    "given": "Murray"
+                }
+            ],
+            "container-title": "Psychometrika",
+            "id": "bock_1981",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        1981
+                    ]
+                ]
+            },
+            "page": "443-459",
+            "publisher": "Springer",
+            "title": "Marginal maximum likelihood estimation of item parameters: Application of an EM algorithm",
+            "title-short": "Marginal maximum likelihood estimation of item parameters",
+            "type": "article-journal",
+            "volume": "46"
+        },
+        {
+            "DOI": "10.1177/014662168801200305",
+            "author": [
+                {
+                    "family": "Bock",
+                    "given": "R. Darrell"
+                },
+                {
+                    "family": "Gibbons",
+                    "given": "Robert D."
+                },
+                {
+                    "family": "Muraki",
+                    "given": "Eiji"
+                }
+            ],
+            "container-title": "Applied Psychological Measurement",
+            "id": "bock_1988",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        1988
+                    ]
+                ]
+            },
+            "page": "261-280",
+            "title": "Full-information item factor analysis",
+            "type": "article-journal",
+            "volume": "12"
+        },
+        {
+            "DOI": "10.1002/ijop.13265",
+            "author": [
+                {
+                    "family": "Zein",
+                    "given": "Rizqy Amelia"
+                },
+                {
+                    "family": "Akhtar",
+                    "given": "Hanif"
+                }
+            ],
+            "container-title": "International Journal of Psychology",
+            "id": "zein_2025",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2025
+                    ]
+                ]
+            },
+            "page": "e13265",
+            "title": "Getting started with the graded response model: An introduction and tutorial in R",
+            "title-short": "Getting started with the graded response model",
+            "type": "article-journal",
+            "volume": "60"
+        },
+        {
+            "DOI": "10.1186/s41687-022-00464-9",
+            "URL": "https://doi.org/10.1186/s41687-022-00464-9",
+            "author": [
+                {
+                    "family": "Chapman",
+                    "given": "Robert"
+                }
+            ],
+            "container-title": "Journal of Patient-Reported Outcomes",
+            "id": "chapman_2022",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "page": "59",
+            "publisher": "Springer",
+            "title": "Expected a posteriori scoring in PROMIS®",
+            "type": "article-journal",
+            "volume": "6"
         },
         {
             "DOI": "10.32614/CRAN.package.CTT",
@@ -4827,6 +5658,55 @@
             "title-short": "MVN",
             "type": "article-journal",
             "volume": "6"
+        },
+        {
+            "URL": "https://CRAN.R-project.org/package=irtpwr",
+            "author": [
+                {
+                    "family": "Zimmer",
+                    "given": "Felix"
+                },
+                {
+                    "family": "Debelak",
+                    "given": "Rudolf"
+                }
+            ],
+            "id": "irtpwr",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "note": "R package version 1.0.3",
+            "title": "Irtpwr: Power analysis for IRT models using the wald, LR, score, and gradient statistics",
+            "title-short": "Irtpwr",
+            "type": "book"
+        },
+        {
+            "DOI": "10.1080/10705511.2014.937847",
+            "author": [
+                {
+                    "family": "Epskamp",
+                    "given": "Sacha"
+                }
+            ],
+            "container-title": "Structural Equation Modeling: A Multidisciplinary Journal",
+            "id": "semplot_2015",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "page": "474-483",
+            "title": "semPlot: Unified visualizations of structural equation models",
+            "title-short": "semPlot",
+            "type": "article-journal",
+            "volume": "22"
         }
     ],
     "project_biblios": [

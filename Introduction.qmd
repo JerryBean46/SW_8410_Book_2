@@ -1,56 +1,57 @@
 ---
-title: "Introduction"
-author: 
-  - name: Natasha K. Bowen
-  - name: Jerry Bean
+title: "Overview and Introduction"
 ---
 
-## The Importance of Measurement
+## Overview of the Course
 
-Measurement is a core element of social science research. Without measurement,
-science cannot occur; without *high-quality* measurement, *good* science cannot
-occur. The fact that measures are used in practice as well as research in many 
-fields increases the importance of scale developers having a deep understanding 
-and appreciation of measurement. The training of researchers in the science of
-measurement, therefore, should go well beyond the basics of measurement level,
-double-barreled questions, and three types of validity. This book is an advanced
-measurement text that can be used in a linear manner to structure measurement 
-courses or rigorous scale development efforts. Alternatively, it can be used in
-more selective manner, for example, as a guide for specific measurement tasks 
-such as cognitive testing or item response theory (IRT) analyses, or as a 
-resource for evaluating the quality of existing measures. The text stresses the
-responsibility of researchers to continuously consider the ethics, fairness, and
-potential consequences of the misuse of measures. Readers will come away with a 
-clear sense of their duty to be ethical and rigorous in their measurement 
-research. 
+Measurement is a core element of social science research. Without measurement, 
+science cannot occur; without *high-quality* measurement, *good* science cannot 
+occur. The fact that measures are used to make decisions in practice in many 
+fields (i.e., not only in research) increases the responsibility of scale 
+developers to have a deep understanding and appreciation of measurement. The 
+training of researchers in the science of measurement, therefore, should go well 
+beyond the basics of measurement level, double-barreled questions, and three 
+types of validity. This book is an advanced measurement text that can be used in 
+a linear manner to structure measurement courses or rigorous scale development 
+efforts. Alternatively, it can be used in more selective manner, for example, as 
+a guide for specific measurement tasks such as cognitive testing or item 
+response theory (IRT) analyses, or as a resource for evaluating the quality of 
+existing measures. The text stresses the responsibility of researchers to 
+continuously consider the ethics, fairness, and potential consequences of the 
+misuse of scores obtained with measures. Readers will come away with a clear 
+sense of their duty to be ethical and rigorous in their measurement research
+and in their scale development efforts. 
 
-Measurement is vast topic area; the content of this book, in contrast, is 
-focused on certain types of measures and one desirable mixed methods series of 
-scale development steps. First, we focus on the development of quantitative 
-measures, that is, measures for which responses are represented with numbers in 
-a dataset. Second, we focus on measures of constructs that are useful for 
-research and practice in applied disciplines including (but not limited to) 
-social work, counseling, public health, nursing, psychology, sociology, and
-education. Even more specifically, our content applies best to measures of 
-attitudes, behaviors, feelings, perceptions, experiences, well-being, and mental
-health, as opposed to economic, biological, or academic performance. Therefore, 
-we are interested in measures of constructs such as political attitudes, 
-neighborhood characteristics, parenting beliefs or behavior, use of public
-transportation, emotional well-being, school climate, satisfaction with patient
-care, relationship quality, experiences with microaggressions, etc., but not in
-measures of state economic performance or biological markers of stress.
+This book focuses on common types of social science measures and a rigorous 
+series of scale development steps that include qualitative and quantitative 
+approaches. The ultimate goal is the development of quantitative measures that 
+are useful for research and practice in applied disciplines including (but not 
+limited to) social work, counseling, public health, nursing, psychology, 
+sociology, and education. Even more specifically, our content applies best to 
+measures of attitudes, behaviors, feelings, perceptions, experiences, 
+well-being, and mental health, as opposed to economic, biological, or academic
+performance. Therefore, we are interested in measures of constructs such as 
+political attitudes, neighborhood social characteristics, parenting beliefs or 
+behavior, attitudes toward public transportation, emotional well-being, school 
+climate, satisfaction with patient care, relationship quality, experiences with 
+microaggressions, etc., but not measures of state economic performance or 
+biological markers of stress. In the context of educational testing, this type 
+of measure has been labeled “non-cognitive” [@duckworth_2015]. In 
+contrast to measures of continuous levels of educational (cognitive) 
+performance, non-cognitive measures typically use categorical or ordinal 
+response options. 
 
-The course does not teach basic measurement content, nor does it provide a 
-survey of all existing ways to combine or execute the major steps of scale
-development. We lay out a rigorous and empirically supported scale development
-process from defining a construct to conducting sophisticated quantitative 
-tests of whether the meaning of scores from a scale differ across demographic
-groups. The goal is to equip readers with skills and knowledge they can apply 
-to create, evaluate, and defend the quality and appropriateness of the measures 
-they use in research and practice settings. Readers who are unfamiliar with the
-open-source program R [@R-base] and RStudio [@rstudio_2026] will also gain 
-skills for conducting the covered analyses independently in R. By the end of the 
-book, readers should:
+The book assumes readers have foundational knowledge of measurement concepts and 
+methods. Instead of providing a survey of all existing ways to execute the major 
+steps of scale development, we lay out a rigorous and empirically supported 
+scale development process. From defining the construct to be measured to 
+conducting sophisticated quantitative tests of whether scale scores can be 
+compared across demographic groups, the goal is to equip readers to create, 
+evaluate, and defend the quality and appropriateness of the measures they 
+develop for research and practice. Readers who are unfamiliar with the 
+open-source program *R* [@R-base] will also gain skills for conducting the 
+covered analyses independently in *R*. By the end of the book, readers 
+should:
 
   1. Understand the centrality of measurement to all social science research;
   2. Understand “measurement validity” as score validation through an 
@@ -59,8 +60,9 @@ book, readers should:
   operationalize them through preliminary items and response sets;
   4. Have the qualitative skills necessary to collect and interpret data from 
   expert review and cognitive interviewing;
-  5. Have the skills necessary to use the R platform to conduct a sequence of
-  statistical analyses for developing and testing measures starting with 
+  5. Have the skills necessary to use the *R* platform via the *RStudio* 
+  integrated development environment [@rstudio_2026] to conduct a sequence 
+  of statistical analyses for developing and testing measures starting with 
   preliminary statistical analyses of items and scales and exploratory factor
   analysis;
   6. Have the skills necessary to conduct and interpret confirmatory factor 
@@ -80,72 +82,80 @@ book, readers should:
   13. Be prepared to emphasize rigor and fairness in the development and use of
   scales in practice and research
 
-To support the acquisition of skills and knowledge necessary for carrying out
+To support the acquisition of skills and knowledge necessary for carrying out 
 measurement projects, we include guidelines and examples of processes and tools 
-for carrying out a series of critical initial qualitative steps in scale
+for carrying out a series of critical initial qualitative steps in scale 
 development. The qualitative components inform subsequent quantitative steps 
-that are explained and demonstrated through “vignettes.” Vignettes are
-self-contained resources that explain analysis methods, provide annotated R 
-code and output, and discuss implications of results. R code “shells” are also
+that are explained and demonstrated in the book through “vignettes”. Vignettes 
+are self-contained resources that explain analysis methods, provide annotated 
+R code and output, and discuss implications of results. R code “shells” are also 
 provided; readers can directly use the shells for their own analyses by 
-modifying the syntax to refer to their variables, datasets, and models. 
-Additional readings and resources are provided for each topic; they reinforce 
-and expand upon what we cover in the course.
+modifying the syntax to refer to their variables, datasets, and models. Entire 
+courses could be devoted to topics such as cognitive testing, CFA, and IRT. 
+Therefore, additional readings and resources that reinforce and expand upon 
+content are provided for all topics. 
 
-Major activities covered in the course include defining the construct, 
-conducting a literature review, generating items, obtaining expert reviews,
-conducting cognitive testing and ecological testing, collecting preliminary 
-data, and conducting a sequence of increasingly sophisticated statistical tests:
-classical test theory, reliability, exploratory factor analysis, confirmatory
-factor analysis, measurement invariance, item response theory, differential item 
-and scale functioning. Multiple imputation for missing values and power analysis 
-for CFA and IRT are also introduced as advanced topics.
+Major scale development activities covered in the book include defining the 
+construct, conducting a literature review, generating items, obtaining expert 
+reviews, conducting cognitive testing and ecological testing, collecting 
+preliminary data, and following a sequence of increasingly sophisticated 
+statistical tests: classical test theory, reliability, exploratory factor 
+analysis, confirmatory factor analysis, measurement invariance, item response 
+theory, and differential item and scale functioning. Power analysis methods for 
+CFA and IRT are also introduced. 
 
-## Measurement and Scale Development
+## Introduction to Scale Development and Validation
 
 ### Basic Terminology
 
-Not only are there many specialized concepts in the measurement literature, but 
-different researchers often use different vocabulary for the same concepts. We 
-will use the term **construct** for the phenomenon a researcher wants to 
-measure. Some examples were provided above: e.g., school climate, satisfaction 
-with patient care, relationship quality. (Others may use the term **concept**
-instead of construct, but we’ll use **concept** a little differently.)  A 
-**scale** is a set of questions designed to collectively capture a construct so 
-scores can be used in practice and/or research. Other frequently used terms for
-a set of questions designed to measure a construct include **instrument, 
-questionnaire, measure, test, and rating scale**. The “questions” used to 
-measure a construct are not actually always questions; they can be  statements, 
-phrases, or even single words depending on the question’s response options 
-and stem. We often use the term **item** to refer to a question or statement on 
-a scale. We will use the term **concept** to refer to the more narrow idea
-captured in a single item on a scale measuring a broader construct. 
+Measurement terminology can vary across disciplines and researchers. We will use 
+the terms **construct** and **latent construct** for the phenomenon a researcher 
+wants to measure. Latent constructs are phenomena that are unobservable (hidden) 
+and/or too complex to be measured with one question. Some examples were provided 
+above: e.g., school climate, satisfaction with patient care, relationship 
+quality. (Other researchers may use the term **concept** instead of construct, 
+but we’ll use concept a little differently as noted below.)  A scale is a set of 
+questions chosen to collectively capture a construct so scores can be used in 
+practice and/or research. Other frequently used terms for a set of questions 
+designed to measure a construct include **instrument, questionnaire, measure, 
+test, survey, assessment, and rating scale**. The “questions” used to measure a 
+construct are not always actually questions; they can be  statements, phrases, 
+or even single words depending on the question’s stem and response options. We 
+often use the term item to refer to a question or statement on a scale. In 
+contrast to the latent construct being measured, items are observed variables; 
+they are columns of numbers we can see in a dataset. We will use the term 
+concept to refer to the more narrow idea captured in a single item on a scale 
+measuring a broader construct. Scores collected from a set of items measuring a 
+latent construct are **latent variables** or **factors** in the analyses. 
+**Factor scores** are numbers assigned to different levels of a latent construct 
+based on scores given by respondents to all items on a scale.
 
-**Operationalization** is the path from defining a construct to creating items 
-that generate scores that validly represent the construct. The initial steps of 
-the process covered in this course focus on operationalization of the construct.
-Later steps focus on statistical testing of the performance of scores. 
-Appendix A presents a long vocabulary checklist for the course. You can check 
-off terms as we go. By the end of the course, if you pay attention, you will 
-know them all. 
+**Operationalization** of a construct is the path from defining a construct to 
+creating observed variables that measure the construct. The initial primarily 
+qualitative steps of the scale development process covered in this book focus on 
+operationalization of the construct. The later primarily quantitative steps 
+focus on statistical testing of the performance of scores collected with the 
+scale. Appendix A presents a long vocabulary checklist. You can check off terms 
+as you master them. By the end of the book, if you pay attention, you will know 
+them all.  
 
 ### Argument-Based Validation
 
-This course is structured around the argument-based approach to validation that 
-has been promoted for decades by measurement scholars in education and 
-psychology [@wainer_1988; @kane_1992]. The topic receives considerable attention 
-in the authoritative Standards for Educational and Psychological Testing
-[@aera_2014]. Each scale development activity we cover in the course contributes
-to the validity argument for a new scale. Inherent in the idea of building a
-validity argument are numerous assumptions conveyed in the quotes below from
-prominent measurement scholars. (Note that measurement scholars in education and
-psychology often use the word **test** for what we will call a **scale** or 
-**measure**.) 
+The content of the book is structured around the argument-based approach to 
+validation that has been promoted for decades by measurement scholars in 
+education and psychology [@wainer_1988; @kane_1992]. The topic receives 
+considerable attention in the authoritative *Standards for Educational and 
+Psychological Testing* [@aera_standards_2014]. Each scale development activity 
+we cover in the course contributes to the validity argument for a new scale. 
+Inherent in the idea of building a validity argument are numerous assumptions 
+conveyed in the quotes below from prominent measurement scholars. (Note that 
+measurement scholars in education and psychology often use the word “test” for 
+what we usually call a **scale** or **measure**.) 
 
 > Validity refers to the degree to which evidence and theory support the
 > interpretations of test scores for proposed uses of tests. . . .  It is the
 > interpretations of test scores for proposed uses that are evaluated, not the
-> test itself [@aera_2014, p. 11]. 
+> test itself [@aera_standards_2014, p. 11]. 
 
 In other words, instead of perceiving validity as a quality of a scale itself,
 validity pertains to the use of scores obtained from a scale. More specifically:
@@ -155,229 +165,190 @@ validity pertains to the use of scores obtained from a scale. More specifically:
 > the functional worth of scores in terms of social consequences of their use
 > [@messick_1988, p. 33].
 
-@kane_1992 discussed argument-based validity as an approach to validation
-and emphasized “interpretive arguments”:
+@kane_1992 discussed the development of “interpretive arguments” in support of 
+the use of scores (in educational settings in particular). He focused on the 
+many sources and types of evidence needed to build confidence in the validity of 
+inferences from scores obtained with a measure.  
 
 > The intepretation [of test scores] involves an argument leading from the 
 > scores to score-based statements or decisions, and the validity of the
 > interpretation depends on the plausibility of this interpretive argument 
 (p. 527).
 
-In other words, the researcher’s job is to provide credible evidence that scores ultimately generated from their measures are appropriate for their intended 
-purpose, respondents, and settings. In applied social sciences, the use of 
-scores from measures has social consequences: scores are used to make decisions 
-about the distribution of resources and services (Source). For example, they can 
-determine student educational placements, access to mental health services, who 
-receives financial assistance, which programs and services are funded, and who 
-gets a job. Researchers creating scales whose scores are used for this type of
+The sources of evidence to support the validity of inferences and decisions 
+based on scores encompass topics that will be addressed in this book. 
+
+The researcher’s job is to provide credible evidence that scores ultimately 
+generated from their measures are appropriate for their intended purpose, 
+respondents, and settings. In applied social sciences, scores from measures can 
+have clear social consequences when used in practice; scores are used to make 
+decisions about the distribution of resources and services [@messick_1988]. For 
+example, they can determine student educational placements and access to mental 
+health services, how hospital services are improved in response to patient 
+feedback, which programs and services are funded; and who gets a job. 
+Researchers creating scales the scores of which are used for this type of 
 decision-making clearly have an ethical responsibility to provide a sound 
-interpretive argument. 
+interpretive argument for the validity of the decisions made. 
 
 Although much of the early literature on argument-based validity focused on 
-applied uses of scores in settings such as schools, validation is also essential 
-for scales developed primarily for research. Researchers use measures to 
-describe beliefs, attitudes, behaviors, health, services, well-being, 
+applied uses of scores in social settings such as schools, validation is also 
+essential for scales developed primarily for research. Researchers use measures 
+to describe beliefs, attitudes, behaviors, health, services, well-being, 
 experiences, and needs of individuals, groups, and communities. They also 
-generate conclusions about causes, consequences of scores, and relationships 
-among scores from multiple scales. Those conclusions may be used to describe and
-compare populations, guide policy decisions, support political positions, and 
-design interventions, theory, and future research. Whether developing a scale 
-for practice, research, or both, articulating its purpose and potential 
-consequences should occur in the earliest stages of development and throughout 
-the entire argument-based process.
+generate conclusions about causes, consequences of the phenomena represented in 
+scores, and relationships among multiple phenomena. Those conclusions may be 
+used to describe and compare populations, guide policy decisions, support 
+political positions, and design interventions, theory, and future research. 
+Whether developing a scale for practice, research, or both, social consequences 
+are involved.
 
 Other important elements of argument-based validation are the unitary view of 
 construct validity [@angoff_1988; @messick_1988] and the complexity of the 
-process of building the argument [@aera_2014; @messick_1988]. The unitary 
-concept of construct validity suggests that all sources and strategies of 
-validation contribute to one overarching concept of validation. Evidence of 
+process of building the argument [@aera_standards_2014; @messick_1988]. The 
+unitary concept of construct validity suggests that all sources and strategies 
+of validation contribute to one overarching concept of validity. Evidence of 
 “types” of validity traditionally ascribed to scales themselves (for example, 
 content, criterion, discriminant, concurrent, and construct validity) contribute 
 to the validity argument, but “construct validity comprises all of validity” 
 [@angoff_1988, p. 25]. Although @kane_1992 conceived of argument-based 
-validation as a more general process than construct validation, we use them interchangeably when discussing the scale development process. 
+validation as a more general process than construct validation, we use the two 
+terms interchangeably when discussing the scale development process. 
 
 Building a compelling validation argument is an ongoing, multifaceted process of 
-producing validity evidence [@aera_2014; @kane_1992; @messick_1988)]. It may 
-include different combinations of steps and activities depending on the nature 
-of the construct, the setting and population for which it is being developed, 
-and its intended uses in decision-making. For example, the steps for developing 
-a plausible argument for the valid use of scores from a scale for elementary school students will necessarily be different from the steps for a scale measuring 
-neighborhood collective efficacy designed primarily for research. The emphasis 
-on the interpretations and consequences of using scores from a scale in practice 
-or research adds to the burden of validation because the intended uses of scores 
-may differ across settings and populations and purposes. Each setting and 
-purpose may require context-specific evidence of validity [@messick_1988]; and 
-settings, purposes, interpretations, assumptions, and even constructs, can 
-change over time. Therefore, construct validation is a complex and possibly 
-unending process [@messick_1988].
+producing validity evidence [@aera_standards_2014; @kane_1992; @messick_1988]. 
+It may include different combinations of steps and activities depending on the
+nature of the construct, the setting and population for which it is being
+developed, and its intended uses in decision-making. For example, the steps for
+developing a plausible argument for the valid use of scores from a scale for
+elementary school students will necessarily be different from the steps for a
+scale measuring neighborhood collective efficacy designed primarily for 
+research. The emphasis on the interpretations and consequences of using scores 
+from a scale in practice or research adds to the burden of validation because 
+the intended uses of scores may differ across settings and populations and
+purposes. Each setting and purpose may require context-specific evidence of
+validity [@messick_1988]; and settings, purposes, interpretations, assumptions,
+and even constructs, can change over time. Therefore, construct validation is a
+complex and possibly unending process [@messick_1988].
 
-As with all good social science research, theory plays a critical role in scale
-development. Theory shapes the definition of the construct to be measured, the
-articulation of the purpose of scale scores, and the kinds of evidence needed to
+As with all good social science research, theory plays a critical role in scale 
+development. Theory shapes the definition of the construct to be measured, the 
+articulation of the purpose of scale scores, and the kinds of evidence needed to 
 make a compelling validation argument.  Among other things, validation can 
 include theoretical evidence that items on a scale capture all domains of a 
 defined construct, statistical evidence that scores have expected relationships 
 to scores from measures of related constructs, and qualitative evidence that the 
-scale is valuable in practice or research.  
+scale is valuable in practice or research. Determining the value and 
+desirability of a scale in a particular setting requires the involvement of 
+individuals in a setting, dictating the need for community participation in
+scale development. 
 
-## Steps in the Scale Development Process
+### Fairness in the Development and Use of Scales
 
-Multiple scale development sequences have been proposed in the literature. They 
-vary in length, detail, and terminology. A simple 10-step process was proposed 
-in the 5th edition of a popular measurement book [@devellis_2021]. It starts 
-with deciding  what to measure, and proceeds through item generation, choosing 
-response options, expert review, cognitive interviewing, deciding whether to 
-include validation items, preliminary data collection and evaluation, 
-reliability tests to determine scale length, and ends with factor analysis. 
+Building the validity argument for the use of scores in practice or research 
+must include ongoing attention to possible threats to fairness. Considering and 
+addressing possible threats to fairness in the use of scores is essential in the 
+design and implementation of scale development steps. 
 
-Another approach lists 16 steps, starting with the purpose of the instrument and
-proceeding through, a literature review focused on existing scales, three steps 
-related to construct definition, several steps on generating items, developin
-instructions for the scale, pre-piloting for respondent feedback, piloting for 
-initial data analysis, revising, conducting a larger pilot for more advanced 
-statistical analysis, and creating a manual. 
+> Fairness is a fundamental validity issue and requires attention throughout all 
+> stages of test development and use. . . . fairness to all individuals in the 
+> intended population of test-takers is an overriding, foundational 
+> concern [@aera_standards_2014, p. 49].
 
-Major steps for building the validity argument covered in this book come from 
-the authors’ extensive experiences with scale development and testing.
+Fairness is linked to the minimization of “construct irrelevant variance,” in 
+scale scores [@aera_standards_2014]  Sources of irrelevant variance related to 
+fairness include **inaccessibility** of the measure to some individuals in the 
+intended population either before or during the assessment process, lack of 
+**comparability of the meaning** of scores across subgroups of the intended 
+population, misinterpretation and/or **harmful** use of scores in 
+decision-making [@aera_standards_2014; @willingham_1988; @duran_1988]. 
 
-- Construct definition
-- Literature Review
-- Item generation
-- Expert review
-- Cognitive testing
-- Ecological testing
-- Data collection
-- Preliminary univariate analysis
-- Exploratory factor analysis
-- Confirmatory factor analysis
-- Item response theory
-- Measurement invariance/Differential functioning analysis
+Scores that are biased in the undesirable direction can contribute to 
+stigmatization, labeling, and the denial of privileges, recognition, resources, 
+services, and opportunities. @messick_1988 refers to these unintended (usually) 
+consequences of scores from a measure as the “consequential basis of validity” 
+or social consequences. Building the validity argument for measures in social 
+science research and practice settings requires thoughtful attention to social 
+consequences. 
 
-Important themes throughout the process are the role of theory, research ethics, 
-and fairness in how scores are ultimately used to make decisions affecting 
-people. Although the course advances through these simple-looking tasks in a 
-relatively linear fashion, in reality the process looks more like Figure 1 
-(for just the first three tasks listed!).
+#### **Accessibility** 
 
-![Figure 1. Iterative Process of Scale Development (First Three Steps)](measurement_iterations.png){#fig-label}
+Many examples exist of barriers to the opportunity to complete assessments whose 
+scores are used to benefit individuals [@aera_standards_2014; @willingham_1988;
+@duran_1988]. They include factors that assessment gatekeepers may use to rule 
+out some potential respondents, such as language barriers, disabilities, and 
+geographic location. Racial/ethnic, cultural, gender, and socioeconomic biases 
+among gatekeepers (e.g., teachers not considering some students for an 
+assessment for a gifted program or advanced coursework) can also lead to the 
+denial of access. For those who are offered an assessment, barriers in the 
+testing situation may create unfairness that prevents respondents from 
+demonstrating their true qualities related to the construct 
+[@aera_standards_2014]. For example, unfairness could result from a poorly 
+trained test administrator, the failure to provide accommodations for 
+respondents with attention, reading, speech, vision, hearing, or physical 
+disabilities (e.g., accommodations such as more time, a quiet space, a different 
+format, or assistive technology). Other factors include giving participants a 
+measure that was developed for a different population (e.g., a scale developed 
+for adolescents used with elementary school students, or a scale developed in 
+the United States in English-speaking adults in Kenya). @willingham_1988 and 
+@duran_1988 provide more detailed treatment of the topics of testing students 
+with disabilities and for assessing English proficiency.
 
-## Measurement Frameworks
+#### **Score Comparability** 
 
-The final section in this introduction is to briefly describe the three  measurement frameworks we will address in the class. In this section, we provide
-a brief overview of the history of the frameworks and highlight seminal 
-contributions. Each framework is described in more detail in following chapters.
+Score comparability refers to the extent to which the scores obtained on a 
+measure mean the same thing across respondent subgroups. First, score 
+comparability requires that each item’s relative contribution to the factor 
+scores representing a construct is statistically the same across two groups. If 
+the relationship weight of item 1 on a scale is exceptional high among one 
+subgroup and exceptionally low among another, the definition of the construct 
+as measured by the scale likely differs across the two groups [@dimitrov_2010]. 
+For example, if the item with the strongest relationship to scores on a work 
+satisfaction scale among women respondents is “gender fairness in pay,” while 
+the strongest item for men “access to parking,” similar scores on the measure 
+likely have qualitatively different meaning. 
 
-### Classical Test Theory
+Second, if individuals from two subgroups have the same score on the scale, it 
+should reflect the same true level of the construct among subgroups. If due to 
+any sources of bias in response processes a score of 50 is associated with 
+moderate work satisfaction among women but low work satisfaction among men, 
+their scores cannot be compared. Treating the scores the same in workplace 
+decision-making about supports and improvements, etc. would not likely be fair 
+for both women and men depending on the consequences of how scores are used. 
+Similarly, erroneous conclusions could be drawn in research studies about 
+gender-related patterns of work satisfaction and their relationship to other 
+factors, including their implications for decisions in work places. Biases in 
+meaning and level of constructs are closely related. We will be going into much
+more depth about this topic of measurement invariance and differential 
+functioning later in the course. We will also discuss ways to promote fairness 
+at multiple stages of the scale development process as recommended by the 
+Standards [@aera_standards_2014].
 
-Classical Test Theory (CTT) is a foundational psychometric framework used to
-evaluate tests and questionnaires. It posits that an Observed Score (O) is the 
-sum of a True Score (T) and unsystematic Error (E): $\scriptstyle O = T + E$.
-This foundational model led to the development of ways to estimate reliability — 
-the ratio of true scaore variance to observed variance — and a standard error of 
-measurement [@allen_yen_2002].
+**Unfairness** does not seem to adequately capture the scope of possible 
+consequences of unfairness in the use of scores from measures. If researchers 
+fail to consider and intentionally promote fairness in the ultimate use of 
+scores from their scales, true harm can result (and often has). Students may be 
+mislabeled or denied needed resources; families’ cultures and strengths may be 
+misunderstood or stigmatized; individuals may be ranked or compared in ways that 
+cause undue harm or benefit. Individuals may be emotionally harmed by exposure 
+to questions or conclusions from their scores; employers (e.g., in the nursing 
+scale study) could react negatively to scores that suggest their inadequacy. 
+Scores from measures of parenting practices that ignore cultural differences or 
+life experiences could result in the pathologization of families. Scores from 
+measures of parent involvement at school could negatively effect school 
+attitudes toward parents whose work schedules or transportation situation 
+precludes their attendance a school meetings or functions. 
 
-History and Key Highlights [@traub_1997; @devellis_2006; @crocker_algina_1986]:
-
-- The roots of CTT date back to the late 19th and early 20th centuries, emerging
-from the need to measure human traits like intelligence while accounting for
-measurement error.
-- 1904 (The Genesis): Charles Spearman introduced the concept of correcting
-correlation coefficients for attenuation due to measurement error, widely
-considered the birth of CTT.
-- 1920s – 1930s (Elaboration): Theorists like Truman Lee Kelley and George 
-Udny Yule expanded on Spearman's foundation, developing formulas to calculate 
-the reliability and validity of tests.
-- 1937 (Kuder-Richardson): The introduction of the Kuder-Richardson Formulas
-provided a method to estimate test reliability without needing to split a test 
-in half twice.
-- 1940s – 1950s (Lower Bounds to Reliability): Louis Guttman proposed the idea of
-lower bounds to reliability, paving the way for modern consistency measures.
-- 1968 (Culmination): The theory was formalized into a rigorous mathematical 
-system by Frederic Lord and Melvin Novick in their seminal text, Statistical
-Theories of Mental Test Scores.
-- Assumptions and Limitations: CTT assumes that measurement errors are random, 
-have a mean of zero, and are entirely uncorrelated with true scores. A major
-limitation of CTT is that its item statistics (like difficulty and 
-discrimination) are sample-dependent. Because the metrics are bound to the 
-specific group of test-takers used to pilot the test, comparisons can be 
-difficult across different populations. This limitation drove the development of
-modern alternatives like Item Response Theory (IRT).
-- Although IRT is now often preferred for large-scale standardized testing, CTT
-remains widely used in clinical, educational, and organizational research due to
-its ease of implementation.
-
-### Item Response Theory
-
-In many ways, Item Response Theory (IRT) was developed to address short-comings
-in the CTT model [@lord_1968]. It is a modern model testing framework that 
-measures underlying traits by modeling the probability that a person will answer 
-an item correctly on test or will endorse a particular response category in the 
-case of a scale. Unlike older methods (like CTT), IRT separates a person's 
-location on the trait being measured from estimated item parameters such as an 
-item's location on the trait and an item's ability to discriminate responses. 
-
-History and Key Highlights [@thissen_2020; @bock_1997; @hambleton_1993; 
-@wright_1997; @sijtsma_2006]:
-
-- 1920s - 1930s - Early Foundations: Psychologist L.L. Thurstone introduced the 
-idea of scaling both test-takers and items on a single quantitative continuum. 
-He imagined item difficulty changing as children grew, laying the groundwork
-for latent trait measurement.
-- 1940s - 1950s - Formalization: Sociologist Paul Lazarsfeld introduced the 
-concept of "trace lines" (now called Item Characteristic Curves) to link hidden
-abilities to observable responses. In 1952, Frederic Lord published a 
-foundational thesis mathematically defining these curves using normal-ogive 
-(bell curve) models.
-- 1960s - The Rasch Model: Danish mathematician Georg Rasch independently 
-proposed a simpler model. It focused on the odds of success and required only 
-one parameter: item difficulty. Today, this 1-Parameter Logistic (1PL) model
-remains highly popular for educational assessments.
-- 1970s - The Computer Revolution: Before computers, IRT was too complex to use
-practically. The 1970s brought practical software like LOGIST. This allowed
-researchers to use 2-Parameter (difficulty and discrimination) and 3-Parameter
-(guessing) logistic models.
-- 1980s - Present -  Modern Applications: IRT became the gold standard for 
-large-scale tests like the SAT and GRE. It powers Computerized Adaptive Testing 
-(CAT), where the computer adjusts question difficulty based on a persons 
-previous answers to questions pinpoint exact ability levels. It has become
-increasingly popular in many applied areas such as psychology, health care,
-social work, and others.
-
-### Confirmatory Factor Analysis
-
-Confirmatory Factor Analysis (CFA) is a statistical technique used to test 
-whether a researcher's data fits a specific, theoretically driven measurement
-model. While Exploratory Factor Analysis (EFA) hunts for unknown patterns, CFA
-tests strict hypotheses about how observed variables map onto unobserved 
-latent factors. In that sense it is considered to be a theory testing 
-confirmatory method.
-
-History and Key Highlights [@brown_2015; @kline_2023]:
-
-- 1904 - The Birth of Factor Analysis: Psychologist Charles Spearman invents 
-general factor analysis. He proposed that all tests of mental ability share a
-single common factor, which he name "G". This starts the search for unseen 
-concepts behind test scores.
-- 1930s - 1950s - Multiple Factors (EFA): Louis Thurstone and Karl Holzinger 
-expand Spearman's idea. They develop Exploratory Factor Analysis (EFA). EFA 
-lets data guide the findings. The data tells the researcher which items group
-together, rather than testing a specific theory.
-- 1969 - The Breakthrough of CFA: Karl Jöreskog formally introduces CFA. Unlike
-EFA, CFA requires the researcher to make a clear guess about the factor groups
-before looking at the data. This allows for a strict statistical test to see if 
-the theory is correct.
-- 1970s - Merging with Structural Equation Modeling (SEM): Jöreskog teams with
-others to merge CFA with path analysis. This creates Structural Equation 
-Modeling (SEM). SEM allows scientists to test complex webs of cause-and-effect
-between unseen concepts.
-- 1990s - Advanced Fit Indices: As computers grow faster, complex math becomes
-standard. New tests to measure "model fit" are created. Researchers start using
-indices like the RMSEA (Root Mean Square Error of Approximation) and CFI
-(Comparative Fit Index) to prove how well their models match reality.
-- 2000s - Present - Modern Extensions: CFA expands into new fields. Modern 
-milestones include Multilevel CFA (for grouped data like students inside 
-schools), Bifactor models (for testing specific traits alongside a general 
-trait), and Bayesian CFA (using prior knowledge to aid in smaller data sets).
+We can conceive of potential harmful consequences from the use of scores on the 
+Decent Work Scale [@yamazumi_2026]; they could be used punitively by 
+administrators instead of as valuable information for improving the well-being 
+of nurses. Before drawing conclusions from research or sharing scores from the S
+elf-Compassion Scale [@neff_2003] with mental health practitioners, the scale 
+developers would need to consider, among other things, cultural and individual 
+perspectives on the concepts they focus on, e.g., self-judgment, the “larger 
+human experience,” painful thoughts, and mental health treatment. The discussion 
+of fairness helps convey the fact that building the validity argument is an 
+unending and difficult process that never results in proof that scores from a 
+scale are valid and fair. We can only build an argument and present our evidence 
+and rationale. 
 
 ## References

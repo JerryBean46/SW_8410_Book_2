@@ -1,0 +1,34 @@
+---
+title: "Item Response Theory"
+---
+
+Item Response Theory (IRT) is a family of statistical models used in
+psychometrics to design, analyze, and score tests and scales by connecting a 
+person's unobservable latent trait (like ability or depression levels) to their
+probability of answering a specific question correctly or endorsing an
+item. Unlike Classical Test Theory, which focuses on total test
+scores, IRT evaluates each question individually and places both
+respondents and test or scale items on the exact same continuous measurement
+scale.
+
+In this section, we look at how IRT methods can be used to analyze two
+common item response types --- dichotomous responses and polytomous 
+responses. The general framework for analyzing these types of responses 
+is similar, that is, no matter which type of item response you are
+working with, there will always be assumptions you have to address, model
+specification you have to make, assessing fit, etc. We devote a chapter
+to each type of response so you can see just how IRT models work for
+each. 
+
+We also have a chapter devoted to how IRT models can be used to assess 
+differential item functioning (DIF) and differential test functioning
+(DTF). These methods fall in the general category of measurement 
+invariance (discussed in the CFA section), but the approach is very 
+different than that used in a CFA measurement invariance analysis.
+
+Finally, we have a short chapter on IRT power analysis. The topic is quite 
+extensive (and complicated) so we show a fairly simple power analysis example.
+However, we can provide some resources for more extensive IRT power analyses for
+the interested reader.
+
+

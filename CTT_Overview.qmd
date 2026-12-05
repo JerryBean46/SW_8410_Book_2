@@ -1,0 +1,18 @@
+---
+title: "Classical Test Theory"
+---
+
+Classical test theory (CTT) is considered the oldest formal
+psychometric measurement theory. It is called "classical"
+because it was the first systematic, mathematical application
+used to evaluate psychological and educational test scores.
+It emerged in the early 20th century, with foundational work
+built by figures like Charles Spearman.
+
+Exploratory Factor Analysis (EFA) is not inherently a part of
+the CTT framework. They are two distinct psychometric
+methodologies used for different purposes in test
+construction and validation. However, because they are very
+frequently used together as complementary tools in scale
+development and validation, we include the EFA Chapter in
+this section. 

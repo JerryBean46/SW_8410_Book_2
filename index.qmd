@@ -2,9 +2,59 @@
 title: ""
 ---
 
-![The Garden of Constants at Ohio State](Gardens_widescreen.jpg)
+## Preface
 
-A note about the **Garden of Constants** from an OSU post:
+The idea for this book came out of our experience teaching a measurement class 
+at the OSU College of Social Work. Although there are a number of measurement 
+texts available, we could not find one that fit exactly with our interests and 
+needs for the class. Thus, we decided to write our own text --- one that is 
+designed to match the sequence and flow of the topics covered in the class.
+
+Also, in full disclosure, the creation of this text was substantively influenced
+by our interest in the *R* framework and package ecosystem. As we note in some 
+detail later on, we embraced this ecosystem and tried to take advantage of what 
+it has to offer. For example, all of the analyses reported in vignettes were done 
+using *R* and *RStudio*. In addition, this book was written using *Quarto*, a 
+free, open-source scientific and technical publishing system that lets you 
+combine narrative text, executable *R* code, and output into dynamic, 
+publication-ready documents. 
+
+We would like to stress the **free, open source** part of the above comments. 
+Both *R* and *RStudio* are dedicated to the idea that much of the important work 
+in science should be freely accessible and that the tools needed to do such work
+are also freely available. We see these values as entirely 
+consistent with our social work values. For example, the source code for this 
+book is available by request to any interested party; It can be used for 
+teaching and applied work under the following Creative Commons license 
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). 
+
+![](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-nd.png){width=30%}
+
+Finally, please note that we are committed to the [Contributor Code of Conduct](https://contributor-covenant.org/version/2/0/CODE_OF_CONDUCT.html). As 
+you will see if you peruse the document, the Code is a set of rules and 
+behavioral guidelines for an open-source project or community. 
+It sets standards for respectful communication, bans harassment or 
+discrimination, and outlines how maintainers enforce the rules to keep the space 
+safe and welcoming. If you use or contribute to this open source book in any 
+way, you agree to abide by its terms.
+
+## The Garden of Constants at OSU
+
+As an aside, we would like to share one of our favorite places on the OSU main 
+campus called the Garden of Constants. As noted below, the Garden 
+reflects on the relationship between math, science and art by offering 
+mathematical symbols as objects of aesthetic beauty. It is quite lovely...
+
+We think The Garden of Constants is a good place for inspiration about 
+measurement which is defined as 'the assignment of numbers, symbols, or labels 
+to human behavior according to explicit rules' [@stevens_1946]. Measurement lets 
+us translate intangible ideas --- like happiness, income inequality, or social 
+trust --- into concrete, analyzable data.
+
+![The Garden of Constants at Ohio State](OSU_Numbers_Garden.jpg){width=90%}
+
+A note about the [**Garden**](https://arts.osu.edu/public-art/garden-constants) 
+from an OSU post:
 
 Barbara Grygutis’s 1993 installation Garden of Constants, found just outside of 
 The Ohio State University’s Dreese Laboratory, reflects on the relationship 
@@ -17,13 +67,16 @@ mathematical concepts. The sculptures vary based on their mathematical
 properties, creating a puzzle of sorts for viewers. As Professor Bradley D. 
 Clymer explained, “All of the turquoise numbers are noncomposite numbers… 
 Perfect squares and perfect cubes are lying down to be viewed from above. 
-Perfect powers of two are constructed from granite because they represent digit places for binary number codes.”
+Perfect powers of two are constructed from granite because they represent digit 
+places for binary number codes.”
 
 The second element of Garden of Constants is embedded into the stonework around 
-the larger sculptures. Grygutis surrounded the towering numerals with small gray bricks, each with a mathematical constant chiseled into its face such as “c,” 
-the speed of light (299,792,458 meter); “2.7182…,” Euler’s number (the base of natural logarithms); and “ε0,” the electric constant. These constants that give Grygutis’s installation its name, were chosen for inclusion in the artwork based 
+the larger sculptures. Grygutis surrounded the towering numerals with small gray 
+bricks, each with a mathematical constant chiseled into its face such as “c,” 
+the speed of light (299,792,458 meter); “2.7182…,” Euler’s number (the base of 
+natural logarithms); and “ε0,” the electric constant. These constants that give 
+Grygutis’s installation its name, were chosen for inclusion in the artwork based 
 on their significance to modern mathematics and science by faculty members in 
 Ohio State’s Department of Computer Science and Engineering.
 
-Finally, we think The Garden of Constants is a good place for inspiration about measurement which is defined as 'the assignment of numbers, symbols, or labels 
-to human behavior according to explicit rules'. Measurement lets us translate intangible ideas --- like happiness, income inequality, or social trust --- into concrete, analyzable data. 
+## References 

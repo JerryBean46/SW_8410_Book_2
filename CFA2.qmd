@@ -1,24 +1,22 @@
 ---
 title: Confirmatory Factor Analysis - Model Improvement
-author: 
-  - name: Natasha K. Bowen
 ---
 
 ## Comparing and Improving CFA Models 
 
-In the CFA 1 vignette we provided an example of a 2-factor CFA model of the 
-GAD-7 and PHQ-9 scales. Although we argued the model had adequate fit, it did 
-not meet all our pre-specified fit criteria; specifically, the scaled chi-square 
-estimate was statistically significant; and the scaled RMSEA point estimate was 
-.067 with a confidence interval of .064 to .070, above our pre-specified cutoff 
-of < .06. The scaled CFI and TLI, and the SRMR value met our criteria. 
-Consistent with an argument for good fit we saw only one correlation over .10 in 
-the residual matrix (.137 for the correlation between PHQ_8 and GAD_5). We noted 
-that the correlation between the two factors was quite high (.907), so we ran a 
-1-factor model for comparison. The 1-factor model also had mixed fit results; 
-some of which *looked* worse than those for the 2-factor model. The RMSEA values 
-became higher, for example, and instead of one residual correlation above .10, 
-there were four.
+In the CFA model-fitting vignette we provided an example of a 2-factor CFA model 
+of the GAD-7 and PHQ-9 scales. Although we argued the model had adequate fit, it 
+did not meet all our pre-specified fit criteria; specifically, the scaled 
+chi-square estimate was statistically significant; and the scaled RMSEA point
+estimate was .067 with a confidence interval of .064 to .070, above our
+pre-specified cutoff of < .06. The scaled CFI and TLI, and the SRMR value met 
+our criteria. Consistent with an argument for good fit we saw only one 
+correlation over .10 in the residual matrix (.137 for the correlation between 
+PHQ_8 and GAD_5). We noted that the correlation between the two factors was 
+quite high (.907), so we ran a 1-factor model for comparison. The 1-factor model
+also had mixed fit results; some of which *looked* worse than those for the 
+2-factor model. The RMSEA values became higher, for example, and instead of one
+residual correlation above .10, there were four.
 
 In this vignette we examine two CFA modeling strategies. First, we will compare 
 the fit of the 1- and 2-factor models statistically using a chi-square 
@@ -26,13 +24,10 @@ difference test. This analysis will lead to the selection of one of the models.
 Second, we will examine *modification indices* to see if and how the fit of the 
 selected model can be improved to meet more of our criteria.
 
-Two additional resources for this vignette are *Guidelines for Assessing Model 
-Quality* and *Requesting* and *Using Modification Indices*.
-
 ## The CFA Process
 
-We walked through six common analysis steps in the CFA 1 vignette. The primary 
-focus of this vignette is Step 4. 
+We walked through six common analysis steps in the CFA model-fitting vignette. 
+The primary focus of this vignette is Step 4. 
 
   * Step 1: Select Variables and Know Your Data
   * Step 2: Specify the Model and Analysis Procedures
@@ -73,7 +68,8 @@ GADPHQ <- read.csv(file = "GADPHQnoMV.csv",
 
 ## Step 1: Select Variables and Know Your Data
 
-Because we examined the data in the CFA 1 vignette, all we will do here is take 
+Because we examined the data in the CFA model-fitting vignette, all we will do 
+here is take 
 a quick look at the first six rows of the data file. We can see that the data 
 file contains 19 variables. The first 16 variables are the GAD and PHQ items. 
 The last three variables are gender, age, and ID, which we will not be using in 
@@ -171,7 +167,7 @@ know from the CFA 1 vignette that fit indices were mixed for both models. We
 have two questions, (a) which model currently has the best fit, and (b) can that 
 model be improved with acceptable modifications. 
 
-## Step 4. Address Causes of Inadequate Fit if Appropriate (It's appropriate!)
+## Step 4. Address Causes of Inadequate Fit if Appropriate
 
 ### 4A. Choosing the Better Model: Difference Testing Based on Chi-square
 

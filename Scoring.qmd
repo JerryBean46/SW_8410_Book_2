@@ -1,0 +1,635 @@
+---
+title: Scoring Tests and Scales
+---
+
+## Introduction
+
+A foundational principle in modern psychometrics — strongly emphasized in the 
+*Standards* [@aera_standards_2014] — is that validity is not an inherent 
+property of a test or scale itself. Instead, validity refers to the degree to 
+which evidence and theory support the *proposed* interpretation and specific use 
+of the scale or test scores.
+
+Consequently, a test or scale is never universally "valid." A scale may yield 
+highly valid scores for screening clinical depression but entirely invalid 
+scores if used for making employment decisions. Researchers and practitioners
+must ensure that the scoring methodology they use aligns precisely with the 
+intended inferences they are trying to make. 
+
+Ultimately the goal of measurement is to scale individuals along a construct
+continuum. In other words, measurement models (e.g., Item Response Theory) aim 
+to take observable behaviors or survey responses and use them to place 
+individuals at a specific point on an underlying, unobservable scale. In a 
+nutshell, our measurement challenge (and thus the need for this book) is to 
+identify sets of items that are indicators of a construct, to assess how well 
+the items do, in fact, measure the construct, and, finally, to use an 
+individual's responses to those item to place them on the construct continuum.
+
+## Scoring Controversies and Debates
+
+Like many of the topics and issues in measurement, there has been significant 
+debates about what type of scoring is most defensible and, most importantly, 
+useful. We briefly discuss some of these debates for context. 
+
+### Types of Scores
+
+We start first with the types of scores a researcher or practitioner might 
+consider using (note that we get into more detail about these scores later in 
+the chapter):
+
+  - *Sum and Mean Scores (Manifest Variables)*: These are arithmetic 
+  combinations of observed item responses. Sum scores are just that, a sum of 
+  item responses across all non-missing values. Mean scores are simply a 
+  linear transformation of sum scores when all items are answered. In general, 
+  each method treats every item as having an equal, unweighted contribution to 
+  the scale score. 
+  - *Factor Scores (Latent Variables)*: These are estimated values representing 
+  an underlying, unobserved theoretical construct derived from a statistical
+  measurement model where items can have different factor loadings and error
+  variances.
+
+### Key Debates and Criticisms
+
+At the risk of over-simplification, these two types of scores --- sum scores 
+and factor scores --- have been at the heart of disagreements. 
+
+#### The "Model-Free" Fallacy vs. Implicit Constraints
+
+  - *The Critique of Sum/Mean Scores* [@mcneish_2020; @mcneish_2022;
+  @mcneish_2024]: These critics argue that researchers frequently treat sum and 
+  mean scores as "model-free" or purely descriptive arithmetic shortcuts. 
+  However, psychometrically, using a raw sum or mean implicitly assumes a 
+  strict statistical model --— specifically, that all items contribute equally 
+  and that the underlying construct is parallel or congeneric in a rigid way. 
+  If items have varying factor loadings or discriminations, summing them 
+  distorts the true contribution of each item.
+  - *The Counter-Argument* [@widaman_2023; @sijtsma_2024a; @sijtsma_2024b]:
+  Defenders of sum scores point out that under many conditions (such as
+  unidimensional, reasonably well-behaved scales), sum scores correlate
+  near-perfectly with estimated factor scores and stochastically order 
+  individuals just as well for practical purposes. They argue that classical 
+  test theory (CTT) sum scores are transparent, easily replicated, and robust, 
+  and that claims requiring parallel-test assumptions are overstated.
+
+#### Bias, Distortion, and Reliability in Relationships
+
+  - *Bias in External Criteria:* Critics highlight that using sum or mean scores 
+  as predictors or dependent variables in regression, structural equation 
+  modeling, or group comparisons can introduce attenuation bias, distort
+  interaction terms, and misrepresent relationships with external criteria 
+  compared to latent variable modeling [@mcneish_2020].
+  - *Ordinal Scaling and Cut-Offs:* With ordinal Likert scales, treating 
+  intervals   as linear via sums or means --- and subsequently applying 
+  arbitrary cut-off   scores for clinical or qualitative classification --— can 
+  lead to   misclassification errors and loss of information [@maccallum_2002].
+
+#### Practical and Computational Challenges of Factor Scores
+
+  - *Indeterminacy and Sample Dependency:* Factor scores are not uniquely
+  determined (factor score indeterminacy) in exploratory models, meaning 
+  different estimation methods can yield slightly different individual scores.
+  Furthermore, factor scores estimated in one sample can behave differently or 
+  require re-estimation when applied out-of-sample [@casrai_2024].
+  - *Reproducibility and Ad Hoc Usage:* Critics note that researchers often run 
+  a factor analysis to validate a scale, and then abandon the model to use a 
+  crude raw sum score in downstream analyses --- effectively testing one model 
+  and analyzing data with another. Conversely, pure ad hoc use of sum scores 
+  without reporting dimensionality or reliability evidence undermines scientific
+  reproducibility [@casrai_2024].
+
+## Typology of Scores
+
+As we noted above, when measuring key constructs, researchers and practitioners 
+can choose from several scoring methods. We describe how to compute various 
+scores in the following sections.
+
+### Sum Scores
+
+Sum scores represent the traditional CTT approach to scoring. They are probably 
+the most commonly used way to estimate a respondent's standing on a construct of 
+interest [@casrai_2024]. Sums scores are just that --- they are computed by 
+simply adding up the raw responses across all items on a scale or test 
+(sometimes after reverse-coding negatively worded items). Typically, items are 
+not weighted (this is referred to as unit weighted) in the summing process, 
+although weights can be used if there is some theoretical justification for 
+doing so [@widaman_2023]. The sum score formula is:
+
+$$\text{Sum Score} = \sum_{i=1}^{k} X_i$$
+
+### Mean Scores
+
+Mean scores also are common in applied measurement studies [@casrai_2024]. They 
+are calculated by dividing the sum score by the total number of items. Thus, 
+they represent the average item response for a respondent. The mean score 
+formula is:
+
+$$\text{Mean Score} = \frac{1}{k} \sum_{i=1}^{k} X_i$$
+
+### Factor Scores (CFA and IRT)
+
+Factor scores are continuous estimates of a person's standing on a latent,
+unobservable trait ($\theta$ or $f$). They are derived from measurement models 
+that account for item properties.
+
+*   **Confirmatory Factor Analysis (CFA):** Scores are typically estimated using
+methods like Regression (Thomson) or Bartlett's approach, weighting items based 
+on their factor loadings and unique variances [@casrai_2024].
+*   **Item Response Theory (IRT):** Scores are estimated along a standardized 
+metric (usually with a mean of 0 and SD of 1) using iterative probabilistic 
+methods such as Expected A Posteriori (EAP), Maximum A Posteriori (MAP), or 
+Maximum Likelihood Estimation (MLE) [@brown_2015].
+
+### Estimated True Scores (IRT)
+
+In IRT, the estimated true score is a transformformation of a latent trait 
+estimate back into the original scale metric. It is the predicted sum 
+score or respondent would obtain on a test or scale, calculated as a function of 
+their latent ability score across the item pool [@baker_kim_2017]. 
+
+## A Scoring Example
+
+In this section, we illustrate how to compute scores using basic R functions for 
+sum scores and mean scores, *lavaan* and *mirt* for factor scores, and *mirt* 
+for estimated true scores. 
+
+### Data File
+
+For this example, we use data from a large scale survey of students in a 17 
+schools in a southeastern state. The scale of interest is called the Future 
+Orientation Scale (FOS) [@xiao_2018] and it is composed of 12 items that are 
+rated using a four-point Likert-type response format. Future orientation is a 
+psychological and social construct defined as an individual's ability to 
+envision, plan for, and invest in the future. It represents a forward-thinking 
+outlook where a person organizes the present around long-term goals rather than 
+immediate gratification. It is an important positive psychology construct 
+[@johnson_2014].
+
+The FOS items are:
+
+1. When I think about my future, I feel very positive
+2. I have a clear image of myself being successful in life
+3. I know how I don't want my life to turn out
+4. I have a good sense fo what it takes to be successful as an adult
+5. I am on the right track for future success
+6. I try to make good choices to increase my chances for future success
+7. I have a strong connect between success in school and success in life
+8. I am prepared to work hard to have a good life
+9. I feel confident that I have what it takes to be successful in life
+10. I feel certain that I will graduate from high school
+11. I plan to attend college after I graduate fro high school
+12. I see myself accomplishing great things in life
+
+The data were coded using a SD = 1, D = 2, A = 3, and SA = 4 
+schema. Thus, the sum score range is 12 - 48 with higher scores corresponding to 
+higher perceptions of a positive future orientation. 
+
+## Packages and the Data File
+
+We load our packages as follows:
+
+```{r}
+#| echo: true
+#| message: false
+#| warning: false
+library(lavaan)
+library(mirt)
+library(corrplot)
+```
+
+Also, we load the data file as usual:
+
+```{r}
+#| echo: TRUE
+data <- read.csv(file = "future.csv", 
+                 header = TRUE, 
+                 sep = ",")
+```
+
+## Computing a Sum Score and Mean Score
+
+### Sum Score
+
+We start with computing a sum score. There are many ways to do this in R --- we
+show a simple way when items are contiguous in the data file. In the syntax
+below, we create a **future_sum** object by using the base R **rowSums** 
+function with the **x = data** argument and the **na.rm = TRUE** argument. This 
+last argument is used in R mathematical and statistical functions to remove or 
+ignore missing values (designated as NA in the data file) before performing a 
+calculation. In our case, only rows (a respondents vector of responses) with 
+complete cases is scored. The **summary** base R function provides a simple 
+summary of the **futue_sum** distribution. 
+
+```{r}
+#| echo: true
+future_sum <- rowSums(x = data, 
+                     na.rm = TRUE)
+summary(future_sum)
+```
+
+The output from the **summary** function is shown above. This output is referred 
+to as a five-number summary which was made popular in Exploratory Data Analysis. 
+It is a set of five descriptive statistics (Min, Q1, Median, Q3, Max, plus a 
+Mean) that provide a quick, concise overview of the shape, center, and spread of 
+a continuous univariate dataset. Given the potental range of scores (12 - 48), 
+the mean (= 40.8) and median (= 41) suggest that scores in the distribution tend 
+to locate at the higher end of the scale. 
+
+Another way to examine the distribution is to generate a **boxplot** of the 
+scores. A boxplot uses the five-number summary to graphically describe the
+distribution. For example, the "box" in the plot represents the middle 50% of 
+the cases. It is bounded by Q1 (the first quartile) and Q3 (the third quartile). 
+The perpendicular line in the box is the median which is defined as the score 
+value that splits the distribution into two equal halves. The dotted lines 
+extending out from either side of the box are called whiskers, they represent 
+spread of minimum and maximum non-outlier values. Finally, The small circles 
+represent outliers. 
+
+```{r}
+#| echo: true
+#| out-width: "65%"
+boxplot(x = future_sum, horizontal = TRUE)
+```
+
+Our **future_sum boxplot** shows that our scores are skewed to the left. 
+Fifty percent of the scores fall between Q1 (1st Qu. = 36) and Q3 
+(3rd Qu. = 46). The left side whisker is substantially longer than the right 
+side whisker, and all outlier scores fall outside the left whisker. 
+
+### Mean Score
+
+Similar to the syntax we used for **future_sum**, we create a **future_mean** 
+object by using the base R **rowMeans** function with the **x = data** argument 
+and the **na.rm = TRUE** argument. Again, the **summary** function provides a 
+simple summary of the **future_mean** distribution. 
+
+```{r}
+#| echo: true
+future_mean <- rowMeans(x = data, 
+                       na.rm = TRUE)
+summary(future_mean)
+```
+
+The output from the **summary** function is shown above. This output reflects 
+the fact that our scale is now in a 1 - 4 metric. The mean (= 3.4) and median 
+(= 3.42) suggest that scores in the distribution tend to locate at the higher 
+end of the scale. 
+
+```{r}
+#| echo: true
+#| out-width: "65%"
+boxplot(future_mean, horizontal = TRUE)
+```
+
+Our **future_mean boxplot** also shows that the scores are skewed to the 
+left. In fact, because we did a simple linear transformation of the sum_scores, 
+the boxplot is a mirror image of our **future_sum boxplot**, the only difference 
+being the scale of measurement. 
+
+## Estimating a Factor Score Using *lavaan*
+
+Now we switch to estimating factor scores for our respondents. We start with
+*lavaan* CFA factor scores. In order to make sure the estimation model is 
+defensible, you have to consider the following:
+
+* **Choice of estimator:** Because we have ordinal response data with four 
+categories, we will designate the estimator as "WLSMV", operating on polychoric 
+correlations.  This choice affects the underlying parameter estimates and 
+thresholds fed into the score prediction. 
+* **Factor score estimation method:** In lavaan's lavPredict() function, you 
+must decide how the factor scores themselves are computed. When extracting 
+factor scores from a model fitted with ordinal indicators, the Empirical Bayes 
+(Modal) method is widely recognized as the best and most accurate estimator 
+[@casrai_2024].
+
+```{r}
+#| echo: TRUE
+model <- 'future_cfa =~ Item.1 + Item.2 + Item.3 + Item.4 + Item.5 + Item.6 +
+                Item.7 + Item.8 + Item.9 + Item.10 + Item.11 + Item.12'
+fit.mod = cfa(model = model, 
+          data = data, 
+          estimator = "WLSMV",
+          ordered = TRUE)
+cfa_score <- lavPredict(fit.mod, 
+                         method = "EBM")
+summary(cfa_score)
+```
+
+
+```{r}
+#| echo: true
+#| out-width: "65%"
+boxplot(cfa_score, horizontal = TRUE)
+```
+
+## Estimating a Factor Score Using *mirt*
+
+In the language of IRT, factor scores are referred to as *person scores*
+or *person parameters*. We use a latent trait scoring procedure called 
+*expected a posteriori (EAP)* estimation to generate the scores. A problem with 
+estimating IRT factor scores using a maximum likelihood model is that some 
+response patterns are undefined, specifically, the perfect patterns where all 
+items are endorsed with the same response (all ‘s1’ or all ‘4s’ patterns). These 
+patterns are sometimes referred to as **non-mixed response vectors**. 
+[@chapman_2022; @brown_2015; @thompson_2009]. Measurement researchers 
+[@bock_1982] addressed this problem by developing a Bayesiean procedure where 
+prior information about $\theta$ is incorporated into obtained estimates with 
+the result being that perfect response patterns have estimated scores. 
+@brown_2015 noted that EAP estimation is most often used when one 
+latent trait is measured. 
+
+There are two related components used in the IRT score estimation process that 
+address estimated score precision: **information** and **conditional standard 
+errors**. Information is a statistical concept that refers to the ability of an 
+item and a scale (composite of items) to accurately estimate scores on $\theta$ 
+[@baker_kim_2017]. Higher levels of information lead to more accurate score 
+estimates. Information is computed at both the item level and at the scale 
+level. Item level information is helpful in understanding how well each item 
+contributes to score estimation precision. Scale information (sometimes referred 
+to as test information) is the total of the information values of items used to 
+form the scale [@baker_kim_2017; @demars_2010]. A key characteristic of item 
+and scale information is that both types are conditional on $\theta$, that is, 
+each $\theta$ value has linked item and scale information values.
+Conditional standard errors (SEs) are measures of the precision of estimates 
+expressed in the $\theta$ metric. Standard errors are functions of information. 
+Specifically, a standard error is defined as the reciprocal of the square root 
+of information for any value of $\theta$. (Note: The equation relating 
+information to SEs is [@baker_kim_2017]: 
+$$\text{SE}(\hat{\theta}) = \frac{I}{\sqrt{I(\hat\theta)}}$$ 
+The more information available at any given $\theta$ level, the smaller the 
+standard error will be for that score estimate. 
+
+We use the following syntax for *mirt* score estimation. First, we fit a 
+one-factor model using standard syntax: 
+
+- **future <- 'future_irt = 1-12'** creates the model statement we pass to the
+  **mirt** function
+- We then create a **future.mod** object via these arguments
+  - **data = data** links to the future data set
+  - **model = future** links this step to the model statement
+  - **itemtype = "graded"** tells *mirt* we have ordinal data
+  - **SE = TRUE** asks for standard errors
+  - **verbose = FALSE** tells *mirt* not to display iteration cycles
+  
+We are using this model for our scoring process so we do not ask for any output.
+
+```{r}
+#| echo: TRUE
+future <- 'future_irt = 1-12'
+future.mod <- (mirt(data = data, 
+              model = future, 
+              itemtype = 'graded', 
+              SE = TRUE, 
+              verbose = FALSE))
+```
+
+In the next step, we call the **fscores** function to create our scores. 
+
+- We create an **irt_score** object using these **fscores** arguments
+  - the **object = future.mod** links the function to our *mirt model* object
+  - **method = "EAP"** specifies that we want *expected a posteriori* estimates
+  - **full.scores** asks for a factor score for every individual respondent in 
+  our data set
+  
+The **summary(irt_score)** provided the five number summary of the score 
+distribution.
+
+```{r}
+#| echo: TRUE
+options(digits = 2)
+irt_score <- fscores(object = future.mod, 
+                              method = 'EAP', 
+                              full.scores = TRUE)
+summary(irt_score)
+```
+
+EAP $\theta$ scores are expressed in a standard normal metric (typically 
+centered at a mean of 0 with a standard deviation of 1), making them z-like 
+scores, though they are not strictly identical to traditional z-scores in every 
+context. In general, EAP $\theta$ scores have these attributes:
+
+- *Standard normal scale:* In both unidimensional and multidimensional item 
+response theory, the latent trait scale is continuous. When the latent 
+variable's mean and standard deviation are fixed to 0 and 1 (common in standard 
+software identification setups), the $\theta$ estimates behave like z-scores.
+- *Interpretation of 'behaving like Z-Scores':*
+	- A $\theta$ score of 0 represents the average/origin level of the latent 
+	trait.
+	- Positive $\theta$ scores (e.g., +1, +2) mean the person is above average on 
+	that dimension.
+	- Negative $\theta$ scores (e.g., -1, -2) mean the person is below average on 
+	that dimension.
+- *Why they differ from raw Z-scores:* Unlike a simple linear z-score calculated 
+from an observed sum of raw points, $\theta$ scores are estimated using 
+statistical models (e.g., EAP) that weight items based on their discrimination 
+and difficulty parameters. Furthermore, standard error varies across different 
+levels of $\theta$ (measurement precision is not uniform).
+
+Output from our **summary** function is expressed in $\theta$ values. The 
+minimum score value (= -3.243) is well below the mean (=-.0004). The maximum 
+score (= 1.400) is not as high as the minimum value (they are not balanced) 
+suggesting that the distribution is left skewed. We visually confirm this again
+using a boxplot. 
+
+```{r}
+#| echo: true
+#| out-width: "65%"
+boxplot(irt_score, horizontal = TRUE)
+```
+
+The boxplot clearly shows that the distribution is, in fact, skewed left. In all
+honesty, this is not a surprise --- there is no reason to think that these 
+IRT-based estimates would be substantially different than those from the other 
+scoring methods we used above.
+
+Finally, one of the strengths of IRT score estimation is that score precision is
+conditional on $\theta$. We illustate this using a *mirt* plot of standard 
+errors with confidence intervals. The syntax for the plot is straightforward. We
+use the **plot** function with the following arguments:
+
+- **x = future.mod** links the plot function with our *mirt* model
+- **Type = "SE"** calls for a conditional standard error plot
+- **MI = 1000** does the following:
+  - Setting **MI = 1000** means the function will draw 1,000 
+  bootstrap/imputation samples to estimate uncertainty.
+  - When MI is set to a value greater than 0 (like 1000), the plot will 
+  automatically render a shaded region representing the confidence interval.
+  - The CI argument **CI = 0.95** sets 95% confidence interval to determine the 
+  bounds of that shaded region (If you leave this argument out, a CI = .95 is 
+  the   default).
+  - Note that higher values of MI (such as 1000) provide smoother and more 
+  reliable empirical confidence bands, but will take longer to compute because 
+  the model must re-evaluate or simulate across 1,000 iterations.
+- **theta_lim = c(-3, 3)** sets the $\theta$ grid limits
+- **main = ""** suppresses the plot title
+
+```{r}
+#| echo: TRUE
+#| fig.align: "center"
+plt <- plot(x = future.mod, 
+       type = 'SE', 
+       CI = 0.95,
+       MI = 1000,
+       theta_lim = c(-3, 3),
+       main = "")
+update(plt, ylab = "Standard Error")
+```
+
+This plot indicates that score estimates are precise between the $\theta$ values
+of -3 and +1 (approximately). The standard errors are quite small and the CIs 
+are barely discernible. Notice that the CIs start to get larger at about 
+$\theta$ = 1.5 or so, indicating that score estimates in this area of $\theta$ 
+are less precise. 
+
+## Estimating Expected True Scores Using *mirt*
+
+In simple terms, an estimated true score is the predicted total score a person 
+would get on a set of survey items or a test, based on their underlying 
+$\theta$, rather than just adding up their raw scores. For example:
+
+- The *raw score:* In our example, the raw score (sum score) is is a simple sum
+  of the response values across the 12 items
+- The *expected true score:* Instead of summing item response values, *mirt* 
+  estimates out how much of the underlying trait a respondent has, then uses the 
+  mathematical properties of each question (slopes and thresholds) to calculate 
+  the expected sum of scores across those items. That model-based sum is called
+  the *expected true score* for a respondent [@yang_2014].
+  
+We can obtain expected true scores using the following *mirt* syntax:
+
+- The **theta <- matrix(seq(-3,3, .01))** creates a list of $\theta$ values 
+  ranging from -3 to +3 in increments of .01 (there are 601 such values)
+- Next, we create an **expected_true_score** using the **expected.test** 
+  function with the arguments
+  - **x = future.mod** which links the function our *mirt* object
+  - **Theta = theta** which tells *mirt* to create 601 expected true scores,
+  one for each value of $\theta$
+  
+We the use the **summary** function to get a short list of distribution 
+descriptors.
+
+```{r}
+#| echo: true
+theta <- matrix(seq(-3,3, .01))
+expected_true_score <- expected.test(x = future.mod, 
+                                     Theta = theta)
+summary(expected_true_score)
+```
+
+Keep in mind these scores are expressed in the original metric (12 - 48). The 
+mean (=37.9) and median (= 42.3) indicate that the scores locate in the upper 
+end of the scale. We see this visually via the **boxplot** function.
+
+```{r}
+#| echo: true
+#| out-width: "65%"
+boxplot(expected_true_score, horizontal = TRUE)
+```
+
+Once again, the boxplot shows that the distribution is skewed left. Also once 
+again, this is not a surprise --- there is no reason to think that these 
+IRT-based true score estimates would be substantially different than those from 
+the other scoring methods we used above.
+
+One last interesting plot is shown below. The plot is called a **test 
+characteristic curve** and it is designed to see how estimated true scores map
+to our estimated $\theta$ values. (note: we suppress the syntax for this plot - 
+it is quite lengthy and involved). 
+
+```{r}
+#| echo: false
+#| fig.align: "center"
+#| out-width: "65%"
+#| warning: FALSE  
+#| message: FALSE
+library(ggplot2)
+X <- theta
+Y <- expected_true_score
+DF <- data.frame(X, Y)
+# vertical line
+vsegment <- function(x, X, Y) {
+  geom_segment(aes(x = x, xend = x, y = -Inf, yend = approx(X, Y, x)$y),
+               linetype = 2, linewidth = .75, colour = "blue")  
+}
+# horizontal line
+hsegment <- function(x, X, Y) {
+  geom_segment(aes(x = -Inf, xend = x, y = approx(X, Y, x)$y, 
+                   yend = approx(X, Y, x)$y),
+               linetype = 2, linewidth = .75, colour = "blue")  
+}
+myplot <- ggplot(data = DF,
+                 aes(x = X,
+                     y = Y)) +
+  geom_point(size = .5) +
+  geom_line(colour = "blue", linewidth = .5) +
+  vsegment(-1, X, Y) +
+  hsegment(-1, X, Y) +
+  labs(x = "Theta", y = "Expected True Score") +
+  labs(title = "Scale Characteristic Curve")
+myplot + theme_classic()
+```
+
+The projection lines show how a $\theta$ of -1 maps to an expected true score
+value of 35. All of the $\theta$ values can be mapped in a similar way. 
+
+## Strengths and Weaknesses of Scoring Methods
+
+The selection of a scoring method involves distinct trade-offs between 
+mathematical rigor and practical utility.
+
+| Method | Strengths | Weaknesses |
+|:---|:---|:---|
+| **Sum Scores** | • Easy to calculate.<br>• Universally understood.<br>| • Assumes all items measure the trait equally well.<br>• Listwise deletes cases with missing data.|
+| **Mean Scores** | • Easy to calculate.<br>• Retains the original response metric (e.g., 1–5 scale).<br>• Can handle missing item data by averaging available items. | • Same psychometric limitations as sum scores.<br>• Can mask missing data patterns or item-skipping bias. |
+| **Factor Scores (CFA/IRT)** | • Controls for varying item quality/loadings.<br>• Accounts for item difficulty (IRT).<br>• Separates measurement error from the trait estimate. | • Methodologically complex.<br>• Scores can shift if the model or sample changes.<br>• Harder to communicate to non-technical stakeholders. |
+| **Estimated True Scores** | • Brings advanced IRT precision back to a familiar metric.<br>• Corrects for floor and ceiling effects. | • Requires strict IRT model assumptions.<br>• Demands specialized software to generate. |
+
+## Final Thoughts 
+
+In the final analysis, we agree with Widaman and Revelle [-@widaman_2023] about
+the usefulness of *sum* scores. They stress that the one key strength of sum 
+scores is:
+
+> If sum scores are computed in exactly the same fashion in different studies,
+> the results of the studies will be more easily compared than if some other,
+> sample-specific method is used in each study to composite item scores 
+>(p. 790).
+
+Also, CASRAI [-@casrai_2024] makes some helpful point to consider when choosing 
+a scoring method. They state
+
+>In several specific, common situations, an unweighted sum or mean of the item 
+>responses is the more defensible choice — not a shortcut taken because factor 
+>scores are hard to compute, but a considered decision with its own 
+>methodological justification.
+
+They continue with these points to consider to assess the viability of a sum 
+scoring strategy:
+
+- *The indicators are close to tau-equivalent (roughly equal loadings)*: If your 
+loadings already sit in a narrow band, a sum score approximates the “optimal” 
+weighted score closely, at a fraction of the complexity and with none of the 
+indeterminacy problem, because a sum score does not claim to estimate an 
+unobserved variable --— it is defined directly from the observed items.
+- *The score needs to be portable across samples or studies:* Factor score 
+coefficients are estimated from a specific sample’s covariance structure. If you
+apply them to a new sample, you are no longer computing the same score --— the 
+weights themselves would change if re-estimated on the new data. A sum or mean 
+score is defined the same way in every sample by construction, which matters for 
+scales meant to be scored consistently across sites, cohorts, or replications.
+- *You need a portable, human-interpretable metric:* Clinical cut-scores, 
+established norms, and practitioner-facing scoring rules are almost always built 
+on sum or mean scores, not sample-specific factor-score weights, precisely 
+because the scoring rule has to be reproducible by someone without access to the 
+original covariance matrix.
+- *The measurement model isn’t the point of the analysis* If EFA or CFA was run 
+to confirm a scale’s structure but the substantive research question only needs 
+a summary score to correlate with other variables, introducing factor-score 
+indeterminacy into that downstream analysis is an avoidable source of noise. 
+A well-validated sum score, backed by an EFA/CFA run that confirms the structure 
+is unidimensional and the loadings are reasonably even, is often the simpler and 
+equally defensible choice.
+
+We end with this --- in most instances, especially in applied contexts, simple 
+sum scoring is better scoring... 
+
+## References

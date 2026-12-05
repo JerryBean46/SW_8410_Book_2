@@ -49,5 +49,38 @@
   },
   "Constructs.qmd": {
     "Constructs.html": "e079320b"
+  },
+  "References.qmd": {
+    "References.html": "f96b10b8"
+  },
+  "IRT_Power.qmd": {
+    "IRT_Power.html": "ad771705"
+  },
+  "Vocabulary.qmd": {
+    "Vocabulary.html": "fcf83f37"
+  },
+  "CTT_Overview.qmd": {
+    "CTT_Overview.html": "5c4fd0ec"
+  },
+  "Foundations.qmd": {
+    "Foundations.html": "a25b0c5e"
+  },
+  "CFA_Overview.qmd": {
+    "CFA_Overview.html": "98069be9"
+  },
+  "IRT_Overview.qmd": {
+    "IRT_Overview.html": "5c9c8958"
+  },
+  "Additional_Topics.qmd": {
+    "Additional_Topics.html": "b7821a7e"
+  },
+  "SEM.qmd": {
+    "SEM.html": "34bfdcd5"
+  },
+  "Scoring.qmd": {
+    "Scoring.html": "d9846ba5"
+  },
+  "IRT_Fundamentals.qmd": {
+    "IRT_Fundamentals.html": "d2a9d291"
   }
 }

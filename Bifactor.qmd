@@ -1,7 +1,5 @@
 ---
 title: Bifactor Analysis
-author: 
-  - name: Jerry Bean
 ---
 
 ## Introduction 
@@ -453,7 +451,7 @@ colnames(combined_loadings) <- c("One-Factor", "General",
 ```{r}
 #| echo: true
 combined_loadings <- round(combined_loadings, 3)
-print(combined_loadings, zero.print = ".")
+print(combined_loadings, zero.print = "")
 ```
 
 Focusing first on the "One-factor" coefficients and using a cutoff of 

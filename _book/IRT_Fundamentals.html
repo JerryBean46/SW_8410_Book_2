@@ -1,0 +1,1153 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>9&nbsp; Item Response Theory - Fundamentals – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./IRT1.html" rel="next">
+<link href="./IRT_Overview.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-d3f7f8e73c8d287b30bcf59c2b563615.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./IRT_Overview.html">Item Response Theory</a></li><li class="breadcrumb-item"><a href="./IRT_Fundamentals.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Item Response Theory - Fundamentals</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Measurement and Scale Development for Social Work and the Social Sciences</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Overview and Introduction</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scale Development: Building the Argument</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./CTT_Overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Classical Test Theory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Classical Test Theory In Action</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Exploratory Factor Analysis</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./CFA_Overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Confirmatory Factor Analysis</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./MI.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Measurement Invariance</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./IRT_Overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Item Response Theory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT_Fundamentals.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Item Response Theory - Fundamentals</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Item Response Theory - Dichotomous Responses</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Item Response Theory - Polytomous Responses</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./IRT_Power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Power Analysis for Item Response Theory Models</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./Additional_Topics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Additional Topics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Scoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Scoring Tests and Scales</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Measurement Models</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./SEM.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Structural Equation Modeling</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Bifactor Analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Reliability</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">CFA and IRT — Complementary Approaches</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Using R</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Vocabulary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Vocabulary</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">9.1</span> Introduction</a></li>
+  <li><a href="#irt-models" id="toc-irt-models" class="nav-link" data-scroll-target="#irt-models"><span class="header-section-number">9.2</span> IRT Models</a></li>
+  <li><a href="#the-2pl-model" id="toc-the-2pl-model" class="nav-link" data-scroll-target="#the-2pl-model"><span class="header-section-number">9.3</span> The 2PL Model</a>
+  <ul class="collapse">
+  <li><a href="#basic-concepts" id="toc-basic-concepts" class="nav-link" data-scroll-target="#basic-concepts"><span class="header-section-number">9.3.1</span> Basic Concepts</a></li>
+  </ul></li>
+  <li><a href="#the-graded-response-model" id="toc-the-graded-response-model" class="nav-link" data-scroll-target="#the-graded-response-model"><span class="header-section-number">9.4</span> The Graded Response Model</a>
+  <ul class="collapse">
+  <li><a href="#basic-concepts-1" id="toc-basic-concepts-1" class="nav-link" data-scroll-target="#basic-concepts-1"><span class="header-section-number">9.4.1</span> Basic Concepts</a></li>
+  </ul></li>
+  <li><a href="#parameter-estimation" id="toc-parameter-estimation" class="nav-link" data-scroll-target="#parameter-estimation"><span class="header-section-number">9.5</span> Parameter Estimation</a></li>
+  <li><a href="#the-item-parameter-estimation-process" id="toc-the-item-parameter-estimation-process" class="nav-link" data-scroll-target="#the-item-parameter-estimation-process"><span class="header-section-number">9.6</span> The Item Parameter Estimation Process</a></li>
+  <li><a href="#the-person-parameter-estimation-process" id="toc-the-person-parameter-estimation-process" class="nav-link" data-scroll-target="#the-person-parameter-estimation-process"><span class="header-section-number">9.7</span> The Person Parameter Estimation Process</a></li>
+  <li><a href="#irt-model-assumptions" id="toc-irt-model-assumptions" class="nav-link" data-scroll-target="#irt-model-assumptions"><span class="header-section-number">9.8</span> IRT Model Assumptions</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">9.9</span> References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./IRT_Overview.html">Item Response Theory</a></li><li class="breadcrumb-item"><a href="./IRT_Fundamentals.html"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Item Response Theory - Fundamentals</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Item Response Theory - Fundamentals</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="introduction" class="level2" data-number="9.1">
+<h2 data-number="9.1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">9.1</span> Introduction</h2>
+<p>Item Response Theory (IRT) is a family of statistical models used in psychometrics to design, analyze, and score tests and scales by connecting a person’s unobservable latent trait (like ability or depression levels) to their probability of answering a specific question correctly or endorsing an item on a scale. Unlike Classical Test Theory, which focuses on total test scores, IRT evaluates each question individually and places both respondents and test or scale items on the same continuous measurement scale.</p>
+<p>Although Item Response Theory is referred to as a modern measurement theory, IRT concepts and methodology have evolved steadily since the early 1950s <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. As we noted in a prior chapter, IRT evolved primarily to address CTT shortcomings. Briefly, IRT is a set of latent variable techniques designed to examine the process by which individuals respond to items in a measurement instrument <span class="citation" data-cites="chalmers_2012 wirth_edwards_2007">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>; <a href="#ref-wirth_edwards_2007" role="doc-biblioref">Wirth &amp; Edwards, 2007</a>)</span>. As the name implies, IRT primarily focuses on attributes and characteristics of individual items. Typically, items analyzed in IRT models have categorical responses – for example, dichotomous (e.g., yes/no) or polytomous (e.g., Likert-type) responses. Various IRT models have been developed for each of these types of item responses <span class="citation" data-cites="reise_2015 paek_cole_2020">(<a href="#ref-paek_cole_2020" role="doc-biblioref">Paek &amp; Cole, 2020</a>; <a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>.</p>
+<p>IRT modeling mathematically links each item to an underlying scale called theta (<span class="math inline">\(\theta\)</span>). Theta is a foundational component of IRT – it is the scale used to represent the latent trait of interest. In most instances, theta is expressed in a standard score form with a mean of zero (0) and a standard deviation of one (1) <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. Further, <span class="citation" data-cites="nugent_2017">Nugent (<a href="#ref-nugent_2017" role="doc-biblioref">2017</a>)</span> describes <span class="math inline">\(\theta\)</span> as a unit of measurement that can be thought of as a re-expression of the construct being measured by an instrument.</p>
+<p>The basic product of the item-theta linking process is a set of parameter estimates that characterize the relationship between an item and theta. Types of item parameters vary by the IRT model employed but, in general, an item will have an a-parameter (sometimes referred to as a slope or discrimination parameter) which is an indicator of an item’s ability to discriminate between different levels of theta and a b-parameter (sometimes referred to as a location or difficulty parameter) which is defined as the amount of theta it takes to have a .5 probability of responding at or above that threshold on a particular item <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>.</p>
+<p>Once an acceptable model has been fit, other useful IRT components such as item and scale information functions, conditional standard errors, and model-based estimates of respondent theta scores are available for an in-depth examination of item and scale performance <span class="citation" data-cites="demars_2010 reise_2015">(<a href="#ref-demars_2010" role="doc-biblioref">DeMars, 2010</a>; <a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>.</p>
+</section>
+<section id="irt-models" class="level2" data-number="9.2">
+<h2 data-number="9.2" class="anchored" data-anchor-id="irt-models"><span class="header-section-number">9.2</span> IRT Models</h2>
+<p>It is important to note that IRT is actually a family of models. Thus, a measurement researcher has a number of viable models available depending on the measurement problem at hand <span class="citation" data-cites="thompson_2024">(<a href="#ref-thompson_2024" role="doc-biblioref">Thompson, 2024</a>)</span>:</p>
+<ul>
+<li>Unidimensional (one construct)
+<ul>
+<li>Dichotomous Responses (<span class="citation" data-cites="baker_kim_2017">Baker &amp; Kim (<a href="#ref-baker_kim_2017" role="doc-biblioref">2017</a>)</span> provides an excellent review of these models)
+<ul>
+<li>Rasch model</li>
+<li>1-parameter logistic model (1PL)</li>
+<li>2-parameter logistic model (2PL)</li>
+<li>3-parameter logistic model (3PL)</li>
+</ul></li>
+<li>Polytomous Responses (<span class="citation" data-cites="nering_2010">Nering &amp; Ostini (<a href="#ref-nering_2010" role="doc-biblioref">2010</a>)</span> provides an excellent review of these models)
+<ul>
+<li>Rasch partial credit</li>
+<li>Rasch rating scale</li>
+<li>Generalized partial credit</li>
+<li>Generalized rating scale</li>
+<li>Graded response model (GRM)</li>
+</ul></li>
+</ul></li>
+<li>Multidimensional (two or more constructs)
+<ul>
+<li>Compensatory</li>
+<li>Non-compensatory</li>
+<li>Bifactor (see <span class="citation" data-cites="reise_2012">Reise (<a href="#ref-reise_2012" role="doc-biblioref">2012</a>)</span> for an overview of this important model)</li>
+</ul></li>
+</ul>
+<p>We focus on two models in this book — the 2-parameters logistic (2PL) model for dichotomous response options and the graded response model (GRM) for polytomous response options — primarily because they are very popular in social and behavioral science research and applied applications <span class="citation" data-cites="reise_2015 edwards_2009 embretson_2025">(<a href="#ref-edwards_2009" role="doc-biblioref">Edwards, 2009</a>; <a href="#ref-embretson_2025" role="doc-biblioref">Embretson &amp; Reise, 2025</a>; <a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>.</p>
+</section>
+<section id="the-2pl-model" class="level2" data-number="9.3">
+<h2 data-number="9.3" class="anchored" data-anchor-id="the-2pl-model"><span class="header-section-number">9.3</span> The 2PL Model</h2>
+<p>As note above, the 2PL model is used when item responses are dichotomously scored. Such items are common in testing situations where an item response can be scored as true or false, or when a multiple choice question is scored as correct or incorrect. In social, behavioral, and health contexts, items can be scored as endorsed (1) or not endorsed (0), true or false, agree or disagree, etc.</p>
+<section id="basic-concepts" class="level3" data-number="9.3.1">
+<h3 data-number="9.3.1" class="anchored" data-anchor-id="basic-concepts"><span class="header-section-number">9.3.1</span> Basic Concepts</h3>
+<p>We start this discussion with an introduction to the Item Response Function (IRF) and the related Item Characteristic Curve (ICC) <span class="citation" data-cites="baker_kim_2017">(from <a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. The IRF is expressed as a mathematical equation that defines the functional relationship between a person’s latent trait (<span class="math inline">\(\theta\)</span>) level and the probability of answering (or endorsing) an item correctly. The ICC is a graphical plot of that equation.</p>
+<section id="the-item-response-function" class="level4" data-number="9.3.1.1">
+<h4 data-number="9.3.1.1" class="anchored" data-anchor-id="the-item-response-function"><span class="header-section-number">9.3.1.1</span> <strong>The Item Response Function</strong></h4>
+<p>The equation below mathematically represents a 2PL model:</p>
+<p><span id="eq-2pl"><span class="math display">\[
+P(\theta) = \frac{1}{1 + e^{-a(\theta - b)}}
+\tag{9.1}\]</span></span></p>
+<p>We can separate the equation into these terms:</p>
+<ul>
+<li><em>P(<span class="math inline">\(\theta\)</span>)</em> is the probability that a respondent answers a specific test item correctly or endorses a scale item given their <span class="math inline">\(\theta\)</span> level.</li>
+<li><em>e</em> is the base of the natural logarithm (= 2.718)</li>
+<li><em>b</em> is the item difficulty (location) parameter</li>
+<li><em>a</em> is the item discrimination (slope) parameter</li>
+<li><span class="math inline">\({-a(\theta - b)}\)</span> = the logistic deviate (logit)</li>
+<li><span class="math inline">\(\theta\)</span> is an ability level (we use ability here as a generic term, <span class="math inline">\(\theta\)</span> represents a level on the construct of interest, e.g.&nbsp;depression, isolation, happiness, etc.)</li>
+</ul>
+</section>
+<section id="the-item-characteristic-curve" class="level4" data-number="9.3.1.2">
+<h4 data-number="9.3.1.2" class="anchored" data-anchor-id="the-item-characteristic-curve"><span class="header-section-number">9.3.1.2</span> <strong>The Item Characteristic Curve</strong></h4>
+<p>The above equation has the exact functional structure of the standard logistic cumulative distribution function (CDF), and satisfies the mathematical properties required of a this function:</p>
+<ul>
+<li>It is bounded between 0 and 1</li>
+<li>It is monotonically increasing (non-decreasing: When the discrimination parameter <span class="math inline">\(a &gt; 0\)</span>, then increasing <span class="math inline">\(\theta\)</span>&nbsp;strictly increases <span class="math inline">\(P(\theta)\)</span>, yielding the characteristic S-shaped curve.</li>
+<li>It has continuity and symmetry: The function is smooth and symmetric around its inflection point at <span class="math inline">\(\theta = b\)</span>, where <span class="math inline">\(P(b) = 0.5\)</span>.</li>
+</ul>
+<p>In IRT, we refer to this curve as an item characteristic curve (ICC) <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span> or trace line <span class="citation" data-cites="chalmers_2012">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>)</span>. Every item on a test or used in a scale has its own ICC, which is the product of the item’s estimated discrimination parameter and estimated difficulty parameter. An ICC is an very helpful way to visualize how an item operates over values of <span class="math inline">\(\theta\)</span>, and can provide helpful comparative visuals for a set of items.</p>
+<p>For example, below is an ICC defined by two parameter values — <em>a</em> = 2.99 and <em>b</em> = .89 (this item is from the SCOFF Eating Disorder Screening Scale). You can see that the trace line has a fairly steep slope (<em>a</em>-parameter) which indicates that it does a good job of discriminating between students who are at risk of eating disorder and those who are at less risk. The <em>b</em>-parameter is the point on <span class="math inline">\(\theta\)</span> where a student has a .50 probability of endorsing the item. Another way of saying this is that a student who has a .89 level of eating disorder risk has a 50-50 chance of responding “Yes” to the item.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT_Fundamentals_files/figure-html/unnamed-chunk-2-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>In a second example shown below, we have an ICC also defined by two parameter values — <em>a</em> = 1.01 and <em>b</em> = .2.13. This item has a fairly shallow slope which indicates that it does not do as good of a job as the prior item discriminating between students who are at risk of eating disorder and those who are at less risk. The <em>b</em>-parameter indicates it takes a fairly high level of eating disorder to have a 50-50 chance of responding “Yes” to the item.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT_Fundamentals_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>A you gain confidence in your IRT skills, you will find these plots to be extremely helpful. In fact, as you will see in the vignette chapters, IRT provides a number of plots that substantively aid in item and scale interpretation.</p>
+</section>
+</section>
+</section>
+<section id="the-graded-response-model" class="level2" data-number="9.4">
+<h2 data-number="9.4" class="anchored" data-anchor-id="the-graded-response-model"><span class="header-section-number">9.4</span> The Graded Response Model</h2>
+<p>The graded response model is applicable for ordered polytomous response data. Examples include Likert-type responses (e.g., Strongly agree, Agree, Disagree, Strongly disagree), frequency of occurrence responses (e.g., Never, Rarely, Sometimes, Always), or in testing where test-takers are scored based on correctness (e.g., incorrect, partially correct, correct). There are many other polytomous response examples found in the social, behavioral, and health realms.</p>
+<section id="basic-concepts-1" class="level3" data-number="9.4.1">
+<h3 data-number="9.4.1" class="anchored" data-anchor-id="basic-concepts-1"><span class="header-section-number">9.4.1</span> Basic Concepts</h3>
+<p>The graded response model is an extension of the 2PL model — it accommodates three or more categories <span class="citation" data-cites="edwards_2009 zein_2025">(<a href="#ref-edwards_2009" role="doc-biblioref">Edwards, 2009</a>; <a href="#ref-zein_2025" role="doc-biblioref">Zein &amp; Akhtar, 2025</a>)</span>. According to <span class="citation" data-cites="zein_2025">Zein &amp; Akhtar (<a href="#ref-zein_2025" role="doc-biblioref">2025</a>)</span>, the fundamental idea of a GRM is to extend the logic of a 2PL model to polytomous scales by applying a probabilistic function to <em>each category</em>. A GRM thus models the probability of selecting a certain response category or higher given the item’s discrimination parameter and a set of threshold parameters.</p>
+<p>Thus, there are two types of GRM parameters estimated for each item: one discrimination parameter (<em>a</em>-parameter) and a <strong>set</strong> of threshold parameters (<em>b</em>-parameters). As with a 2PL model, the discrimination parameter is a measure of how well an item differentiates respondents with different levels of the latent trait. Again, larger values, or steeper slopes, are better at differentiating <span class="math inline">\(\theta\)</span> values. The threshold parameters are interpreted as the amount of <span class="math inline">\(\theta\)</span> it takes to have a .5 probability of responding <em>at or above</em> that threshold on a particular item <span class="citation" data-cites="embretson_2025 nugent_2017">(<a href="#ref-embretson_2025" role="doc-biblioref">Embretson &amp; Reise, 2025</a>; <a href="#ref-nugent_2017" role="doc-biblioref">Nugent, 2017</a>)</span>. There are <em>m-1</em> threshold parameters where <em>m</em> refers to the number of categories on the response scale.</p>
+<p>A graded response models is sometimes referred to as difference model. The equation shown below illustrates this differencing assumption (note the subtraction sign between the two terms; also note that the terms are the basic equation for a 2PL model we discussed above).</p>
+<p><span id="eq-grm"><span class="math display">\[
+P(x_{ij} = c \mid \theta) = \frac{1}{1 + e^{-a_i(\theta - b_{ic})}} - \frac{1}{1 + e^{-a_i(\theta - b_{i,c+1})}}
+\tag{9.2}\]</span></span></p>
+<p><span class="citation" data-cites="edwards_2009">Edwards (<a href="#ref-edwards_2009" role="doc-biblioref">2009</a>)</span> explains that for an item with five response categories, there are four threshold parameters, corresponding to four different 2PL models:</p>
+<ol type="1">
+<li><em>b<sub>1</sub></em> is the threshold for the trace line describing the probability of choosing category 2, 3, 4, 5.</li>
+<li><em>b<sub>2</sub></em> is the threshold for the trace line describing the probability of choosing category 3, 4, 5.</li>
+<li><em>b<sub>3</sub></em> is the threshold for the trace line describing the probability of choosing category 4, 5.</li>
+<li><em>b<sub>4</sub></em> is the threshold for the trace line describing the probability of choosing category 5.</li>
+</ol>
+<p>To determine the probability that a respondent will choose, say, category 2, we subtract the probabilities dictated by the trace line defined by <em>b<sub>2</sub></em> from those dictated by the trace line defined by <em>b<sub>1</sub></em>.</p>
+<p>In a GRM, an operating characteristic curve (OCC) (also called a boundary characteristic curve) is a helpful way to visualize how thresholds work. An OCC plots the probability that a respondent with a given latent trait level scores at or above each ordered response threshold. An example OCC is shown below.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT_Fundamentals_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>We can use this plot as follows:</p>
+<ul>
+<li>It helps us visualize threshold locations (<em>b<sub>k</sub></em>) where each curve shows the <span class="math inline">\(\theta\)</span> level where a respondent has a .50 probability of reaching or exceeding a specific response category (as indicated by the legend).</li>
+<li>It helps us visualize item discrimination (<em>a</em>) where steeper curves indicate higher item discrimination, indicating that the item differentiates more sharply between respondents just below and just above each threshold.</li>
+<li>It helps us check category ordering and spacing — by comparing adjacent operating curves we can see whether thresholds are well-separated along the latent trait continuum or bunched closely together — which can help to diagnose redundant or poorly functioning response options.</li>
+</ul>
+<p>We see in our plot that the curves are reasonably well-spaced and provide good coverage of the construct. The first three thresholds are evenly spaced and the gap between <em>b<sub>3</sub></em> and <em>b<sub>4</sub></em> is a a little larger. The slope (<em>a</em>) for this item suggests it does a good job of differentiating between levels of <span class="math inline">\(\theta\)</span>. Ideally, an item will be highly discriminating (have a steep slope) and will have threshold locations (<em>b<sub>k</sub></em>) spread out over a broad range of <span class="math inline">\(\theta\)</span> <span class="citation" data-cites="reise_2015">(<a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>.</p>
+<p>Another effective way of visually examining a GRM item response function is by using a Category Response Curve (CRC) <span class="citation" data-cites="reise_2015">(<a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>. A CRC is designed to show the probability of a person choosing a specific response option (such as “Agree” on a Likert scale) based on their underlying <span class="math inline">\(\theta\)</span> level. Note that this curve also referred to as item probability trace lines <span class="citation" data-cites="chalmers_2012">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>)</span>. A CRC for the same item is shown below.</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="IRT_Fundamentals_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid quarto-figure quarto-figure-center figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p>A CRC consists of these structural parts:</p>
+<ul>
+<li>As usual, the X-axis represents <span class="math inline">\(\theta\)</span> which represents the metric of the latent trait being measured - it typically ranges from -3 to +3</li>
+<li>Also, as usual, the Y-axis represents the probability of responding - it ranges from 0.0 to 1.0</li>
+<li>The <strong>trace lines</strong> (curve shapes)
+<ul>
+<li>The lowest category starts high near 1.0 on the far left and monotonically decreases in an S-shape as <span class="math inline">\(\theta\)</span> increases</li>
+<li>The middle categories (e.g., Disagree, Neutral, Agree) form bell shape curves that increase as <span class="math inline">\(\theta\)</span> increases then decrease after peaking</li>
+<li>The highest category starts near 0.0 on the left and then monotonically increases in an S-shape toward 1.0 on the far right</li>
+</ul></li>
+<li>The <strong>threshold parameters</strong> (<em>b<sub>k</sub></em>)
+<ul>
+<li>The point where two adjacent category trace lines cross each other marks a threshold parameter</li>
+<li>A threshold represents the exact level of <span class="math inline">\(\theta\)</span> at which a respondent has an equal probability (50/50) of choosing one category over the next adjacent category</li>
+</ul></li>
+<li>The <strong>discrimination parameter</strong> (<em>a</em>)
+<ul>
+<li>The steepness and peakedness of the trace lines reflect the item’s discrimination parameter</li>
+<li>Tall, narrow, sharply peaked trace lines mean the item distinguishes well between respondents with slightly different <span class="math inline">\(\theta\)</span> levels. Flat, wide, overlapping trace lines mean the item does a poor job of separating respondents</li>
+</ul></li>
+</ul>
+<p>For our CRC, a couple of conclusions seem relevant. Again, there appears to be reasonably good coverage of <span class="math inline">\(\theta\)</span>. An interesting detail in a CRC is to note how item frequencies influence each category response probability. In general, for high-frequency categories, the distance between its lower and upper thresholds widens, thus that category’s curve tends to dominate a broader range of the <span class="math inline">\(\theta\)</span> scale. We can see that is the case for our items “Agree” (4) category. It is, by far, the most frequently endorsed category and it therefore has the widest span between thresholds. The “Disagree” (2) and “Not sure” (3) categories are somewhat equal in frequencies and the effect of those frequencies can be seen in similar curve shapes with smaller spans between thresholds.</p>
+</section>
+</section>
+<section id="parameter-estimation" class="level2" data-number="9.5">
+<h2 data-number="9.5" class="anchored" data-anchor-id="parameter-estimation"><span class="header-section-number">9.5</span> Parameter Estimation</h2>
+<p>In IRT, we estimate parameters in two primary categories: <strong>item parameters</strong> and <strong>person parameters</strong>. Item parameters vary by the type of model we are using in our analysis. Depending on the specific model used, up to three or four main item parameters are estimated. For example,</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 50%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Model</th>
+<th style="text-align: left;">Key Characteristics</th>
+<th style="text-align: left;">Data Type</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1PL Model - Rasch</td>
+<td style="text-align: left;">• Estimates only item difficulty (<em>b</em>)<br> • Assumes all items have equal discrimination parameters<br></td>
+<td style="text-align: left;">• Dichotomous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2PL Model</td>
+<td style="text-align: left;">• Estimates item difficulty (<em>b</em>) and item discrimination (<em>a</em>)<br> • Less stringent that a 1-PL model by allowing item discrimination parameters to vary</td>
+<td style="text-align: left;">• Dichotomous</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3PL Model</td>
+<td style="text-align: left;">• Estimates item difficulty (<em>b</em>), item discrimination (<em>a</em>), and a pseudo-guessing parameter (<em>c</em>)<br> • Especially useful for multiple-choice tests where guessing might influence an item response</td>
+<td style="text-align: left;">• Dichotomous</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Graded Response Model</td>
+<td style="text-align: left;">• Appropriate for ordinal data with more than two response categories (e.g., Likert-type)<br> • Estimates a discrimination parameter (<em>a</em>) and multiple threshold parameters (<em>b<sub>i</sub></em>) for each item</td>
+<td style="text-align: left;">Polytomous</td>
+</tr>
+</tbody>
+</table>
+<p>We also need to estimate person parameters (<span class="math inline">\(\hat\theta\)</span> values) for each respondent. These estimates represent levels of the underlying ability, skill, attitude, or psychological construct being measured for each respondent.</p>
+</section>
+<section id="the-item-parameter-estimation-process" class="level2" data-number="9.6">
+<h2 data-number="9.6" class="anchored" data-anchor-id="the-item-parameter-estimation-process"><span class="header-section-number">9.6</span> The Item Parameter Estimation Process</h2>
+<p>Estimating IRT parameters is quite complicated. For example, for a 2PL model we have three types to estimate — an a-parameter and a b-parameter for each item, and a <span class="math inline">\(\hat\theta\)</span> parameter for each person. This estimation process is mathematically challenging and various models have been developed to accommodate the process (see <span class="citation" data-cites="baker_2004">Baker &amp; Kim (<a href="#ref-baker_2004" role="doc-biblioref">2004</a>)</span> for a review of these various models).</p>
+<p>In the case of a 2PL model and GRM, marginal maximum likelihood using expectation-maximization (MMLE) is probably the most widely used estimation method <span class="citation" data-cites="chalmers_2012">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>)</span>. The details of the mathematics of this estimation process is well beyond our goals for this book, but we will try to provide an overview of some important aspects of the process.</p>
+<p><strong>The Problem:</strong> For any test or scale, you don’t know the true (<span class="math inline">\(\theta\)</span>) for each respondent, and you don’t know the exact characteristics of the questions (thus the need for estimation). Let’s revisit the 2PL equation for one question (this is slightly re-written from the above 2PL equation):</p>
+<p><span class="math display">\[
+P(X_{ij} = 1 \mid \theta_i, a_j, b_j) = \frac{1}{1 + e^{-a_j(\theta_i - b_j)}}
+\]</span> This item-level equation works when we are able to plug in the value of the discrimination (<em>a<sub>j</sub></em>) estimate, the value of the difficulty (<em>b<sub>j</sub></em>), and the values of <span class="math inline">\(\theta_i\)</span>. The key to understanding the estimation problem is in the subscripts. The <em>j</em> subscript for discrimination and difficulty indicates that those estimates are at the <strong>item</strong> level. The <em>i</em> subscript for <span class="math inline">\(\theta\)</span> indicates that these values are at the <strong>person</strong> level. So, let’s say we are calibrating a survey scale with 20 items and have access to response data from 500 respondents. In this situation, we have to estimate 20 <em>a</em>-parameters, 20 <em>b</em>-parameters and 500 <span class="math inline">\(\theta\)</span> parameters. As a consequence, we have to estimate more parameters (540) than we have respondents. It turns out this is a substantial problem.</p>
+<p><strong>The “Marginal” Trick:</strong> IRT estimation theorists were able to come up with a clever solution to the problem of having more unknowns than data points <span class="citation" data-cites="bock_1981">(<a href="#ref-bock_1981" role="doc-biblioref">Bock &amp; Aitkin, 1981</a>)</span>. They proposed that instead of treating each person’s exact ability (<span class="math inline">\(\theta\)</span>) as an individual parameter to solve for, it was plausible to assume that the abilities of the people come from a population distribution (usually standard normal) and could thus be treated as known in the estimation process. Stated differently, instead of estimating individual ability parameters alongside item parameters at the same time, the process of marginalization treats (<span class="math inline">\(\theta\)</span>) as a known random variable with a specified distribution (often standard normal) and integrates it out of the joint likelihood. Marginal Maximum Likelihood (MML) is the standard IRT estimation method built on marginalization, allowing item parameters to be estimated cleanly across a sample without treating each person’s ability as a fixed parameter to estimate.</p>
+<p><strong>The Focus:</strong> By removing individual ability scores from the main equation, the math focuses purely on calibrating the item parameters (how the questions themselves behave). The estimation process is iterative. The program starts with best guesses about parameter values, calculates a likelihood given those parameters, makes adjustments to the parameter estimates with an eye towards increasing the likelihood and continues that process until changes in the likelihood are very small. At that point, the model has converged and the parameters are the best estimates available. This discovery and the development of marginal maximum likelihood (and the required mathematics) revolutionized IRT parameter estimation and made the use of IRT methods more accessible. For more details about the item parameter estimation, the interested reader can explore <span class="citation" data-cites="bock_1981">Bock &amp; Aitkin (<a href="#ref-bock_1981" role="doc-biblioref">1981</a>)</span> or <span class="citation" data-cites="baker_2004">Baker &amp; Kim (<a href="#ref-baker_2004" role="doc-biblioref">2004</a>)</span>.</p>
+</section>
+<section id="the-person-parameter-estimation-process" class="level2" data-number="9.7">
+<h2 data-number="9.7" class="anchored" data-anchor-id="the-person-parameter-estimation-process"><span class="header-section-number">9.7</span> The Person Parameter Estimation Process</h2>
+<p>In IRT, person parameter estimation (<span class="math inline">\(\hat\theta\)</span>) typically involves a two-step process:</p>
+<ul>
+<li><strong>Step 1: Estimate item parameters.</strong> As we described above, in this step, we calibrate the item parameters from the response data using marginal maximum likelihood estimation methods.</li>
+<li><strong>Step 2: Estimate person parameters using item parameters.</strong> In this step, we treat the Step 1 item parameters as known constants and estimate each person’s latent trait from their specific item response pattern. Common scoring methods include maximum likelihood estimation (MLE), expected a posteriori (EAP), or maximum a posteriori (MAP).</li>
+</ul>
+<p>A problem with estimating <span class="math inline">\(\hat\theta\)</span> scores using a maximum likelihood model is that some response patterns are undefined, specifically, the perfect patterns where all items are either endorsed with the same response (all ‘0s’ or all ‘1s’ patterns) <span class="citation" data-cites="brown_2015">(<a href="#ref-brown_2015" role="doc-biblioref">Brown &amp; Croudace, 2015</a>)</span>. Standard maximum likelihood estimation cannot compute a finite ability score for these extreme response patterns because the likelihood function never peaks — it approaches <span class="math inline">\(-\infty\)</span> for patterns with all 0s and <span class="math inline">\(+\infty\)</span> for patterns with all 1s. <span class="citation" data-cites="bock_1982">Bock &amp; Mislevy (<a href="#ref-bock_1982" role="doc-biblioref">1982</a>)</span> addressed this problem by developing a Bayesiean procedure called <em>expected a posteriori</em> (EAP) scoring where prior information incorporated into obtained estimates with the result being that perfect response patterns have estimated scores.</p>
+<p>As explained by <span class="citation" data-cites="chapman_2022">Chapman (<a href="#ref-chapman_2022" role="doc-biblioref">2022</a>)</span>, EAP scoring uses a “prior distribution” in the calculation of <span class="math inline">\(\hat\theta\)</span> to address the problem of extreme response patterns. Generally, a prior is a Bayesian concept that refers to a best guess about a respondent’s <span class="math inline">\(\hat\theta\)</span> score before they have selected a response option. In EAP this prior distribution is a normal distribution that is incorporated into the <span class="math inline">\(\hat\theta\)</span> distribution the result of which is the posterior distribution used for score estimation.</p>
+<p>Per the two step scoring process noted above, the actual score estimation process involves these specific activities <span class="citation" data-cites="embretson_2025 chapman_2022 bock_1982">(<a href="#ref-bock_1982" role="doc-biblioref">Bock &amp; Mislevy, 1982</a>; <a href="#ref-chapman_2022" role="doc-biblioref">Chapman, 2022</a>; <a href="#ref-embretson_2025" role="doc-biblioref">Embretson &amp; Reise, 2025</a>)</span>:</p>
+<ul>
+<li>Define your IRT model and fit it to your data.
+<ul>
+<li>This process should result in calibrated item parameters.</li>
+</ul></li>
+<li>Specify the “prior” distribution of the latent trait (<span class="math inline">\(\theta\)</span>)
+<ul>
+<li>Choose a prior distribution to represent the the expected distribution of <span class="math inline">\(\theta\)</span> in the population, it is most commonly a standard normal distribution <span class="math inline">\(\small P(\theta) \sim N(0,1)\)</span>.</li>
+<li>The prior helps to regularize extreme scores (e.g., all ‘0s’ or all ‘1s’) so the estimate stays finite and stable</li>
+</ul></li>
+<li>Calculate the likelihood of the response pattern
+<ul>
+<li>Compute the probability of a respondent’s specific vector of observed item responses (<span class="math inline">\(\small (P(X \mid \theta))\)</span> across a range of <span class="math inline">\(\theta\)</span> values.</li>
+<li>In IRT, because items are conditionally independent given <span class="math inline">\(\theta\)</span>, the total likelihood of the response pattern is the product of the individual item probabilities.</li>
+</ul></li>
+<li>Apply Bayes’ Theorem to find the <em>posterior</em> distribution.
+<ul>
+<li>Combine the prior distribution and the likelihood function using Bayes’ Theorem to generate the posterior probability distribution <span class="math inline">\(P(\theta \mid X)\)</span> of the person’s <span class="math inline">\(\theta\)</span>.</li>
+</ul></li>
+<li>Calculate the expected value (The EAP estimate)
+<ul>
+<li>The EAP score is the <strong>expected value (mean)</strong> of the posterior distribution. It is calculated by summing (or integrating) across the product of each ability node <span class="math inline">\(\theta_k\)</span> and it’s posterior probability.</li>
+<li>Unlike MLE or MAP, EAP computation is non-iterative once the quadrature nodes are set, and it yields a finite score even for extreme response patterns.</li>
+</ul></li>
+</ul>
+<p>If all of this seems mysterious or difficult to grasp, you should note that IRT software (e.g., <em>mirt</em>, <em>ltm</em>) does this process with just a few functions and arguments. We illustrate these applied commands in our chapters on IRT for dichotomous responses and IRT for polytomous responses. EAP score estimation can be easily employed for both models.</p>
+</section>
+<section id="irt-model-assumptions" class="level2" data-number="9.8">
+<h2 data-number="9.8" class="anchored" data-anchor-id="irt-model-assumptions"><span class="header-section-number">9.8</span> IRT Model Assumptions</h2>
+<p>Finally, IRT model development and testing requires attention to four assumptions: monotonicity, unidimensionality, local independence, and the specification of a correct model <span class="citation" data-cites="demars_2010 paek_cole_2020 embretson_2025">(<a href="#ref-demars_2010" role="doc-biblioref">DeMars, 2010</a>; <a href="#ref-embretson_2025" role="doc-biblioref">Embretson &amp; Reise, 2025</a>; <a href="#ref-paek_cole_2020" role="doc-biblioref">Paek &amp; Cole, 2020</a>)</span>. They are defined as follows:</p>
+<ul>
+<li><em>Monotonicity:</em> The probability of a positive response consistently increases as the level of the latent trait increases.</li>
+<li><em>Unidimensionality:</em> A single, dominant latent trait explains the correlations between item responses</li>
+<li><em>Local independence:</em> LD refers to the assumption that items should be uncorrelated after controlling for the effect of the latent trait. Large correlations for residuals mean that something other than the latent trait is influencing relationships between items.</li>
+<li><em>Correct Model:</em> Finally, there is an assumption that the correct model has been fit to the data. Obtaining a correct model is fundamental to the accurate interpretation of item parameters and the assessment of scale performance.</li>
+</ul>
+<p>Attention to these assumptions is a critical first step in the appropriate use of IRT modelling. We discuss how to practically assess these assumptions in some detail in the following chapters.</p>
+</section>
+<section id="references" class="level2" data-number="9.9">
+<h2 data-number="9.9" class="anchored" data-anchor-id="references"><span class="header-section-number">9.9</span> References</h2>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-baker_2004" class="csl-entry" role="listitem">
+Baker, F., &amp; Kim, S.-H. (2004). <em>Item response theory: Parameter estimation techniques</em> (2nd ed.). CRC Press.
+</div>
+<div id="ref-baker_kim_2017" class="csl-entry" role="listitem">
+Baker, F., &amp; Kim, S.-H. (2017). <em>The basics of item response theory using <span>R</span></em>. Springer.
+</div>
+<div id="ref-bock_1981" class="csl-entry" role="listitem">
+Bock, R. D., &amp; Aitkin, M. (1981). Marginal maximum likelihood estimation of item parameters: Application of an EM algorithm. <em>Psychometrika</em>, <em>46</em>(4), 443–459. <a href="https://doi.org/10.1007/BF02293801">https://doi.org/10.1007/BF02293801</a>
+</div>
+<div id="ref-bock_1982" class="csl-entry" role="listitem">
+Bock, R. D., &amp; Mislevy, R. J. (1982). Adaptive EAP estimation of ability in a microcomputer environment. <em>Applied Psychological Measurement</em>, <em>6</em>(4), 431–444. <a href="https://doi.org/10.1177/014662168200600405">https://doi.org/10.1177/014662168200600405</a>
+</div>
+<div id="ref-brown_2015" class="csl-entry" role="listitem">
+Brown, A., &amp; Croudace, T. (2015). Scoring and estimating score precision using multidimensional IRT models. In S. P. Reise &amp; D. A. Revicki (Eds.), <em>Handbook of item response theory modeling: Applications to typical performance assessment</em> (pp. 307–333). Routledge.
+</div>
+<div id="ref-chalmers_2012" class="csl-entry" role="listitem">
+Chalmers, R. P. (2012). <span class="nocase">mirt</span>: A multidimensional item response theory package for the <span>R</span> environment. <em>Journal of Statistical Software</em>, <em>48</em>(6), 1–29. <a href="https://doi.org/10.18637/jss.v048.i06">https://doi.org/10.18637/jss.v048.i06</a>
+</div>
+<div id="ref-chapman_2022" class="csl-entry" role="listitem">
+Chapman, R. (2022). Expected a posteriori scoring in <span>PROMIS</span><span>®</span>. <em>Journal of Patient-Reported Outcomes</em>, <em>6</em>(1), 59. <a href="https://doi.org/10.1186/s41687-022-00464-9">https://doi.org/10.1186/s41687-022-00464-9</a>
+</div>
+<div id="ref-demars_2010" class="csl-entry" role="listitem">
+DeMars, C. (2010). <em>Item response theory</em>. Oxford.
+</div>
+<div id="ref-edwards_2009" class="csl-entry" role="listitem">
+Edwards, M. C. (2009). An introduction to item response theory using the neeed for cognition scale. <em>Social and Personality Psychology Compass</em>, <em>3</em>, 507–529. <a href="https://doi.org/10.1111/j.1751-9004.2009.00194.x">https://doi.org/10.1111/j.1751-9004.2009.00194.x</a>
+</div>
+<div id="ref-embretson_2025" class="csl-entry" role="listitem">
+Embretson, S. E., &amp; Reise, S. P. (2025). <em>Item response theory: Foundations for psychologists and social scientists</em> (2nd ed.). Routledge.
+</div>
+<div id="ref-nering_2010" class="csl-entry" role="listitem">
+Nering, M. L., &amp; Ostini, R. (Eds.). (2010). <em>Handbook of polytomous item response theory models</em>. Routledge. <a href="https://www.routledge.com/Handbook-of-Polytomous-Item-Response-Theory-Models/Nering-Ostini/p/book/9780805859928">https://www.routledge.com/Handbook-of-Polytomous-Item-Response-Theory-Models/Nering-Ostini/p/book/9780805859928</a>
+</div>
+<div id="ref-nugent_2017" class="csl-entry" role="listitem">
+Nugent, W. R. (2017). Understanding DIF and DTF: Description, methods, and implicattios for social work research. <em>Journal of the Society for Social Work and Research</em>, <em>8</em>(2), 305–334. <a href="https://doi.org/10.1086/691525">https://doi.org/10.1086/691525</a>
+</div>
+<div id="ref-paek_cole_2020" class="csl-entry" role="listitem">
+Paek, I., &amp; Cole, K. (2020). <em>Using <span>R</span> for item response theory applications</em> (1st ed.). Routledge.
+</div>
+<div id="ref-reise_2012" class="csl-entry" role="listitem">
+Reise, S. P. (2012). The rediscovery of bifactor measurement models. <em>Multivariate Behavioral Research</em>, <em>47</em>(5), 667–696. <a href="https://doi.org/10.1080/00273171.2012.715555">https://doi.org/10.1080/00273171.2012.715555</a>
+</div>
+<div id="ref-reise_2015" class="csl-entry" role="listitem">
+Reise, S. P. (2015). Itemresponse theory. In R. L. Cautlin &amp; S. O. Lilenfeld (Eds.), <em>The encylopedia of clinical psychology</em> (pp. 1557–1566). John Wiley; Sons.
+</div>
+<div id="ref-thompson_2024" class="csl-entry" role="listitem">
+Thompson, N. (2024). <em>Item response theory (IRT): Intro, models, examples</em>. Assessment Systems Corporation; <a href="https://assess.com/what-is-item-response-theory/" class="uri">https://assess.com/what-is-item-response-theory/</a>.
+</div>
+<div id="ref-wirth_edwards_2007" class="csl-entry" role="listitem">
+Wirth, R. J., &amp; Edwards, M. C. (2007). Item factor analysis: Current approaches and future directions. <em>Psychological Methods</em>, <em>12</em>(1), 58–79. <a href="https://doi.org/10.1037/1082-989X.12.1.58">https://doi.org/10.1037/1082-989X.12.1.58</a>
+</div>
+<div id="ref-zein_2025" class="csl-entry" role="listitem">
+Zein, R. A., &amp; Akhtar, H. (2025). Getting started with the graded response model: An introduction and tutorial in <span>R</span>. <em>International Journal of Psychology</em>, <em>60</em>(1), e13265. <a href="https://doi.org/10.1002/ijop.13265">https://doi.org/10.1002/ijop.13265</a>
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./IRT_Overview.html" class="pagination-link" aria-label="Item Response Theory">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Item Response Theory</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./IRT1.html" class="pagination-link" aria-label="Item Response Theory - Dichotomous Responses">
+        <span class="nav-page-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Item Response Theory - Dichotomous Responses</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Gerald J. Bean and Natasha K. Bowen</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>This book was built with <a href="https://quarto.org/">Quarto</a>.</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

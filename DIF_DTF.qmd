@@ -1,28 +1,27 @@
 ---
 title: Differential Item Functioning and Differential Test Functioning 
-author: 
-  - name: Jerry Bean
 ---
 
 ## Introduction
 
-A compelling argument can be made about the need for social work measurement 
+A compelling argument can be made about the need for measurement 
 researchers to focus on assessing how items and scales used in practice measure 
 constructs equivalently in different populations [@nugent_2017; 
-@unick_stone_2010]. Social work researchers who use scales to build statistical 
-models or practitioners who use scales to identity clinically relevant disorders 
-need to ensure that these and other measurement tasks use items and scales that 
-are free from possible bias or undesirable differential functioning. Given the 
-diversity of social work populations and the stakes of the data-informed 
-decisions practitioners must make in assessments, planning, and evaluation at 
-all levels of practice, ensuring measurement equivalence is imperative 
-[@nugent_2017].
+@unick_stone_2010; @embretson_2025]. Researchers who use scales to build 
+statistical models or practitioners who use scales to identity clinically 
+relevant disorders need to ensure that these and other measurement tasks use 
+items and scales that are free from possible bias or undesirable differential 
+functioning. Given the diversity of our populations and the stakes of the 
+data-informed decisions practitioners must make in assessments, planning, and 
+evaluation at all levels of practice, ensuring measurement equivalence is 
+imperative [@nugent_2017].
 
 Differential functioning refers to the condition where factors other than the 
 construct of interest influences responses to an item in a scale. Measures do 
 not display differential functioning (e.g., are invariant) if it is safely 
 assumed that respondents with the same standing on the construct (latent 
-variable) of interest respond to items in the same way. If any item contains construct-irrelevant variance due to, say, group membership, then a statistical 
+variable) of interest respond to items in the same way. If any item contains 
+construct-irrelevant variance due to, say, group membership, then a statistical 
 test using this item is confounded by the group membership differential 
 functioning and conclusions based on the test would be inaccurate 
 [@li_zumbo_2009]. Further, item differential functioning can accumulate to the 
@@ -46,13 +45,15 @@ developing evidence for validity.
 
 There are three important concepts that underpin our two-stage approach to 
 assessing differential item functioning (DIF) and differential test functioning 
-(DTF): anchor items, likelihood ratio tests, and effect sizes[@nugent_2017; @meade_wright_2012].
+(DTF): anchor items, likelihood ratio tests, and effect sizes[@nugent_2017; 
+@meade_wright_2012].
 
 ### Anchor Items
 
 Anchor items are items that are assumed to be fair, meaning they 
 do not show differential item functioning between groups. They act as a common, 
-unbiased reference point across groups, allowing for the detection of DIF in the remaining, non-anchor items. They play a pivotal role in a DIF analysis as 
+unbiased reference point across groups, allowing for the detection of DIF in the 
+remaining, non-anchor items. They play a pivotal role in a DIF analysis as 
 follows:
 
 - The scores on anchor items are used to put all respondents on the same trait 
@@ -95,7 +96,8 @@ significant DIF.
 
 The prior likelihood ratio tests use a traditional p-value interpretation to 
 flag DIF for an item. The logic behind this interpretation is similar to the use 
-of a p-value in a traditional null hypothesis statistical test situation where a relationship is deemed to be statistically significant if a p-value falls below 
+of a p-value in a traditional null hypothesis statistical test situation where a 
+relationship is deemed to be statistically significant if a p-value falls below 
 some specified threshold. There are well-known criticisms of this logic not 
 least of which is that it characterizes a statistical relationship as a simple 
 dichotomy — as statistically significant or not statistically significant.
@@ -119,12 +121,12 @@ parameters (e.g., discrimination and difficulty) are estimated for two groups
 items. This analysis identifies a preliminary set of items that appear to be 
 functioning differently.It is sometimes referred to as an all-others-as-anchors 
 stage.
-- **Confirmatory/Anchored Stage:** This is a more accurate assessment of possible 
-item DIF. In this stage, items identified as non-DIF in the first stage are used 
-as anchor items. This anchor set provides a clean, unbiased reference point for 
-estimating the latent trait for both groups. Using this refined latent trait 
-estimate, the DIF analysis is re-run, providing a more reliable detection of 
-which items truly exhibit DIF.
+- **Confirmatory/Anchored Stage:** This is a more accurate assessment of 
+possible item DIF. In this stage, items identified as non-DIF in the first stage 
+are used as anchor items. This anchor set provides a clean, unbiased reference 
+point for estimating the latent trait for both groups. Using this refined latent 
+trait estimate, the DIF analysis is re-run, providing a more reliable detection.
+of which items truly exhibit DIF.
 
 This two-stage DIF process improves DIF detection in the following ways:
 
@@ -188,9 +190,9 @@ emotional needs of seventh grade students and data collection processes followed
 consent procedures prescribed in each district.
 
 In this vignette, we examined possible AMS differential functioning for race. 
-Since there is evidence that perceptions of academic motivation may vary by race, 
-any academic motivation measurement strategy should seek to understand how items 
-and the scale may not be equivalent across racial groups [@bean_2022].
+Since there is evidence that perceptions of academic motivation may vary by 
+race, any academic motivation measurement strategy should seek to understand how 
+items and the scale may not be equivalent across racial groups [@bean_2022].
 
 ### Preliminaries: Load Package(s) and Data File(s)
 
@@ -285,7 +287,8 @@ We start by computing the baseline model using the **multipleGroup** function in
 above
 - **model = 1** indicates we are a fitting a one factor model
 - **group = group** indicates we are using the group labels we specified above
-- **invariance = c(colnames(dat), 'free_means', 'free_var')** is a little more complicated. The **colnames(dat)** indicates we are using all the items in the 
+- **invariance = c(colnames(dat), 'free_means', 'free_var')** is a little more 
+complicated. The **colnames(dat)** indicates we are using all the items in the 
 data set. The **free_means** and **free_var** arguments indicate that the mean 
 and variance should be freely estimated in the focal group and that the 
 reference group mean should be set to 0 and the reference group mean should be 
@@ -327,7 +330,7 @@ see which items show DIF
 sequential testing of DIF
 
 The **get.dif.items** function parses the DIF output and identifies and lists 
-both DIF items and non-DIF items that we will use in the next Stage.
+both DIF items and non-DIF items that we will use in the next stage.
 
 ```{r}
 #| echo: TRUE
@@ -430,7 +433,8 @@ also DIF items in this stage using Item.4 as the anchor item.
 ### Compute Effect Sizes
 
 A few comments about these measures are in order since they represent an 
-important feature of the Meade framework. The prior likelihood ratio tests use a traditional p-value interpretation to flag DIF for an item. The logic behind 
+important feature of the Meade framework. The prior likelihood ratio tests use a 
+traditional p-value interpretation to flag DIF for an item. The logic behind 
 this interpretation is similar to the use of a p-value in a traditional null 
 hypothesis statistical test situation where a relationship is deemed to be 
 statistically significant if a p-value falls below some specified threshold. 
@@ -441,7 +445,8 @@ evolved to address this dichotomous line of reasoning by characterizing
 statistical relationships as lying on a continuum, that is, relationships that 
 could be characterized by measures of size or magnitude. As noted above, Meade 
 made the case that both DIF and DTF should be thought as lying on a continuum 
-and developed a set of functions and procedures to express those relationships [@meade_2010].
+and developed a set of functions and procedures to express those relationships 
+[@meade_2010].
 
 In the Meade framework, two types of continuous scale effect sizes are computed 
 — mean differences and standardized mean differences. Mean differences are just 
@@ -490,7 +495,8 @@ empirical_ES(mod = model_anchor,
 ```
 
 Meade [@meade_2010] provides a description and discussion about all the effect 
-sizes listed above. For our purposes, we focus on the **ESSD** (expected score standardized difference) which is, as we noted above, a standardized mean 
+sizes listed above. For our purposes, we focus on the **ESSD** (expected score 
+standardized difference) which is, as we noted above, a standardized mean 
 difference effect size which can be interpreted as a Cohen's d coefficient. It 
 is expressed in standard deviation units and can, therefore, have a negative or 
 positive sign. For example, the ESSD = -.339 for item 3 can be interpreted as 
@@ -514,7 +520,8 @@ empirical_ES(mod = model_anchor,
              plot = FALSE) 
 ```
 
-In this output, we are interested in the ETSSD (expected test score standardized difference) which also is defined as a Cohen’s d effect size. The ETSSD value of 
+In this output, we are interested in the ETSSD (expected test score standardized 
+difference) which also is defined as a Cohen’s d effect size. The ETSSD value of 
 -.073 indicates that, on the average, the other race group scores are .073 are 
 standard deviation units below white group scores. This is considered a small 
 effect size.

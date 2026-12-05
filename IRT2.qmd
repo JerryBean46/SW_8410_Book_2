@@ -1,7 +1,5 @@
 ---
 title: Item Response Theory - Polytomous Responses
-author: 
-  - name: Jerry Bean
 ---
 
 ## Introduction
@@ -14,10 +12,12 @@ designed to illustrate how item response theory (IRT) methods
 can be used to do a detailed analysis of polytomous items. Although there are 
 multiple IRT modelling frameworks useful for polytomous responses 
 [@hambleton_2010], we will use the graded response model (GRM) framework in our 
-example analysis. The GRM is useful in applied measurement research 
-[@paek_cole_2020], and is a suitable model for scales measuring constructs 
-like attitudes, opinions, satisfaction, or severity of symptoms, all of which 
-are commonly used in applied assessments. 
+example analysis.
+
+Important Note: Some of the material in this chapter is similar to content 
+presented in the IRT for Dichotomous Responses chapter. For example, we follow 
+the same steps, assess the same assumptions, and assess model fit, item, fit and 
+person fit. We apologize for the redundancy.
 
 ## The Scale
 
@@ -46,13 +46,13 @@ connectedness.
 We follow a structured approach to our analysis composed of the following 
 recommended steps:
 
-  1. Assess data
-  2. Assess IRT assumptions
-  3. Assess model, item, and person fit
-  4. Examine parameter estimates
-  5. Examine and interpret plots
-  6. Compute and interpret scores
-  6. Draw conclusions
+* Step 1: Assess data
+* Step 2: Assess IRT assumptions
+* Step 3: Assess model and item fit
+* Step 4: Examine parameter estimates
+* Step 5: Examine and interpret plots
+* Step 6: Compute and interpret scores
+* Step 7:  Draw conclusions
 
 ## Preliminaries: Load Packages and Data File
 
@@ -176,12 +176,16 @@ is 1.55.
 ## Step 2: Assess IRT Assumptions
 
 In the prior chapter describing how to use IRT methods for dichotomous response, 
-we discussed the need to examine assumtions prior to moving forward with an analysis. The same assumptions apply when analyzing polytomous responses. 
+we discussed the need to examine assumtions prior to moving forward with an 
+analysis. The same assumptions apply when analyzing polytomous responses. 
 
 ### Monotonicity
 
-Again, we use the **check.monotonicity** function in the **mokken** package to assess this assumption. We create a **mono** object and print it with the **summary** function. We are primarily interested in the #vi column which lists 
-the number of monotonicity violations found. We see in the table that item violations were all zero. 
+Again, we use the **check.monotonicity** function in the **mokken** package to 
+assess this assumption. We create a **mono** object and print it with the 
+**summary** function. We are primarily interested in the #vi column which lists 
+the number of monotonicity violations found. We see in the table that item 
+violations were all zero. 
 
 ```{r}
 #| echo: true
@@ -393,7 +397,7 @@ indicates a response pattern that is over-fitted (e.g., straight-lining)
 whereas a large negative values (\< 3) suggests under-fitting (e.g.,
 random responding, or highly atypical patterns reflecting carelessness).
 
-Using a &plusmn; 3 threshold for Zh, the sorted output above indicates we have 
+Using a $\pm 3$ threshold for Zh, the sorted output above indicates we have 
 some questionable response patterns. Our large negative Zh values flag 
 misfitting, atypical response patterns where a respondent's answers are less
 consistent than those expected for their estimated theta level. With only four 
@@ -412,14 +416,14 @@ Now that we have determined that model assumptions have been met and that we
 have good model and item fit to the data, we can examine and interpret item 
 parameters. In a GRM, two types of parameters are estimated. 
 
-* First, an a-parameter (slope or discrimination parameter) is a measure of how 
-well an item differentiates respondents with different levels of the latent 
+* First, an **a-parameter** (slope or discrimination parameter) is a measure of 
+how well an item differentiates respondents with different levels of the latent 
 trait. Larger values are better at differentiating values of theta. 
 An a-parameter also can be interpreted as an indicator of the strength of 
 a relationship between and item and the latent trait, with higher larger values 
 corresponding to stronger relationships.
 
-* Multiple b-parameters (boundary or threshold parameters) are estimated for 
+* **Multiple b-parameters** (boundary or threshold parameters) are estimated for 
 polytomous models. Each b-parameter is interpreted as the point on theta where a
 respondent has a .5 probability of responding at or above that location on an 
 item. There are m-1 b-parameters where m refers to the number of response 
@@ -443,11 +447,23 @@ parms$items
 ```
 
 The estimated parameters are shown above. The values of the a-parameters 
-ranged from 1.38 (sc.1) to 2.62 (sc.3). All estimates are considered 
-high or very high using these guidelines: .01 - .34 = very low; .35 - .64 = low;
-.65 - 1.34 = moderate; 1.35 - 1.69 = high; > 1.70 = very high [@baker_kim_2017].
-In this framework, a-parameters for Connect.1 and Connect.4 would be considered 
-high, and those for Connect.2 and Connect.3 would be considered very high.
+ranged from 1.38 (sc.1) to 2.62 (sc.3). Per the @baker_kim_2017 framework
+
+::: {style="width: 60%; margin: auto;"}
+
+| Verbal label | Range of values | Typical value |
+|:---|:---|:--- |
+| None | 0 | 0.00 |
+| Very low | 0.01 - 0.34| 0.18 |
+| Low | 0.35 - 0.64 | 0.50 |
+| Moderate | 0.65 - 1.34 | 1.00 |
+| High | 1.35 - 1.69 | 1.50 |
+| Very high | > 1.70 | 2.00 |
+
+:::
+
+the a-parameters for sc.1 and sc.4 would be considered 
+high, and those for sc.2 and sc.3 would be considered very high.
 
 The b-parameters parameters for each of our items indicated that they provided 
 good coverage at lower ends of theta. For example, an interpretation of the 
@@ -488,13 +504,12 @@ the observed item responses, 54.3% is explained by the latent trait.
 
 ## Step 5: Examine and Interpret Various Plots
 
-A strength of IRT is the ability to visually examine item and scale 
+Again, a strength of IRT is the ability to visually examine item and scale 
 characteristics using various plots. These plots display how each item and the 
 total scale relate to the latent trait across trait values. 
 
 In this example, we explore item and latent trait relationships using:
 
-* Threshold Plots
 * Category characteristic curves 
 * Item information curves 
 * Scale information and conditional standard error curves
@@ -685,7 +700,7 @@ trait, with the remaining 22% due to measurement error. Because it is similar to
 coefficient alpha, the .70 standard for acceptable reliability can be used. We 
 see that our marginal reliability value exceeds that cutoff.
 
-## ## Step 6: Compute scores
+## Step 6: Compute scores
 
 In our context of schools, the purpose of the SCS is to scale individual student 
 differences on school connectedness -- it is its intended use. There are three 
@@ -821,18 +836,13 @@ on the measurement scale (in our case the SCS). It essentially shows how the
 probability of the the SCS overall expected score changes as the estimated 
 theta score changes. 
 
-*Transformation: By using the SCC, you can plug in a theta score and find the 
+* Transformation: By using the SCC, you can plug in a theta score and find the 
 corresponding expected true score on the original scale. This allows you to 
 translate the abstract theta score into a more familiar and interpretable score 
 within the original measurement context. 
 
-The code to produce the following plot uses another R graphics system called 
-ggplot2. As you can see it is fairly complicated so we don't explain it in 
-detail. The ggplot2 package is very popular and can produce a variety of 
-helpful graphic displays. 
-
 ```{r}
-#| echo: TRUE
+#| echo: FALSE
 #| fig.align: "center"
 #| warning: FALSE
 #| message: FALSE
@@ -872,13 +882,6 @@ score of 16. These true score transformations often are of interest in practical
 situations where scale users are not familiar with theta scores. Also, true 
 score estimates can be used in other important statistical analyses and are 
 often improvements over traditional summed scores.
-
-Although the model-based EAP scoring and model-based true score scoring offer
-substantive improvements over traditional sum score scoring, there are some
-challenges. Foremost among the challenges is that specialized software is
-required for the model-based approaches. You need software that will 
-conduct IRT modeling and that can generate EAP scores. The *mirt* package is
-excellent and is free.
 
 ## Summary
 The overall conclusion we reach about the SCS based on our IRT analysis is 

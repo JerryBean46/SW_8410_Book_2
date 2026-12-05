@@ -1,7 +1,5 @@
 ---
-title: Confirmatory Factor Analysis - Model Fitting
-author: 
-  - name: Natasha K. Bowen
+title: "Confirmatory Factor Analysis - Model Fitting"
 ---
 
 ## Introduction 

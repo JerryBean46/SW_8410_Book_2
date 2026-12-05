@@ -1,0 +1,343 @@
+---
+title: Power Analysis for Item Response Theory Models
+---
+
+## Introduction
+
+A power analysis is conducted in the planning stage of a measurement study to 
+ensure that your sample sizes is large enough to detect an effect in the 
+population. More specifically, a power analysis for Item Response Theory (IRT) 
+is a statistical calculation used to determine the minimum sample size or number 
+of test or scale items needed to reliably detect a specific effect, evaluate 
+model fit, or compare competing IRT models in a population [@schroeders_2025; @demars_2010; @zimmer_2022; @hu_2021; @svetina_2023].
+
+## An Overview of Power
+
+Power is a function of these four inter-related components:
+
+* The estimated magnitude of an effect size as it exists in the population
+* A decision about setting Type I error 
+* The necessary sample size
+* A decision about making a correct decision about effects in the population – 
+this is actually referred to as the ‘power’ of a study
+
+The components of power form a closed system – if any three are known, the 
+fourth is determined. Although there are variations, a power analysis usually 
+requires the following:
+
+* You supply an estimate of the size of the effect in the population
+* You set alpha – as noted above, it is often by convention p <= .05
+* In most studies, your interest is in finding out what sample size you need to
+have a sufficient chance of finding a true effect in your population
+* You set the power threshold – it is often by convention >= .80 
+  
+The concept of power in rooted in the null hypothesis statistical testing (NHST) 
+process.The NHST decision framework looks like this:
+
+![](NHST.png)
+
+You can see there are two possible correct decisions --- 1) concluding there is 
+no effect when there is no effect in the population (not finding things when 
+they are not there), and 2) concluding there is an effect when there is an 
+effect in the population (finding things that are there). There has tended to be 
+a traditional focus on decision 1 where setting alpha error directly impacts the
+probability of making a correct decision. Power looks at things a little 
+differently by focusing on decision 2. For example, a power probability of .80 
+indicates we are willing to making a correct decision about an effect if one 
+exists in the population 80 times out of 100. 
+
+## Types of Power Analyses
+
+Ideally a power analysis is conducted in the study design process (this is 
+generally referred to as an *a priori* power analysis). The components are:
+
+- **When it happens:** Before collecting any data
+- **What it does:** Calculates the required sample size for a given level of 
+power
+- **Inputs needed:** Target significance level (alpha), desired statistical 
+power (e.g., .80), and espected effect size based on past research or theory
+- **Main goal:** Prevents Type II errors by ensuring that your
+sample size is large enough to find a real effect (finding something that is 
+really there)
+
+It is also possible to conduct a power analysis after a study has been 
+completed (this is generally referred to as an *a posteriori* power analysis).
+The components are:
+
+- **When it happens:** After the study and data analysis is finished
+- **What it does:** Computes statistical power using the effect size found in 
+the collected data
+- **Inputs needed:** The observed sample size, significance level, and observed 
+effect size from the study
+- **Main goal:** This approach to a power analysis is generally discouraged by 
+methodologists because observed or obtained power adds no new information 
+beyond the p-value itself (a non-significant result mathematically yields low 
+observed power; a significant results yields high observed power)
+
+We take the position that an **a priori** power analysis is the preferred 
+approach for determining the required sample size before conducting a study. 
+
+## Effect Sizes in Item Responses Theory 
+
+The notion of effect size in IRT modeling is actually quite complicated. What we
+mean by this is that there are families of effect sizes and within each of these
+families there can be a number of specific effect sizes that might be used in a 
+power analysis.
+
+### Model Parameter Comparisons
+
+For example, model parameter comparisons are popular in IRT power analyses. In 
+this type of analysis, the goal is to evaluate the statistical power to detect 
+differences in item parameters (such as discrimination ($a$) and/or location 
+($b$)) across distinct models. This type of comparison can be conducted 
+for dichotomous (e.g., 2PL) or polytomous (e.g., GRM) models.
+
+The process of model parameter comparisons includes these components:
+
+- **Hypothesis:** Evaluates whether constrained parameters (e.g., assuming 
+equal item slopes or difficulties via a Rasch/1PL model versus a 2PL/3PL model 
+or across reference and focal groups) significantly improve data fit. 
+- **Statistical Tests Used:** Employs specialized methods like Lord's Chi-Square 
+test, Likelihood Ratio Tests (IRT-LR), Wald tests, or Score/Gradient tests. 
+- **Power Evaluation:** Determines the probability (power) that a given sample 
+size and test length can correctly reject the null hypothesis of invariant 
+parameters when a true shift or group difference exists. 
+
+### Differential Item Functioning
+
+A Differential Item Functioning (DIF) comparison power analysis evaluates the 
+statistical power (the probability of correctly detecting a true bias or 
+difference) of identifying whether test items function equivalently across 
+different demographic or experimental groups.
+
+The process of differential item functioning  parameter comparisons includes 
+these components:
+
+- **Reference vs. Focal Groups:** Compares a primary baseline group (reference) 
+against a minority or impacted group (focal) to see if item parameters (such as 
+difficulty b or discrimination a) differ. 
+- **Uniform vs. Non-Uniform DIF:** Assesses power for uniform DIF (constant 
+difference in response probability across the entire latent trait continuum) 
+versus non-uniform DIF (where group differences vary across ability levels). 
+- **Statistical Tests Used:** Evaluates power using tests like the IRT Likelihood 
+Ratio (IRT-LR) test, Lord’s Wald test, or comparing them against non-IRT 
+approaches like Logistic Regression (LR) and Mantel-Haenszel. 
+- **Determining Sample Size:** Helps researchers calculate the minimum sample 
+size needed to reliably spot a specific magnitude of item bias.
+
+For the interested reader, @schroeders_2025 detail three alternative interesting 
+power scenarios and provide a comprehensive discussion of each. 
+
+## Sample Size Rules-of-thumb for IRT Studies
+
+Various recommendations have been made about sample sizes necessary for IRT 
+modeling [@schroeders_2025; @demars_2010; @svetina_2023]. Some of these 
+recommendations are summarized in the following tables. It is obvious from 
+the recommended ideal sample sizes that IRT tends to need larger samples to 
+ensure accurate parameter recovery. 
+
+```{r}
+#| warning: false
+#| message: false
+#| echo: false
+
+library(knitr)
+library(kableExtra)
+
+irt_rules <- data.frame(
+  Model_Type = c("Rasch / 1PL", "Two-Parameter (2PL)", "Polytomous (GRM/PCM)"),
+  Estimated_Params = c("Location (b)", 
+                       "Location (b), Slope (a)", 
+                       "Thresholds (b_k), Slope (a)"),
+  Min_Sample = c("100 -- 150", "500+", "1,000+"),
+  Ideal_Sample = c("250+", "500 -- 1,000", "1,500+")
+)
+
+kable(irt_rules, col.names = c("IRT Model", "Parameters Estimated", "Minimum N", "Recommended Ideal N"),
+      escape = FALSE, align = c("l", "l", "c", "c")) |>
+  kable_styling(bootstrap_options = c("striped", "hover", "condensed"), full_width = FALSE)
+```
+
+
+Key factor influencing sample requirements:
+
+- **Test Length:** Longer tests (more items per dimension) can sometimes 
+compensate for smaller sample sizes, whereas short scales need more participants 
+per item.
+- **Dimensionality:** Unidimensional models require fewer respondents than complex 
+multi-dimensional (MIRT) models.
+- **Trait Distribution:** If your sample poorly covers the range of the latent 
+trait (e.g., restricted range of ability or severity), you will need a larger 
+overall sample to get stable estimates at the extremes.
+
+Finally, rules-of-thumb sample size recommendations are generally discouraged 
+because requirements depend heavily on specific model complexity, data 
+properties, and research goals. **Note that these rules do not address power.**
+
+## An Example Power Analysis
+
+In this vignette, we present an example of a power analysis in the context of 
+planning a study to assess eating disorder risk in an adolescent population 
+(note: Refer to the vignette on IRT analyses for dichotomous models). Say we are 
+planning such a study in a high school and intend to use the SCOFF eating 
+disorder screening scale as our primary measurement tool. Our goal here to to
+determine how large a sample we need ensure that we have adequate power to 
+assess whether our 2PL model is viable in this population (vs. a 1PL model).
+This model comparison is our effect size.
+
+We use a popular R package --- *irtpwr* [@irtpwr] --- for the analysis. In 
+addition, we use the *mirt* package [@chalmers_2012] to generate necessary 
+population parameters for use in *irtpwr*.
+
+We follow key steps in the analysis as detailed in this *irtpwr* demo vignette 
+<https://cran.r-project.org/web/packages/irtpwr/vignettes/demo.html>:
+
+- **Step 1: Load Required Packages and Data:** Load *irtpwr* alongside an IRT 
+estimation package like *mirt*. Import or prepare your pilot/sample response 
+dataset. 
+- **Step 2: Fit a Baseline/Alternative IRT Model:** Estimate item parameters 
+(such as discrimination and difficulty) using functions like mirt()  
+to establish parameters for your hypothesis. 
+- **Step 3: Define the Hypothesis:** Use the **setup.hypothesis()** function to 
+specify the test type (e.g., comparing a 1PL model to a 2PL model) and supply 
+alternative parameters. 
+- **Step 4: Compute Power or Sample Size:** Apply analytical or sampling-based 
+functions in *irtpwr* to evaluate test statistics (Wald, Likelihood Ratio, Score, 
+or Gradient). Determine the minimum sample size needed to reach a target power 
+level (e.g., 0.80) at a chosen significance (e.g., .05) level. 
+- **Step 5: Visualize the Results:** Plot power curves to examine the 
+relationship between varying sample sizes and statistical power across different 
+test statistics.
+
+#### Step 1: Load packages and data
+
+We load our packages in the usual way.
+
+```{r}
+#| echo: true
+#| message: false
+#| warning: false
+library(mirt)
+library(irtpwr)
+```
+
+We also load our data file in the usual way. The file contains over 6,000 
+7-12 grade student responses to the SCOFF scale. It serves as our source for 
+necessary 2PL population parameter estimates.
+
+```{r}
+#| echo: true
+data <- read.csv("scoff_all.csv", 
+                 header=TRUE) 
+scale <- (data[,1:5])
+```
+
+#### Step 2: Fit a Baseline/Alternative IRT Model
+
+In this step, we use the *mirt* package to fit a model a 2PL model. The listed 
+coefficients are extracted from the model fitting process. They are 
+passed to the *irtpwr* function.
+
+```{r}
+#| echo: true
+options(digits = 3)
+mirt_fit <- mirt(data = scale, 
+             model = 1, 
+             verbose = FALSE, 
+             itemtype = '2PL', 
+             SE = TRUE)
+item.coefs <- coef(mirt_fit, 
+              simplify = TRUE, 
+              IRTpars = TRUE)
+item.coefs$items
+```
+
+#### Step 3: Define the Hypothesis
+
+The following syntax sets up our *irtpwr* model. First, we create an object 
+**power_hypothesis** that is the result of the **setup.hypothesis** function.
+There are two arguments in the function. First, the **type = "1PLvs2PL"** 
+argument tells *irtpwr* that we are testing the equivalence of a 1PL and 2PL
+model. The null hypothesis tested here is that there is no difference in the 
+models (specifically, discrimination parameters are the same). The research
+hypotheis is that the parameters are different. The **altpars** argument tells
+*irtpwr* to use the **mirt_fit** object we created above as the population 
+parameters to be tested.
+
+```{r}
+#| echo: true
+power_hypothesis <- setup.hypothesis(type = "1PLvs2PL", 
+                                     altpars = mirt_fit) 
+```
+
+#### Step 4: Compute Power or Sample Size
+
+In the second command set, we create an object called **power_results** using
+the **irtpwr** function. The arguments for this function are straightforward.
+The **hyp = power_hypothesis** argument links the **power_hypothesis** object we 
+created in the first step. The **alpha = 0.05** and **power = 0.80** are the 
+values we want to use for our hypothesis test (discussed above). Finally,
+the **summary(power_results)** function and argument lists our key results.
+
+```{r}
+#| echo: true
+power_results <- irtpwr(hyp = power_hypothesis,
+                        alpha = .05,
+                        power = .8) 
+summary(power_results)
+```
+
+Output from the analysis is shown above. In the first line, our specification 
+for alpha (.05) and power (.8) is listed. Following that, sample sizes are 
+listed for each of the tests conducted by *irtpwr*. We are primarily interested 
+in the LR model (likelihood ratio model). Under this model, you need to have at 
+least 239 cases to achieve a power level of .80. This is the sample size 
+estimate for this analysis. You can see there is small variability for sample 
+size estimates for the other tests, but all hover around 224-248 cases. 
+
+The behind-the-scenes computations in the *irtpwr* package are quite complicated
+and involve complex statistical simulations to estimate power and sample size
+requirements for IRT models. The interested reader can find details about the 
+mathematics underpinning the methods in @zimmer_2022.
+
+#### Step 5: Visualize the Results
+
+Graphing power functions (power curves) using the *irtpwr* package helps 
+researchers visually compare how different statistical tests perform across 
+varying sample sizes or effect sizes. Some key benefits include:
+
+- **Comparative Performance:** Easily visualize and contrast the statistical 
+power of all four primary test statistics simultaneously on a single plot to see 
+which test yields a higher probability of rejecting a false model 
+- **Sample Size Planning:** Quickly determine the minimum sample size \(N\) 
+required to achieve a desired level of statistical power (e.g., 0.80) for 
+specific IRT hypotheses (like comparing a 1PL Rasch model to a 2PL model in this
+example). 
+- **Intuitive Interpretation:** Transform complex numerical matrices of 
+asymptotic or simulation-based power calculations into a clear graphical 
+representation, making it simpler to report finite-sample properties and 
+trade-offs.
+
+```{r}
+#| echo: true
+plot(power_results)
+```
+
+These power curves have some helpful uses primarily as a means to do a quick
+check on the relationship between power and sample size. For example, we might be
+interested in seeing what kind of LR power we would have if we increased our 
+sample size to 300. If you look at the 300 point on the x-axis, it looks like 
+power would be just under .90 on the y-axis for that sample size.
+
+## Summary
+
+This vignette illustrates how to assess power for a fairly simple model 
+comparison. The *irtpwr* package can also be used to compare a GRM
+model to a Rasch model, and can be used for assessing power in differential 
+item functioning (DIF). If you are interested in more advanced power studies,  
+you will need to develop tailored R scripts. We will be providing some examples
+of helpful scripts.
+
+## References
+
+

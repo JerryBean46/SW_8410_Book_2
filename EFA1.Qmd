@@ -1,15 +1,12 @@
 ---
 title: Exploratory Factor Analysis
-author: 
-  - name: Natasha K. Bowen
 ---
 
 ## Introduction
 
-Exploratory factor analysis (EFA) is an indispensable part of a comprehensive 
-social work measurement research toolkit. It has a rich history in a variety of
-disciplines [@devillis_2006] and has substantive practical benefits in social 
-work applications [@forrester_2020].
+Like Classical Test Theory, Exploratory factor analysis (EFA) is an 
+indispensable part of a comprehensive measurement research toolkit. It, too, has 
+a rich history in a variety of disciplines [@devellis_2006] and has substantive practical benefits in social work applications [@forrester_2020].
 
 This vignette illustrates how to run and interpret results from an exploratory 
 factor analysis process. We present a step-by-step example of an EFA of two child-report scales from the Elementary School Success Profile (ESSP). 
@@ -95,7 +92,7 @@ head(ESSP4EFA)
 Researchers must have theoretical and/or empirical reasons for expecting 
 selected items to be related to each other and to one or more underlying latent 
 constructs or factors. Items created through the rigorous qualitative procedures 
-describe earlier in the course are good candidates [@devillis_2006]. Data 
+describe earlier in the course are good candidates [@devellis_2006]. Data 
 collected with existing questionnaires that have validity evidence are also good
 candidates. Items from secondary data originally designed to measure other 
 constructs will need theoretical justification. We will use data from the 
@@ -178,6 +175,7 @@ apply(X = scale13,
       MARGIN = 2, 
       FUN = table)
 ```
+
 In this output, we see the number of respondents who chose each of the four 
 response options. As expected by the ordinal measurement level and means from 
 the describe command, scores on the variables are not normally distributed. The
@@ -367,7 +365,7 @@ In the syntax below we specify a 1-factor model of the 13 items.
 
 Path Diagram 1: One-Factor Model with 13 Items
 
-![](EFAPD1factor13.png)
+![](EFAPD1factor13.png){width=60%}
 
 In the path diagram, the circle is the latent factor that represents the 
 phenomenon being measured. The arrows pointing from the factor to the items 
@@ -532,7 +530,8 @@ sc$eigen_EFA
 ```
 
 Following the Kaiser rule, we would conclude the variables capture two factors.
-However, the 2nd factor has an eigenvalue of just over 1.0 and may not be viable statistically and/or theoretically. 
+However, the 2nd factor has an eigenvalue of just over 1.0 and may not be viable 
+statistically and/or theoretically. 
 
 ### Method 2: Number of Factors
 
@@ -576,7 +575,7 @@ Parallel analysis is usually based on principal components analysis.
 
 ## Step 7: Rerun the Model and Choose the Final Model
 
-### MODEL 13.2U: 2-Factor, Unrotated, 13 Items
+### Model 13.2U: 2-Factor, Unrotated, 13 Items
 
 Given the inadequacy of the 1-factor model, the two eigenvalues above 1.0 (and 
 rest far below 1.0) and the clarity of the scree plot, we have good reason to 
@@ -591,7 +590,8 @@ illustrate this expectation.
 
 Path Diagram 2: Two-Factor Model with 13 Items 
 
-![](EFAPD2factor13.png)
+![](EFAPD2factor13.png){width=60%}
+
 We need a rotated solution when testing for two or more factors. First, however, 
 we'll look at an unrotated solution to illustrate why it is hard to interpret 
 and how rotation helps. 
@@ -644,7 +644,7 @@ structure! The plot can be compared to a rotated solution to illustrate why we
 request a rotated solution. First we have to rerun the model requesting a 
 rotation.
 
-### MODEL 13.2R: 2-Factor, Promax-Rotated, 13-Items
+### Model 13.2R: 2-Factor, Promax-Rotated, 13-Items
 
 The syntax below requests a factor solution for the 13 items with a promax 
 rotation. Promax rotation allows the two factors to be correlated, which is 
@@ -702,7 +702,7 @@ PA2 and a bit lower on PA1, but are still not ideal. As we saw in the loadings
 table, it is the coordinates for NGH1 that are the main problem for simple 
 structure. 
       
-### MODEL 12.2R: 2-Factor, Promax-Rotated, 12-Items
+### Model 12.2R: 2-Factor, Promax-Rotated, 12-Items
 
 Changing the number of factors is one strategy researchers have to improve their 
 factor models. Another strategy is adding or removing variables from the model. 
@@ -780,8 +780,10 @@ construct by its strongest indicators, we have chosen to present only the
 primary loadings. The dotted lines remind us, however, that in EFA all items 
 load on all factors--an important distinction from CFA. 
 
-Path Diagram 3: Final 2-Factor 12-Item Model (Standardized Coefficients)
-![](EFAPDfinalEstimates.png)
+Path Diagram 3: Final 2-Factor 12-Item Model
+
+![](EFAPD2factor12.png){width=60%}
+
 A final important piece of information to consider is the correlation between 
 the two factors. It is .50, a moderate 
 correlation that indicates the variables are related to each other capture but 

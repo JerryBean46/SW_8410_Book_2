@@ -7,42 +7,63 @@ execute:
   
 format:
   html:
-    number-sections: false
+    number-sections: true
     theme: cosmo
     embed-resources: false
+#   pdf:
+#     toc: true
+#     documentclass : report
 
 book:
   title: "Measurement and Scale Development for Social Work and the Social Sciences"
   author:
-  - name: Natasha K. Bowen
+  - name: Gerald J. Bean
     affiliation: The Ohio State University
-  - name: Jerry Bean
+  - name: Natasha K. Bowen
     
   page-footer: 
     left: | 
-      Natasha K. Bowen and Jerry Bean
+      Gerald J. Bean and Natasha K. Bowen
     right: |
       This book was built with <a href="https://quarto.org/">Quarto</a>.
   date: "today"
   chapters:
-    - text: "Home"
-      file: index.qmd
+    - index.qmd
     - Introduction.qmd
-    - Prelims.qmd
     - Constructs.qmd
-    - CTT.qmd
-    - EFA1.qmd
-    - CFA1.qmd
-    - CFA2.qmd
-    - MI.qmd
-    - IRT1.qmd
-    - IRT2.qmd
-    - DIF_DTF.qmd
-    - Bifactor.qmd
-    - Reliability.qmd
-    - Models.qmd
-    - CFA_IRT.qmd
     
+    - part: CTT_Overview.qmd
+      chapters:
+      - CTT.qmd
+      - EFA1.qmd
+      
+    - part: CFA_Overview.qmd
+      chapters:
+      - CFA1.qmd
+      - CFA2.qmd
+      - MI.qmd
+      
+    - part: IRT_Overview.qmd
+      chapters:
+      - IRT_Fundamentals.qmd
+      - IRT1.qmd
+      - IRT2.qmd
+      - DIF_DTF.qmd
+      - IRT_Power.qmd
+      
+    - part: Additional_Topics.qmd
+      chapters:
+      - Scoring.qmd
+      - Models.qmd
+      - SEM.qmd
+      - Bifactor.qmd
+      - Reliability.qmd
+      - CFA_IRT.qmd
+      - Prelims.qmd
+      
+  appendices:
+  - Vocabulary.qmd
+  
 bibliography:
   - references.bib
   - packages.bib

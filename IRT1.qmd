@@ -1,7 +1,5 @@
 ---
 title: Item Response Theory - Dichotomous Responses
-author: 
-  - name: Jerry Bean
 ---
 
 ## Introduction
@@ -9,60 +7,15 @@ author:
 Many of the scales used in applied research and practice are
 composed of items that use dichotomous response scales. Responses like
 true/false, yes/no, checked or not checked on a checklist, correct or
-incorrect on a knowledge test are common in measurement and all are considered dichotomous.
-
-This vignette is designed to illustrate how item response theory (IRT)
+incorrect on a knowledge test are common in measurement and all are considered 
+dichotomous. This vignette is designed to illustrate how item response theory 
 methods can be used to do a detailed analysis of dichotomous items
-[@reise_2015]. There are multiple IRT modelling frameworks useful for 
-dichotomous responses (e.g., Rasch, 1-parameter logistic, 2-parameter logistc, 3-parameter logistic)[@baker_kim_2017]. We will use the 2-parameter logistic 
-(2PL) framework in our example analysis.
-
-## A Brief Overview of IRT
-
-Although Item Response Theory is referred to as a modern measurement theory, IRT 
-concepts and methodology have evolved steadily since the early 1900s 
-[@baker_kim_2017]. Briefly, IRT is a set of latent variable techniques designed 
-to examine the process by which individuals respond to items in a measurement 
-instrument [@chalmers_2012; @wirth_edwards_2007]. As the name implies, IRT 
-primarily focuses on attributes and characteristics of scale items. Typically, 
-items analyzed in IRT models have categorical responses – for example, 
-dichotomous (yes/no) or polytomous (Likert-type) responses. Various IRT models 
-have been developed for dichotomous and polytomous item responses [@reise_2015;
-@paek_cole_2020].
-
-IRT modeling mathematically links each item to an underlying scale called theta. 
-Theta is a foundational component of IRT – it is the scale used to represent the 
-latent trait of interest. In most instances, theta is expressed in a standard 
-score form with a mean of zero (0) and a standard deviation of one (1) 
-[@baker_kim_2017]. Further, @nugent_2017 describes theta as a unit of 
-measurement that can be thought of as a re-expression of the construct being 
-measured by an instrument. For example, in this study, we conceptualized a 
-student’s theta level as her perception of eating risk expressed in the theta 
-metric. A fundamental assumption of IRT is that a respondent has a location on
-theta that influences her responses to each item. For example, we assumed that a 
-student who had a high perception of eating risk – a high level of theta - would 
-have a higher probability of endorsing a SCOFF item.  
-
-The basic product of the item-theta linking process is a set of parameter 
-estimates that characterize the relationship between an item and theta. Types of 
-item parameters vary by the IRT model employed but, in general, an item will 
-have an a-parameter (sometimes referred to as a slope or discrimination 
-parameter) which is an indicator of an item’s ability to discriminate between 
-different levels of theta and a b-parameter (sometimes referred to as a location 
-or difficulty parameter) which is defined as the amount of theta it takes to 
-have a .5 probability of responding at or above that threshold on a particular 
-item [@baker_kim_2017]. 
-
-Once an acceptable model has been fit, model parameters can then be used to 
-compute other useful IRT components such as item and scale information 
-functions, conditional standard errors, and model-based estimates of respondent 
-theta scores. Item and scale information and conditional standard errors are 
-mathematically related and lead to an understanding about how precisely 
-model-based respondent theta scores are estimated [@reise_2015].
+[@reise_2015]. We will use the 2-parameter logistic (2PL) framework in our 
+example analysis.
 
 ## The Scale
 
-This vignette is based on an article that reports on an examination of
+The vignette is based on an article that reports on an examination of
 the psychometric properties of the SCOFF Questionnaire in a high school
 population [@bean_2019]. The SCOFF Questionnaire is an eating disorder
 screening instrument that is very popular in applied and research
@@ -90,13 +43,13 @@ disorder.
 We follow a structured approach to our analysis composed of the
 following steps:
 
-1.  Assess data
-2.  Assess IRT assumptions
-3.  Assess model and item fit
-4.  Examine parameter estimates
-5.  Examine and interpret plots
-6.  Compute and interpret scores
-7.  Draw conclusions
+* Step 1: Assess data
+* Step 2: Assess IRT assumptions
+* Step 3: Assess model and item fit
+* Step 4: Examine parameter estimates
+* Step 5: Examine and interpret plots
+* Step 6: Compute and interpret scores
+* Step 7  Draw conclusions
 
 ## Preliminaries: Load Packages and Data File
 
@@ -121,10 +74,8 @@ argument indicates that item names are in the first row, and the **sep =
 
 The SCOFF items are in the first five columns so we select those columns
 with the second command. We select the first five columns with the
-**data\[c(1:5)\]** code and assign them to an object called **scoff**.
-The **\<-** is called the assignment operator in R and is used
-frequently (it is sort of an **=** sign). We refer to the **scoff**
-object in various steps that follow.
+**data\[c(1:5)\]** code and assign them to an object called **scoff**. We refer 
+to the **scoff** object in various steps that follow.
 
 ```{r}
 #| echo: TRUE
@@ -158,8 +109,10 @@ category.
 In the next step, we use the *itemstats* function from the *mirt*
 package to take a closer look at our data. The code for this analysis is
 shown below. In the first line, we create an object called **istats**
-using the *itemstats* function. We specify the scoff data set (**data =
-scoff**) and ask for total score tables (**ts.tables = TRUE**).
+using the *itemstats* function. This function reports Classical Test Theory 
+and descriptive item statistics without requiring you to fit an IRT model first. 
+We specify the scoff data set (**data = scoff**) and ask for total score tables 
+(**ts.tables = TRUE**).
 
 ```{r}
 #| echo: TRUE
@@ -210,30 +163,13 @@ istats$itemstats
 
 ## Step 2: Assess IRT Assumptions
 
-IRT model development and testing requires attention to four assumptions: 
-monotonicity, unidimensionality, local independence, and the specification of a 
-correct model [@demars_2010; @embretson_2025]. 
-
-* Monotonicity: The probability of a positive response consistently increases 
- as the level of the latent trait increases.
-* Unidimensionality: A single, dominant latent trait explains the correlations 
-between item responses 
-* Local independence:  LD refers to the assumption that items should be 
-uncorrelated after controlling for the effect of the latent trait. Large 
-correlations for residuals mean that something other than the latent trait is 
-influencing relationships between items. 
-* Correct Model: Finally, there is an assumption that the correct 
-model has been fit to the data. Obtaining a correct model is fundamental to the 
-accurate interpretation of item parameters and the assessment of scale 
-performance.   
-
 ### Monotonicity
 
 We use the **check.monotonicity** function in the **mokken** package to assess 
 this assumption. We create a **mono** object and print it with the **summary**
-function. We are primarily interested in the #vi column which lists the number
-of monotonicity violations found. We see in the table that item violations were
-all zero. 
+function. We are primarily interested in the **#vi** column which lists the 
+number of monotonicity violations found. We see in the table that item 
+violations were all zero. 
 
 ```{r}
 #| echo: true
@@ -288,9 +224,11 @@ groups. We conclude that the monotonicity assumption for our scale items is met.
 ### Unidimensionality
 
 We use the *unidim* function in the *psych* package to assess
-unidimensionality. The **key = scoff** argument tells unidim to use the
-five scoff items and the **cor = "tet"** argument tells unidim to use
-tetrachoric correlations which are appropriate for dichotomous items.
+unidimensionality. This package is relatively new and is becoming a useful 
+addition in the assessment of indices of unidimensionality, tau equivalence, 
+and congeneric status in a set of scale items [@revelle_2025a]. 
+
+The **key = scoff** argument tells *unidim* to use the five scoff items and the **cor = "tet"** argument tells unidim to use tetrachoric correlations which are appropriate for dichotomous items.
 
 ```{r}
 #| echo: TRUE
@@ -298,7 +236,7 @@ unidim(key = scoff,
        cor = "tet")
 ```
 
-In this output, we are primarily interested in the 'u' index. This index
+In this output, we are primarily interested in the **u** index. This index
 has a range of 0 - 1.0 with a higher value corresponding to a higher
 level of unidimensionality. Given our obtained value of u = .93, we
 conclude our items are unidimensional.
@@ -309,22 +247,22 @@ Although there are several indices available for assessing local
 independence, we will focus on standardized residual correlations. The
 following explains some of the details:
 
--   Residuals: In a IRT model, residuals represent the discrepancy
+- **Residuals:** In a IRT model, residuals represent the discrepancy
     between observed item responses and expected responses based on the
     model. They indicate how well the model fits the data for each
     individual on each item.
--   Standardized residuals: Standardizing residuals involves dividing
+- **Standardized residuals:** Standardizing residuals involves dividing
     each raw residual by its estimated standard deviation. This makes
     the residuals unitless and allows for easier comparison across
     different items and individuals.
--   Correlations: The correlations between these standardized residuals
+- **Correlations:** The correlations between these standardized residuals
     are then calculated. High positive correlations suggest that if a
     person does unexpectedly well on one item, they are also likely to
     do unexpectedly well on another item. Conversely, high negative
     correlations suggest that if a person does unexpectedly well on one
     item, they are likely to do unexpectedly poorly on another.
--   Local Independence: These residual correlations are a key indicator
-    of local dependence. Local in dependence refers to the situation
+- **Local Independence:** These residual correlations are a key indicator
+    of local independence. Local independence refers to the situation
     where the responses to two or more items are related beyond what is
     explained by the overall latent trait.
 
@@ -457,7 +395,7 @@ The core concepts of person fit are as follows:
 
 -   **Model-Data Congruence:** Person fit checks if an individual's
     responses align with expected probabilities given their estimated
-    theta
+    theta.
 -   **Detects Aberrant Response Behavior:** It detects aberrant response
     behavior due to guessing or careless errors, faking or
     misinterpretation, inconsistent responding, or extreme responding
@@ -508,7 +446,7 @@ that we have good model and item fit to the data, we can examine and
 interpret item parameters. In a 2PL model, two types of parameters are
 estimated:
 
--   First, an a-parameter (slope or discrimination parameter) in a 2PL
+-   First, an **a-parameter** (slope or discrimination parameter) in a 2PL
     model is a measure of how well an item differentiates respondents
     with different levels of the latent trait. Larger values are better
     at differentiating values of theta. An a-parameter also can be
@@ -516,7 +454,7 @@ estimated:
     between and item and the latent trait, with higher larger values
     corresponding to stronger relationships.
 
--   Also, one b-parameter (threshold or location parameters) is
+-   Also, one **b-parameter** (threshold or location parameters) is
     estimated in a 2PL model. The b-parameter is interpreted as the
     point on theta where a respondent has a .5 probability of endorsing
     the item. A b-parameters is expressed in theta units (standard
@@ -555,11 +493,25 @@ the estimation process for a 2PL model, g is set to 0 and u is set to 1
 In our study, the a-parameters (slopes) ranged from 1.01 for Item 3 (the
 least discriminating item) to 3.01 for Item 2 (the most discriminating
 item). Using a framework for interpreting slope parameters recommended
-by Baker and Kim [@baker_kim_2017], we consider estimates for Item 1,
-Item 2, Item 4, and Item 5 to be very high in their ability to
-differentiate respondents with different levels of eating disorder risk.
-The estimate for Item 3 was considered to have a moderate capacity to
-differentiate respondents with different levels of risk.
+by @baker_kim_2017 (p. 26):
+
+::: {style="width: 60%; margin: auto;"}
+
+| Verbal label | Range of values | Typical value |
+|:---|:---|:--- |
+| None | 0 | 0.00 |
+| Very low | 0.01 - 0.34| 0.18 |
+| Low | 0.35 - 0.64 | 0.50 |
+| Moderate | 0.65 - 1.34 | 1.00 |
+| High | 1.35 - 1.69 | 1.50 |
+| Very high | > 1.70 | 2.00 |
+
+:::
+
+we consider estimates for Item 1, Item 2, Item 4, and Item 5 to be very high in 
+their ability to differentiate respondents with different levels of eating 
+disorder risk. The estimate for Item 3 was considered to have a moderate 
+capacity to differentiate respondents with different levels of risk.
 
 A b-parameter (location) also is listed for each item. Recall that the
 b-parameter parameter represents the point on the θ scale where a
@@ -941,7 +893,7 @@ Details about the code used for the next output are as follows:
     objects by columns into a **df** object (arbitrary name - we just
     made it up - call it what you like)
 -   Next, we sort the **df** object using the *order* function creating
-    a **df_sorted** object by lo to high scaleSum values
+    a **df_sorted** object by low to high scaleSum values
 -   Finally, we display the **df_sorted** dataframe contents
 
 ```{r}
@@ -986,7 +938,7 @@ The following lists some important elements of true score estimation:
 
 -   Theta Scores: As we discussed above, an EAP theta score represents a
     respondent's estimated trait level on the SCS scale. Because it is
-    expressed in standard normal units,is has no inherent unit of
+    expressed in standard normal units, it has no inherent unit of
     measurement besides its position relative to other theta scores.
 -   True Scores: True scores, in this context, represent the expected
     score a respondent would obtain on the SCS if there were no

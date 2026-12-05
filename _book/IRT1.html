@@ -2,21 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Jerry Bean">
 
-<title>Item Response Theory - Dichotomous Responses – Measurement and Scale Development for Social Work and the Social Sciences</title>
+<title>10&nbsp; Item Response Theory - Dichotomous Responses – Measurement and Scale Development for Social Work and the Social Sciences</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -90,17 +92,17 @@ div.csl-indent {
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./IRT2.html" rel="next">
-<link href="./MI.html" rel="prev">
+<link href="./IRT_Fundamentals.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d3f7f8e73c8d287b30bcf59c2b563615.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -130,7 +132,7 @@ div.csl-indent {
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -170,7 +172,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./IRT1.html"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./IRT_Overview.html">Item Response Theory</a></li><li class="breadcrumb-item"><a href="./IRT1.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -197,84 +199,185 @@ window.Quarto = {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Home</span></a>
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Preface</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Introduction</span></a>
+  <a href="./Introduction.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Overview and Introduction</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Prelims.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">R, R Packages and Data File Preliminaries</span></a>
+  <a href="./Constructs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Scale Development: Building the Argument</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./CTT_Overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Classical Test Theory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Constructs.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Constructs, Literature Reveiw, and Item Generation</span></a>
+  <a href="./CTT.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Classical Test Theory In Action</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./CTT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Classical Test Theory</span></a>
+  <a href="./EFA1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Exploratory Factor Analysis</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./CFA_Overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Confirmatory Factor Analysis</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./EFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Exploratory Factor Analysis</span></a>
+  <a href="./CFA1.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./CFA1.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Fitting</span></a>
+  <a href="./CFA2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./CFA2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Confirmatory Factor Analysis - Model Improvement</span></a>
+  <a href="./MI.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Measurement Invariance</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./IRT_Overview.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Item Response Theory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./MI.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Invariance</span></a>
+  <a href="./IRT_Fundamentals.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Item Response Theory - Fundamentals</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./IRT1.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a>
+  <a href="./IRT1.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Item Response Theory - Dichotomous Responses</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./IRT2.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></a>
+  <a href="./IRT2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Item Response Theory - Polytomous Responses</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></a>
+  <a href="./DIF_DTF.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Differential Item Functioning and Differential Test Functioning</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Bifactor Analysis</span></a>
+  <a href="./IRT_Power.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Power Analysis for Item Response Theory Models</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a href="./Additional_Topics.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Additional Topics</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Reliability.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reliability</span></a>
+  <a href="./Scoring.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Scoring Tests and Scales</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./Models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Measurement Models</span></a>
+  <a href="./Models.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Measurement Models</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">CFA and IRT — Complementary Approaches</span></a>
+  <a href="./SEM.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Structural Equation Modeling</span></span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Bifactor.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Bifactor Analysis</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Reliability.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Reliability</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./CFA_IRT.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">CFA and IRT — Complementary Approaches</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Prelims.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">20</span>&nbsp; <span class="chapter-title">Using R</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Appendices</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./Vocabulary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Vocabulary</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -285,60 +388,53 @@ window.Quarto = {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#a-brief-overview-of-irt" id="toc-a-brief-overview-of-irt" class="nav-link" data-scroll-target="#a-brief-overview-of-irt">A Brief Overview of IRT</a></li>
-  <li><a href="#the-scale" id="toc-the-scale" class="nav-link" data-scroll-target="#the-scale">The Scale</a></li>
-  <li><a href="#the-analysis" id="toc-the-analysis" class="nav-link" data-scroll-target="#the-analysis">The Analysis</a></li>
-  <li><a href="#preliminaries-load-packages-and-data-file" id="toc-preliminaries-load-packages-and-data-file" class="nav-link" data-scroll-target="#preliminaries-load-packages-and-data-file">Preliminaries: Load Packages and Data File</a></li>
-  <li><a href="#step-1-assess-data" id="toc-step-1-assess-data" class="nav-link" data-scroll-target="#step-1-assess-data">Step 1: Assess Data</a></li>
-  <li><a href="#step-2-assess-irt-assumptions" id="toc-step-2-assess-irt-assumptions" class="nav-link" data-scroll-target="#step-2-assess-irt-assumptions">Step 2: Assess IRT Assumptions</a>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction"><span class="header-section-number">10.1</span> Introduction</a></li>
+  <li><a href="#the-scale" id="toc-the-scale" class="nav-link" data-scroll-target="#the-scale"><span class="header-section-number">10.2</span> The Scale</a></li>
+  <li><a href="#the-analysis" id="toc-the-analysis" class="nav-link" data-scroll-target="#the-analysis"><span class="header-section-number">10.3</span> The Analysis</a></li>
+  <li><a href="#preliminaries-load-packages-and-data-file" id="toc-preliminaries-load-packages-and-data-file" class="nav-link" data-scroll-target="#preliminaries-load-packages-and-data-file"><span class="header-section-number">10.4</span> Preliminaries: Load Packages and Data File</a></li>
+  <li><a href="#step-1-assess-data" id="toc-step-1-assess-data" class="nav-link" data-scroll-target="#step-1-assess-data"><span class="header-section-number">10.5</span> Step 1: Assess Data</a></li>
+  <li><a href="#step-2-assess-irt-assumptions" id="toc-step-2-assess-irt-assumptions" class="nav-link" data-scroll-target="#step-2-assess-irt-assumptions"><span class="header-section-number">10.6</span> Step 2: Assess IRT Assumptions</a>
   <ul class="collapse">
-  <li><a href="#monotonicity" id="toc-monotonicity" class="nav-link" data-scroll-target="#monotonicity">Monotonicity</a></li>
-  <li><a href="#unidimensionality" id="toc-unidimensionality" class="nav-link" data-scroll-target="#unidimensionality">Unidimensionality</a></li>
-  <li><a href="#local-independence" id="toc-local-independence" class="nav-link" data-scroll-target="#local-independence">Local Independence</a></li>
+  <li><a href="#monotonicity" id="toc-monotonicity" class="nav-link" data-scroll-target="#monotonicity"><span class="header-section-number">10.6.1</span> Monotonicity</a></li>
+  <li><a href="#unidimensionality" id="toc-unidimensionality" class="nav-link" data-scroll-target="#unidimensionality"><span class="header-section-number">10.6.2</span> Unidimensionality</a></li>
+  <li><a href="#local-independence" id="toc-local-independence" class="nav-link" data-scroll-target="#local-independence"><span class="header-section-number">10.6.3</span> Local Independence</a></li>
   </ul></li>
-  <li><a href="#step-3-assess-model-item-and-person-fit" id="toc-step-3-assess-model-item-and-person-fit" class="nav-link" data-scroll-target="#step-3-assess-model-item-and-person-fit">Step 3: Assess Model, Item, and Person Fit</a>
+  <li><a href="#step-3-assess-model-item-and-person-fit" id="toc-step-3-assess-model-item-and-person-fit" class="nav-link" data-scroll-target="#step-3-assess-model-item-and-person-fit"><span class="header-section-number">10.7</span> Step 3: Assess Model, Item, and Person Fit</a>
   <ul class="collapse">
-  <li><a href="#model-fit" id="toc-model-fit" class="nav-link" data-scroll-target="#model-fit">Model Fit</a></li>
-  <li><a href="#item-fit" id="toc-item-fit" class="nav-link" data-scroll-target="#item-fit">Item Fit</a></li>
-  <li><a href="#person-fit" id="toc-person-fit" class="nav-link" data-scroll-target="#person-fit">Person Fit</a></li>
+  <li><a href="#model-fit" id="toc-model-fit" class="nav-link" data-scroll-target="#model-fit"><span class="header-section-number">10.7.1</span> Model Fit</a></li>
+  <li><a href="#item-fit" id="toc-item-fit" class="nav-link" data-scroll-target="#item-fit"><span class="header-section-number">10.7.2</span> Item Fit</a></li>
+  <li><a href="#person-fit" id="toc-person-fit" class="nav-link" data-scroll-target="#person-fit"><span class="header-section-number">10.7.3</span> Person Fit</a></li>
   </ul></li>
-  <li><a href="#step-4-examine-item-parameter-estimates" id="toc-step-4-examine-item-parameter-estimates" class="nav-link" data-scroll-target="#step-4-examine-item-parameter-estimates">Step 4: Examine Item Parameter Estimates</a>
+  <li><a href="#step-4-examine-item-parameter-estimates" id="toc-step-4-examine-item-parameter-estimates" class="nav-link" data-scroll-target="#step-4-examine-item-parameter-estimates"><span class="header-section-number">10.8</span> Step 4: Examine Item Parameter Estimates</a>
   <ul class="collapse">
-  <li><a href="#irt-parameters" id="toc-irt-parameters" class="nav-link" data-scroll-target="#irt-parameters">IRT parameters</a></li>
-  <li><a href="#standardized-factor-loadings" id="toc-standardized-factor-loadings" class="nav-link" data-scroll-target="#standardized-factor-loadings">Standardized Factor Loadings</a></li>
+  <li><a href="#irt-parameters" id="toc-irt-parameters" class="nav-link" data-scroll-target="#irt-parameters"><span class="header-section-number">10.8.1</span> IRT parameters</a></li>
+  <li><a href="#standardized-factor-loadings" id="toc-standardized-factor-loadings" class="nav-link" data-scroll-target="#standardized-factor-loadings"><span class="header-section-number">10.8.2</span> Standardized Factor Loadings</a></li>
   </ul></li>
-  <li><a href="#step-5-examine-and-interpret-various-plots" id="toc-step-5-examine-and-interpret-various-plots" class="nav-link" data-scroll-target="#step-5-examine-and-interpret-various-plots">Step 5: Examine and Interpret Various Plots</a>
+  <li><a href="#step-5-examine-and-interpret-various-plots" id="toc-step-5-examine-and-interpret-various-plots" class="nav-link" data-scroll-target="#step-5-examine-and-interpret-various-plots"><span class="header-section-number">10.9</span> Step 5: Examine and Interpret Various Plots</a>
   <ul class="collapse">
-  <li><a href="#item-characteristic-curves" id="toc-item-characteristic-curves" class="nav-link" data-scroll-target="#item-characteristic-curves">Item characteristic curves</a></li>
-  <li><a href="#item-information-curves" id="toc-item-information-curves" class="nav-link" data-scroll-target="#item-information-curves">Item information curves</a></li>
-  <li><a href="#scale-information-and-conditional-standard-errors" id="toc-scale-information-and-conditional-standard-errors" class="nav-link" data-scroll-target="#scale-information-and-conditional-standard-errors">Scale information and conditional standard errors</a></li>
-  <li><a href="#conditional-reliability" id="toc-conditional-reliability" class="nav-link" data-scroll-target="#conditional-reliability">Conditional reliability</a></li>
+  <li><a href="#item-characteristic-curves" id="toc-item-characteristic-curves" class="nav-link" data-scroll-target="#item-characteristic-curves"><span class="header-section-number">10.9.1</span> Item characteristic curves</a></li>
+  <li><a href="#item-information-curves" id="toc-item-information-curves" class="nav-link" data-scroll-target="#item-information-curves"><span class="header-section-number">10.9.2</span> Item information curves</a></li>
+  <li><a href="#scale-information-and-conditional-standard-errors" id="toc-scale-information-and-conditional-standard-errors" class="nav-link" data-scroll-target="#scale-information-and-conditional-standard-errors"><span class="header-section-number">10.9.3</span> Scale information and conditional standard errors</a></li>
+  <li><a href="#conditional-reliability" id="toc-conditional-reliability" class="nav-link" data-scroll-target="#conditional-reliability"><span class="header-section-number">10.9.4</span> Conditional reliability</a></li>
   </ul></li>
-  <li><a href="#step-6-compute-scores" id="toc-step-6-compute-scores" class="nav-link" data-scroll-target="#step-6-compute-scores">Step 6: Compute scores</a></li>
-  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary">Summary</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
+  <li><a href="#step-6-compute-scores" id="toc-step-6-compute-scores" class="nav-link" data-scroll-target="#step-6-compute-scores"><span class="header-section-number">10.10</span> Step 6: Compute scores</a></li>
+  <li><a href="#summary" id="toc-summary" class="nav-link" data-scroll-target="#summary"><span class="header-section-number">10.11</span> Summary</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">10.12</span> References</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./IRT_Overview.html">Item Response Theory</a></li><li class="breadcrumb-item"><a href="./IRT1.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Item Response Theory - Dichotomous Responses</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">Item Response Theory - Dichotomous Responses</span></h1>
+<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Item Response Theory - Dichotomous Responses</span></h1>
 </div>
 
 
 
 <div class="quarto-title-meta">
 
-    <div>
-    <div class="quarto-title-meta-heading">Author</div>
-    <div class="quarto-title-meta-contents">
-             <p>Jerry Bean </p>
-          </div>
-  </div>
     
   
     
@@ -349,21 +445,13 @@ window.Quarto = {
 </header>
 
 
-<section id="introduction" class="level2">
-<h2 class="anchored" data-anchor-id="introduction">Introduction</h2>
-<p>Many of the scales used in applied research and practice are composed of items that use dichotomous response scales. Responses like true/false, yes/no, checked or not checked on a checklist, correct or incorrect on a knowledge test are common in measurement and all are considered dichotomous.</p>
-<p>This vignette is designed to illustrate how item response theory (IRT) methods can be used to do a detailed analysis of dichotomous items <span class="citation" data-cites="reise_2015">(<a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>. There are multiple IRT modelling frameworks useful for dichotomous responses (e.g., Rasch, 1-parameter logistic, 2-parameter logistc, 3-parameter logistic)<span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. We will use the 2-parameter logistic (2PL) framework in our example analysis.</p>
+<section id="introduction" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="introduction"><span class="header-section-number">10.1</span> Introduction</h2>
+<p>Many of the scales used in applied research and practice are composed of items that use dichotomous response scales. Responses like true/false, yes/no, checked or not checked on a checklist, correct or incorrect on a knowledge test are common in measurement and all are considered dichotomous. This vignette is designed to illustrate how item response theory methods can be used to do a detailed analysis of dichotomous items <span class="citation" data-cites="reise_2015">(<a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>. We will use the 2-parameter logistic (2PL) framework in our example analysis.</p>
 </section>
-<section id="a-brief-overview-of-irt" class="level2">
-<h2 class="anchored" data-anchor-id="a-brief-overview-of-irt">A Brief Overview of IRT</h2>
-<p>Although Item Response Theory is referred to as a modern measurement theory, IRT concepts and methodology have evolved steadily since the early 1900s <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. Briefly, IRT is a set of latent variable techniques designed to examine the process by which individuals respond to items in a measurement instrument <span class="citation" data-cites="chalmers_2012 wirth_edwards_2007">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>; <a href="#ref-wirth_edwards_2007" role="doc-biblioref">Wirth &amp; Edwards, 2007</a>)</span>. As the name implies, IRT primarily focuses on attributes and characteristics of scale items. Typically, items analyzed in IRT models have categorical responses – for example, dichotomous (yes/no) or polytomous (Likert-type) responses. Various IRT models have been developed for dichotomous and polytomous item responses <span class="citation" data-cites="reise_2015 paek_cole_2020">(<a href="#ref-paek_cole_2020" role="doc-biblioref">Paek &amp; Cole, 2020</a>; <a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>.</p>
-<p>IRT modeling mathematically links each item to an underlying scale called theta. Theta is a foundational component of IRT – it is the scale used to represent the latent trait of interest. In most instances, theta is expressed in a standard score form with a mean of zero (0) and a standard deviation of one (1) <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>. Further, <span class="citation" data-cites="nugent_2017">Nugent (<a href="#ref-nugent_2017" role="doc-biblioref">2017</a>)</span> describes theta as a unit of measurement that can be thought of as a re-expression of the construct being measured by an instrument. For example, in this study, we conceptualized a student’s theta level as her perception of eating risk expressed in the theta metric. A fundamental assumption of IRT is that a respondent has a location on theta that influences her responses to each item. For example, we assumed that a student who had a high perception of eating risk – a high level of theta - would have a higher probability of endorsing a SCOFF item.</p>
-<p>The basic product of the item-theta linking process is a set of parameter estimates that characterize the relationship between an item and theta. Types of item parameters vary by the IRT model employed but, in general, an item will have an a-parameter (sometimes referred to as a slope or discrimination parameter) which is an indicator of an item’s ability to discriminate between different levels of theta and a b-parameter (sometimes referred to as a location or difficulty parameter) which is defined as the amount of theta it takes to have a .5 probability of responding at or above that threshold on a particular item <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>.</p>
-<p>Once an acceptable model has been fit, model parameters can then be used to compute other useful IRT components such as item and scale information functions, conditional standard errors, and model-based estimates of respondent theta scores. Item and scale information and conditional standard errors are mathematically related and lead to an understanding about how precisely model-based respondent theta scores are estimated <span class="citation" data-cites="reise_2015">(<a href="#ref-reise_2015" role="doc-biblioref">Reise, 2015</a>)</span>.</p>
-</section>
-<section id="the-scale" class="level2">
-<h2 class="anchored" data-anchor-id="the-scale">The Scale</h2>
-<p>This vignette is based on an article that reports on an examination of the psychometric properties of the SCOFF Questionnaire in a high school population <span class="citation" data-cites="bean_2019">(<a href="#ref-bean_2019" role="doc-biblioref">Bean, 2019</a>)</span>. The SCOFF Questionnaire is an eating disorder screening instrument that is very popular in applied and research settings. Although it was developed for use in adult populations, it is frequently recommended for use with children and adolescents <span class="citation" data-cites="rindahl_2017">(<a href="#ref-rindahl_2017" role="doc-biblioref">Rindahl, 2017</a>)</span>.</p>
+<section id="the-scale" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="the-scale"><span class="header-section-number">10.2</span> The Scale</h2>
+<p>The vignette is based on an article that reports on an examination of the psychometric properties of the SCOFF Questionnaire in a high school population <span class="citation" data-cites="bean_2019">(<a href="#ref-bean_2019" role="doc-biblioref">Bean, 2019</a>)</span>. The SCOFF Questionnaire is an eating disorder screening instrument that is very popular in applied and research settings. Although it was developed for use in adult populations, it is frequently recommended for use with children and adolescents <span class="citation" data-cites="rindahl_2017">(<a href="#ref-rindahl_2017" role="doc-biblioref">Rindahl, 2017</a>)</span>.</p>
 <p>The SCOFF Questionnaire items are:</p>
 <ol type="1">
 <li>Do you make yourself sick because you feel uncomfortably full?</li>
@@ -374,21 +462,21 @@ window.Quarto = {
 </ol>
 <p>The response categories are <em>Yes</em> and <em>No</em>. The scoring rule for the scale is straightforward — it is a count of the number of items endorsed with score range of 0 to 5. The scale developers suggest that any respondent with a score &gt;= 2 is at risk of having an eating disorder.</p>
 </section>
-<section id="the-analysis" class="level2">
-<h2 class="anchored" data-anchor-id="the-analysis">The Analysis</h2>
+<section id="the-analysis" class="level2" data-number="10.3">
+<h2 data-number="10.3" class="anchored" data-anchor-id="the-analysis"><span class="header-section-number">10.3</span> The Analysis</h2>
 <p>We follow a structured approach to our analysis composed of the following steps:</p>
-<ol type="1">
-<li>Assess data</li>
-<li>Assess IRT assumptions</li>
-<li>Assess model and item fit</li>
-<li>Examine parameter estimates</li>
-<li>Examine and interpret plots</li>
-<li>Compute and interpret scores</li>
-<li>Draw conclusions</li>
-</ol>
+<ul>
+<li>Step 1: Assess data</li>
+<li>Step 2: Assess IRT assumptions</li>
+<li>Step 3: Assess model and item fit</li>
+<li>Step 4: Examine parameter estimates</li>
+<li>Step 5: Examine and interpret plots</li>
+<li>Step 6: Compute and interpret scores</li>
+<li>Step 7 Draw conclusions</li>
+</ul>
 </section>
-<section id="preliminaries-load-packages-and-data-file" class="level2">
-<h2 class="anchored" data-anchor-id="preliminaries-load-packages-and-data-file">Preliminaries: Load Packages and Data File</h2>
+<section id="preliminaries-load-packages-and-data-file" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="preliminaries-load-packages-and-data-file"><span class="header-section-number">10.4</span> Preliminaries: Load Packages and Data File</h2>
 <p>We use the <em>mirt</em> package <span class="citation" data-cites="chalmers_2012">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>)</span>, the <em>psych</em> package <span class="citation" data-cites="revelle_2025">(<a href="#ref-revelle_2025" role="doc-biblioref">Revelle, 2025</a>)</span>, and the <em>mokken</em> <span class="citation" data-cites="mokken_2012">(<a href="#ref-mokken_2012" role="doc-biblioref">Van der Ark, 2012</a>)</span> package for the analysis. We use the <em>library</em> function to load them.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mirt)</span>
@@ -396,7 +484,7 @@ window.Quarto = {
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(mokken)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>The SCOFF data file is in a comma separated values (.csv) format and is loaded with the <strong>read.csv</strong> function. The <strong>file = “scoff.csv”</strong> argument designates the data file to use, the <strong>“header = TRUE”</strong> argument indicates that item names are in the first row, and the <strong>sep = “,”</strong> argument indicates that it is a comma delimited file.</p>
-<p>The SCOFF items are in the first five columns so we select those columns with the second command. We select the first five columns with the <strong>data[c(1:5)]</strong> code and assign them to an object called <strong>scoff</strong>. The <strong>&lt;-</strong> is called the assignment operator in R and is used frequently (it is sort of an <strong>=</strong> sign). We refer to the <strong>scoff</strong> object in various steps that follow.</p>
+<p>The SCOFF items are in the first five columns so we select those columns with the second command. We select the first five columns with the <strong>data[c(1:5)]</strong> code and assign them to an object called <strong>scoff</strong>. We refer to the <strong>scoff</strong> object in various steps that follow.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>data <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="at">file =</span> <span class="st">"scoff.csv"</span>, </span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>                 <span class="at">header =</span> <span class="cn">TRUE</span>, </span>
@@ -404,8 +492,8 @@ window.Quarto = {
 <span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>scoff <span class="ot">&lt;-</span> data[<span class="fu">c</span>(<span class="dv">1</span><span class="sc">:</span><span class="dv">5</span>)]</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="step-1-assess-data" class="level2">
-<h2 class="anchored" data-anchor-id="step-1-assess-data">Step 1: Assess Data</h2>
+<section id="step-1-assess-data" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="step-1-assess-data"><span class="header-section-number">10.5</span> Step 1: Assess Data</h2>
 <p>Once the data file is loaded, we use the R <em>apply</em> function to do a quick look at response frequencies. This examination will tell us if we have sufficient numbers of responses in each category to continue with the analysis. The arguments for this are as follows: <strong>X = scoff</strong> designates the data file, <strong>MARGIN = 2</strong> indicates we want a column summary, and <strong>FUN = table</strong> indicates we want results to be displayed in a table.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">apply</span>(<span class="at">X =</span> scoff, </span>
@@ -418,7 +506,7 @@ window.Quarto = {
 </div>
 </div>
 <p>Because we have a large number of respondents (N = 3356) in the study, it looks like there is a sufficient number of respondents in each category.</p>
-<p>In the next step, we use the <em>itemstats</em> function from the <em>mirt</em> package to take a closer look at our data. The code for this analysis is shown below. In the first line, we create an object called <strong>istats</strong> using the <em>itemstats</em> function. We specify the scoff data set (<strong>data = scoff</strong>) and ask for total score tables (<strong>ts.tables = TRUE</strong>).</p>
+<p>In the next step, we use the <em>itemstats</em> function from the <em>mirt</em> package to take a closer look at our data. The code for this analysis is shown below. In the first line, we create an object called <strong>istats</strong> using the <em>itemstats</em> function. This function reports Classical Test Theory and descriptive item statistics without requiring you to fit an IRT model first. We specify the scoff data set (<strong>data = scoff</strong>) and ask for total score tables (<strong>ts.tables = TRUE</strong>).</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>istats <span class="ot">&lt;-</span> <span class="fu">itemstats</span>(<span class="at">data =</span> scoff, <span class="at">ts.tables =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
@@ -451,18 +539,11 @@ Item.5 3356 2 0.138 0.345   0.648         0.424       0.617</code></pre>
 </div>
 </div>
 </section>
-<section id="step-2-assess-irt-assumptions" class="level2">
-<h2 class="anchored" data-anchor-id="step-2-assess-irt-assumptions">Step 2: Assess IRT Assumptions</h2>
-<p>IRT model development and testing requires attention to four assumptions: monotonicity, unidimensionality, local independence, and the specification of a correct model <span class="citation" data-cites="demars_2010 embretson_2025">(<a href="#ref-demars_2010" role="doc-biblioref">DeMars, 2010</a>; <a href="#ref-embretson_2025" role="doc-biblioref">Embretson &amp; Reise, 2025</a>)</span>.</p>
-<ul>
-<li>Monotonicity: The probability of a positive response consistently increases as the level of the latent trait increases.</li>
-<li>Unidimensionality: A single, dominant latent trait explains the correlations between item responses</li>
-<li>Local independence: LD refers to the assumption that items should be uncorrelated after controlling for the effect of the latent trait. Large correlations for residuals mean that something other than the latent trait is influencing relationships between items.</li>
-<li>Correct Model: Finally, there is an assumption that the correct model has been fit to the data. Obtaining a correct model is fundamental to the accurate interpretation of item parameters and the assessment of scale performance.</li>
-</ul>
-<section id="monotonicity" class="level3">
-<h3 class="anchored" data-anchor-id="monotonicity">Monotonicity</h3>
-<p>We use the <strong>check.monotonicity</strong> function in the <strong>mokken</strong> package to assess this assumption. We create a <strong>mono</strong> object and print it with the <strong>summary</strong> function. We are primarily interested in the #vi column which lists the number of monotonicity violations found. We see in the table that item violations were all zero.</p>
+<section id="step-2-assess-irt-assumptions" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="step-2-assess-irt-assumptions"><span class="header-section-number">10.6</span> Step 2: Assess IRT Assumptions</h2>
+<section id="monotonicity" class="level3" data-number="10.6.1">
+<h3 data-number="10.6.1" class="anchored" data-anchor-id="monotonicity"><span class="header-section-number">10.6.1</span> Monotonicity</h3>
+<p>We use the <strong>check.monotonicity</strong> function in the <strong>mokken</strong> package to assess this assumption. We create a <strong>mono</strong> object and print it with the <strong>summary</strong> function. We are primarily interested in the <strong>#vi</strong> column which lists the number of monotonicity violations found. We see in the table that item violations were all zero.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a>mono <span class="ot">&lt;-</span> <span class="fu">check.monotonicity</span>(scoff)</span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(mono)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -520,9 +601,10 @@ Item.5  0.34   3   0       0     0   0       0    0     0    0</code></pre>
 </div>
 <p>We see in the above graphs that the line steadily increases over rest score grouping. This is exactly what we want to see — that there is a positive increasing relationship between the item response function and the rest score groups. We conclude that the monotonicity assumption for our scale items is met.</p>
 </section>
-<section id="unidimensionality" class="level3">
-<h3 class="anchored" data-anchor-id="unidimensionality">Unidimensionality</h3>
-<p>We use the <em>unidim</em> function in the <em>psych</em> package to assess unidimensionality. The <strong>key = scoff</strong> argument tells unidim to use the five scoff items and the <strong>cor = “tet”</strong> argument tells unidim to use tetrachoric correlations which are appropriate for dichotomous items.</p>
+<section id="unidimensionality" class="level3" data-number="10.6.2">
+<h3 data-number="10.6.2" class="anchored" data-anchor-id="unidimensionality"><span class="header-section-number">10.6.2</span> Unidimensionality</h3>
+<p>We use the <em>unidim</em> function in the <em>psych</em> package to assess unidimensionality. This package is relatively new and is becoming a useful addition in the assessment of indices of unidimensionality, tau equivalence, and congeneric status in a set of scale items <span class="citation" data-cites="revelle_2025a">(<a href="#ref-revelle_2025a" role="doc-biblioref">Revelle &amp; Condon, 2025</a>)</span>.</p>
+<p>The <strong>key = scoff</strong> argument tells <em>unidim</em> to use the five scoff items and the <strong>cor = “tet”</strong> argument tells unidim to use tetrachoric correlations which are appropriate for dichotomous items.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="fu">unidim</span>(<span class="at">key =</span> scoff, </span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>       <span class="at">cor =</span> <span class="st">"tet"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -542,16 +624,16 @@ alpha    Based upon reverse scoring some items.
 average and median  correlations are based upon reversed scored items</code></pre>
 </div>
 </div>
-<p>In this output, we are primarily interested in the ‘u’ index. This index has a range of 0 - 1.0 with a higher value corresponding to a higher level of unidimensionality. Given our obtained value of u = .93, we conclude our items are unidimensional.</p>
+<p>In this output, we are primarily interested in the <strong>u</strong> index. This index has a range of 0 - 1.0 with a higher value corresponding to a higher level of unidimensionality. Given our obtained value of u = .93, we conclude our items are unidimensional.</p>
 </section>
-<section id="local-independence" class="level3">
-<h3 class="anchored" data-anchor-id="local-independence">Local Independence</h3>
+<section id="local-independence" class="level3" data-number="10.6.3">
+<h3 data-number="10.6.3" class="anchored" data-anchor-id="local-independence"><span class="header-section-number">10.6.3</span> Local Independence</h3>
 <p>Although there are several indices available for assessing local independence, we will focus on standardized residual correlations. The following explains some of the details:</p>
 <ul>
-<li>Residuals: In a IRT model, residuals represent the discrepancy between observed item responses and expected responses based on the model. They indicate how well the model fits the data for each individual on each item.</li>
-<li>Standardized residuals: Standardizing residuals involves dividing each raw residual by its estimated standard deviation. This makes the residuals unitless and allows for easier comparison across different items and individuals.</li>
-<li>Correlations: The correlations between these standardized residuals are then calculated. High positive correlations suggest that if a person does unexpectedly well on one item, they are also likely to do unexpectedly well on another item. Conversely, high negative correlations suggest that if a person does unexpectedly well on one item, they are likely to do unexpectedly poorly on another.</li>
-<li>Local Independence: These residual correlations are a key indicator of local dependence. Local in dependence refers to the situation where the responses to two or more items are related beyond what is explained by the overall latent trait.</li>
+<li><strong>Residuals:</strong> In a IRT model, residuals represent the discrepancy between observed item responses and expected responses based on the model. They indicate how well the model fits the data for each individual on each item.</li>
+<li><strong>Standardized residuals:</strong> Standardizing residuals involves dividing each raw residual by its estimated standard deviation. This makes the residuals unitless and allows for easier comparison across different items and individuals.</li>
+<li><strong>Correlations:</strong> The correlations between these standardized residuals are then calculated. High positive correlations suggest that if a person does unexpectedly well on one item, they are also likely to do unexpectedly well on another item. Conversely, high negative correlations suggest that if a person does unexpectedly well on one item, they are likely to do unexpectedly poorly on another.</li>
+<li><strong>Local Independence:</strong> These residual correlations are a key indicator of local independence. Local independence refers to the situation where the responses to two or more items are related beyond what is explained by the overall latent trait.</li>
 </ul>
 <p>The commands to do this analysis are shown below. First, We create an R object - <strong>mod1</strong> - as a function of the <em>mirt</em> call. In that call we ask <em>mirt</em> to use the scoff items (<strong>data = scoff</strong>) to compute a one factor (<strong>model = 1</strong>) 2-parameter logistic model (<strong>itemtype = “2PL”</strong>) with standard errors (<strong>SE = TRUE</strong>). The <strong>verbose = FALSE</strong> arguments means we do not want the estimation cycles shown in the output. The second command calls the <em>residuals</em> function and asks it to use the mod1 object (<strong>obj = mod1</strong>) for computations of LD values (<strong>type = ‘LD’</strong>) and standardized residual correlations. Although we specify the LD measures, we are mainly interested in the standardized residual correlations that are produced by default using the “LD” argument.</p>
 <div class="cell">
@@ -580,16 +662,16 @@ Item.5  0.112  3.817  0.191  5.196       </code></pre>
 <p>As noted, in this output we are primarily interested in the standardized residual correlations shown in the upper triangle (above the diagonal). Summary measures for the 10 pairwise residual correlations are as follows: min = -.06, max = .10, and Mean = .01. Measurement researchers suggest that a residual correlation greater than .20 should be flagged as possible violation of local dependence. Using that rule, we determined there was no evidence of violations of this assumption.</p>
 </section>
 </section>
-<section id="step-3-assess-model-item-and-person-fit" class="level2">
-<h2 class="anchored" data-anchor-id="step-3-assess-model-item-and-person-fit">Step 3: Assess Model, Item, and Person Fit</h2>
+<section id="step-3-assess-model-item-and-person-fit" class="level2" data-number="10.7">
+<h2 data-number="10.7" class="anchored" data-anchor-id="step-3-assess-model-item-and-person-fit"><span class="header-section-number">10.7</span> Step 3: Assess Model, Item, and Person Fit</h2>
 <p>Once we determine that the first three assumptions have been met, we can then examine model, item, and person fit. (Recall that fitting the appropriate model is the fourth assumption).</p>
-<section id="model-fit" class="level3">
-<h3 class="anchored" data-anchor-id="model-fit">Model Fit</h3>
+<section id="model-fit" class="level3" data-number="10.7.1">
+<h3 data-number="10.7.1" class="anchored" data-anchor-id="model-fit"><span class="header-section-number">10.7.1</span> Model Fit</h3>
 <p>We assess model fit using four recommended measures: M2, RMSEA2, standardized root mean square residual (SRMR), and comparative fit index (CFI).</p>
 <ul>
 <li>M2 is a limited information fit index developed specifically for dichotomous response data <span class="citation" data-cites="olivares_joe_2006">(<a href="#ref-olivares_joe_2006" role="doc-biblioref">Maydeu-Olivares &amp; Joe, 2006</a>)</span>. It is a chi-square type measure and is, therefore, susceptible to sample size in its interpretation. The main problem with interpreting M2 when using large samples is that the test can be overly sensitive, leading to statistically significant results even when the observed differences are not practically significant.</li>
-<li>A better measure is to use the M2-based root mean square error of approximation (RMSEA2) fit index. Unlike the M2 index, RMSEA2 is not effected by sample size and, importantly, is considered an effect size with confidence intervals. <span class="citation" data-cites="maydeu_joe_2014">Maydeu-Olivares &amp; Joe (<a href="#ref-maydeu_joe_2014" role="doc-biblioref">2014</a>)</span> recommend the following RMSEA2 cutoffs: &lt;= .08 for adequate fit and &lt;= .05 for close fit.</li>
-<li>The standardized root mean square residual is a measure of model fit that assess the average difference between the observed and expected (model implied) correlations in a data set. It essentially quantifies the discrepancy between the data and the model predictions, with lower values indicating a better fit. <span class="citation" data-cites="maydeu_joe_2014">Maydeu-Olivares &amp; Joe (<a href="#ref-maydeu_joe_2014" role="doc-biblioref">2014</a>)</span> recommend the following SRMR cutoffs: &lt;= .05 for adequate fit and &lt;= .027 for close fit.</li>
+<li>A better measure is to use the M2-based root mean square error of approximation (RMSEA2) fit index. Unlike the M2 index, RMSEA2 is not effected by sample size and, importantly, is considered an effect size with confidence intervals. <span class="citation" data-cites="maydeu_joe_2014">Maydieu-Olivares &amp; Joe (<a href="#ref-maydeu_joe_2014" role="doc-biblioref">2014</a>)</span> recommend the following RMSEA2 cutoffs: &lt;= .08 for adequate fit and &lt;= .05 for close fit.</li>
+<li>The standardized root mean square residual is a measure of model fit that assess the average difference between the observed and expected (model implied) correlations in a data set. It essentially quantifies the discrepancy between the data and the model predictions, with lower values indicating a better fit. <span class="citation" data-cites="maydeu_joe_2014">Maydieu-Olivares &amp; Joe (<a href="#ref-maydeu_joe_2014" role="doc-biblioref">2014</a>)</span> recommend the following SRMR cutoffs: &lt;= .05 for adequate fit and &lt;= .027 for close fit.</li>
 <li>The Comparative Fit Index (CFI) is a goodness-of-fit index that assesses how well a proposed model fits the data, compared to a baseline model (an independence or null model). It ranges from 0 to 1, with higher values indicating a better fit. Values &gt;= .95 are considered indicative of good fit <span class="citation" data-cites="hu_bentler_1999">(<a href="#ref-hu_bentler_1999" role="doc-biblioref">Hu &amp; Bentler, 1999</a>)</span>.</li>
 </ul>
 <p>The commands to assess model fit are shown below. We call the <em>M2</em> function, ask it to use the mod1 object (<strong>obj = mod1</strong>) to compute the M2 index (<strong>type = “M2”</strong>) and related indexes.</p>
@@ -604,8 +686,8 @@ stats 104.23  5 0 0.077   0.064     0.09 0.053 0.935 0.967</code></pre>
 </div>
 <p>Values for our fit measures were: M2 = 104.23(5), p &lt; .00, RMSEA2 = .08 (95% CI [.06, .09]), SRMSR = .05, and CFI = .97. The RMSEA2 index fell in the range of adequate fit (&lt;= .08), the SRMSR also fell in the range of an adequately fitting model (&lt;= .05), and the CFI exceeded the recommended cut-off of .95 which indicates acceptable model fit. Taken together, we concluded our various fit indexes suggest we have a plausible model.</p>
 </section>
-<section id="item-fit" class="level3">
-<h3 class="anchored" data-anchor-id="item-fit">Item Fit</h3>
+<section id="item-fit" class="level3" data-number="10.7.2">
+<h3 data-number="10.7.2" class="anchored" data-anchor-id="item-fit"><span class="header-section-number">10.7.2</span> Item Fit</h3>
 <p>Our second area of fit interest is to assess how well each item fits the model. Poorly fitting items in IRT models can lead to inaccurate theta score estimates, misclassifications if a scale is used to classify respondents, and compromised scale validity.</p>
 <p>For this assessment, we use a recommended index – the <em>S-X2</em> index. This index is specifically designed to be used with dichotomous items <span class="citation" data-cites="orlando_thissen_2000">(<a href="#ref-orlando_thissen_2000" role="doc-biblioref">Orlando &amp; Thissen, 2000</a>)</span>.</p>
 <p>Since <em>S-X2</em> is a chi-square, it suffers from the same problem discussed above with the M2 index. When using large samples, <em>S-X2</em> is overly sensitive, meaning that it will find item misfit (a significant p-value) more as a function of sample size than actual misfit. What we are looking for in an item fit index is a p-value &gt;= to .05 (in effect, we want to see non-significant p-values).</p>
@@ -623,12 +705,12 @@ stats 104.23  5 0 0.077   0.064     0.09 0.053 0.935 0.967</code></pre>
 </div>
 <p>All RMSEA values are &lt;= .08 indicating that each item had an adequate fit with the model.</p>
 </section>
-<section id="person-fit" class="level3">
-<h3 class="anchored" data-anchor-id="person-fit">Person Fit</h3>
+<section id="person-fit" class="level3" data-number="10.7.3">
+<h3 data-number="10.7.3" class="anchored" data-anchor-id="person-fit"><span class="header-section-number">10.7.3</span> Person Fit</h3>
 <p>Person fit in IRT assesses how well an individual’s response pattern matches what the IRT model predicts. It can identify inconsistent respondent behaviors like random guessing or faking to ensure test validity, and by using statistics that flag unusual response sequences.<span class="citation" data-cites="felt_2017 jones_2023">(<a href="#ref-felt_2017" role="doc-biblioref"><span class="nocase">Felt et al.</span>, 2017</a>; <a href="#ref-jones_2023" role="doc-biblioref">Jones et al., 2023</a>)</span></p>
 <p>The core concepts of person fit are as follows:</p>
 <ul>
-<li><strong>Model-Data Congruence:</strong> Person fit checks if an individual’s responses align with expected probabilities given their estimated theta</li>
+<li><strong>Model-Data Congruence:</strong> Person fit checks if an individual’s responses align with expected probabilities given their estimated theta.</li>
 <li><strong>Detects Aberrant Response Behavior:</strong> It detects aberrant response behavior due to guessing or careless errors, faking or misinterpretation, inconsistent responding, or extreme responding (e.g., straight lining).</li>
 <li><strong>Method Effects:</strong> Finally, person fit is an excellent tool for detecting method effects in social and psychological surveys.</li>
 </ul>
@@ -691,14 +773,14 @@ stats 104.23  5 0 0.077   0.064     0.09 0.053 0.935 0.967</code></pre>
 <p>Using a cutoff value of 3 as a threshold for Zh, the sorted output above indicates we have reasonable response patterns, that is, there does not appear to be any patterns that we should flag as concerning.</p>
 </section>
 </section>
-<section id="step-4-examine-item-parameter-estimates" class="level2">
-<h2 class="anchored" data-anchor-id="step-4-examine-item-parameter-estimates">Step 4: Examine Item Parameter Estimates</h2>
-<section id="irt-parameters" class="level3">
-<h3 class="anchored" data-anchor-id="irt-parameters">IRT parameters</h3>
+<section id="step-4-examine-item-parameter-estimates" class="level2" data-number="10.8">
+<h2 data-number="10.8" class="anchored" data-anchor-id="step-4-examine-item-parameter-estimates"><span class="header-section-number">10.8</span> Step 4: Examine Item Parameter Estimates</h2>
+<section id="irt-parameters" class="level3" data-number="10.8.1">
+<h3 data-number="10.8.1" class="anchored" data-anchor-id="irt-parameters"><span class="header-section-number">10.8.1</span> IRT parameters</h3>
 <p>Now that we have determined that model assumptions have been met and that we have good model and item fit to the data, we can examine and interpret item parameters. In a 2PL model, two types of parameters are estimated:</p>
 <ul>
-<li><p>First, an a-parameter (slope or discrimination parameter) in a 2PL model is a measure of how well an item differentiates respondents with different levels of the latent trait. Larger values are better at differentiating values of theta. An a-parameter also can be interpreted as an indicator of the strength of a relationship between and item and the latent trait, with higher larger values corresponding to stronger relationships.</p></li>
-<li><p>Also, one b-parameter (threshold or location parameters) is estimated in a 2PL model. The b-parameter is interpreted as the point on theta where a respondent has a .5 probability of endorsing the item. A b-parameters is expressed in theta units (standard normal z-scores) so a negative sign indicates that the parameter falls below the mean (= 0) on the theta scale and a positive value indicates that a parameter falls above the mean.</p></li>
+<li><p>First, an <strong>a-parameter</strong> (slope or discrimination parameter) in a 2PL model is a measure of how well an item differentiates respondents with different levels of the latent trait. Larger values are better at differentiating values of theta. An a-parameter also can be interpreted as an indicator of the strength of a relationship between and item and the latent trait, with higher larger values corresponding to stronger relationships.</p></li>
+<li><p>Also, one <strong>b-parameter</strong> (threshold or location parameters) is estimated in a 2PL model. The b-parameter is interpreted as the point on theta where a respondent has a .5 probability of endorsing the item. A b-parameters is expressed in theta units (standard normal z-scores) so a negative sign indicates that the parameter falls below the mean (= 0) on the theta scale and a positive value indicates that a parameter falls above the mean.</p></li>
 </ul>
 <p>Listing IRT parameters is straightforward. The call to the <em>coef</em> function specifying the <strong>obj = mod1</strong>, <strong>IRTpars = TRUE</strong>, and <strong>simplify = TRUE</strong> gives us a table of parameter estimates. (Note we create a parms object and the use the parms$items to subset the listing).</p>
 <div class="cell">
@@ -716,11 +798,55 @@ Item.5 1.9408 1.46115 0 1</code></pre>
 </div>
 </div>
 <p>The estimated parameters are shown above. These parameters require some explanation. Up to four parameters can be estimated for dichotomous items, depending on the model used. As the name implies, for our 2-parameter logistic (2PL) model there are two parameters estimated for each item — an a-parameter and a b-parameter (discussed above). For a 3-parameter logistic (3PL) model, in addition to the a-parameter and b-parameter, a g-parameter is estimated. This parameter is typically referred to as a guessing parameter and is used most often in analyzing academic testing information. Finally, the u-parameter is called the upper asymptote and represents the maximum probability of a correct response for an item, even for individuals with very high ability. In the estimation process for a 2PL model, g is set to 0 and u is set to 1 (as shown in the output).</p>
-<p>In our study, the a-parameters (slopes) ranged from 1.01 for Item 3 (the least discriminating item) to 3.01 for Item 2 (the most discriminating item). Using a framework for interpreting slope parameters recommended by Baker and Kim <span class="citation" data-cites="baker_kim_2017">(<a href="#ref-baker_kim_2017" role="doc-biblioref">Baker &amp; Kim, 2017</a>)</span>, we consider estimates for Item 1, Item 2, Item 4, and Item 5 to be very high in their ability to differentiate respondents with different levels of eating disorder risk. The estimate for Item 3 was considered to have a moderate capacity to differentiate respondents with different levels of risk.</p>
+<p>In our study, the a-parameters (slopes) ranged from 1.01 for Item 3 (the least discriminating item) to 3.01 for Item 2 (the most discriminating item). Using a framework for interpreting slope parameters recommended by <span class="citation" data-cites="baker_kim_2017">Baker &amp; Kim (<a href="#ref-baker_kim_2017" role="doc-biblioref">2017</a>)</span> (p.&nbsp;26):</p>
+<div style="width: 60%; margin: auto;">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Verbal label</th>
+<th style="text-align: left;">Range of values</th>
+<th style="text-align: left;">Typical value</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">None</td>
+<td style="text-align: left;">0</td>
+<td style="text-align: left;">0.00</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Very low</td>
+<td style="text-align: left;">0.01 - 0.34</td>
+<td style="text-align: left;">0.18</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Low</td>
+<td style="text-align: left;">0.35 - 0.64</td>
+<td style="text-align: left;">0.50</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Moderate</td>
+<td style="text-align: left;">0.65 - 1.34</td>
+<td style="text-align: left;">1.00</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">High</td>
+<td style="text-align: left;">1.35 - 1.69</td>
+<td style="text-align: left;">1.50</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Very high</td>
+<td style="text-align: left;">&gt; 1.70</td>
+<td style="text-align: left;">2.00</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>we consider estimates for Item 1, Item 2, Item 4, and Item 5 to be very high in their ability to differentiate respondents with different levels of eating disorder risk. The estimate for Item 3 was considered to have a moderate capacity to differentiate respondents with different levels of risk.</p>
 <p>A b-parameter (location) also is listed for each item. Recall that the b-parameter parameter represents the point on the θ scale where a respondent has a .5 probability of endorsing that item. Thus, a respondent would have less eating risk (corresponding to a value of .89 on the theta scale) to have a .5 probability of endorsing Item 2 compared to the eating risk it would take to have a .5 probability of endorsing Item 3 (corresponding to a value of 2.13 on the theta scale). Location values for the three remaining items can be similarly interpreted.</p>
 </section>
-<section id="standardized-factor-loadings" class="level3">
-<h3 class="anchored" data-anchor-id="standardized-factor-loadings">Standardized Factor Loadings</h3>
+<section id="standardized-factor-loadings" class="level3" data-number="10.8.2">
+<h3 data-number="10.8.2" class="anchored" data-anchor-id="standardized-factor-loadings"><span class="header-section-number">10.8.2</span> Standardized Factor Loadings</h3>
 <p>It is also possible to use the <em>summary</em> function in <em>mirt</em> to extract standardized factor loadings for each item. A few comments are in order here. IRT is a form of confirmatory item factor analysis. <span class="citation" data-cites="chalmers_2012 wirth_edwards_2007">(<a href="#ref-chalmers_2012" role="doc-biblioref">Chalmers, 2012</a>; <a href="#ref-wirth_edwards_2007" role="doc-biblioref">Wirth &amp; Edwards, 2007</a>)</span>. In IRT 2PL models, the item a-parameter is conceptually equivalent to the factor loading in a latent factor model (like ours). These factor loadings can be interpreted like any standardized loadings in a CFA analysis, they are correlations between items and factors.</p>
 <p>The <em>summary</em> function is straightforward - we specify the <strong>object = mod1</strong> and <strong>SE = FALSE</strong> to suppress SE output (if you want standard errors specify **SE = TRUE).</p>
 <div class="cell">
@@ -746,8 +872,8 @@ F1  1</code></pre>
 <p>All of our loadings exceeded a practically significant cutoff value of .50. If you compare the loadings to the a-parameter coefficients, you will see that they similarly rank the items in terms of the ability to differentiate between respondents with different levels of eating risk. Item 2 is clearly most discriminating in both instances, and Item 3 is the least discriminating. Communalities (h2) represent the proportion of an item’s variance explained by the factor. Item 3 has a comparatively small amount of variance explained (h2 = .26) by the factor. Finally, the SS loadings value of 2.74 is the sum of the squared loadings (the maximum value would be 5.00). The proportion var is the proportion of total variance accounted for by the items. It can be interpreted as: 54.8% of the total variance is explained by the five items.</p>
 </section>
 </section>
-<section id="step-5-examine-and-interpret-various-plots" class="level2">
-<h2 class="anchored" data-anchor-id="step-5-examine-and-interpret-various-plots">Step 5: Examine and Interpret Various Plots</h2>
+<section id="step-5-examine-and-interpret-various-plots" class="level2" data-number="10.9">
+<h2 data-number="10.9" class="anchored" data-anchor-id="step-5-examine-and-interpret-various-plots"><span class="header-section-number">10.9</span> Step 5: Examine and Interpret Various Plots</h2>
 <p>A strength of IRT is the ability to visually examine item and scale characteristics using various plots. These plots display how each item and the total scale relate to the latent trait across trait values.</p>
 <p>In this vignette, we explore item and scale latent trait relationships using:</p>
 <ul>
@@ -757,8 +883,8 @@ F1  1</code></pre>
 <li>Conditional reliability curve</li>
 <li>Scale characteristic curve</li>
 </ul>
-<section id="item-characteristic-curves" class="level3">
-<h3 class="anchored" data-anchor-id="item-characteristic-curves">Item characteristic curves</h3>
+<section id="item-characteristic-curves" class="level3" data-number="10.9.1">
+<h3 data-number="10.9.1" class="anchored" data-anchor-id="item-characteristic-curves"><span class="header-section-number">10.9.1</span> Item characteristic curves</h3>
 <p>The relationship between each item and theta is graphically presented by the item characteristic curves (ICCs) shown below (they are also called trace lines). These ICCs trace the increasing monotonic relationship between theta and the probability of responding to an item using a cumulative logistic function. It is a smooth S-curve which shows the probability of not endorsing an item is near 0 at low levels of theta and steadily increases to 1.0 as theta increases.</p>
 <p>Plot commands in <em>mirt</em> are extensive. The package primarily uses a graphics library called <em>lattice</em> graphics and the plot commands function as a wrapper for <em>lattice</em> (make it easier to use). The commands shown below create the ICC plots. The plot function for these plots use the following arguments:</p>
 <ul>
@@ -787,8 +913,8 @@ F1  1</code></pre>
 <p>It is interesting to examine how 2PL model parameters define the trace lines shown in item ICCs. For example, the ICC for Item 2 is located lower on theta (b = .89) than the other items, which indicates that it takes less eating risk to endorse this item. Further, it has the steepest slope (slope parameter = 3.02) which indicates that it has the strongest relationship with eating disorder risk (is the most discriminating item). On the other hand, the location parameter for Item 3 (b = 2.13) places it higher on theta than the other items, which indicates that it takes a higher level of eating disorder to endorse it. It also has the shallowest slope (slope parameter = 1.01) which means that it has the weakest relationship with eating disorder risk (it is the least discriminating item).</p>
 <p>Overall, the ICCs indicated that item location parameters and slopes were concentrated in approximately the +.5 ≤ theta ≤ +2.5 range. This pattern is not uncommon in scales designed for clinical or screening use <span class="citation" data-cites="reise_haviland_2005">(<a href="#ref-reise_haviland_2005" role="doc-biblioref">Resise &amp; Haviland, 2005</a>)</span>. We expected that it would take a higher theta level (more eating risk) to endorse an item designed to detect that risk. Our location parameters indicated that this was the case for our items.</p>
 </section>
-<section id="item-information-curves" class="level3">
-<h3 class="anchored" data-anchor-id="item-information-curves">Item information curves</h3>
+<section id="item-information-curves" class="level3" data-number="10.9.2">
+<h3 data-number="10.9.2" class="anchored" data-anchor-id="item-information-curves"><span class="header-section-number">10.9.2</span> Item information curves</h3>
 <p>Information is a statistical concept that refers to the ability of an item to accurately estimate scores on theta. Item level information is a measure of how well an item contributes to score estimation precision, with higher levels of information leading to more accurate score estimates.</p>
 <p>The commands shown below create the IIC plots:</p>
 <ul>
@@ -816,8 +942,8 @@ F1  1</code></pre>
 </div>
 <p>Item information is visually displayed in the IICs shown above. Each IIC curve is mathematically defined as a function of an item’s location parameter, discrimination parameter, and theta scores. Thus, there was a direct relationship between item information presented in an item’s IIC and the location and discrimination parameters of our 2PL model discussed above. The location of the peak of each curve is defined by that item’s location parameter; the height of the curve is a function of that item’s slope parameter. For example, the high peak curve for Item 2 showed that it was the most informative item in the scale and the actual peak of the curve was located at its location parameter (b = .89). On the other hand, Item 3 was the least informative item in as indicated by its shallow curve with a peak at its location parameter (b = 2.13).</p>
 </section>
-<section id="scale-information-and-conditional-standard-errors" class="level3">
-<h3 class="anchored" data-anchor-id="scale-information-and-conditional-standard-errors">Scale information and conditional standard errors</h3>
+<section id="scale-information-and-conditional-standard-errors" class="level3" data-number="10.9.3">
+<h3 data-number="10.9.3" class="anchored" data-anchor-id="scale-information-and-conditional-standard-errors"><span class="header-section-number">10.9.3</span> Scale information and conditional standard errors</h3>
 <p>One particularly helpful IRT feature is that information for individual items can be summed to form a scale information function. A scale information function is a summary of how well items, overall, provide statistical information about the latent trait. Further, scale information values can be used to compute conditional standard errors which indicate how precisely scores can be estimated across different values of theta.</p>
 <p>The commands shown below create the scale information and standard errors plots:</p>
 <ul>
@@ -841,8 +967,8 @@ F1  1</code></pre>
 </div>
 <p>The relationship between scale information and conditional standard errors is illustrated above. The solid blue line represents the scale information function. The overall scale provided the most information in the +.5 ≤ theta ≤ +2.5 range. The red line provides a visual reference about how estimate precision varies across theta with smaller values corresponding to better estimate precision. Because conditional standard errors mathematically mirror the scale information curve, estimated score precision was best in the +.5 ≤ theta ≤ +2.5 range.</p>
 </section>
-<section id="conditional-reliability" class="level3">
-<h3 class="anchored" data-anchor-id="conditional-reliability">Conditional reliability</h3>
+<section id="conditional-reliability" class="level3" data-number="10.9.4">
+<h3 data-number="10.9.4" class="anchored" data-anchor-id="conditional-reliability"><span class="header-section-number">10.9.4</span> Conditional reliability</h3>
 <p>IRT approaches the concept of scale reliability differently than the traditional classical test theory approach using, say, coefficient alpha. The CTT approach assumes that scale reliability is based on a single alpha value that applies to all scores. With IRT, however, reliability is considered as being conditional on values of theta, that is, each estimated theta value has its own reliability coefficient. The relationship between conditional reliability and theta is best understood in a plot.</p>
 <p>The commands shown below create the conditional reliability plot:</p>
 <ul>
@@ -877,8 +1003,8 @@ F1  1</code></pre>
 <p>Our obtained value of .50 can be interpreted as follows. It suggests that 50% of the variance in observed scale scores is due to true differences in the latent trait, with the remaining 50% due to measurement error. Because it is similar to coefficient alpha, the .70 standard for acceptable reliability can be used. We see that our marginal reliabilty value falls well short of that cutoff.</p>
 </section>
 </section>
-<section id="step-6-compute-scores" class="level2">
-<h2 class="anchored" data-anchor-id="step-6-compute-scores">Step 6: Compute scores</h2>
+<section id="step-6-compute-scores" class="level2" data-number="10.10">
+<h2 data-number="10.10" class="anchored" data-anchor-id="step-6-compute-scores"><span class="header-section-number">10.10</span> Step 6: Compute scores</h2>
 <p>There are three sets of scores that might be of use to an applied practitioner (or researcher). The most straightforward scoring procedure is to simply sum the items. As noted, the SCOFF summary scale score is a total of the five items yielding a score of 0 to 5 with higher scores corresponding to higher levels of eating disorder risk. Although the sum score approach is viable, scale users should be aware that using this approach assumes that items are equally weighted, that is, each item equally contributes to the total score. We know this assumption is not strictly met as evidenced by the variability in IRT parameter estimates (especially the a-parameter variability).</p>
 <p>As an alternative, we can use our model parameters to generate estimates of respondent theta scores. These scores are referred to as person parameters in IRT (they are called factor scores in CFA). We use a latent trait scoring procedure called <em>expected a posteriori</em> (EAP) estimation to generate the scores. Keep in mind the estimates are in the theta (standard normal) metric so they are z-like scores.</p>
 <p>The commands shown below estimate the EAP scores and create some additional helpful output:</p>
@@ -949,7 +1075,7 @@ F1  1</code></pre>
 <ul>
 <li>We compute a <strong>scaleSum</strong> object which is an item sum (total) score</li>
 <li>The <em>cbind</em> function combines the <strong>eapscores</strong> and <strong>scaleSum</strong> objects by columns into a <strong>df</strong> object (arbitrary name - we just made it up - call it what you like)</li>
-<li>Next, we sort the <strong>df</strong> object using the <em>order</em> function creating a <strong>df_sorted</strong> object by lo to high scaleSum values</li>
+<li>Next, we sort the <strong>df</strong> object using the <em>order</em> function creating a <strong>df_sorted</strong> object by low to high scaleSum values</li>
 <li>Finally, we display the <strong>df_sorted</strong> dataframe contents</li>
 </ul>
 <div class="cell">
@@ -999,7 +1125,7 @@ F1  1</code></pre>
 <p>Finally, once model-based theta score estimates are computed, it often is of interest to transform those estimates into the original scale metric. A scale characteristic function provides a means of transforming estimated theta scores to expected true scores in the original scale metric. This transformation back into the original scale metric provides a more familiar frame of reference for interpreting scores. In this study, expected true scores refer to scores on the scale metric (0 to 5) that are expected as a function of estimated theta scores.</p>
 <p>The following lists some important elements of true score estimation:</p>
 <ul>
-<li>Theta Scores: As we discussed above, an EAP theta score represents a respondent’s estimated trait level on the SCS scale. Because it is expressed in standard normal units,is has no inherent unit of measurement besides its position relative to other theta scores.</li>
+<li>Theta Scores: As we discussed above, an EAP theta score represents a respondent’s estimated trait level on the SCS scale. Because it is expressed in standard normal units, it has no inherent unit of measurement besides its position relative to other theta scores.</li>
 <li>True Scores: True scores, in this context, represent the expected score a respondent would obtain on the SCS if there were no measurement error. In IRT, true scores are expressed on the original scale metric. In our case, the total score range is 0 - 5.</li>
 <li>Scale Characteristic Curve (SCC): The SCC is a graphical representation of the relationship between theta scores and their corresponding expected true scores on the measurement scale (in our case the SCS). It essentially shows how the probability of the the SCS overall expected score changes as the estimated theta score changes. Transformation:</li>
 <li>By using the SCC, you can plug in a theta score and find the corresponding expected true score on the original scale. This allows you to translate the abstract theta score into a more familiar and interpretable score within the original measurement context.</li>
@@ -1016,8 +1142,8 @@ F1  1</code></pre>
 </div>
 <p>In this example, an estimated theta score of just over +1 would translate into an expected true score of 2 which is the clinical cutoff for the scale. These true score transformations often are of interest in practical situations where scale users are not familiar with theta scores. Also, true score estimates can be used in other important statistical analyses and are often improvements over traditional summed scores.</p>
 </section>
-<section id="summary" class="level2">
-<h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<section id="summary" class="level2" data-number="10.11">
+<h2 data-number="10.11" class="anchored" data-anchor-id="summary"><span class="header-section-number">10.11</span> Summary</h2>
 <p>What follows is a brief summary of our conclusions.</p>
 <ul>
 <li>The basic descriptive summary of each item illustrated the ‘relatively rare’ nature of eating disorder symptoms. Item means ranged from .10 for Item 1 to .22 for Item 2. Various item-total correlations indicated that items had positive correlations with the summed score scale. Item 2 had the highest item-total correlation (both item-included and item-excluded); Item 3 had the lowest correlation. The overall Cronbach’s alpha for all items was .67.<br>
@@ -1037,8 +1163,8 @@ F1  1</code></pre>
 <li>In an ideal situation, we advocate using an IRT-based scoring approach where the weights of the items (item parameters) are incorporated into the predictions of theta scores and those scores are then used to estimate expected true scores.</li>
 </ul>
 </section>
-<section id="references" class="level2">
-<h2 class="anchored" data-anchor-id="references">References</h2>
+<section id="references" class="level2" data-number="10.12">
+<h2 data-number="10.12" class="anchored" data-anchor-id="references"><span class="header-section-number">10.12</span> References</h2>
 
 
 <div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
@@ -1051,14 +1177,8 @@ Bean, G. J. (2019). An item response theory analysis of the SCOFF questionnire i
 <div id="ref-chalmers_2012" class="csl-entry" role="listitem">
 Chalmers, R. P. (2012). <span class="nocase">mirt</span>: A multidimensional item response theory package for the <span>R</span> environment. <em>Journal of Statistical Software</em>, <em>48</em>(6), 1–29. <a href="https://doi.org/10.18637/jss.v048.i06">https://doi.org/10.18637/jss.v048.i06</a>
 </div>
-<div id="ref-demars_2010" class="csl-entry" role="listitem">
-DeMars, C. (2010). <em>Item response theory</em>. Oxford.
-</div>
 <div id="ref-drasgow_1985" class="csl-entry" role="listitem">
 Drasgow, F., Levine, M. V., &amp; Williams, E. A. (1985). Appropriateness measurement with polychotomous item response modles and standardized indices. <em>British Journal of Mathematical and Statistical Psychology</em>, <em>38</em>(1), 67–86. <a href="https://doi.org/10.1111/j.2044-8317.1985.tb00817.x">https://doi.org/10.1111/j.2044-8317.1985.tb00817.x</a>
-</div>
-<div id="ref-embretson_2025" class="csl-entry" role="listitem">
-Embretson, S. E., &amp; Reise, S. P. (2025). <em>Item response theory: Foundations for psychologists and social scientists</em> (2nd ed.). Routledge.
 </div>
 <div id="ref-felt_2017" class="csl-entry" role="listitem">
 <span class="nocase">Felt, J. R., Castaneda, R., Tiemensma, J., &amp; Depaoli, s.</span> (2017). Using person fit statistics to detect outliers in survey research. <em>Frontiers in Psychology: Quantitative Psychology and Measurement</em>, <em>8</em>, 1–8. <a href="https://doi.org/10.3389/psyg.2017.00863">https://doi.org/10.3389/psyg.2017.00863</a>
@@ -1073,16 +1193,10 @@ Jones, E. A., Wind, S. A., Tsai, C., &amp; Ge, Y. (2023). Comparing person-fi an
 Maydeu-Olivares, A., &amp; Joe, H. (2006). Limited information goodness-of-fit testing in multidimensional contingency tables. <em>Psychometrika</em>, <em>71</em>, 713–732. <a href="https://doi.org/10.1207/s15327752jpa8403_02">https://doi.org/10.1207/s15327752jpa8403_02</a>
 </div>
 <div id="ref-maydeu_joe_2014" class="csl-entry" role="listitem">
-Maydeu-Olivares, A., &amp; Joe, H. (2014). Assessing approximate fit in categorical data analysis. <em>Multivariate Behavioral Research</em>, <em>49</em>, 305–328. <a href="https://doi.org/10.1080/00273171.2014.911075">https://doi.org/10.1080/00273171.2014.911075</a>
-</div>
-<div id="ref-nugent_2017" class="csl-entry" role="listitem">
-Nugent, W. R. (2017). Understanding DIF and DTF: Description, methods, and implicattios for social work research. <em>Journal of the Society for Social Work and Research</em>, <em>8</em>(2), 305–334. <a href="https://doi.org/10.1086/691525">https://doi.org/10.1086/691525</a>
+Maydieu-Olivares, A., &amp; Joe, H. (2014). Assessing approximate fit in categorical data analysis. <em>Multivariate Behavioral Research</em>, <em>49</em>, 305–328. <a href="https://doi.org/10.1080/0027317.2014.911075">https://doi.org/10.1080/0027317.2014.911075</a>
 </div>
 <div id="ref-orlando_thissen_2000" class="csl-entry" role="listitem">
 Orlando, M., &amp; Thissen, D. (2000). Likelihood-based item fit indices for dichotomous item response theory models. <em>Applied Psychological Measurement</em>, <em>24</em>(1), 50–64. <a href="https://doi.org/10.1177/01466216000241003">https://doi.org/10.1177/01466216000241003</a>
-</div>
-<div id="ref-paek_cole_2020" class="csl-entry" role="listitem">
-Paek, I., &amp; Cole, K. (2020). <em>Using <span>R</span> for item response theory applications</em> (1st ed.). Routledge.
 </div>
 <div id="ref-reise_2015" class="csl-entry" role="listitem">
 Reise, S. P. (2015). Itemresponse theory. In R. L. Cautlin &amp; S. O. Lilenfeld (Eds.), <em>The encylopedia of clinical psychology</em> (pp. 1557–1566). John Wiley; Sons.
@@ -1092,6 +1206,9 @@ Resise, S. P., &amp; Haviland, M. G. (2005). Item response theory and the measur
 </div>
 <div id="ref-revelle_2025" class="csl-entry" role="listitem">
 Revelle, W. (2025). <em>Psych: Procedures for psychological, psychometric, and personality research</em>. <a href="https://CRAN.R-project.org/package=psych">https://CRAN.R-project.org/package=psych</a>
+</div>
+<div id="ref-revelle_2025a" class="csl-entry" role="listitem">
+Revelle, W., &amp; Condon, D. M. (2025). Unidim: An index of scale homogeneity and unidimensionality. <em>Psychological Methods</em>. <a href="https://doi.org/10.1037/met0000729">https://doi.org/10.1037/met0000729</a>
 </div>
 <div id="ref-rindahl_2017" class="csl-entry" role="listitem">
 Rindahl, K. (2017). A system review of literature on school screening for eating disorder. <em>International Journal of Health Sciences</em>, <em>5</em>, 1–9. <a href="https://doi.org/10.15640/ijhs.v5n3a1">https://doi.org/10.15640/ijhs.v5n3a1</a>
@@ -1508,13 +1625,13 @@ Wirth, R. J., &amp; Edwards, M. C. (2007). Item factor analysis: Current approac
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./MI.html" class="pagination-link" aria-label="Measurement Invariance">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Measurement Invariance</span></span>
+      <a href="./IRT_Fundamentals.html" class="pagination-link" aria-label="Item Response Theory - Fundamentals">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Item Response Theory - Fundamentals</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
       <a href="./IRT2.html" class="pagination-link" aria-label="Item Response Theory - Polytomous Responses">
-        <span class="nav-page-text"><span class="chapter-title">Item Response Theory - Polytomous Responses</span></span> <i class="bi bi-arrow-right-short"></i>
+        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Item Response Theory - Polytomous Responses</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -1522,7 +1639,7 @@ Wirth, R. J., &amp; Edwards, M. C. (2007). Item factor analysis: Current approac
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Natasha K. Bowen and Jerry Bean</p>
+<p>Gerald J. Bean and Natasha K. Bowen</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

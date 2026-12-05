@@ -1,0 +1,137 @@
+---
+title: "Vocabulary"
+---
+
+What follows are some important terms from the world of measurement, many of 
+which we will be discussing/describing in the class. We encourage you to keep
+track of what are learning by describing a term in your own words and then 
+checking to see how it squares with official definitions.
+
+| Term | Your Definition |
+|------|--------|
+| **Argument-Based Validity**||
+| Validity evidence ||
+| Construct ||
+| Operationalization ||
+| Domain sampling ||
+| **Classical Test Theory** ||
+| Observed score (O) ||
+| True score (T) ||
+| Error (E) ||
+| Item difffculty ||
+| Item discrimination ||
+| Distractor ||
+| Point biserial correlation ||
+| Test-Retest reliability ||
+| Internal consistency reliability ||
+| Split-half reliability ||
+| Cronbach's coefficient alpha ||
+| Spearman-Brown correction ||
+| Standard error of measurement ||
+| Confidence intervals ||
+| Score estimate precision ||
+| **Exploratory Factor Analysis** ||
+| Eigenvalue ||
+| Common factor model ||
+| Rotation ||
+| Scree plot ||
+| Loading plot ||
+| Simple structure ||
+| **Confirmatory Factor Analysis** ||
+| Chi-square ($X^2$) ||
+| Degrees of freedom ||
+| Identification ||
+| Referent indicator ||
+| Fit index ||
+| Factor loading ||
+| Threshold ||
+| Residual ||
+| Bifactor model ||
+| Correlated error ||
+| Second-order factor model ||
+| Correlated factors model ||
+| Endogenous variable ||
+| Exogenous variable ||
+| Modification index ||
+| Omega reliability ||
+| Root mean squared error of approximation (RMSEA) ||
+| Standardized root mean squared error (SRMR) ||
+| Tucker Lewis Index (TLI) ||
+| Comparartive Fit Index (CFI) ||
+| **Matrices** ||
+| Analysis/input matrix ||
+| Polychoric correlation matrix ||
+| Covariance matrx ||
+| Specification matrix ||
+| Lambda ||
+| Phi ||
+| Theta || 
+| Implied/reproduced matrix ||
+| Residual matrix ||
+| **Item Response Theory** ||
+| Modern Measurement Theory ||
+| Latent trait ||
+| Dichotomous responses ||
+| Polytomous responses ||
+| 2-paarameter logistic model (2PL) ||
+| Graded response model ||
+| a-parameter (slope/discrimination) || 
+| b-parameter (location/difficulty) || 
+| Monotonicity||
+| Local independence ||
+| Standardized residuals ||
+| Model fit ||
+| Item fit ||
+| Person fit ||
+| Item characteristic curve ||
+| Category characteristic curve ||
+| Item information curve ||
+| Scale information curve ||
+| Conditional standard error ||
+| Conditional reliability ||
+| Person parameters (estimated theta scores) ||
+| Estimated true scores ||
+| **Measurement Invariance** ||
+| Baseline model ||
+| Configural invariance ||
+| Parameter constraints ||
+| Metric invariance ||
+| Scalar invariance ||
+| Strict invariance ||
+| Partial invariance ||
+| Difference test ||
+| **DIF/DTF** ||
+| Measurement bias ||
+| Differential item functioning ||
+| Differential Test/Scale Functioning ||
+| Likelihood ration test ||
+| Item level effect sizes ||
+| Scale level effect sizes ||
+| **General Statistics** ||
+| Estimate ||
+| Parameter ||
+| Coefficient ||
+| Population ||
+| Inference ||
+| *p*-value ||
+| Confidence interval ||
+| Precision ||
+| Standardized ||
+| Unstandardized ||
+| Bias ||
+| Standard error ||
+| Maximum likelihood estimation ||
+| Ordinary least squares estimation ||
+| Weighted least squares estimation ||
+| **Variance** ||
+| Correlation ||
+| Covariance ||
+| Error variance ||
+| Explained variance ||
+| Residual variance ||
+| Unexplained variance ||
+| Univariate variance ||
+
+
+
+

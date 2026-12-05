@@ -1,7 +1,5 @@
 ---
 title:  Measurement Invariance
-author: 
-  - name: Natasha K. Bowen
 ---
 
 ## Introduction

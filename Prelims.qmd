@@ -1,7 +1,5 @@
 ---
-title: R, R Packages and Data File Preliminaries
-author: 
-  - name: Jerry Bean
+title: Using R
 ---
 
 ## Introduction
@@ -54,9 +52,11 @@ provided above.
 ## Installing Packages
 
 Once you have decided which packages you need, the next step is to get them 
-installed in your R library. There are a couple of ways to do the installation.
-One way is to run the *install.packages* function in an R script. The syntax for 
-installing a few of the packages we will use in the class is shown below: 
+installed in your R library ("library" is simply a directory a folder on your 
+computer where your installed packages are stored). There are a couple of ways 
+to do the installation. One way is to run the *install.packages* function in 
+an R script. The syntax for installing a few of the packages we will use in the 
+class is shown below (note that you do not include the dashes in the script): 
 
 - install.packages("psych")           
 - install.packages("lavaan")         
@@ -152,7 +152,7 @@ csv.file <- read.csv(file = "ESSP17forRnoMiss.csv",
 head(csv.file)
 ```
 
-### Text (.dat) format files (aka tab-delimited)
+### Text (.dat) format files with variable names
 
 Another popular file format is the .dat format. It is a flexible format that can
 contain diverse types of data. The read.delim() function in R is a base R 
@@ -182,7 +182,7 @@ dat.file <- read.delim("ESSP17forRnoMiss.dat",
 head(dat.file)
 ```
 
-### Text (.dat) format files without variable names (header = FALSE)
+### Text (.dat) format files without variable names 
 
 Those of you using MPlus will be familiar with tab-delimited data files that do 
 not have names in the the header. If you use these files in R, you will have to
@@ -256,11 +256,12 @@ head(scale3)
 
 ## A Note on Assignment Operators, Functions, and Arguments
 
-When you work in R, you will inevitabley create objects. Loosely speaking, 
-objects are prducts of assignment statements using an assignment operator (
+When you work in R, you will inevitably create objects. Loosely speaking, 
+objects are products of assignment statements using an assignment operator (
 almost always it is the **<-** operator). For example, in this statement:
 
-<p style="text-align:center; font-weight:bold;">csv.file <- read.csv(file = ESSP17forRnoMiss.csv , header = TRUE, sep = , )</p>
+<p style="text-align:center; font-weight:bold;">csv.file 
+<- read.csv(file = ESSP17forRnoMiss.csv , header = TRUE, sep = , )</p>
                    
   - **csv.file** is a new object we can call in other functions
   - **<-** is the assignment operator that links the two sides; it is a right to
@@ -272,7 +273,7 @@ in the **read.csv** function.
 
 As you will see throught this book, this basic syntax is fundamental to the
 flexible use of R. It takes a little time to get used to the **<-** operator; 
-you will likely be used to using an **=** (equal) sign for assignemnts. In R, 
+you will likely be used to using an **=** (equal) sign for assignments. In R, 
 the **=** sign mainly used in assignment statements within functions, e.g., 
 **header = TRUE** in the above example.
 
@@ -283,16 +284,24 @@ things GUI oriented programs like SPSS and Stata do for you will not necessarily
 happen in R. Often you have to do some tasks yourself. Like any new skill, the 
 more you practice with R and RStudio, the more proficient you will become.
 
-For a fairly accessible resource for using R, the book *R for Data Science (2nd edition)* [@wickham_2023] is highly recommended. It is completely free to read online <https://r4ds.hadley.nz/>, teaches modern tidyverse tools, and focuses on 
-practical skills like data import, cleaning, and visualization. For those of 
-you who are more adventuresome, you can download code and files for the book and 
-compile a copy on your own computer. The link for the book code and files is
-<https://github.com/hadley/r4ds/>.
+For a fairly accessible resource for using R, the book *R for Data Science 
+(2nd edition)* [@wickham_2023] is highly recommended. It is completely free to
+read online <https://r4ds.hadley.nz/>, teaches modern tidyverse tools, and 
+focuses on practical skills like data import, cleaning, and visualization. For 
+those of you who are more adventuresome, you can download code and files for the
+book and compile a copy on your own computer. The link for the book code and 
+files is <https://github.com/hadley/r4ds/>.
 
 Also, a good desktop companion for use when you have R questions is a a book 
 called *R in Action* [@kabacoff_2022]. It is quite extensive. Unfortunately,
 it is not free but it is well worth the price if you plan to be serious about 
 using R.
+
+::: {layout-ncol=2}
+![](R-for-data-science.png)
+
+![](R-in-action.png)
+:::
 
 ## References
 

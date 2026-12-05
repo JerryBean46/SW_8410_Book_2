@@ -450,3 +450,5 @@ and polytomous (ordinal) items. CFA and IRT are sophisticated methods for
 examining scale quality. Each contributes unique information about item and 
 scale quality that builds the argument for the validity of scale scores and 
 their use in research and practice.  
+
+## References
