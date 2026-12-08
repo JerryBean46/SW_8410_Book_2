@@ -1,8 +1,4 @@
----
-title: ""
----
-
-## Preface
+# Welcome {.unnumbered}
 
 The idea for this book came out of our experience teaching a measurement class 
 at the OSU College of Social Work. Although there are a number of measurement 
@@ -30,13 +26,16 @@ teaching and applied work under the following Creative Commons license
 
 ![](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-nd.png){width=30%}
 
-Finally, please note that we are committed to the [Contributor Code of Conduct](https://contributor-covenant.org/version/2/0/CODE_OF_CONDUCT.html). As 
+Please note that we are committed to the [Contributor Code of Conduct](https://contributor-covenant.org/version/2/0/CODE_OF_CONDUCT.html). As 
 you will see if you peruse the document, the Code is a set of rules and 
 behavioral guidelines for an open-source project or community. 
 It sets standards for respectful communication, bans harassment or 
 discrimination, and outlines how maintainers enforce the rules to keep the space 
 safe and welcoming. If you use or contribute to this open source book in any 
 way, you agree to abide by its terms.
+
+Finally, this book is hosted by <https://connect.posit.cloud/> as part 
+of their support of open source software and communities.
 
 ## The Garden of Constants at OSU
 

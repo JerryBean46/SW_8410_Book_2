@@ -1,8 +1,4 @@
----
-title: "Overview and Introduction"
----
-
-## Overview of the Course
+# Introduction {.unnumbered}
 
 Measurement is a core element of social science research. Without measurement, 
 science cannot occur; without *high-quality* measurement, *good* science cannot 

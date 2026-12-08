@@ -1,7 +1,7 @@
 project:
   type: book
   output-dir: _book
-
+  
 execute: 
   freeze: auto
   
@@ -10,9 +10,6 @@ format:
     number-sections: true
     theme: cosmo
     embed-resources: false
-#   pdf:
-#     toc: true
-#     documentclass : report
 
 book:
   title: "Measurement and Scale Development for Social Work and the Social Sciences"
@@ -20,6 +17,8 @@ book:
   - name: Gerald J. Bean
     affiliation: The Ohio State University
   - name: Natasha K. Bowen
+  repo-url: https://github.com/JerryBean46/SW_8410_Book_2
+  repo-actions: [source, edit, issue]
     
   page-footer: 
     left: | 
