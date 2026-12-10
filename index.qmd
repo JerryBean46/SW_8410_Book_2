@@ -6,22 +6,24 @@ texts available, we could not find one that fit exactly with our interests and
 needs for the class. Thus, we decided to write our own text --- one that is 
 designed to match the sequence and flow of the topics covered in the class.
 
-Also, in full disclosure, the creation of this text was substantively influenced
-by our interest in the *R* framework and package ecosystem. As we note in some 
-detail later on, we embraced this ecosystem and tried to take advantage of what 
-it has to offer. For example, all of the analyses reported in vignettes were done 
-using *R* and *RStudio*. In addition, this book was written using *Quarto*, a 
-free, open-source scientific and technical publishing system that lets you 
-combine narrative text, executable *R* code, and output into dynamic, 
+We should also note that the creation of this text was substantively influenced
+by our interest in the *R* framework and package ecosystem. As we discuss in 
+some detail later on, we embraced this ecosystem and tried to take advantage of 
+what it has to offer. For example, all of the analyses reported in vignettes 
+were done using *R* and *RStudio*. In addition, this book was written using 
+*Quarto*, a free, open-source scientific and technical publishing system that 
+lets you combine narrative text, executable *R* code, and output into dynamic, 
 publication-ready documents. 
 
 We would like to stress the **free, open source** part of the above comments. 
 Both *R* and *RStudio* are dedicated to the idea that much of the important work 
 in science should be freely accessible and that the tools needed to do such work
-are also freely available. We see these values as entirely 
-consistent with our social work values. For example, the source code for this 
-book is available by request to any interested party; It can be used for 
-teaching and applied work under the following Creative Commons license 
+should also be freely available. We see these values as entirely 
+consistent with our social work values. Also consistent with these values, this 
+book is and always will be free. The source code for the book is available by 
+request to any interested party or it can be downloaded from 
+[Measurement Book](https://01a0c1bb-b75f-f64d-0e03-b75baf70fc13.share.connect.posit.cloud/).
+The book can be used for teaching and applied work under the following Creative Commons license 
 [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). 
 
 ![](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-nd.png){width=30%}
