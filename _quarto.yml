@@ -29,7 +29,10 @@ book:
   chapters:
     - index.qmd
     - Introduction.qmd
-    - Constructs.qmd
+   
+    - part: Foundations.qmd
+      chapters:
+      - Constructs.qmd
     
     - part: CTT_Overview.qmd
       chapters:
