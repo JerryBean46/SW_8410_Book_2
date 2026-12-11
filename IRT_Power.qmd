@@ -9,7 +9,8 @@ ensure that your sample sizes is large enough to detect an effect in the
 population. More specifically, a power analysis for Item Response Theory (IRT) 
 is a statistical calculation used to determine the minimum sample size or number 
 of test or scale items needed to reliably detect a specific effect, evaluate 
-model fit, or compare competing IRT models in a population [@schroeders_2025; @demars_2010; @zimmer_2022; @hu_2021; @svetina_2023].
+model fit, or compare competing IRT models in a population [@schroeders_2025; 
+@demars_2010; @zimmer_2022; @hu_2021; @svetina_2023].
 
 ## An Overview of Power
 
@@ -153,9 +154,11 @@ irt_rules <- data.frame(
   Ideal_Sample = c("250+", "500 -- 1,000", "1,500+")
 )
 
-kable(irt_rules, col.names = c("IRT Model", "Parameters Estimated", "Minimum N", "Recommended Ideal N"),
+kable(irt_rules, col.names = c("IRT Model", "Parameters Estimated", "Minimum N", 
+                               "Recommended Ideal N"),
       escape = FALSE, align = c("l", "l", "c", "c")) |>
-  kable_styling(bootstrap_options = c("striped", "hover", "condensed"), full_width = FALSE)
+  kable_styling(bootstrap_options = c("striped", "hover", "condensed"), 
+                full_width = FALSE)
 ```
 
 
