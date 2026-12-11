@@ -278,11 +278,14 @@ violent criminal?
   * No
   * No Opinion
 
-How would you name the construct being measured? What purpose might the scale developers have for the use of scores? 
+How would you name the construct being measured? What purpose might the scale 
+developers have for the use of scores? 
 
 For more discussion of leading questions and results from research on their 
-impact on survey scores can be found at: <https://yougov.com/articles/45308-how-leading-questions-and-acquiescence-bias-can-im> (accessed July 12, 2026). Clearly, question wording and response options impact response 
-patterns [@johnson_2017]. Scores obtained using items containing 
+impact on survey scores can be found at:
+<https://yougov.com/articles/45308-how-leading-questions-and-acquiescence-bias-can-im> 
+(accessed July 12, 2026). Clearly, question wording and response options impact 
+response patterns [@johnson_2017]. Scores obtained using items containing 
 neutral and balanced language are more accurate and less-biased, which are 
 critical components of fair and valid scores. 
 
