@@ -1,0 +1,603 @@
+---
+title: Power Analysis for Confirmatory Factor Analysis
+---
+
+## Introduction
+
+Power analysis is a critical component of planning for the statistical
+steps in a scale development process. We'll focus on power analysis for
+conducting CFA tests of one or more scales. A power analysis does not
+test characteristics of the scale itself; its purpose is to determine
+how many sample members are needed to obtain meaningful results while
+testing CFA hypotheses.
+
+## An Overview of Power Analysis Concepts
+
+Power analysis is a method of determining if any specific statistical
+analysis has an acceptable probability of finding a true, existing
+effect. Power analysis procedures differ for different types of
+analyses, but they are typically based on four components: significance
+level, power level, effect size, and sample size. Two components are
+specified by convention: typically a *p* value (Alpha) of .05; and a
+power level (1 - Beta) of .80. One is based on the true effect size in
+the population, such as, the magnitude of a correlation, regression
+coefficient, or factor loading. The final component is sample size
+(*N*). Each of the components influences the conclusion of adequate or
+inadequate power. Specifically, all else being equal:
+
+1.  A lower p value (e.g., .01 instead of .05) makes it harder to obtain
+    adequate power,
+2.  A higher desired power level (e.g., .90 instead of .80) makes it
+    harder to obtain adequate power,
+3.  A larger effect size makes it easier to obtain adequate power, and
+4.  A larger sample size makes it easier to obtain adequate power.
+
+With a specified power threshold of .80 (1 – Beta), Beta = .20. Beta
+expresses the probability of not detecting a true alternative hypothesis
+and inappropriately accepting the null hypothesis (a Type II error). In
+contrast, Alpha expresses the probability of inappropriately accepting
+the alternative hypothesis (a Type I error). Social scientists are more
+cautious about accepting a false alternative hypothesis than accepting a
+false null hypothesis: they are willing to accept a 20% chance of
+accepting a false null hypothesis (missing a true alternative
+hypothesis), and only a 5% chance of accepting a false alternative
+hypothesis. In sum, power is the probability of reaching the correct
+conclusion about the alternative hypothesis when it is true. (See the
+chapter on Power Analysis for Item Response Theory for a graphic on Type
+I and Type II errors.)
+
+Effect size is the magnitude of a hypothesized relationship in an
+analysis. The size of an effect has a big influence on power and sample
+size. Think of a logical extreme. If 100% of a sample of sick
+individuals receiving an intervention are cured at the end of the
+intervention compared to 0% of a matched sample, it would not take too
+many cases before you are convinced the intervention is effective. In
+contrast, if an intervention cures 55% of cases receiving treatment but
+50% of the cases without treatment also get better, it would take a lot
+more cases before researchers decided the treatment was helpful. The
+100% versus 0% cure rate is a big effect; the 5% improvement in cure
+rates is a small effect.
+
+## Power Analysis in CFA
+
+Although the concepts above still apply, power analysis in SEM has some
+important differences. First, there are two types of SEM power analysis.
+An RMSEA-based method is used for testing a study's power to detect
+global model fit–that is, the degree of similarity between the analysis
+and reproduced matrices. A Monte Carlo simulation method is used to test
+power to detect significant individual parameters in a model.
+
+Another difference in SEM power calculations is the use of an additional
+piece of information: the degrees of freedom (*df*) of a model. Degrees
+of freedom are used as a measure of model complexity versus parsimony.
+Lower *df* values are penalized because they occur in models where more
+of the possible relationships among variables are specified, thereby
+reducing discrepancies between the analysis and reproduced matrices.
+
+We will explore the RMSEA-based power approach using a free online tool
+called WebPower for R \<(https://webpower.psychstat.org/wiki/\>). You do
+not need R to use the calculator. We will conduct simulation power
+analyses within R to test power to detect true effects of individual
+parameters in a CFA model.
+
+## Power Analysis for Global Model Fit in SEM (With WebPower)
+
+@maccallum_1999 published a paper in 1996 that has become the basis for
+the RMSEA-based approach to SEM power analysis. The authors suggested
+that the RMSEA ($\epsilon$) fit statistic can be treated as an effect
+size summarizing the overall discrepancy between the analysis and
+reproduced matrices. Recall that the SEM global fit null hypothesis in
+SEM is “backwards” --— it states that the overall fit index ($\chi^2$)
+is *not* significantly different than 0. Unless reversed, the null
+hypothesis of the power test would also be backwards because a RMSEA
+close to 0 would represent a desirable effect. The authors propose a way
+to make the test consistent with more common statistical tests that look
+for a significant *difference* between the test statistic (in this case,
+$\epsilon$) and 0. Specifically, they recommend examination of a null
+hypothesis of “not-close fit,” instead of the usual null hypothesis of
+exact fit.
+
+Note that the value of .05 as the transition point between good fit and
+bad fit is recommended by @maccallum_1999, but a different value could
+be used. Many researchers suggest .06 as the upper bound for good fit
+[@west_2023]. In our power analyses we will use $\epsilon$ ≥ .06 as the
+cutoff for the null hypothesis (not-close-fit) and $\epsilon$ ≤ .01 as
+the cutoff for the alternative hypothesis. It is important to remember
+that the tests here are not tests of fit, but of the power to accept or
+reject hypotheses about good fit.
+
+### WebPower Calculator
+
+The @maccallum_1999 article provided tables for getting approximate
+power estimates for models with a given sample size and *df,* or for
+getting approximate sample size requirements for models given *df* and a
+desired power level. The online WebPower calculator based on this method
+allows you to determine the *exact* power values and sample sizes by
+changing values in a dialog box.
+
+We will conduct power analyses for the CFA model below. With 6 observed
+variables, it has 21 knowns in its analysis matrix, 12 unknown
+parameters to be estimated, so 9 *df*.
+
+![CFA Model for WebPower Power Analyses](One_Factor.png)
+
+To get started, search for WebPower in your browser, or go to:
+<https://webpower.psychstat.org/wiki/>
+
+The WebPower home screen has a number of valuable resources to explore.
+For example, links take you to a tutorial or a free online manual for
+WebPower that covers a wide range of statistical tests [@zhang_2018].
+Click on the *New Power Analysis* link on the left of the screen to see
+the list of the tests.
+
+![Home Screen for WebPower](WebPowHome1.png)
+
+Scroll down the list of statistical tests to the Structural equation
+modeling section and click on *Power analysis based on RMSEA*. The
+calculator below will appear. The default settings for the calculator
+are for a test of close fit for a model with *n* = 100, *df* = 8, and
+*p* .05.
+
+![WebPower SEM Power Calculator Default Settings](webPowDefault2.png)
+
+We will change these defaults to conduct a test of not-close-fit, with a
+null hypothesis cutoff of .06 and an alternative hypothesis cutoff of
+.01. We will also change the degrees of freedom to 9 to match our CFA
+model. Once these specifications have been made, sample size and power
+are the two factors we will be most interested in. After clicking on
+*Calculate*, we see the output below. The top box in the output shows
+our analysis specifications. The output box also shows the
+specifications plus the power level of the analysis. We are aiming for a
+power level of .80. Power is very low for an analysis with 9 *df* and a
+sample of 100: 0.1327.
+
+![](Cal9dfN100_3.png)
+
+To obtain adequate power to test global fit of a model with 9 *df*, we
+need a larger sample size. We could experiment with different sample
+sizes in the Sample size box to see how much power improves with
+incremental increases. For example, changing the sample size in the
+calculator from 100 to 300, leads to a power level of .4435.This value
+is still far from .80 even though we tripled the sample size.The most
+efficient way to find the minimum sample size necessary for a model with
+9 degrees of freedom is to enter .80 in the Power box, and leave the
+Sample size box empty. Now we are asking, given a desired power level of
+.80, how many sample members do we need? The number under *n* on the
+left of the Output box tells us the necessary sample size: 544.
+
+![Sample Size for Power = .80, *df* = 9, 6 Variables](Result544N_4.png)
+
+The power tests above demonstrate a very good reason for doing an *a
+priori* power analysis for a study. It would be unfortunate to discover
+an inadequate power level after completing a study.
+
+We have just determined the need for 544 sample members to test for
+non-close overall fit for a model with 9 *df*. Sample size had to
+increase substantially to boost power to an acceptable level. What if we
+cannot obtain such a large sample size? What else can be done to improve
+power?
+
+Adding *df* of a model will increase power. Two ways to increase *df*
+are to reduce the number of paths or variances to be estimated and
+include more variables in the analysis. Removing paths, especially in a
+simple model like ours, is usually not practically or theoretically
+appropriate. Let's say, however, we fixed one factor loading to a
+reasonable value based on prior analyses. With one fewer path to
+estimate, the CFA model now has 10 *df*. However, even starting with 300
+cases, boosting *df* from 9 to 10 increases power only marginally (from
+.44 to .48).
+
+Power will go up faster with the addition of variables. If it were
+possible to add one item to the scale, for example, the number of knowns
+in the analysis matrix would increase by 7, from 21 to 28. The number of
+parameters to be estimated would only increase by 2, from 12 to 14. The
+*df* would now be 14. As shown in the output below, however, the
+additional *df* boosted power but not to the .80 threshold.
+
+![Power for *n* = 300, *df* = 14, 7 Variables](df14n300_5.png)
+
+Adding multiple variables to an analysis can quickly increase power by
+increasing *df*. Adding variables to a scale well into the scale
+development process is usually not feasible or desirable. However,
+simultaneously testing another scale can positively change the power
+equation for overall fit of a model. A model with a second 6-item
+factor, for example, would have 21 observed variables, an analysis
+matrix with 78 unique pieces of information (knowns), 25 parameters to
+be estimated (unknowns), and 53 *df*. As shown below, if we specify 53
+*df* and a desired power level of .80, the required minimum sample size
+is 176.
+
+![](df53n176_6.png)
+
+The table below contains results from several WebPower calculations with
+different sample sizes and *df*.
+
+![Summary Table of WebPower Calculations with Different Degrees of
+Freedom and Numbers of Variables](PowerResultsTable_7.png)
+
+A sample size of 100 was insufficient even with the highest *df* we
+looked at. Increasing *df* by 1 had little effect on power given the
+same sample size. Increasing the number of observed variables increased
+*df* and power the most. CFA or general SEM models with multiple latent
+variables are often adequately powered due to the number of observed
+variable used to measure factors.
+
+It may seem strange that in these calculations making a model bigger
+reduces sample requirements. In a personal communication, in fact,
+MacCallum joked that "with enough degrees of freedom you don't need any
+data." It is important to remember that SEM remains a large-sample
+method in which estimates are more reliable, precise, and unbiased with
+large sample sizes. These RMSEA power calculator findings pertain only
+to the power to detect good overall fit. Many other factors, such as the
+magnitude of parameters, missing values, and distributional
+characteristics, need to be considered when deciding on sample size. The
+Monte Carlo simulation method of power analysis addresses the
+limitations of the RMSEA global fit approach by looking at power to
+detect individual significant parameters.
+
+## Simulation Power Analysis for Individual Parameters Using semPower
+
+The second approach to SEM power analysis uses Monte Carlo simulation.
+R's built-in *semPower* package allows the user to test the power of an
+analysis to detect one significant parameter in a model, that is one
+hypothesis at a time. An accessible discussion and examples of SEM power
+analysis using R’s *semPower* package is provided by Moshagen & Bader
+[@moshagen_2024]. Another R package called *simsem* also provides
+simulation modeling with several features that handle more sophisticated
+data characteristics. However, we use different syntax within lavaan to
+obtain power values for every parameter in a model. The analysis yields
+power estimates that are straightforward to interpret: they are the
+percentage of replications in which a parameter is found to be
+statistically significant. If a parameter is found to be significant in
+800 of 1000 replications, for example, we can claim power of .80 for
+estimating that parameter estimate with our model and data.
+
+Here is the CFA model to be tested:
+
+![Two-Factor Model for Simulation Power Analyses](Two_Factor.png){width="544"}
+
+As with the RMSEA power method, the simulation analyses require
+information about the model but the information required is more
+detailed and specific. In addition to specifying the factor structure,
+we have to provide population values for the parameters.
+
+There are multiple ways to determine what values to enter into the power
+analysis. First, we could use values based on previous research on the
+measure. Second, we could use values obtained from our own analysis
+(e.g., for an *a posteriori* or *post hoc* power analysis). Third, we
+could do a sequence of power tests in which we evaluate power in models
+with factor loadings of different magnitudes (e.g., small, medium,
+large). For this example, we’ll use output from a prior analysis of the
+2-factor, 7-item CFA above. Note: We are only interested here in getting
+plausible population values to put into the power analysis (not in the
+values themselves or fit.
+
+We'll specify and run a CFA model as usual.
+
+### Step 1: Load packages and data
+
+After setting the working directory, we load our packages in the usual
+way. We'll also ask to have results printed out to two decimal points.
+
+```{r}
+#| echo: true
+#| message: false
+#| warning: false
+library(lavaan)  
+library(psych)   
+library(dplyr)   
+options(digits = 2)
+```
+
+### Step 2: Read in the data for an initial CFA and check for accuracy
+
+Before specifying the power analysis, we need to run a CFA of the model
+to obtain values to use in the power analysis. The data are in a csv
+file named BPRSsim.csv. We name the data object BPRS. The file has
+variable names and all missing values are designated as 99. The seven
+variables we'll be using are Mistrust, Unsociable with peers, Unsociable
+with adults, which have a 7-point severity scale with higher values
+indicating greater impairment; and Get along with parents, Get along
+with siblings, Get along with friends, and Get Along with adults, which
+have a 5-point frequency scale with higher values more desirable.
+
+```{r}
+#| echo: true
+BPRS <- read.csv("BPRSsim.csv",
+                   header = TRUE,
+                   na.strings = "99")
+```
+
+To confirm that R is reading the data file correctly, we'll do a quick
+check of the first few cases in the file and obtain univariate
+descriptives on the the analysis variables.
+
+```{r}
+
+head(BPRS)
+describe(BPRS[, c("mistrust", "unsocpeer", "unsocadult",
+                   "GAparent", "GAsib", "GAfriend", "GAadults")]) |>
+  print(digits = 2)
+
+```
+
+### Step 3: Specify and run the CFA model
+
+The syntax below specifies the 2-factor model with the first factor
+(Unsocial) measured by three variables, a second factor (Getalong)
+measured by four variables, and a correlation between the two factors.
+The factor model object is called Sociable. For this analysis we will
+use the default ML estimator.
+
+```{r}
+set.seed(7319)
+Sociable <- "
+Unsocial =~ 1*mistrust + unsocpeer + unsocadult
+Getalong =~ 1*GAparent + GAsib + GAfriend + GAadults
+Unsocial ~~ Getalong
+"
+```
+
+Because we are only doing this analysis to obtain parameter estimates
+for the power analysis, we ask for fewer summary results than usual:
+minimal fit information and the standardized parameter estimates. The
+output object is called fit_2f.
+
+```{r}
+fit_2f <- cfa(Sociable, data = BPRS)
+summary(fit_2f, standardized = TRUE, nd = 2)
+```
+
+The last column (Std.all) contains the standardized estimates we'll
+specify in the power analysis. Remember that the *Variances* section of
+output presents *residual* variances of the observed variables and
+actual variances of the two factors (Unsocial and Getalong).
+
+Unlike WebPower, which needed only *df* and sample size or power level
+to determine power for global fit, the lavaan syntax needs all the
+parameter estimates from the Std.all column. The magnitude of parameter
+estimates (their effect sizes) are central to the power calculations.
+
+### Step 4: Specify the Monte Carlo Simulation Power Analysis
+
+We enter the parameter estimates obtained in the CFA above of the
+2-factor model. Because the solution is standardized, factor variances
+are fixed at 1.0. The syntax below includes loading three packages
+needed for the simulation, two of which we also needed for the CFA
+above. The *tidyr* package helps with formatting data behind the scenes.
+We also set a seed (so the analysis can be repeated in the future),
+indicate we want to run the simulation separately for three difference
+sample sizes, and request 1000 replications, which means R will run the
+simulation model 1000 times with random samples of each sample size.
+Alpha is set at the conventional .05.
+
+```{r}
+library(lavaan)
+library(dplyr)
+library(tidyr)
+
+# Settings
+set.seed(8410)
+sample_sizes <- c(100, 300, 500)
+n_reps <- 1000
+alpha <- .05
+```
+
+We then specify the "population" parameters, which are really estimates
+from our sample data. Note, that the simulation does not use our
+original raw data file or its covariance matrix. The data it starts with
+are only the population coefficients we provided. The coefficients are
+used to create a covariance matrix. R then uses the covariance matrix to
+generate a new random sample of raw data for each replication; the CFA
+model is fit to each simulated data set to obtain parameter estimates.
+This approach is consistent with recommended simulation procedures
+[@paxton_2001]. As noted above, the repeated random sampling and
+model-running process makes it possible to determine the probability of
+obtaining a significant estimate for each parameter. If a parameter is
+found to be significant in 800 or more of 1000 replications with random
+samples, power is adequate for detecting a true significant population
+parameter with our model and data. This is classic null hypothesis
+probability/significance testing!
+
+The *pop_model* statement below contains values from the CFA analysis of
+our raw BPRS data. The *analysis_model* section specifies the same model
+as the pop_model but without the coefficients. After running the syntax,
+two new model objects will appear in the Environment frame.
+
+```{r}
+# Specify Population model
+pop_model <- '
+  # Standardized loadings
+  Unsocial =~ .688*mistrust + .763*unsocpeer + .882*unsocadult
+  Getalong =~ .626*GAparent + .638*GAsib + .534*GAfriend +             .562*GAadults
+
+  # Factor variances fixed to 1
+  Unsocial ~~ 1*Unsocial
+  Getalong ~~ 1*Getalong
+
+  # Standardized factor covariance
+  Unsocial ~~ -.271*Getalong
+
+  # Residual variances
+  mistrust   ~~ .527*mistrust
+  unsocpeer  ~~ .418*unsocpeer
+  unsocadult ~~ .222*unsocadult
+  GAparent   ~~ .608*GAparent
+  GAsib      ~~ .593*GAsib
+  GAfriend   ~~ .715*GAfriend
+  GAadults   ~~ .684*GAadults
+'
+# Analysis model that is rerun repeatedly
+
+analysis_model <- '
+  Unsocial =~ mistrust + unsocpeer + unsocadult
+  Getalong =~ GAparent + GAsib + GAfriend + GAadults
+  Unsocial ~~ Getalong
+'
+```
+
+For each of the three specified sample sizes, R will generate 1000
+dataset replications, fit the analysis model to each, and record whether
+each loading, factor covariance, and residual variance is significant.
+Replications that fail\
+to converge or that produce an improper solution (e.g., with a negative
+variance estimate) are excluded from the power estimates [@paxton_2001].
+The following code includes a lot of analysis specification we normally
+do not need to edit.
+
+The simulation is built from two functions. The first, `one_rep()`,
+carries out a single replication at a given sample size: it simulates a
+dataset from the population model, fits the analysis model, checks
+whether the solution is proper, and records which parameters are
+significant.
+
+```{r}
+library(dplyr)
+
+# one_rep(): ONE replication at sample size N.
+# Returns one row per free parameter, or NULL if the fit failed.
+one_rep <- function(N) {
+
+  # Simulate N cases from the population model (pop_model).
+  dat <- simulateData(pop_model, sample.nobs = N)
+
+  # Fit the analysis model. tryCatch() returns NULL on a lavaan error
+  # instead of stopping the simulation.
+  fit <- tryCatch(
+    suppressWarnings(cfa(analysis_model, data = dat, std.lv = TRUE)),
+    error = function(e) NULL
+  )
+
+  # Discard the replication if the run failed or did not converge.
+  if (is.null(fit) || !lavInspect(fit, "converged")) return(NULL)
+
+  # Unstandardized estimates (with p-values) and standardized solution.
+  pe  <- parameterEstimates(fit)
+  std <- standardizedSolution(fit)
+
+  # Flag an improper solution (Heywood case): a negative variance, or a
+  # standardized loading at or above 1.
+  neg_var  <- any(pe$op == "~~" & pe$lhs == pe$rhs & pe$est < 0)
+  big_load <- any(std$est.std[std$op == "=~"] >= 1)
+  improper <- neg_var || big_load
+
+  # Keep loadings (=~) and (co)variances (~~) that have a p-value.
+  # Fixed parameters have NA p-values and are dropped here.
+  pe <- pe[pe$op %in% c("=~", "~~") & !is.na(pe$pvalue), ]
+
+  # One row per parameter: is it significant, and was the solution improper?
+  data.frame(
+    parameter = paste(pe$lhs, pe$op, pe$rhs),
+    sig       = pe$pvalue < alpha,
+    improper  = improper
+  )
+}
+```
+
+The second function, `run_power()`, calls the `one_rep()` sequence 100,
+300, and then 500 times (the n_reps times we specified). Power for each
+parameter is the proportion of proper replications in which it was
+significant.
+
+```{r}
+# run_power(): full simulation for ONE sample size N.
+# Returns one row per parameter with its estimated power.
+run_power <- function(N) {
+
+  # Run n_reps replications; failed replications return NULL.
+  reps <- lapply(seq_len(n_reps), function(r) one_rep(N))
+
+  # Each parameter appears once per replication it converged in, so the
+  # counts below are per parameter.
+  bind_rows(reps) |>
+    group_by(parameter) |>
+    summarise(
+      # Power = proportion significant among proper replications.
+      # NA if no proper replication exists, rather than NaN.
+      power       = if (any(!improper)) mean(sig[!improper]) else NA_real_,
+      n_converged = n(),            # converged replications with this parameter
+      n_improper  = sum(improper),  # of those, flagged as improper
+      n_proper    = sum(!improper), # proper replications used for power
+      .groups = "drop"
+    ) |>
+    mutate(N = N)
+}
+
+power_long <- bind_rows(lapply(sample_sizes, run_power))
+```
+
+The power_long chunk below creates a summary table of results for each
+parameter.
+
+```{r}
+power_long |>
+  select(parameter, N, power) |>
+  # Two decimal places, keep trailing zeros (1.00), drop leading zero (.87)
+  mutate(power = sub("^(-?)0\\.", "\\1.", sprintf("%.2f", power))) |>
+  pivot_wider(names_from = N, values_from = power, names_prefix = "N = ") |>
+  knitr::kable(align = "lrrr")
+```
+
+Parameters are listed in alphabetical order in the table. The first and
+last three rows refer to residual variances for the seven observed
+indicators. The values in the middle are for the seven loadings. The
+column headings refer to the sample sizes used in the power analyses.
+Maximum power or very close to it exist for all the loadings and five of
+seven residual variables for the sample size of 100. Because
+non-significant residuals are a desirable outcome (meaning an indicator
+has a non-significant amount of unexplained variance), we are not
+concerned about those lower power levels. However, the .59 power level
+to detect a significant correlation between the two factors (Unsocial
+Getalong) is not a desirable finding for the sample size of 100. It
+means that out of 1000 random samples, a significant parameter was
+detected only 590 times. The answer is to have more cases in the
+sample.Somewhere between the sample size of 100 and 300, power became
+adequate for that parameter.
+
+Power is calculated only from replications that converged to a proper
+solution [@paxton_2001]. R output from a simulation study may include a
+list of warnings about improper solutions or nonconvergence. We can
+request a table that shows, for each sample size, how many of the
+`n_reps` replications failed to converge, how many failed to converge or
+had inadmissible solutions (e.g., solutions with a negative residual
+variance).
+
+```{r}
+power_long |>
+  distinct(N, n_converged, n_improper, n_proper) |>
+  mutate(
+    n_reps = n_reps,
+    n_failed = n_reps - n_converged,
+    pct_improper = 100 * n_improper / n_converged,
+    pct_proper = 100 * n_proper / n_reps
+  ) |>
+  select(N, n_reps, n_failed, n_improper, n_proper, pct_improper, pct_proper) |>
+  knitr::kable(digits = 1)
+```
+
+Simulations should be based on theoretical models and hypotheses. Often
+factor loadings are of primary interest in a CFA, but significant
+inter-factor correlations may also be hypothesized. In a scale that has
+undergone rigorous development, factor loadings are likely to have large
+effect sizes. In our model, for example, the lowest loading was .534,
+and most of the rest were over .60. In contrast, the inter-factor
+correlation of -.271 was a relatively small effect. Consequently, the
+correlation had a lower power level with the smallest sample size.
+Similarly the smallest residual variance (.222 for Unsocadult) was
+under-powered in analyses with only 100 cases. This pattern brings us
+back to the need for theoretical and clinical/practical significance.
+With a large enough effect size, power may be adequate with a relatively
+small sample size, lower than is recommended for SEM analyses.
+Conversely, With a large enough sample, even the smallest of
+coefficients can be statistically significant. We do not need to seek a
+sample size that yields .80 power to detect a standardized effect of .10
+if a coefficient that is not of interest or is so small it has no
+practical significance or implications.
+
+A related point to keep in mind: if a study tests multiple models with
+different *df* or sample sizes, either separate power analyses should be
+run for each analysis, or power should be calculated for the
+"worst-case" scenarios (i.e., proposed analyses with the smallest sample
+sizes, fewest degrees of freedom, and smallest effect sizes).
+
+## References

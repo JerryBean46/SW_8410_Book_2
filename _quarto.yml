@@ -32,6 +32,7 @@ book:
    
     - part: Foundations.qmd
       chapters:
+      - Prelims.qmd 
       - Constructs.qmd
     
     - part: CTT_Overview.qmd
@@ -43,6 +44,7 @@ book:
       chapters:
       - CFA1.qmd
       - CFA2.qmd
+      - CFA_Power.qmd
       - MI.qmd
       
     - part: IRT_Overview.qmd
@@ -61,7 +63,6 @@ book:
       - Bifactor.qmd
       - Reliability.qmd
       - CFA_IRT.qmd
-      - Prelims.qmd
       
   appendices:
   - Vocabulary.qmd

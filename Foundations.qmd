@@ -2,8 +2,12 @@
 title: "Foundations"
 ---
 
-Good measurement starts with a commitment to use a strutured 
-process. We descibe that process in some detail and provide suggestions 
+Good measurement starts with a commitment to use a structured 
+process. We describe that process in some detail and provide suggestions 
 about tools that are particularly helpful --- especially when you are 
 developing a measurement tool from scratch.
 
+Also, we provide a very brief overview about how to use R - focusing especially
+on loading packages and reading in data files. You will see that there are many
+ways to get tasks done in R --- as you gain proficiency you will appreciate R's
+flexibility. 

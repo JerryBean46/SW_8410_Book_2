@@ -5144,6 +5144,329 @@
             "volume": "6"
         },
         {
+            "DOI": "10.1177/0013164413495237",
+            "author": [
+                {
+                    "family": "Wolf",
+                    "given": "Erika J."
+                },
+                {
+                    "family": "Harrington",
+                    "given": "Kelly M."
+                },
+                {
+                    "family": "Clark",
+                    "given": "Stacey L."
+                },
+                {
+                    "family": "Miller",
+                    "given": "Mark W."
+                }
+            ],
+            "container-title": "Educational and Psychological Measurement",
+            "id": "wolf_2013",
+            "issue": "6",
+            "issued": {
+                "date-parts": [
+                    [
+                        2013
+                    ]
+                ]
+            },
+            "page": "913-934",
+            "publisher": "SAGE Publications",
+            "title": "Sample size requirements for structural equation models: An evaluation of power, bias, and solution propriety",
+            "title-short": "Sample size requirements for structural equation models",
+            "type": "article-journal",
+            "volume": "73"
+        },
+        {
+            "DOI": "10.1037/1082-989X.4.1",
+            "author": [
+                {
+                    "family": "MacCallum",
+                    "given": "Robert C."
+                },
+                {
+                    "family": "Widaman",
+                    "given": "Keith F."
+                },
+                {
+                    "family": "Zhang",
+                    "given": "Shaobo"
+                },
+                {
+                    "family": "Hong",
+                    "given": "Sehee"
+                }
+            ],
+            "container-title": "Psychological Methods",
+            "id": "maccallum_1999",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        1999
+                    ]
+                ]
+            },
+            "page": "84-99",
+            "publisher": "American Psychological Association",
+            "title": "Sample size in factor analysis.",
+            "type": "article-journal",
+            "volume": "4"
+        },
+        {
+            "DOI": "10.1177/0049124187016001004",
+            "author": [
+                {
+                    "family": "Bentler",
+                    "given": "Peter M."
+                },
+                {
+                    "family": "Chou",
+                    "given": "Chih-Ping"
+                }
+            ],
+            "container-title": "Sociological Methods & Research",
+            "id": "bentler_1987",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        1987
+                    ]
+                ]
+            },
+            "page": "78-117",
+            "publisher": "SAGE Publications",
+            "title": "Practical issues in structural modeling",
+            "type": "article-journal",
+            "volume": "16"
+        },
+        {
+            "author": [
+                {
+                    "family": "Boomsma",
+                    "given": "Anne"
+                }
+            ],
+            "container-title": "Systems Science and Psychobiology",
+            "id": "boomsma_1982",
+            "issued": {
+                "date-parts": [
+                    [
+                        1982
+                    ]
+                ]
+            },
+            "page": "149-174",
+            "publisher": "North-Holland, Amsterdam",
+            "title": "The robustness of LISREL against small sample sizes in factor analysis models",
+            "type": "article-journal"
+        },
+        {
+            "DOI": "10.1207/s15327906mbr3302_1",
+            "author": [
+                {
+                    "family": "Marsh",
+                    "given": "Herbert W."
+                },
+                {
+                    "family": "Hau",
+                    "given": "Kit-Tai"
+                },
+                {
+                    "family": "Balla",
+                    "given": "John R."
+                },
+                {
+                    "family": "Grayson",
+                    "given": "David"
+                }
+            ],
+            "container-title": "Multivariate Behavioral Research",
+            "id": "marsh_1998",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1998
+                    ]
+                ]
+            },
+            "page": "181-220",
+            "publisher": "Routledge",
+            "title": "Is more ever too much? The number of indicators per factor in confirmatory factor analysis",
+            "type": "article-journal",
+            "volume": "33"
+        },
+        {
+            "DOI": "10.1037/1082-989X.1.2.130",
+            "author": [
+                {
+                    "family": "MacCallum",
+                    "given": "Robert C."
+                },
+                {
+                    "family": "Browne",
+                    "given": "Michael W."
+                },
+                {
+                    "family": "Sugawara",
+                    "given": "Hazuki M."
+                }
+            ],
+            "container-title": "Psychological Methods",
+            "id": "maccallum_1996",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        1996
+                    ]
+                ]
+            },
+            "page": "130-149",
+            "title": "Power analysis and determination of sample size for covariance structure modeling",
+            "type": "article-journal",
+            "volume": "1"
+        },
+        {
+            "DOI": "10.3758/s13428-023-02254-7",
+            "author": [
+                {
+                    "family": "Moshagen",
+                    "given": "Morten"
+                },
+                {
+                    "family": "Bader",
+                    "given": "Martina"
+                }
+            ],
+            "container-title": "Behavior Research Methods",
+            "id": "moshagen_2024",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2024
+                    ]
+                ]
+            },
+            "page": "2901-2922",
+            "title": "semPower: General power analysis for structural equation models",
+            "title-short": "semPower",
+            "type": "article-journal",
+            "volume": "56"
+        },
+        {
+            "DOI": "10.1207/S15328007SEM0802_7",
+            "author": [
+                {
+                    "family": "Paxton",
+                    "given": "P."
+                },
+                {
+                    "family": "Curran",
+                    "given": "P. J."
+                },
+                {
+                    "family": "Bollen",
+                    "given": "K. A."
+                },
+                {
+                    "family": "Kirby",
+                    "given": "J."
+                },
+                {
+                    "family": "Chen",
+                    "given": "F."
+                }
+            ],
+            "container-title": "Structural Equation Modeling",
+            "id": "paxton_2001",
+            "issue": "2",
+            "issued": {
+                "date-parts": [
+                    [
+                        2001
+                    ]
+                ]
+            },
+            "page": "287-312",
+            "title": "Monte carlo experiments: Design and implementation",
+            "title-short": "Monte carlo experiments",
+            "type": "article-journal",
+            "volume": "8"
+        },
+        {
+            "author": [
+                {
+                    "family": "West",
+                    "given": "S. G."
+                },
+                {
+                    "family": "Wu",
+                    "given": "W."
+                },
+                {
+                    "family": "McNeish",
+                    "given": "D."
+                },
+                {
+                    "family": "Savord",
+                    "given": "A."
+                }
+            ],
+            "chapter-number": "10",
+            "container-title": "Handbook of structural equation modeling",
+            "edition": "2nd",
+            "editor": [
+                {
+                    "family": "Hoyle",
+                    "given": "R. H."
+                }
+            ],
+            "genre": "Book Section",
+            "id": "west_2023",
+            "issued": {
+                "date-parts": [
+                    [
+                        2023
+                    ]
+                ]
+            },
+            "page": "184-205",
+            "publisher": "Guilford Press",
+            "title": "Model fit in structural equation modeling",
+            "type": "chapter"
+        },
+        {
+            "editor": [
+                {
+                    "family": "Zhang",
+                    "given": "Zhiyong"
+                },
+                {
+                    "family": "Yuan",
+                    "given": "Ke-Hai"
+                }
+            ],
+            "id": "zhang_2018",
+            "issued": {
+                "date-parts": [
+                    [
+                        2018
+                    ]
+                ]
+            },
+            "publisher": "ISDSA Press",
+            "publisher-place": "Granger, IN",
+            "title": "Practical statistical power analysis using WebPower and R",
+            "type": "book"
+        },
+        {
             "DOI": "10.32614/CRAN.package.CTT",
             "URL": "https://CRAN.R-project.org/package=CTT",
             "author": [

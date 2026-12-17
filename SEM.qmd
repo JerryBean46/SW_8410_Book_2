@@ -411,9 +411,9 @@ behavior.
 However, keep in mind that although SEM is method used to test whether an *a
 priori* theoretical model fits empirical data, in the final analysis, SEM is
 fundamentally a disconfirming (falsificationist) approach rather than a strictly
-confirming one, aligning with core principles of scientific inference. Empirical
-data can never definitively prove or confirm a theoretical model; data can only
-fail to disconfirm it. SEM evaluates how well (or poorly) a hypothesized model
+confirming one, aligning with core principles of scientific inference. Empirical 
+data can never definitively prove a theoretical model; it can only fail to 
+disprove it. SEM evaluates how well (or poorly) a hypothesized model
 reproduces sample data (using metrics like Chi-square, CFI, or RMSEA). A poor
 fit disconfirms the theory. However, even if a model is not disconfirmed by
 data, multiple equivalent or alternative models might fit just as well.
