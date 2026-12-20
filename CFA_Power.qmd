@@ -452,6 +452,7 @@ whether the solution is proper, and records which parameters are
 significant.
 
 ```{r}
+#| echo: false
 library(dplyr)
 
 # one_rep(): ONE replication at sample size N.
