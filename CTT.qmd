@@ -1,5 +1,5 @@
 ---
-title: "Classical Test Theory In Action"
+title: "Classical Test Theory"
 ---
 
 ## Introduction

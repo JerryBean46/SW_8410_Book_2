@@ -501,6 +501,7 @@ parameter is the proportion of proper replications in which it was
 significant.
 
 ```{r}
+#| echo: true
 # run_power(): full simulation for ONE sample size N.
 # Returns one row per parameter with its estimated power.
 run_power <- function(N) {
@@ -527,10 +528,11 @@ run_power <- function(N) {
 power_long <- bind_rows(lapply(sample_sizes, run_power))
 ```
 
-The power_long chunk below creates a summary table of results for each
+The power_long code below creates a summary table of results for each
 parameter.
 
 ```{r}
+#| echo: true
 power_long |>
   select(parameter, N, power) |>
   # Two decimal places, keep trailing zeros (1.00), drop leading zero (.87)
@@ -564,6 +566,7 @@ had inadmissible solutions (e.g., solutions with a negative residual
 variance).
 
 ```{r}
+#| echo: true
 power_long |>
   distinct(N, n_converged, n_improper, n_proper) |>
   mutate(

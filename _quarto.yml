@@ -29,16 +29,9 @@ book:
   chapters:
     - index.qmd
     - Introduction.qmd
-   
-    - part: Foundations.qmd
-      chapters:
-      - Prelims.qmd 
-      - Constructs.qmd
-    
-    - part: CTT_Overview.qmd
-      chapters:
-      - CTT.qmd
-      - EFA1.qmd
+    - Constructs.qmd
+    - CTT.qmd
+    - EFA1.qmd
       
     - part: CFA_Overview.qmd
       chapters:
@@ -52,9 +45,9 @@ book:
       - IRT_Fundamentals.qmd
       - IRT1.qmd
       - IRT2.qmd
-      - DIF_DTF.qmd
       - IRT_Power.qmd
-      
+      - DIF_DTF.qmd
+
     - part: Additional_Topics.qmd
       chapters:
       - Scoring.qmd
@@ -62,10 +55,10 @@ book:
       - SEM.qmd
       - Bifactor.qmd
       - Reliability.qmd
-      - CFA_IRT.qmd
+      - Prelims.qmd
       
-  appendices:
-  - Vocabulary.qmd
+#  appendices:
+#  - Vocabulary.qmd
   
 bibliography:
   - references.bib

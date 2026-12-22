@@ -1,11 +1,8 @@
 ---
 title: CFA and IRT --- Complementary Approaches
-author: 
-  - name: Natasha K. Bowen
-  - name: Jerry Bean
 ---
 
-# Introduction 
+## Introduction 
 
 This vignette describes how item response theory (IRT) modeling can be used in 
 conjunction with confirmatory factor analysis (CFA) to fully evaluate the 
@@ -22,7 +19,7 @@ in prior vignettes, we omit technical details about them here. Further, readers
 are encourage to look over the @bean_bowen_2021 article to examine specifics 
 about what we found in this analysis.
 
-# The Scale and Data
+## The Scale and Data
 
 The Social Isolation Scale on the ESSP for Children has five items: 
 

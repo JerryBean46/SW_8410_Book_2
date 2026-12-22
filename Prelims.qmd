@@ -4,7 +4,7 @@ title: Using R
 
 ## Introduction
 
-All of the analyses presented in the following chapters were developed and 
+All of the analyses presented in the above chapters were developed and 
 executed in R [@R-base] using the RStudio Integrated Development Environment
 [@rstudio_2026]. The strengths of the R ecosystem are well-known and 
 include:
