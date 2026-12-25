@@ -23,13 +23,11 @@ consistent with our social work values. Also consistent with these values, this
 book is and always will be free. The source code for the book is available by 
 request to any interested party or it can be downloaded from 
 [Measurement Book](https://01a0c1bb-b75f-f64d-0e03-b75baf70fc13.share.connect.posit.cloud/).
-The book can be used for teaching and applied work under the following Creative Commons license 
-[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). 
-
-![](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-nd.png){width=30%}
+The book can be used for teaching and applied work under the following Creative 
+Commons license [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). 
 
 Please note that we are committed to the [Contributor Code of Conduct](https://contributor-covenant.org/version/2/0/CODE_OF_CONDUCT.html). As 
-you will see if you peruse the document, the Code is a set of rules and 
+you will see as you peruse the document, the Code is a set of rules and 
 behavioral guidelines for an open-source project or community. 
 It sets standards for respectful communication, bans harassment or 
 discrimination, and outlines how maintainers enforce the rules to keep the space 
@@ -42,42 +40,14 @@ of their support of open source software and communities.
 ## The Garden of Constants at OSU
 
 As an aside, we would like to share one of our favorite places on the OSU main 
-campus called the Garden of Constants. As noted below, the Garden 
-reflects on the relationship between math, science and art by offering 
-mathematical symbols as objects of aesthetic beauty. It is quite lovely...
+campus called the Garden of Constants. The Garden was designed to reflect on the 
+relationship between math, science and art by offering mathematical symbols as 
+objects of aesthetic beauty. It is quite lovely...
 
 We think The Garden of Constants is a good place for inspiration about 
 measurement which is defined as 'the assignment of numbers, symbols, or labels 
 to human behavior according to explicit rules' [@stevens_1946]. Measurement lets 
 us translate intangible ideas --- like happiness, income inequality, or social 
 trust --- into concrete, analyzable data.
-
-![The Garden of Constants at Ohio State](OSU_Numbers_Garden.jpg){width=90%}
-
-A note about the [**Garden**](https://arts.osu.edu/public-art/garden-constants) 
-from an OSU post:
-
-Barbara Grygutis’s 1993 installation Garden of Constants, found just outside of 
-The Ohio State University’s Dreese Laboratory, reflects on the relationship 
-between math, science and art by offering mathematical symbols as objects of
-aesthetic beauty. As Grygutis once said in an interview, the installation is “a
-garden that invites and encourages us to ponder the meaning of numbers in our
-lives.” One part of the artwork is a series of large sculptures in the shapes of 
-the 10 Arabic numerals that serve as the basis for the written representation of
-mathematical concepts. The sculptures vary based on their mathematical 
-properties, creating a puzzle of sorts for viewers. As Professor Bradley D. 
-Clymer explained, “All of the turquoise numbers are noncomposite numbers… 
-Perfect squares and perfect cubes are lying down to be viewed from above. 
-Perfect powers of two are constructed from granite because they represent digit 
-places for binary number codes.”
-
-The second element of Garden of Constants is embedded into the stonework around 
-the larger sculptures. Grygutis surrounded the towering numerals with small gray 
-bricks, each with a mathematical constant chiseled into its face such as “c,” 
-the speed of light (299,792,458 meter); “2.7182…,” Euler’s number (the base of 
-natural logarithms); and “ε0,” the electric constant. These constants that give 
-Grygutis’s installation its name, were chosen for inclusion in the artwork based 
-on their significance to modern mathematics and science by faculty members in 
-Ohio State’s Department of Computer Science and Engineering.
 
 ## References 

@@ -1,6 +1,5 @@
----
-title: Differential Item Functioning and Differential Test Functioning 
----
+# Differential Item Functioning and Differential Test Functioning
+
 
 ## Introduction
 

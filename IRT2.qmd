@@ -1,6 +1,5 @@
----
-title: Item Response Theory - Polytomous Responses
----
+# Item Response Theory: Polytomous Responses
+
 
 ## Introduction
 

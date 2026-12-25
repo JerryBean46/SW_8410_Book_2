@@ -1,6 +1,4 @@
----
-title: Power Analysis for Item Response Theory Models
----
+# Power Analysis for Item Response Theory Models
 
 ## Introduction
 

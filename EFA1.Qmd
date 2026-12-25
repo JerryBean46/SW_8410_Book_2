@@ -1,6 +1,4 @@
----
-title: Exploratory Factor Analysis
----
+# Exploratory Factor Analysis
 
 ## Introduction
 

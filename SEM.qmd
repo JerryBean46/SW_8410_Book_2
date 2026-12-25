@@ -1,6 +1,5 @@
----
-title: Structural Equation Modeling
----
+# Structural Equation Modeling
+
 
 ## Introduction
 

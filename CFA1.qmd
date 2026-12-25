@@ -1,6 +1,4 @@
----
-title: "Confirmatory Factor Analysis - Model Fitting"
----
+# Confirmatory Factor Analysis: Model Fitting
 
 ## Introduction 
 
@@ -524,3 +522,5 @@ comorbidity of the two internalizing mental health condition. We have lingering
 dissatisfaction about the quality of the model, however. In a subsequent 
 vignette, we will explore additional analyses to help us decide on the best 
 factor structure for these data.
+
+## References

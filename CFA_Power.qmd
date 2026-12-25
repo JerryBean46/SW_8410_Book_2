@@ -1,6 +1,4 @@
----
-title: Power Analysis for Confirmatory Factor Analysis
----
+# Power Analysis for Confirmatory Factor Analysis
 
 ## Introduction
 
@@ -130,7 +128,7 @@ WebPower that covers a wide range of statistical tests [@zhang_2018].
 Click on the *New Power Analysis* link on the left of the screen to see
 the list of the tests.
 
-![Home Screen for WebPower](WebPowHome1.png)
+![Home Screen for WebPower](WebPowerHome1.png)
 
 Scroll down the list of statistical tests to the Structural equation
 modeling section and click on *Power analysis based on RMSEA*. The
@@ -254,7 +252,8 @@ estimating that parameter estimate with our model and data.
 
 Here is the CFA model to be tested:
 
-![Two-Factor Model for Simulation Power Analyses](Two_Factor.png){width="544"}
+![Two-Factor Model for Simulation Power
+Analyses](Two_Factor.png){width="544"}
 
 As with the RMSEA power method, the simulation analyses require
 information about the model but the information required is more

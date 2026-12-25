@@ -1,6 +1,4 @@
----
-title: Measurement Models
----
+# Measurement Models
 
 ## Introduction
 
@@ -136,7 +134,8 @@ the *MVN* package [@korkmaz_2014], and has the following strengths:
     distributions.
                                                                                   
 - It can deal with missing values
-  - MLR works natively with Full Information Maximum Likelihood (FIML). It           estimates models accurately using all available cases instead of dropping rows 
+  - MLR works natively with Full Information Maximum Likelihood (FIML). It 
+  estimates models accurately using all available cases instead of dropping rows 
   with missing values via listwise deletion.
 
 - It provides robust fit indices
@@ -744,7 +743,8 @@ tells *lavaan* to compare the two models.
 as.data.frame(lavTestLRT(one.fit, bi.fit))
 ```
 
-The output for this model comparison is shown above. Interpreting the output is straightforward - if the difference between models is is statistically 
+The output for this model comparison is shown above. Interpreting the output is 
+straightforward - if the difference between models is is statistically 
 significant (**p-value < .05**), it indicates the less restricted (more 
 complex) model fits the data better than the restricted model. Our obtained 
 p-value indicates that is the case for this comparison, thus we conclude that 
@@ -753,7 +753,8 @@ the bifactor model is the better fitting model.
 ### Correlated-factors and Bifactor Comparison
 
 In this comparison,  the correlated-factors model is the restricted model, while 
-the bifactor model is the less restricted model. The correlated-factors model is considered restricted because it imposes a structural constraint by forcing  
+the bifactor model is the less restricted model. The correlated-factors model is 
+considered restricted because it imposes a structural constraint by forcing  
 group factors to account for all of the covariances among the indicators, 
 without allowing for a general overarching factor. The bifactor model is less 
 restricted because it estimates parameters for both a general factor and the 
@@ -771,7 +772,8 @@ complex) model fits the data better than the restricted model. Our obtained
 p-value indicates that is the case for this comparison, thus we conclude that 
 the bifactor model is the better fitting model.
 
-Note: A second-order -  bifactor model comparison is identical to the correlated-factors-bifactor comparison.
+Note: A second-order-bifactor model comparison is identical to the 
+correlated-factors-bifactor comparison.
 
 ## When to Use a CFA Model
 
@@ -811,5 +813,6 @@ includes a general factor we could call school climate and the three group
 factors called school connectedness, academic rigor, and teacher support each of 
 which explains variance over and above the group factor.
 
+## References
 
 

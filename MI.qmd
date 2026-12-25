@@ -1,6 +1,4 @@
----
-title:  Measurement Invariance
----
+# Measurement Invariance
 
 ## Introduction
 Measurement invariance is an extension of CFA that examines the extent to which 

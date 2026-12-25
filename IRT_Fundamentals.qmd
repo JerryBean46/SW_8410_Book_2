@@ -1,6 +1,5 @@
----
-title: "Item Response Theory - Fundamentals"
----
+# Item Response Theory: Fundamentals
+
 
 ## Introduction
 
@@ -212,7 +211,7 @@ plot(fit.2pl,
      cex.lab = 1.1)
 ```
 
-A you gain confidence in your IRT skills, you will find these plots to be 
+As you gain confidence in your IRT skills, you will find these plots to be 
 extremely helpful. In fact, as you will see in the vignette chapters, IRT 
 provides a number of plots that substantively aid in item and scale 
 interpretation.
@@ -407,7 +406,7 @@ main item parameters are estimated. For example,
 | 1PL Model - Rasch | • Estimates only item difficulty (*b*)<br> • Assumes all items have equal discrimination parameters<br> | • Dichotomous |
 | 2PL Model | • Estimates item difficulty (*b*) and item discrimination (*a*)<br> • Less stringent that a 1-PL model by allowing item discrimination parameters to vary | • Dichotomous |
 | 3PL Model | • Estimates item difficulty (*b*), item discrimination (*a*), and a pseudo-guessing parameter (*c*)<br> • Especially useful for multiple-choice tests where guessing might influence an item response | • Dichotomous |
-| Graded Response Model | • Appropriate for ordinal data with more than two response categories (e.g., Likert-type)<br> • Estimates a discrimination parameter (*a*) and multiple threshold parameters (*b~i~*) for each item | Polytomous |
+| Graded Response Model | • Appropriate for ordinal data with more than two response categories (e.g., Likert-type)<br> • Estimates a discrimination parameter (*a*) and multiple threshold parameters (*b~i~*) for each item | • Polytomous |
 
 : {tbl-colwidths="[25, 50, 25]"}
 
@@ -429,7 +428,7 @@ method [@chalmers_2012]. The details of the mathematics of this estimation
 process is well beyond our goals for this book, but we will try to provide 
 an overview of some important aspects of the process.
 
-**The Problem:** For any test or scale, you don't know the true ($\theta$) for 
+**The Problem:** For any test or scale, you don't know the true $\theta$ for 
 each respondent, and you don't know the exact characteristics of the questions 
 (thus the need for estimation). Let's revisit the 2PL equation for one question
 (this is slightly re-written from the above 2PL equation):
@@ -457,7 +456,7 @@ that the abilities of the people come from a population distribution (usually
 standard normal) and could thus be treated as known in the estimation process. 
 Stated differently, instead of estimating individual ability parameters 
 alongside item parameters at the same time, the process of marginalization 
-treats ($\theta$) as a known random variable with a specified distribution 
+treats $\theta$ as a known random variable with a specified distribution 
 (often standard normal) and integrates it out of the joint likelihood. Marginal
 Maximum Likelihood (MML) is the standard IRT estimation method built on 
 marginalization, allowing item parameters to be estimated cleanly across a 

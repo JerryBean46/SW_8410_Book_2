@@ -1,6 +1,4 @@
----
-title: Confirmatory Factor Analysis - Model Improvement
----
+# Confirmatory Factor Analysis: Model Improvement
 
 ## Comparing and Improving CFA Models 
 
@@ -513,4 +511,4 @@ modindices(runMH2b, minimum = 30, sort = TRUE,  )
 
 ```
 
-
+## References

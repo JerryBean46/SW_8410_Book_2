@@ -1,6 +1,4 @@
----
-title: "Classical Test Theory"
----
+# Classical Test Theory
 
 ## Introduction
 

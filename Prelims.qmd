@@ -1,6 +1,4 @@
----
-title: Using R
----
+# Using R
 
 ## Introduction
 

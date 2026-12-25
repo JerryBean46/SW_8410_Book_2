@@ -1,6 +1,4 @@
----
-title: "Scale Development: Building the Argument - Part 1"
----
+# Scale Development: Building the Argument
 
 ## Introduction
 

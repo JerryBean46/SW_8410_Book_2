@@ -10,15 +10,17 @@ format:
     number-sections: true
     theme: cosmo
     embed-resources: false
+    cover-image: OSU_Numbers_garden.jpg
+#   favicon: OSU_Numbers_garden.jpg
 
 book:
-  title: "Measurement and Scale Development for Social Work and the Social Sciences"
+  title: Measurement and Scale Development for Social Work and the Social Sciences
   author:
   - name: Gerald J. Bean
     affiliation: The Ohio State University
   - name: Natasha K. Bowen
-  repo-url: https://github.com/JerryBean46/SW_8410_Book_2
-  repo-actions: [source, edit, issue]
+#  repo-url: https://github.com/JerryBean46/SW_8410_Book_2
+#  repo-actions: [source, edit, issue]
     
   page-footer: 
     left: | 

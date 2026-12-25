@@ -1,6 +1,5 @@
----
-title: "Item Response Theory"
----
+# Item Response Theory
+
 
 Item Response Theory (IRT) is a family of statistical models used in
 psychometrics to design, analyze, and score tests and scales by connecting a 
