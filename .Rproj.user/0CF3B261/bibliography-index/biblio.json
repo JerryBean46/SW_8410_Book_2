@@ -5467,6 +5467,636 @@
             "type": "book"
         },
         {
+            "ISBN": "9781446248911",
+            "author": [
+                {
+                    "family": "Onwuegbuzie",
+                    "given": "Anthony J."
+                },
+                {
+                    "family": "Frels",
+                    "given": "Rebecca"
+                }
+            ],
+            "id": "onwuegbuzie_2016",
+            "issued": {
+                "date-parts": [
+                    [
+                        2016
+                    ]
+                ]
+            },
+            "publisher": "SAGE Publications",
+            "publisher-place": "London",
+            "title": "7 steps to a comprehensive literature review: A multimodal and cultural approach",
+            "title-short": "7 steps to a comprehensive literature review",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bowen",
+                    "given": "N. K."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "G. L."
+                },
+                {
+                    "family": "Woolley",
+                    "given": "M. E."
+                }
+            ],
+            "container-title": "Evidence-based practice manual: Research and outcome measures in health and human service",
+            "editor": [
+                {
+                    "family": "Roberts",
+                    "given": "A. R."
+                },
+                {
+                    "family": "Yeager",
+                    "given": "K. R."
+                }
+            ],
+            "id": "bowen_2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "publisher": "Oxford University Press",
+            "title": "Constructing and validating assessment tools for school-based practitioners: The elementary success profile",
+            "title-short": "Constructing and validating assessment tools for school-based practitioners",
+            "type": "chapter"
+        },
+        {
+            "DOI": "10.1093/swr/32.1.18",
+            "author": [
+                {
+                    "family": "Bowen",
+                    "given": "N. K."
+                }
+            ],
+            "container-title": "Social Work Research",
+            "id": "bowen_2008a",
+            "issue": "1",
+            "issued": {
+                "date-parts": [
+                    [
+                        2008
+                    ]
+                ]
+            },
+            "title": "Cognitive testing and the validity of child-report data from the elementary school success profile",
+            "type": "article-journal",
+            "volume": "32"
+        },
+        {
+            "author": [
+                {
+                    "family": "Bowen",
+                    "given": "N. K."
+                }
+            ],
+            "container-title": "International encyclopedia of the social sciences",
+            "edition": "2",
+            "editor": [
+                {
+                    "family": "Darity",
+                    "given": "Jr.",
+                    "suffix": "W. A."
+                }
+            ],
+            "id": "bowen_2008b",
+            "issued": {
+                "date-parts": [
+                    [
+                        2008
+                    ]
+                ]
+            },
+            "page": "569-572",
+            "publisher": "Macmillan Reference",
+            "title": "Validation",
+            "type": "chapter",
+            "volume": "8"
+        },
+        {
+            "DOI": "10.4135/9781473910102",
+            "author": [
+                {
+                    "family": "Collins",
+                    "given": "D."
+                }
+            ],
+            "container-title": "Cognitive interviewing practice",
+            "editor": [
+                {
+                    "family": "Collins",
+                    "given": "D."
+                }
+            ],
+            "id": "collins_2015a",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "publisher": "Sage",
+            "title": "Analysis and interpretation",
+            "type": "chapter"
+        },
+        {
+            "DOI": "10.4135/9781473910102",
+            "editor": [
+                {
+                    "family": "Collins",
+                    "given": "D."
+                }
+            ],
+            "id": "collins_2015b",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "publisher": "Sage",
+            "title": "Cognitive interviewing practice",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Collins",
+                    "given": "D."
+                }
+            ],
+            "container-title": "Cognitive interviewing practice",
+            "editor": [
+                {
+                    "family": "Collins",
+                    "given": "D."
+                }
+            ],
+            "id": "collins_2015c",
+            "issued": {
+                "date-parts": [
+                    [
+                        2015
+                    ]
+                ]
+            },
+            "publisher": "Sage",
+            "title": "Cognitive interviewing: Origin, purpose, and limitations",
+            "title-short": "Cognitive interviewing",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
+                    "dropping-particle": "de",
+                    "family": "Leeuw",
+                    "given": "E."
+                },
+                {
+                    "family": "Borgers",
+                    "given": "N."
+                },
+                {
+                    "family": "Smits",
+                    "given": "A."
+                }
+            ],
+            "container-title": "Methods for testing and evaluating survey questionnaires",
+            "editor": [
+                {
+                    "family": "Presser",
+                    "given": "S."
+                },
+                {
+                    "family": "Rothgeb",
+                    "given": "J. M."
+                },
+                {
+                    "family": "Couper",
+                    "given": "M. P."
+                },
+                {
+                    "family": "Lessler",
+                    "given": "J. T."
+                },
+                {
+                    "family": "Martin",
+                    "given": "E."
+                },
+                {
+                    "family": "Martin",
+                    "given": "J."
+                },
+                {
+                    "family": "Singer",
+                    "given": "E."
+                }
+            ],
+            "id": "deleeuw_2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "page": "409-429",
+            "publisher": "John Wiley & Sons",
+            "title": "Pretesting questionnaires for children and adolescents",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
+                    "family": "DeVellis",
+                    "given": "R. F."
+                },
+                {
+                    "family": "Thorpe",
+                    "given": "C. T."
+                }
+            ],
+            "edition": "5",
+            "id": "devellis_2022",
+            "issued": {
+                "date-parts": [
+                    [
+                        2022
+                    ]
+                ]
+            },
+            "publisher": "Sage",
+            "title": "Scale development: Theory and applications",
+            "title-short": "Scale development",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Draisma",
+                    "given": "S."
+                },
+                {
+                    "family": "Dijksra",
+                    "given": "W."
+                }
+            ],
+            "container-title": "Methods for testing and evaluating survey questionnaires",
+            "editor": [
+                {
+                    "family": "Presser",
+                    "given": "S."
+                },
+                {
+                    "family": "Rothgeb",
+                    "given": "J. M."
+                },
+                {
+                    "family": "Couper",
+                    "given": "M. P."
+                },
+                {
+                    "family": "Lessler",
+                    "given": "J. T."
+                },
+                {
+                    "family": "Martin",
+                    "given": "E."
+                },
+                {
+                    "family": "Martin",
+                    "given": "J."
+                },
+                {
+                    "family": "Singer",
+                    "given": "E."
+                }
+            ],
+            "id": "draisma_dijksra_2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "page": "131-147",
+            "publisher": "Wiley",
+            "title": "Response latency and (para)linguistic expressions as indicators of response error",
+            "type": "chapter"
+        },
+        {
+            "author": [
+                {
+                    "family": "McCoach",
+                    "given": "D. B."
+                },
+                {
+                    "family": "Gable",
+                    "given": "R. K."
+                },
+                {
+                    "family": "Madura",
+                    "given": "J. P."
+                }
+            ],
+            "edition": "3",
+            "id": "mccoach_2013",
+            "issued": {
+                "date-parts": [
+                    [
+                        2013
+                    ]
+                ]
+            },
+            "publisher": "Springer",
+            "title": "Instrument development in the affective domain: School and corporate applications",
+            "title-short": "Instrument development in the affective domain",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Presser",
+                    "given": "S."
+                },
+                {
+                    "family": "Rothgeb",
+                    "given": "J. M."
+                },
+                {
+                    "family": "Couper",
+                    "given": "M. P."
+                },
+                {
+                    "family": "Lessler",
+                    "given": "J. T."
+                },
+                {
+                    "family": "Martin",
+                    "given": "E."
+                },
+                {
+                    "family": "Martin",
+                    "given": "J."
+                },
+                {
+                    "family": "Singer",
+                    "given": "E."
+                }
+            ],
+            "id": "presser_2004",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "publisher": "John Wiley",
+            "title": "Methods for testing and evaluating survey questionnaires",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Tourangeau",
+                    "given": "R."
+                },
+                {
+                    "family": "Rips",
+                    "given": "L. J."
+                },
+                {
+                    "family": "Rasinski",
+                    "given": "K."
+                }
+            ],
+            "id": "tourangeau_2000",
+            "issued": {
+                "date-parts": [
+                    [
+                        2000
+                    ]
+                ]
+            },
+            "publisher": "Cambridge University Press",
+            "title": "The psychology of survey response",
+            "type": "book"
+        },
+        {
+            "author": [
+                {
+                    "family": "Wegmann",
+                    "given": "K. M."
+                }
+            ],
+            "genre": "PhD thesis",
+            "id": "wegmann_2014",
+            "issued": {
+                "date-parts": [
+                    [
+                        2014
+                    ]
+                ]
+            },
+            "publisher": "The University of North Carolina at Chapel Hill",
+            "publisher-place": "Chapel Hill, NC",
+            "title": "A mixed-methods exploration of stereotype threat in middle childhood",
+            "type": "thesis"
+        },
+        {
+            "DOI": "10.1037/ort0000238",
+            "author": [
+                {
+                    "family": "Wegmann",
+                    "given": "K. M."
+                }
+            ],
+            "container-title": "American Journal of Orthopsychiatry",
+            "id": "wegmann_2017",
+            "issue": "6",
+            "issued": {
+                "date-parts": [
+                    [
+                        2017
+                    ]
+                ]
+            },
+            "page": "615-625",
+            "title": "His skin doesn’t match what he wants to do: Children’s perceptions of stereotype threat",
+            "title-short": "His skin doesn’t match what he wants to do",
+            "type": "article-journal",
+            "volume": "87"
+        },
+        {
+            "author": [
+                {
+                    "family": "Willis",
+                    "given": "G. B."
+                }
+            ],
+            "id": "willis_2005",
+            "issued": {
+                "date-parts": [
+                    [
+                        2005
+                    ]
+                ]
+            },
+            "publisher": "Sage Publications",
+            "title": "Cognitive interviewing: A tool for improving questionnaire design",
+            "title-short": "Cognitive interviewing",
+            "type": "book"
+        },
+        {
+            "DOI": "10.4300/JGME-D-13-00154.1",
+            "author": [
+                {
+                    "family": "Willis",
+                    "given": "G. B."
+                },
+                {
+                    "family": "Artino",
+                    "given": "Jr.",
+                    "suffix": "A. R."
+                }
+            ],
+            "container-title": "Journal of Graduate Medical Education",
+            "id": "willis_2013",
+            "issued": {
+                "date-parts": [
+                    [
+                        2013
+                    ]
+                ]
+            },
+            "title": "What do our respondents think we’re asking? Using cognitive interviewing to improve medical education surveys",
+            "type": "article-journal"
+        },
+        {
+            "DOI": "10.1177/1049731503257882",
+            "author": [
+                {
+                    "family": "Woolley",
+                    "given": "M. E."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "G. L."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "N. K."
+                }
+            ],
+            "container-title": "Research on Social Work Practice",
+            "id": "woolley_2004",
+            "issue": "3",
+            "issued": {
+                "date-parts": [
+                    [
+                        2004
+                    ]
+                ]
+            },
+            "title": "Cognitive pretesting and the developmental validity of child self-report instruments: Theory and applications",
+            "title-short": "Cognitive pretesting and the developmental validity of child self-report instruments",
+            "type": "article-journal",
+            "volume": "14"
+        },
+        {
+            "DOI": "10.1177/0013164405282467",
+            "author": [
+                {
+                    "family": "Woolley",
+                    "given": "M. E."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "G. L."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "N. K."
+                }
+            ],
+            "container-title": "Educational and Psychological Measurement",
+            "id": "woolley_2006",
+            "issue": "4",
+            "issued": {
+                "date-parts": [
+                    [
+                        2006
+                    ]
+                ]
+            },
+            "title": "The development and evaluation of procedures to assess child self-report item validity",
+            "type": "article-journal",
+            "volume": "66"
+        },
+        {
+            "author": [
+                {
+                    "family": "Woolley",
+                    "given": "M. E."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "N. K."
+                },
+                {
+                    "family": "Bowen",
+                    "given": "G. L."
+                }
+            ],
+            "container-title": "Sourcebook of family theories and methods: An interactive approach",
+            "editor": [
+                {
+                    "family": "Acock",
+                    "given": "A."
+                },
+                {
+                    "dropping-particle": "van",
+                    "family": "Dulmen",
+                    "given": "M."
+                },
+                {
+                    "family": "Allen",
+                    "given": "K."
+                },
+                {
+                    "family": "Piercy",
+                    "given": "F."
+                }
+            ],
+            "id": "woolley_2005",
+            "issued": {
+                "date-parts": [
+                    [
+                        2005
+                    ]
+                ]
+            },
+            "page": "77-80",
+            "publisher": "Sage Publications",
+            "title": "Mixed methods: Meaning and validity in the development of self-report items for children",
+            "title-short": "Mixed methods",
+            "type": "chapter"
+        },
+        {
             "DOI": "10.32614/CRAN.package.CTT",
             "URL": "https://CRAN.R-project.org/package=CTT",
             "author": [

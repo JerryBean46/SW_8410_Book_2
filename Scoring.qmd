@@ -1,11 +1,9 @@
----
-title: Scoring Tests and Scales
----
+# Scoring Tests and Scales
 
 ## Introduction
 
-A foundational principle in modern psychometrics — strongly emphasized in the 
-*Standards* [@aera_standards_2014] — is that validity is not an inherent 
+A foundational principle in modern psychometrics and strongly emphasized in the 
+*Standards* [@aera_standards_2014], is that validity is not an inherent 
 property of a test or scale itself. Instead, validity refers to the degree to 
 which evidence and theory support the *proposed* interpretation and specific use 
 of the scale or test scores.

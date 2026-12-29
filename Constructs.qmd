@@ -1,4 +1,4 @@
-# Scale Development: Building the Argument
+# Scale Development: Building the Argument I
 
 ## Introduction
 
@@ -162,7 +162,7 @@ why is a new one needed? If the scale is being developed for a new population or
 setting, what unique characteristics of the population or setting are relevant 
 to the new scale? A useful resource on rigorous procedures for the entire 
 literature review process is 7 comprehensive steps to a comprehensive literature
-review (Onwuegbuzie & Frels, 2016). Readers should also consult the most recent 
+review [@onwuegbuzie_2016]. Readers should also consult the most recent 
 sources on the ethical use of AI to facilitate the identification of relevant 
 literature.
 

@@ -28,12 +28,20 @@ book:
     right: |
       This book was built with <a href="https://quarto.org/">Quarto</a>.
   date: "today"
+  
   chapters:
     - index.qmd
     - Introduction.qmd
-    - Constructs.qmd
-    - CTT.qmd
-    - EFA1.qmd
+    
+    - part: Foundations.qmd
+      chapters:
+      - Constructs.qmd
+      - Constructs2.qmd
+    
+    - part: CTT_Overview.qmd
+      chapters:
+      - CTT.qmd
+      - EFA1.qmd
       
     - part: CFA_Overview.qmd
       chapters:
@@ -59,11 +67,12 @@ book:
       - Reliability.qmd
       - Prelims.qmd
       
-#  appendices:
-#  - Vocabulary.qmd
+  appendices:
+  - Vocabulary.qmd
   
 bibliography:
   - references.bib
+  - references(2).bib
   - packages.bib
 csl: apa.csl
     

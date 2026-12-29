@@ -1,0 +1,405 @@
+# Scale Development: Building the Argument II
+
+Up to this point, we have looked at initial scale development steps
+conducted by the research team leading to a list of potential items. The
+next steps are to share the scale with individuals outside of the
+research group and obtain information to guide improvements. This
+chapter covers procedures for expert review and then cognitive testing
+of scale items.
+
+## Expert Review
+
+### Description and Purpose
+
+Expert review is a valuable scale development step used to obtain
+feedback on preliminary scale items before they are used to collect data
+[@devellis_2022; @mccoach_2013]. The composition of an
+expert review panel, format of data collection, and specific information
+sought from reviewers varies considerably based on the topic, purpose,
+and characteristics of the scale or scales being reviewed. Typically
+reviewers are chosen based on their knowledge of the specific construct
+or topic area. As we’ll see with the ESSP example, individuals with
+additional relevant areas of expertise can also be beneficial. Reviewers
+should be provided the construct definition, purpose of the scale, and
+intended population and setting for use of the scale [@devellis_2022]. To 
+maximize the usefulness of their feedback, reviewers should also be given 
+specific instructions or questions for completing their review. Examples of the 
+types of feedback reviewers might be asked to provide include:
+
+1.  Evaluation individual items in relation to the do’s and don’t’s of
+    item generation discussed in Chapter 2 (e.g., clarity, conciseness,
+    match of response options to items, etc.),
+2.  Evaluation of the developmental or experiential relevance of each
+    item for the intended population,
+3.  Evaluation of the relevance of each item for the construct being
+    measured,
+4.  Evaluation of the length of the scale for the population and
+    setting,
+5.  Evaluation of how well items collectively capture relevant
+    theoretical dimensions of the construct,
+6.  Sorting of items into relevant dimensions, or in measures with
+    multiple scales, into the domains intended by the scale developers,
+7.  Evaluation of the need for and potential use of scores for research
+    and/or practice.
+
+#### ESSP Example of Expert Review
+
+The expert review procedures of the ESSP for Children were tailored to
+characteristics of the questionnaire, for example, the fact that it
+contained multiple domains and dimensions; the developmental status of
+the respondents, and the intended use of scores in the school setting
+[@bowen_2004]. We used a two-stage process in which the reviewers
+evaluated the preliminary item pool, and then evaluated the revised
+items within their computerized format.
+
+##### *Choice of reviewers*
+
+The team chose five researchers with experience in scale development and
+additional complementary areas of expertise: two researchers with
+expertise in education and child development, one with expertise in
+early education and developmental disabilities, a child and adolescent
+psychiatrist, and a prominent expert in scale development. This mix was
+intended to provide a thorough assessment of measurement quality, social
+environmental coverage, and developmental suitability for 3rd- to
+5th-grade children with a range of capabilities. Reviewers also gave
+feedback on the ESSP for Families and the ESSP for Teachers.
+
+##### *Procedures for expert review*
+
+In the first round of review, experts were given hardcopy forms listing
+all items on the three components of the ESSP. The forms included
+descriptions of the social environmental framework underlying the ESSP,
+its purpose, and specific instructions for evaluating items for adequate
+phrasing, appropriate, vocabulary, clarity, and conciseness. An
+assessment of developmental appropriateness of items on the ESSP for
+Children was specifically requested. Reviewers were also asked to
+evaluate whether the Child, Family, and Teacher components included
+adequate coverage of social environmental domains individually and
+collectively.
+
+##### Example guidelines for an expert review:
+
+Developmental level of question for our targeted age group Avoidance of
+common wording problems (e.g., double negatives, double-barreled, too
+long, too vague, ambiguity of meaning, cultural bias, awkward sentence
+structure, etc.). Fit of the items to the construct definition,
+population, and purpose Fit of the response options to the items Overall
+coverage of the construct and its dimensions as we have defined them
+Other concerns
+
+The research team reviewed the hardcopy feedback forms, synthesized
+comments, and made appropriate revisions. Feedback included suggested
+changes to response options; a reduction in the number of
+response-option sets used throughout the ESSP for Children; and
+revisions, additions, or deletion of items.
+
+In the second round of review, the same five experts focused on the ESSP
+for Children. This time they reviewed the questionnaire in its
+computer-based format. They assessed the functionality of the online
+system, developmental suitability of graphics, layout of question
+screens, and quality of individual items.
+
+Their recommendations again led to changes, including a Back button for
+changing an answer, the ability to skip animations for children with
+seizure disorders, and revisions to item order and wording. 
+
+### Building the argument
+Overall, the two-stage review process allowed the research team to build the 
+argument that the ESSP met its goals for coverage of relevant social 
+environmental content, quality items, and developmental appropriateness.
+
+One other expert review process used in the development of the ESSP
+involved teachers. We asked elementary school teachers to review the
+computer-based, graphical ESSP and provide feedback on how their
+students might respond to the animations, graphics, and format of
+response options. The specific expert review procedures used in the
+development of the ESSP illustrate how no one scale development
+procedure will apply to all scales. Steps should be tailored to building
+the validity argument for the intended valid and beneficial use of
+scores in their intended setting.
+
+## Cognitive Testing
+
+### Description and Purpose
+
+Cognitive testing is a qualitative step in the scale development process
+in which items and response sets are tested with individuals or groups
+using interviews or other feedback mechanisms. It is also referred to as
+cognitive interviewing or pretesting. Cognitive testing involves the use
+of questioning techniques to understand the thought processes of
+intended respondents while they respond to questionnaire items. It is
+used to “investigate the total question-answer process and discover
+sources of confusion and misunderstanding” [@deleeuw_2004, p.
+423]. When used iteratively --- that is, when items are retested after being
+revised on the basis of initial cognitive testing findings—it can also
+provide evidence that item performance has improved [@bowen_2008].
+
+Cognitive testing is conducted with members of the intended respondents
+of a scale and occurs after preliminary items have been developed and
+reviewed by experts. Scale development scholars give different levels of
+attention to cognitive testing [e.g., @mccoach_2013; @willis_2005], but we 
+believe it to be a critical step in scale development. It
+is especially essential when researchers are developing a scale intended
+for respondents who differ from them by age, daily experiences,
+education level, culture, language, and any number of other
+characteristics [@deleeuw_2004]. We present the example of
+cognitive testing with the child respondents of the ESSP. For more
+detailed discussions of cognitive testing procedures and their value in
+scale development, start with @collins_2015a; @presser_2004; and
+@willis_2005. For more detail on cognitive testing of the ESSP, see
+@bowen_2004, @bowen_2008, @woolley_2004, and @woolley_2005.
+
+As the name implies, cognitive testing is used to assess thinking
+processes during the respondent’s encounter with an item. The steps in
+cognitive testing aim to evaluate the respondent’s (a) comprehension of
+key terms; (b) ability to retrieve information relevant to the key
+terms, (c) ability to make decisions about the retrieved information,
+and (d) ability to match response options to the retrieved information
+[@tourangeau_2000; @willis_2013]. @collins_2015b goes into more
+detail about each of these processes as they apply to cognitive testing.
+
+#### Procedures
+
+Planning cognitive testing procedures involves consideration of the
+capabilities of respondents, and decisions about setting, appropriate
+testers, duration of the testing session, data collection method, how to
+record responses, and other decisions relevant to the specific scale.
+Two common tactics of cognitive testing are verbal probing and
+think-aloud, which are often employed concurrently. The think-aloud
+technique entails having a respondent say what they are thinking while
+reading items and choosing responses. The verbal probing technique
+typically entails having a respondent read, respond to, and provide
+feedback about one item at a time (concurrent verbal probing) based on
+prompts from the tester. Alternatively they may be asked to give
+feedback about a set of questions after responding to all of them
+(retrospective probing). Vignettes and other methods have also been used
+to obtain cognitive information related to item development [see Part II of 
+@presser_2004]. Cognitive testing can be conducted with individuals or in focus 
+groups.
+
+In-person cognitive testing is advantageous because it allows the
+interviewer to evaluate ”response latency” (how long it takes individual
+to answer questions) and whether interviewees have difficulty reading or
+comprehending items or finding a relevant response option. Long response
+times and difficulty understanding a question or choosing a response
+option indicate items are too difficult to be answered accurately.
+
+##### Cognitive Testing of the ESSP for Children
+
+The ESSP targets 3rd through 5th graders, who range in age from 7 to 11,
+with most between 8 and 10. Children in this age range of middle
+childhood are in the concrete operations stage of cognitive development
+in Piagetian terms. Although 7-year-olds are able to complete
+questionnaires [@deleeuw_2004], their stage of cognitive
+development necessitates careful attention to question structure and
+survey format, vocabulary, level of complexity of items, response sets,
+and the format of the survey. Cognitive testing of ESSP items was
+therefore especially essential, despite the expert review panel’s
+diverse qualifications across disciplines.
+
+###### Sample
+
+We conducted three rounds of cognitive testing with a total of 58
+students [@bowen_2008]. We aimed to sample children of different reading
+levels, grade levels, and race ethnicities in the three rounds of
+cognitive testing. Nevertheless, 95% of the students tested were from
+only two racial/ethnic groups: either Black (53.4%) non-Hispanic or
+White (41.4%) non-Hispanic. Across the three rounds, the majority of
+students were 3rd graders (63%), 31% were below average in reading, and
+about half (51.3%) were average in reading. Characteristics of the three
+samples differed, however, so comparisons across the rounds can only be
+made with caution. Cognitive testing samples are typically small and
+non-random [@willis_2013]. In our study as in others,
+identification and reduction of threats to validity in the
+question-to-response process was the goal, not generalization.
+
+###### Procedures
+
+Concurrent verbal probing techniques were the primary tactic used.
+Concurrent testing of one item at a time was appropriate for young
+children. At the time of the study, testing methods with children were
+not well-established. Therefore, as we proceeded through rounds of
+testing, our methods evolved at the same time as many of the questions.
+Throughout the process we aimed to accommodate children’s brief
+attention spans and their comfort level in the testing setting. ESSP
+items were randomly divided into sets of between 11 and 21 items for
+each child. To make the test environment as similar as possible to its
+future delivery setting, it took place on school computers.
+
+In the first round, teachers conducted the testing, filling out a simple
+form while asking students questions based on recommendations in the
+literature [@willis_2005] they also noted response latency. Children
+were asked to read items aloud as they viewed them within the graphical
+online ESSP system. They were then asked to put the question into their
+own words. Next they were asked to choose a response, and then explain
+why they chose it.
+
+It was quickly apparent from data collected in round 1 that between the
+concrete cognitive abilities of the children and the brevity of most
+ESSP items, no useful information was being obtained from the prompt to
+restate questions in their own words. Although the prompt can yield
+useful information with older respondents, children simply repeated the
+question. In addition, response latency information indicated that
+virtually all students responded promptly, so that element of the
+testing was removed. It was also clear that the testing was worthwhile
+and more in-depth information was desirable. For rounds 2 and 3,
+therefore, the researchers conducted the testing with revised interview
+prompts and audio recording of the sessions.
+
+##### Analysis
+
+Analysis steps also evolved, particularly after round 1. In the first
+round, teachers’ recording forms were reviewed. Later rounds of analysis
+consisted of transcribing audio of each testing session and having
+multiple raters apply a rubric for evaluating responses. Consistent with
+data collection prompts, we evaluated whether children could read
+questions fluently, if they understood all words in the questions, and
+if the explanations they gave for response choices demonstrated
+understanding of the intent of questions and an appropriate match with
+response options. Note that these were general evaluation criteria, not
+criteria specific to each question. In a separate dissertation study, a
+student created a “validity codebook” classifying the relevant
+evaluation criteria hierarchically as concept, coherence, and congruence
+[@woolley_2006). Definitions and examples were created for each
+item. Five raters were trained to apply the codebook to new cognitive
+testing data. Interrater reliability and rater confidence were assessed
+and found to be adequate. The intensive procedures used in that study to
+pre-specify characteristics of each item may not be feasible for many
+researchers [@willis_2005]. And the authors noted that further research
+would be needed to determine if the process yields greater benefits than
+other approaches [@woolley_2006].
+
+In the comprehensive scale development process of the ESSP for Children,
+the researchers used common understanding of concepts and intentions of
+items based on prior scale development steps. If different evaluations
+of item performance arose among the researchers, agreement was reached
+by consensus. Coding categories describing the nature of item problems
+emerged as themes in the qualitative analysis process.
+
+##### Findings and Remedies
+
+A reanalysis and synthesis of the three rounds of ESSP cognitive testing
+data [@bowen_2008] identified four distinct categories of problems. Each
+type could be linked to one or more possible remedies.
+
+Word recognition problems. Across the three rounds of testing a
+relatively small and diminishing percentage of identified problems could
+be classified as difficulty recognizing or reading words appearing in
+questionnaire items. In all cases, children understood the words when
+the tester read them aloud. Nevertheless, to minimize this threat to
+validity, we removed virtually every problematic word and added an audio
+option for all items.
+
+Misunderstanding item content. Comprehension problems were the most
+common type of problem overall. They occurred when children
+misunderstood the person, situation, behavior, or underlying concept an
+item was intended to assess. Four strategies were employed to reduce
+this threat to the validity argument: (a) adding clarification about the
+topic of an item (e.g., friends, not siblings); (b) simplifying items to
+reduce cognitive load; (c) reordering items to clarify meaning (e.g.,
+put an item about friends hitting among other items that were clearly
+about harmful behaviors); and (d) if the other solutions were not
+possible, deleting items.
+
+Response option incongruence. This problem was revealed by
+inconsistencies in children’s explanations for choosing a response
+option. For example, a child might choose “sometimes” in response to a
+question about a behavior, but in their explanation stated the behavior
+happened “most of the time.” The remedy for misapplication of the
+4-point frequency scale used in the majority of ESSP items was not as
+straightforward as for the two preceding problems. There were
+statistical and substantive advantages and disadvantages of using four
+versus three response options. We added definitions of the four response
+options at difference places in the survey. However, the issue may
+indicate a boundary of cognitive development for some children in the
+ESSP’s targeted age range—it may be difficult to for a percentage of
+children to distinguish among the four options as they apply to some
+questions.
+
+Misapplication of response options. This problem was also revealed in
+children’s explanations for choosing a response option. In contrast to
+response option incongruence, this problem occurred when children chose
+the appropriate response option but was applying it to the wrong concept
+in a question. For example, one child selected “never” in response to
+the question "Grown-ups in the neighborhood would say something to me if
+I did something wrong." However, the child's explanation indicated that
+"never" referred to how frequently the child did something wrong, rather
+than how often neighbors would intervene. The main strategy used here
+was to simplify items as much as possible—shortening items, removing
+time frames, and minimizing the use of conditional phrases.
+
+### Building the Argument
+
+Cognitive testing of the ESSP for Children contributed to the validity
+argument for using scores from the ESSP in schools. The process
+identified over 170 problems in items, a majority of which could be
+mitigated or eliminated with relevant strategies. The process
+underscored the limited ability of a multi-disciplinary team of adult
+expert to anticipate how validly 3rd, 4th, and 5th graders could respond
+to the questions originally generated by the research team. Like any
+scale development step, cognitive testing cannot “prove” that scores
+from a survey are valid. However, the process used with the ESSP builds
+confidence through direct evidence that children are generally able to
+understand and respond to items as intended. The testing process also
+revealed boundaries to the cognitive abilities of some children in
+middle childhood. Not every problematic item could be simplified to the
+point that all children could explain their response options
+satisfactorily. Two rounds of revisions did not eliminate all response
+errors—no scale development process ever can. But revised items overall
+performed better than their original versions and it is not hard to
+argue that, for example, an item without a word that some children could
+not read is better than the same item with the word.
+
+Related to reaching the boundaries of children’s survey-taking
+abilities, our cognitive testing procedure revealed additional highly
+useful information about the thinking of children in middle childhood.
+Bowen (2008, p. 26) lays out the meaning of each ESSP construct as
+defined by the children themselves. Their perceptions of constructs did
+not always align with the expectations of adults involved in the scale
+development. For example, we learned that 3rd through 5th graders could
+not report on self-esteem as defined, for example, by the Rosenberg
+Self-Esteem Scale. That construct includes global, abstract
+self-perceptions and self-perception in relation to others. Among
+children in our age range, self-esteem (positive feelings about self)
+was tied to specific, concrete activities within a domain (like singing)
+and often simply meant they liked or engaged in an activity, not that
+they excelled at it. Children’s perceptions of teacher caring included
+that the teacher cared about them doing well in their schoolwork. This
+type of insight is as important for the valid understanding and use of
+scores in practice as it is for improving questionnaire items. Without
+cognitive testing, we would have assumed construct scores were
+consistent with adult definitions.
+
+It should be noted, that an additional type of cognitive testing was
+conducted with Spanish-speaking adults as part of the formal translation
+process of the ESSP for Families. A group process was used in which
+participants completed the Spanish version of the ESSP for Families
+individually and then gave feedback on the questionnaire as a whole,
+individual questions, and words that could have different meanings for
+individuals from different Spanish-speaking countries.
+
+### Recommendations for cognitive testing
+
+The final recommendations for cognitive testing with verbal probing for
+children from @bowen_2008 are: 
+
+1. Ask the child to read the item aloud. If they have difficulty with any word, 
+ask if they understand when it is read aloud. 
+2. Ask the child to select a response option. 
+3. Ask the child to explain their response. 
+4. Follow up with probes as necessary to obtain adequate understanding of the 
+child’s explanation.
+
+For older samples, additional prompts could include paraphrasing
+questions, indicating confidence in responses given, and asking how the
+respondent came up with their response [@willis_2013].
+
+Other recommendations include make testing conditions as similar as
+possible to actual future testing experiences; train data collectors to
+use additional prompts if adequate information on the response process
+is not obtained with initial prompts. Consider modifications beyond item
+wording or response options, such as survey formatting, overall length
+of the survey, audio and visual options, and evolving technology
+remedies.
+
+## References
